@@ -29,7 +29,7 @@
    "last_success": "2026-11-29T11:20:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-11-29T12:30:19+00:00",
    "last_error": "blocked",
@@ -70912,7 +70912,9 @@
    "status": "stale"
   },
   "bienici:netty-company53336hnt-appt-2358": {
-   "also": [],
+   "also": [
+    "paruvendu:1298059466"
+   ],
    "checked": "2026-11-29T10:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:02:56+00:00",
@@ -86502,7 +86504,7 @@
    "checked": "2026-11-23T04:00:34+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T13:10:31+00:00",
-   "last_seen": "2026-11-22T19:30:22+00:00",
+   "last_seen": "2026-11-29T13:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -86533,7 +86535,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/8n1d5g"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:8nbjf4": {
    "also": [],
@@ -88662,7 +88664,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/c7pkfl"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:c9pwx5": {
    "also": [],
@@ -133963,6 +133965,96 @@
     ],
     "title": "Appartement - 1 pièce(s) - 32 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298057134A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298059466": {
+   "also": [],
+   "dup_of": "bienici:netty-company53336hnt-appt-2358",
+   "first_seen": "2026-11-29T13:20:21+00:00",
+   "last_seen": "2026-11-29T13:20:21+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298059467": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-11-29T13:20:21+00:00",
+   "last_seen": "2026-11-29T13:20:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 3 795 € CC* Appartement 31 m 2 Lyon 1 1 pièce DPE : D 219 kWh/m².an 22 kg CO 2 /m².an 795€ cc / mois - a visiter!! situé dans le quartier des terreaux dans lyon 1er, ce spacieux appartement f1 de 31 m² (style loft) est composé d'un séjour, une cuisine équipée, placards, une salle de bain - wc, immeuble avec digicode et double... LOC'A 48 annonces 29/11/2026 Voir Contacter",
+    "district": "Lyon 1er",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/46/17/L2JpZW5zLzM0Mjg2MjQwLzZiMGMxOTJiN2ExOGQ_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/4f/00/L2JpZW5zLzM0Mjg2MjQwLzZiMGMxOTJkMTYyYzY_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/36/4d/L2JpZW5zLzM0Mjg2MjQwLzZiMGMxOTJlOTY3ZDA_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-11-29",
+    "rent_cc": 795,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298059467",
+    "surface_m2": 31.0,
+    "tags": [],
+    "title": "Appartement - 1 pièce(s) - 31 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298059467A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298059468": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-11-29T13:20:21+00:00",
+   "last_seen": "2026-11-29T13:20:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 7 615 € CC* Appartement 22 m 2 Lyon 1 1 pièce DPE : C 203 kWh/m².an 7 kg CO 2 /m².an A saisir!! lyon 1 f1 meublé. 615€ cc / mois - a visiter!! secteur la martiniere - appartement f1 meublé disponible de suite, composé d'un séjour, une kitchenette équipée, une salle de bain, un wc, dans immeuble avec digicode, double vitrage.... LOC'A 48 annonces 29/11/2026 Voir Contacter",
+    "district": "Lyon 1er",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/74/bc/L2JpZW5zLzM0Mjg2MjMxLzZiMGMxNzYyN2M2MGY_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/ed/39/L2JpZW5zLzM0Mjg2MjMxLzZiMGMxNzYzMjBlYzI_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/6a/cd/L2JpZW5zLzM0Mjg2MjMxLzZiMGMxNzY1MDUzZjI_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/ce/7a/L2JpZW5zLzM0Mjg2MjMxLzZiMGMxNzY3NGNjODk_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/01/ed/L2JpZW5zLzM0Mjg2MjMxLzZiMGMxNzY3ZTg3NTY_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/d8/c1/L2JpZW5zLzM0Mjg2MjMxLzZiMGMxNzY4ZDhkNWE_MjAyNjExMjkxNDAyMDc_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-11-29",
+    "rent_cc": 615,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298059468",
+    "surface_m2": 22.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement - 1 pièce(s) - 22 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298059468A1KILHAP000"
    },
    "notified": false,
    "status": "active"
