@@ -29,7 +29,7 @@
    "last_success": "2026-11-30T09:00:58+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-11-30T08:40:21+00:00",
    "last_error": "blocked",
@@ -90853,7 +90853,7 @@
    "checked": "2026-11-29T19:00:31+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T10:30:21+00:00",
-   "last_seen": "2026-11-29T19:40:18+00:00",
+   "last_seen": "2026-11-30T10:20:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -90884,7 +90884,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/saint-cyr-au-mont-d-or/a/ewrfnx"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:ezhngl": {
    "also": [],
@@ -101548,7 +101548,7 @@
    "checked": "2026-11-30T03:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T10:30:21+00:00",
-   "last_seen": "2026-11-29T19:40:18+00:00",
+   "last_seen": "2026-11-30T10:20:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -101579,7 +101579,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/zvgtbm"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:zy08o5": {
    "also": [],
@@ -136012,6 +136012,125 @@
    "last_seen": "2026-11-30T09:00:58+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298082474": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-11-30T10:20:20+00:00",
+   "last_seen": "2026-11-30T10:20:20+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 6 840 € CC* Appartement 31 m 2 Lyon 6 1 pièce Ascenseur DPE : D 222 kWh/m².an 8 kg CO 2 /m².an Situé à Lyon 6, F1 à louer. Il comprend un séjour, une cuisine équipée, placards, salle de douche et WC. Immeuble avec interphone, digicode et double vitrage. Ascenseur. Proche des Halles Paul Bocuse et commodités. LOC'A 48 annonces 30/11/2026 Voir Contacter",
+    "district": "Lyon 6e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/1e/8c/L2JpZW5zLzM0MjkwMDYzLzZiMGQzNGU1NmMzOTg_MjAyNjExMzAxMDQwMjA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/16/7a/L2JpZW5zLzM0MjkwMDYzLzZiMGQzNGU2NjIzMDI_MjAyNjExMzAxMDQwMjA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/11/c5/L2JpZW5zLzM0MjkwMDYzLzZiMGQzNGU3NmJlYzE_MjAyNjExMzAxMDQwMjA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/c0/97/L2JpZW5zLzM0MjkwMDYzLzZiMGQzNGU4YTlmYzc_MjAyNjExMzAxMDQwMjA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/5a/28/L2JpZW5zLzM0MjkwMDYzLzZiMGQzNGU5YmEwYTA_MjAyNjExMzAxMDQwMjA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/b1/b5/L2JpZW5zLzM0MjkwMDYzLzZiMGQzNGVhZTlmYjI_MjAyNjExMzAxMDQwMjA_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-11-30",
+    "rent_cc": 840,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298082474",
+    "surface_m2": 31.0,
+    "tags": [],
+    "title": "Appartement - 1 pièce(s) - 31 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298082474A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298082475": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-11-30T10:20:20+00:00",
+   "last_seen": "2026-11-30T10:20:20+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 4 610 € CC* Appartement 18 m 2 Lyon 1 1 pièce DPE : E 349 kWh/m².an 11 kg CO 2 /m².an Bien situé à Lyon, studio meublé à louer au 1er étage. Comprenant un séjour, kitchenette équipée, salle de douche et wc. Immeuble sécurisé avec digicode et double vitrage. Charges comprises (chauffage, eau, EDF). LOC'A 48 annonces 30/11/2026 Voir Contacter",
+    "district": "Lyon 1er",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/d2/19/L2JpZW5zLzM0MjkwMDY1LzZiMGQzNjJhMTA3ODA_MjAyNjExMzAxMDQwMjQ_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/fd/f2/L2JpZW5zLzM0MjkwMDY1LzZiMGQzNjJhZDUwYzE_MjAyNjExMzAxMDQwMjQ_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/bb/b6/L2JpZW5zLzM0MjkwMDY1LzZiMGQzNjJiZTE1MjA_MjAyNjExMzAxMDQwMjQ_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/46/c9/L2JpZW5zLzM0MjkwMDY1LzZiMGQzNjJkNmQwMDQ_MjAyNjExMzAxMDQwMjQ_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-11-30",
+    "rent_cc": 610,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298082475",
+    "surface_m2": 18.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement - 1 pièce(s) - 18 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298082475A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298082476": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-11-30T10:20:20+00:00",
+   "last_seen": "2026-11-30T10:20:20+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 2 600 € CC* Appartement 20 m 2 Lyon 5 1 pièce DPE : F 495 kWh/m².an 19 kg CO 2 /m².an Studio meublé à Lyon 69005, quartier Ménival. Dune pièce avec kitchenette équipée et salle de douche. Double vitrage, immeuble avec interphone. Proche de toutes commodités. Disponible de suite. LOC'A 48 annonces 30/11/2026 Voir Contacter",
+    "district": "Lyon 5e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/fe/7a/L2JpZW5zLzM0MjkwMDcwLzZiMGQzNzljNzcxNzU_MjAyNjExMzAxMDQwMTU_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/0d/ae/L2JpZW5zLzM0MjkwMDcwLzZiMGQzNzlmZTQyYTE_MjAyNjExMzAxMDQwMTU_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-11-30",
+    "rent_cc": 600,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298082476",
+    "surface_m2": 20.0,
+    "tags": [],
+    "title": "Appartement - 1 pièce(s) - 20 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298082476A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
