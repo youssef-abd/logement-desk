@@ -29,7 +29,7 @@
    "last_success": "2026-11-30T15:10:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-11-30T15:20:40+00:00",
    "last_error": "blocked",
@@ -36717,6 +36717,46 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "bienici:citya-immobilier-5040-GES45480002-171": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-11-30T16:30:21+00:00",
+   "last_seen": "2026-11-30T16:30:21+00:00",
+   "listing": {
+    "charges": 73,
+    "city": "lyon",
+    "description": "EXCLUSIVITE - APPARTEMENT 2 PIÈCES - 69100 VILLEURBANNE\n\nVotre cabinet Citya Barioz à le plaisir de vous proposer à la location cet appartement nu 2 pièces de 40.82m² situé au 49 rue Jean Jaurès 69100 Villeurbanne, à proximité de l'arrêt de tramway 3 \"Reconnaissance - Balzac\".\nAu rez-de-chaussée d'une résidence sécurisée, cet appartement se compose d'un hall d'entrée, d'un séjour avec cuisine équipée, d'une chambre, d'une salle d'eau et d'un WC séparé. \nL'eau froide, l'eau chaude et le chauffage",
+    "district": "Villeurbanne",
+    "flags": [
+     "agency_fees",
+     "charges_cc",
+     "charges_hc"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/citya-immobilier-5040-GES45480002-171_box.ics.fr_cit_CITYA_BARIOZ_tic_location_photo_90-filigrane-IMG_0932-266487774075878629.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5040-GES45480002-171_box.ics.fr_cit_CITYA_BARIOZ_tic_location_photo_90-90-filigrane-IMG_0793-1174746351830299370.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5040-GES45480002-171_box.ics.fr_cit_CITYA_BARIOZ_tic_location_photo_filigrane-plan_jpg-4194782533552144116.jpg"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "Citya Barioz",
+    "published_at": "2026-11-30T16:05:02.414Z",
+    "rent_cc": 767.49,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "citya-immobilier-5040-GES45480002-171",
+    "surface_m2": 40.82,
+    "tags": [],
+    "title": "2 pièce(s) 40.82 m² Villeurbanne",
+    "url": "https://www.bienici.com/annonce/citya-immobilier-5040-GES45480002-171"
+   },
+   "notified": false,
+   "status": "active"
   },
   "bienici:citya-immobilier-5040-GES45870026-171": {
    "also": [],
@@ -87930,7 +87970,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7wnp8p"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:7xlnjn": {
    "also": [],
@@ -91900,7 +91940,7 @@
    "checked": "2026-11-30T11:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T10:30:21+00:00",
-   "last_seen": "2026-11-30T13:20:28+00:00",
+   "last_seen": "2026-11-30T16:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -92384,6 +92424,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:g4v1zi": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-11-30T16:30:21+00:00",
+   "last_seen": "2026-11-30T16:30:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 55 m². Disponible dès 2027-01-06",
+    "district": "Vénissieux",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-3527c2fb44ddf86a96e4f84aa63f839f/6641756/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 505,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "g4v1zi",
+    "surface_m2": 55,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 55 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/venissieux/a/g4v1zi"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:g4yp4k": {
    "also": [],
@@ -98072,7 +98149,7 @@
     "url": "https://www.lacartedescolocs.fr/sous-locations/fr/auvergne-rhone-alpes/lyon/a/rp136c"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:rqw0xe": {
    "also": [],
@@ -102672,7 +102749,7 @@
    "checked": "2026-11-30T03:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T10:30:21+00:00",
-   "last_seen": "2026-11-30T13:20:28+00:00",
+   "last_seen": "2026-11-30T16:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137393,7 +137470,7 @@
    "checked": "2026-11-30T11:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T10:20:20+00:00",
-   "last_seen": "2026-11-30T13:20:28+00:00",
+   "last_seen": "2026-11-30T16:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137435,7 +137512,7 @@
    "checked": "2026-11-30T11:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T10:20:20+00:00",
-   "last_seen": "2026-11-30T13:20:28+00:00",
+   "last_seen": "2026-11-30T16:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137477,7 +137554,7 @@
    "checked": "2026-11-30T11:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T10:20:20+00:00",
-   "last_seen": "2026-11-30T13:20:28+00:00",
+   "last_seen": "2026-11-30T16:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
