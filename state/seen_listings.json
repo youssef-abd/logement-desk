@@ -9,9 +9,9 @@
   },
   "foncia": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "TimeoutError",
+   "last_error": null,
    "last_success": "2026-12-01T16:00:39+00:00"
   },
   "immojeune": {
@@ -29,7 +29,7 @@
    "last_success": "2026-12-01T16:00:39+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-01T18:10:20+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-01T16:10:21+00:00"
   },
   "studapart": {
@@ -1704,6 +1704,48 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:ag380516-564176720": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T18:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
+   "listing": {
+    "charges": 77,
+    "city": "lyon",
+    "description": "Proche avenue des Frères Lumière, T2 de 42.59m², au 2ème étage, rue St Nestor, Lyon 8\nSéjour carrelé (15m²), cuisine indépendante et équipée, 1 chambre avec moquette (11m²), SDB et WC séparé. Balcon (7.5m²), rangements.\nChauffage individuel électrique, eau chaude par cumulus et eau froide collective.\nDisponible de suite.\n\nDPE : C 145 / A 5\nMontant estimé des dépenses annuelles d'énergie utilisés pour un usage standard : entre 640 € et 920 € par an\nPrix moyens des énergies indexés sur les années ",
+    "district": "Lyon 8e",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag380516-564176720_photos.ubiflow.net_380516_564176720_photos_1.jpg_INSOON_EB_5512801818_20261201173224",
+     "https://file.bienici.com/photo/ag380516-564176720_photos.ubiflow.net_380516_564176720_photos_2.jpg_INSOON_EB_5512801818_20261201173224",
+     "https://file.bienici.com/photo/ag380516-564176720_photos.ubiflow.net_380516_564176720_photos_3.jpg_INSOON_EB_5512801818_20261201173224",
+     "https://file.bienici.com/photo/ag380516-564176720_photos.ubiflow.net_380516_564176720_photos_4.jpg_INSOON_EB_5512801818_20261201173224",
+     "https://file.bienici.com/photo/ag380516-564176720_photos.ubiflow.net_380516_564176720_photos_5.jpg_INSOON_EB_5512801818_20261201173224",
+     "https://file.bienici.com/photo/ag380516-564176720_photos.ubiflow.net_380516_564176720_photos_6.jpg_INSOON_EB_5512801818_20261201173224"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "REGIE CONSEIL",
+    "published_at": "2026-12-01T17:43:01.102Z",
+    "rent_cc": 777,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "ag380516-564176720",
+    "surface_m2": 42,
+    "tags": [],
+    "title": "Appartement à louer LYON 8EME",
+    "url": "https://www.bienici.com/annonce/ag380516-564176720"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:ag381632-564075737": {
    "also": [],
    "checked": "2026-12-01T11:00:42+00:00",
@@ -2334,7 +2376,7 @@
    "checked": "2026-12-01T12:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:00:53+00:00",
-   "last_seen": "2026-12-01T15:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": 275,
     "city": "lyon",
@@ -7155,6 +7197,80 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:ag690011-564124205": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T18:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
+   "listing": {
+    "charges": 40,
+    "city": "lyon",
+    "description": "REF 314.5- F1 Bis - - 47 AVENUE LACASSAGNE à LYON 3/ Dauphiné Lacassagne, de 29.76 m², au 2ème étage sans ascenseur; dans un immeuble ancien, au calme, côté cour, au pieds du Tramway T3 (3 min Part Dieu). Petit hall d'entrée, cuisine séparée, séjour avec alcôve, SDB. Chauffage individuel gaz. LOYER 635€ + 40€ de charges. HONORAIRES 280 €. EDL 119 €.loyer de reference 422.59 €.loyer de reference majoré 505.92 €soumis à l'encadrement des loyers.déplafonnement proximité tramway et comodités.",
+    "district": "Lyon 3e",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag690011-564124205_photos.ubiflow.net_690011_564124205_photos_1.jpg_INSOON_EB_5512801818_20261201133207"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "REGIE CHOMETTE",
+    "published_at": "2026-12-01T13:32:35.463Z",
+    "rent_cc": 675,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "ag690011-564124205",
+    "surface_m2": 29,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "47 av lacassagne 69003",
+    "url": "https://www.bienici.com/annonce/ag690011-564124205"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:ag690011-564175997": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T18:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
+   "listing": {
+    "charges": 50,
+    "city": "lyon",
+    "description": "REF 4011.3- 9 RUE JULIEN T3 de 63.71 m2 au 1er etage. quartier residentiel et calme. Il se compose d'une cuisine , de deux chambres et d'une salle de bain\nloyer 945 €. charges 50 €. honoraires 630 €. EDL 143 €.",
+    "district": "Lyon 3e",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag690011-564175997_photos.ubiflow.net_690011_564175997_photos_1.jpg_INSOON_EB_5512801818_20261201172855"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "REGIE CHOMETTE",
+    "published_at": "2026-12-01T17:41:39.276Z",
+    "rent_cc": 995,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "ag690011-564175997",
+    "surface_m2": 63,
+    "tags": [],
+    "title": "Appartement à louer Lyon",
+    "url": "https://www.bienici.com/annonce/ag690011-564175997"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:ag690014-518924150": {
    "also": [],
    "dup_of": null,
@@ -10636,7 +10752,7 @@
    "checked": "2026-12-01T12:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:00:53+00:00",
-   "last_seen": "2026-12-01T15:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": 275,
     "city": "lyon",
@@ -15030,7 +15146,7 @@
    "checked": "2026-12-01T12:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:00:53+00:00",
-   "last_seen": "2026-12-01T15:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": 125,
     "city": "lyon",
@@ -17282,6 +17398,44 @@
     "tags": [],
     "title": "T2 RUE AUSTERLITZ LYON 4",
     "url": "https://www.bienici.com/annonce/ag694422-562906169"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:ag694422-564177278": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T18:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
+   "listing": {
+    "charges": 64,
+    "city": "lyon",
+    "description": "T2 Rez-de-jardin au calme – Terrasse, Garage et Cave (Part-Dieu)\n\nSitué au cœur du quartier de la Part-Dieu mais parfaitement au calme, ce joli T2 en rez-de-jardin saura vous séduire par son agencement optimisé et son bel extérieur. Il comprend un hall d'entrée avec rangements, un séjour donnant accès à une grande terrasse, une cuisine équipée, une chambre avec placard aménagé, une salle de bains ainsi que des WC indépendants.\n\nÉquipé d'un chauffage individuel électrique, l'appartement est compl",
+    "district": "Lyon 3e",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag694422-564177278_photos.ubiflow.net_694422_564177278_photos_1.jpg_INSOON_EB_5512801818_20261201173402",
+     "https://file.bienici.com/photo/ag694422-564177278_photos.ubiflow.net_694422_564177278_photos_2.jpg_INSOON_EB_5512801818_20261201173402",
+     "https://file.bienici.com/photo/ag694422-564177278_photos.ubiflow.net_694422_564177278_photos_3.jpg_INSOON_EB_5512801818_20261201173402",
+     "https://file.bienici.com/photo/ag694422-564177278_photos.ubiflow.net_694422_564177278_photos_4.jpg_INSOON_EB_5512801818_20261201173402",
+     "https://file.bienici.com/photo/ag694422-564177278_photos.ubiflow.net_694422_564177278_photos_5.jpg_INSOON_EB_5512801818_20261201173402"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "Joseph Baur Immobilier Lyon",
+    "published_at": "2026-12-01T17:41:36.917Z",
+    "rent_cc": 1014,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "ag694422-564177278",
+    "surface_m2": 64,
+    "tags": [],
+    "title": "T2 AVEC  RUE ANDRE PHILIP LYON 3",
+    "url": "https://www.bienici.com/annonce/ag694422-564177278"
    },
    "notified": false,
    "status": "active"
@@ -48689,6 +48843,51 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:hektor-lesadresses_01-3804": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T18:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
+   "listing": {
+    "charges": 60,
+    "city": "lyon",
+    "description": "Merci de déposer votre dossier sur Uplace. Garant physique obligatoire. <br>Votre agence Les Adresses Confidentielles vous propose à la location cet appartement d'une pièce de 27 m2, situé au coeur du quartier de Gerland, dans le 7ème arrondissement de Lyon, au 4ème étage sur 5 d'une résidence construite en 2010 et équipée d'un ascenseur.<br> Il dispose d'une belle pièce de vie lumineuse, exposée plein sud, avec un coin cuisine aménagée et semi-équipée (réfrigérateur et plaque de cuisson à induc",
+    "district": "Lyon 7e",
+    "flags": [
+     "agency_fees",
+     "charges_cc",
+     "garant"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/hektor-lesadresses_01-3804_lesadresses.staticlbi.com_original_images_biens_1_22ac3c5a5bf0b520d281c122d1490650_photo_78a9b11526bc5eefb1534896c0d21e10.jpg",
+     "https://file.bienici.com/photo/hektor-lesadresses_01-3804_lesadresses.staticlbi.com_original_images_biens_1_22ac3c5a5bf0b520d281c122d1490650_photo_af187f86ef791f6619e4e82bee91fa17.jpg",
+     "https://file.bienici.com/photo/hektor-lesadresses_01-3804_lesadresses.staticlbi.com_original_images_biens_1_22ac3c5a5bf0b520d281c122d1490650_photo_b1c52059f1fd59c96cc0006e0c511ea4.jpg",
+     "https://file.bienici.com/photo/hektor-lesadresses_01-3804_lesadresses.staticlbi.com_original_images_biens_1_22ac3c5a5bf0b520d281c122d1490650_photo_639a0f897e69302cd9bc09e8783a0d98.jpg",
+     "https://file.bienici.com/photo/hektor-lesadresses_01-3804_lesadresses.staticlbi.com_original_images_biens_1_22ac3c5a5bf0b520d281c122d1490650_photo_2fd5b9260480e3a1a4ca0c37f8a3db2c.jpg",
+     "https://file.bienici.com/photo/hektor-lesadresses_01-3804_lesadresses.staticlbi.com_original_images_biens_1_22ac3c5a5bf0b520d281c122d1490650_photo_bd5cd7911556fe35c3078cb69ffd8f6d.jpg"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "Les Adresses Confidentielles",
+    "published_at": "2026-12-01T17:30:31.505Z",
+    "rent_cc": 618,
+    "rooms": 1,
+    "source": "bienici",
+    "source_id": "hektor-lesadresses_01-3804",
+    "surface_m2": 27,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Lyon 7ème - Quartier Gerland - Bel appartement d'une pièce d",
+    "url": "https://www.bienici.com/annonce/hektor-lesadresses_01-3804"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:hektor-lesadresses_01-4112": {
    "also": [
     "leboncoin:3270221813"
@@ -74140,6 +74339,48 @@
    "notified": false,
    "status": "stale"
   },
+  "bienici:netty-company53836wbe-appt-14657": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T18:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
+   "listing": {
+    "charges": 75,
+    "city": "lyon",
+    "description": "Situé au sein du Domaine d'Escullieu, chemin du Calabert à Écully.<br>Découvrez ce bel appartement T2 de 50,44 m², niché dans une résidence de standing construite en 2022, au coeur d'un environnement arboré et bénéficiant d'une piscine.<br>L'appartement se compose d'une entrée, d'une agréable pièce de vie avec cuisine ouverte (meublée et équipée), donnant accès à un balcon offrant une vue dégagée et sans vis-à-vis.<br>L'espace nuit comprend une chambre avec placard intégré, une salle de bains ai",
+    "district": "Écully",
+    "flags": [
+     "agency_fees",
+     "charges_hc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/netty-company53836wbe-appt-14657_img.netty.immo_product_company53836wbe_LA14657_1795189757_LA14657_8_original.jpg",
+     "https://file.bienici.com/photo/netty-company53836wbe-appt-14657_img.netty.immo_product_company53836wbe_LA14657_1795189756_LA14657_1_original.jpg",
+     "https://file.bienici.com/photo/netty-company53836wbe-appt-14657_img.netty.immo_product_company53836wbe_LA14657_1795189756_LA14657_2_original.jpg",
+     "https://file.bienici.com/photo/netty-company53836wbe-appt-14657_img.netty.immo_product_company53836wbe_LA14657_1795189757_LA14657_4_original.jpg",
+     "https://file.bienici.com/photo/netty-company53836wbe-appt-14657_img.netty.immo_product_company53836wbe_LA14657_1795189757_LA14657_5_original.jpg",
+     "https://file.bienici.com/photo/netty-company53836wbe-appt-14657_img.netty.immo_product_company53836wbe_LA14657_1795189756_LA14657_3_original.jpg"
+    ],
+    "postal_code": "69130",
+    "poster": "agence",
+    "poster_name": "Sas Mobilite Logement",
+    "published_at": "2026-12-01T17:03:10.855Z",
+    "rent_cc": 1200,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "netty-company53836wbe-appt-14657",
+    "surface_m2": 50.44,
+    "tags": [],
+    "title": "Appartement à louer Écully",
+    "url": "https://www.bienici.com/annonce/netty-company53836wbe-appt-14657"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:netty-company53836wbe-appt-3056": {
    "also": [
     "paruvendu:1297474177"
@@ -74802,6 +75043,83 @@
     "tags": [],
     "title": "Appartement 3 pièces",
     "url": "https://www.bienici.com/annonce/netty-company55016ajm-appt-2257"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:netty-company55016ajm-appt-2261": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T18:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
+   "listing": {
+    "charges": 180,
+    "city": "lyon",
+    "description": "Secteur Masséna. En plein coeur du 6ème a proximité immédiate des commerces, du métro Ligne A (Masséna) et des bus. Appartement entièrement meublé situé au 2ème étage avec ascenseur. Il se compose d'une pièce de vie avec cuisine américaine entièrement meublée et équipée (plaques de cuisson, hotte, frigo et micro-onde), un espace nuit en mezzanine avec lit double, une salle de bains avec baignoire et toilettes non séparés. Abonnements inclus dans le forfait de charges révisables. Libre de suite. ",
+    "district": "Lyon 6e",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2261_img.netty.immo_productw_company55016ajm_2_LA2261_1796116793_LA2261_5_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2261_img.netty.immo_productw_company55016ajm_2_LA2261_1796116797_LA2261_6_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2261_img.netty.immo_productw_company55016ajm_2_LA2261_1796116787_LA2261_1_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2261_img.netty.immo_productw_company55016ajm_2_LA2261_1796116788_LA2261_2_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2261_img.netty.immo_productw_company55016ajm_2_LA2261_1796116789_LA2261_3_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2261_img.netty.immo_productw_company55016ajm_2_LA2261_1796116801_LA2261_7_original.jpg"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "IMMOBILIERE RIVE GAUCHE",
+    "published_at": "2026-12-01T17:18:24.289Z",
+    "rent_cc": 982,
+    "rooms": 1,
+    "source": "bienici",
+    "source_id": "netty-company55016ajm-appt-2261",
+    "surface_m2": 38.08,
+    "tags": [],
+    "title": "Appartement 1 pièce meublé",
+    "url": "https://www.bienici.com/annonce/netty-company55016ajm-appt-2261"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:netty-company55016ajm-appt-2263": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T18:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
+   "listing": {
+    "charges": 18,
+    "city": "lyon",
+    "description": "Coup de coeur ! Situé Avenue Thiers. Appartement meublé duplex au rez de chaussé sur cour intérieure. Situé a proximité immédiate de toutes les commodités, commerces, transports (tramways, métros, bus), Parc de la Tête d'Or et Gare de La Part Dieu a quelques minutes en transports. Il est entièrement meublé avec gout et offre un agencement fonctionnel. Le rez de chaussé est composé d'une pièce de vie de 28m2 comprenant un espace salon et une cuisine ouverte entièrement meublée et équipée, ainsi q",
+    "district": "Lyon 6e",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2263_img.netty.immo_productw_company55016ajm_2_LA2263_1796128801_LA2263_5_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2263_img.netty.immo_productw_company55016ajm_2_LA2263_1796128787_LA2263_3_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2263_img.netty.immo_productw_company55016ajm_2_LA2263_1796128779_LA2263_1_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2263_img.netty.immo_productw_company55016ajm_2_LA2263_1796128784_LA2263_2_original.jpg",
+     "https://file.bienici.com/photo/netty-company55016ajm-appt-2263_img.netty.immo_productw_company55016ajm_2_LA2263_1796128796_LA2263_4_original.jpg"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "IMMOBILIERE RIVE GAUCHE",
+    "published_at": "2026-12-01T17:18:24.289Z",
+    "rent_cc": 998,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "netty-company55016ajm-appt-2263",
+    "surface_m2": 58.61,
+    "tags": [],
+    "title": "Appartement 2 pièces en duplex",
+    "url": "https://www.bienici.com/annonce/netty-company55016ajm-appt-2263"
    },
    "notified": false,
    "status": "active"
@@ -79154,7 +79472,7 @@
    "checked": "2026-12-01T12:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:00:53+00:00",
-   "last_seen": "2026-12-01T15:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -93096,7 +93414,7 @@
    "checked": "2026-12-01T15:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T15:00:21+00:00",
-   "last_seen": "2026-12-01T15:00:51+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -96029,7 +96347,7 @@
    "checked": "2026-12-01T10:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T11:40:18+00:00",
-   "last_seen": "2026-12-01T15:00:51+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -101495,7 +101813,7 @@
    "checked": "2026-12-01T15:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T14:50:22+00:00",
-   "last_seen": "2026-12-01T15:00:51+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -105097,7 +105415,7 @@
    "checked": "2026-12-01T13:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T12:00:37+00:00",
-   "last_seen": "2026-12-01T15:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -130417,7 +130735,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1296830606A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1296839590": {
    "also": [],
@@ -137409,7 +137727,7 @@
    "checked": "2026-12-01T13:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T08:50:31+00:00",
-   "last_seen": "2026-12-01T15:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141962,7 +142280,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-43147254",
    "first_seen": "2026-12-01T05:50:19+00:00",
-   "last_seen": "2026-12-01T15:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -141972,7 +142290,7 @@
    "checked": "2026-12-01T06:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T05:50:19+00:00",
-   "last_seen": "2026-12-01T15:10:23+00:00",
+   "last_seen": "2026-12-01T18:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
