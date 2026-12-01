@@ -29,7 +29,7 @@
    "last_success": "2026-12-01T03:30:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-01T04:50:20+00:00",
    "last_error": "blocked",
@@ -57015,7 +57015,9 @@
    "status": "stale"
   },
   "bienici:immo-facile-43147254": {
-   "also": [],
+   "also": [
+    "paruvendu:1298113806"
+   ],
    "checked": "2026-11-30T20:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T20:00:41+00:00",
@@ -91234,7 +91236,7 @@
    "checked": "2026-12-01T03:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T02:30:23+00:00",
-   "last_seen": "2026-12-01T02:40:22+00:00",
+   "last_seen": "2026-12-01T05:50:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -104109,7 +104111,7 @@
    "checked": "2026-12-01T03:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T02:30:23+00:00",
-   "last_seen": "2026-12-01T02:40:22+00:00",
+   "last_seen": "2026-12-01T05:50:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -104451,7 +104453,7 @@
    "checked": "2026-12-01T03:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T02:30:23+00:00",
-   "last_seen": "2026-12-01T02:40:22+00:00",
+   "last_seen": "2026-12-01T05:50:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -135129,7 +135131,7 @@
    "checked": "2026-11-30T20:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T08:50:31+00:00",
-   "last_seen": "2026-12-01T02:40:22+00:00",
+   "last_seen": "2026-12-01T05:50:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139667,6 +139669,56 @@
    "last_seen": "2026-12-01T03:00:40+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298113806": {
+   "also": [],
+   "dup_of": "bienici:immo-facile-43147254",
+   "first_seen": "2026-12-01T05:50:19+00:00",
+   "last_seen": "2026-12-01T05:50:19+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298113807": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-01T05:50:19+00:00",
+   "last_seen": "2026-12-01T05:50:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 10 825 € CC* Appartement 37 m 2 Villeurbanne (69) 2 pièces 1 chambre Appartement t2 - villeurbanne. réf : 74dedieu disponible le 15 novembre soumis a la gli immobilière dabreteau vous propose à la location, un appartement traversant de type 2 d'une surface carrez de 37.13 m², situé en rez-de-chaussée, avec un... IMMOBILIERE DABRETEAU 50 annonces 01/12/2026 Voir Contacter",
+    "district": null,
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/e9/80/L29mZmljZS9saW1vdXppL2NhdGFsb2cvaW1hZ2VzL3ByX3AvNC83LzgvMC84LzMvMS84LzQ3ODA4MzE4YS5qcGc_REFURU1BSj0wMi8wNy8yMDI2LTE2OjM4OjIzJjIwMjYxMjAxMDY0MjIy_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/df/50/L29mZmljZS9saW1vdXppL2NhdGFsb2cvaW1hZ2VzL3ByX3AvNC83LzgvMC84LzMvMS84LzQ3ODA4MzE4Yi5qcGc_REFURU1BSj0wMi8wNy8yMDI2LTE2OjM4OjIzJjIwMjYxMjAxMDY0MjIy_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/36/d5/L29mZmljZS9saW1vdXppL2NhdGFsb2cvaW1hZ2VzL3ByX3AvNC83LzgvMC84LzMvMS84LzQ3ODA4MzE4Yy5qcGc_REFURU1BSj0wMi8wNy8yMDI2LTE2OjM4OjIzJjIwMjYxMjAxMDY0MjIy_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/9c/e1/L29mZmljZS9saW1vdXppL2NhdGFsb2cvaW1hZ2VzL3ByX3AvNC83LzgvMC84LzMvMS84LzQ3ODA4MzE4ZC5qcGc_REFURU1BSj0wMi8wNy8yMDI2LTE2OjM4OjIzJjIwMjYxMjAxMDY0MjIy_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/2b/b1/L29mZmljZS9saW1vdXppL2NhdGFsb2cvaW1hZ2VzL3ByX3AvNC83LzgvMC84LzMvMS84LzQ3ODA4MzE4ZS5qcGc_REFURU1BSj0wMi8wNy8yMDI2LTE2OjM4OjIzJjIwMjYxMjAxMDY0MjIy_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/ee/56/L29mZmljZS9saW1vdXppL2NhdGFsb2cvaW1hZ2VzL3ByX3AvNC83LzgvMC84LzMvMS84LzQ3ODA4MzE4Zi5qcGc_REFURU1BSj0wMi8wNy8yMDI2LTE2OjM4OjIzJjIwMjYxMjAxMDY0MjIy_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "IMMOBILIERE DABRETEAU",
+    "published_at": "2026-12-01",
+    "rent_cc": 825,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298113807",
+    "surface_m2": 37.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 37 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298113807A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
