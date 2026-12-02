@@ -29,7 +29,7 @@
    "last_success": "2026-12-01T22:10:20+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-02T00:50:20+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-01T22:20:18+00:00"
   },
   "studapart": {
@@ -74765,7 +74765,9 @@
    "status": "stale"
   },
   "bienici:netty-company53836wbe-appt-14657": {
-   "also": [],
+   "also": [
+    "paruvendu:1298153254"
+   ],
    "checked": "2026-12-01T19:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T18:10:23+00:00",
@@ -140232,7 +140234,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297927604A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297928161": {
    "also": [],
@@ -140274,7 +140276,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/chambre/1297928161A1KILHCM000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297931656": {
    "also": [],
@@ -140952,7 +140954,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297967029A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297967030": {
    "also": [],
@@ -140994,7 +140996,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297967030A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297967040": {
    "also": [],
@@ -141308,7 +141310,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297978184A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297978629": {
    "also": [],
@@ -143524,7 +143526,7 @@
    "checked": "2026-12-01T13:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:40:20+00:00",
-   "last_seen": "2026-12-01T21:50:21+00:00",
+   "last_seen": "2026-12-02T01:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143925,6 +143927,15 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298146387A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298153254": {
+   "also": [],
+   "dup_of": "bienici:netty-company53836wbe-appt-14657",
+   "first_seen": "2026-12-02T01:10:19+00:00",
+   "last_seen": "2026-12-02T01:10:19+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
