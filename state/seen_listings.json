@@ -29,7 +29,7 @@
    "last_success": "2026-12-02T07:40:20+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-02T10:00:21+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-02T07:40:20+00:00"
   },
   "studapart": {
@@ -19373,7 +19373,7 @@
    "checked": "2026-12-02T09:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T15:50:19+00:00",
-   "last_seen": "2026-12-02T07:00:53+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": {
     "charges": 90,
     "city": "lyon",
@@ -56531,7 +56531,7 @@
    "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T01:00:37+00:00",
-   "last_seen": "2026-12-02T07:00:53+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": {
     "charges": 136,
     "city": "lyon",
@@ -79455,7 +79455,7 @@
    "checked": "2026-12-01T19:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T08:30:19+00:00",
-   "last_seen": "2026-12-02T07:00:53+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -93926,6 +93926,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:anhvum": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-02T10:10:34+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 79 m². Disponible dès 2027-01-02",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-2d73442168f7a458194c2ea97162bce4/6646835/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 566,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "anhvum",
+    "surface_m2": 79,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 79 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/anhvum"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:au14g4": {
    "also": [],
@@ -130325,7 +130362,7 @@
    "checked": "2026-12-01T20:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-02T07:10:23+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -133013,7 +133050,7 @@
    "also": [],
    "dup_of": "bienici:ag696101-556516265",
    "first_seen": "2026-11-25T02:50:20+00:00",
-   "last_seen": "2026-12-02T07:10:23+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143372,7 +143409,7 @@
    "checked": "2026-12-02T06:00:38+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T19:20:32+00:00",
-   "last_seen": "2026-12-02T07:10:23+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143534,7 +143571,7 @@
    "checked": "2026-12-01T18:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T00:40:29+00:00",
-   "last_seen": "2026-12-02T07:10:23+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143582,7 +143619,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5045-GES04120042-173",
    "first_seen": "2026-12-01T06:30:22+00:00",
-   "last_seen": "2026-12-02T07:10:23+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143651,7 +143688,7 @@
    "also": [],
    "dup_of": "bienici:ag690049-563802218",
    "first_seen": "2026-12-01T06:30:22+00:00",
-   "last_seen": "2026-12-02T07:10:23+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143852,7 +143889,7 @@
    "checked": "2026-12-02T06:00:38+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:40:20+00:00",
-   "last_seen": "2026-12-02T07:10:23+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -144259,7 +144296,7 @@
    "also": [],
    "dup_of": "bienici:netty-company53836wbe-appt-14657",
    "first_seen": "2026-12-02T01:10:19+00:00",
-   "last_seen": "2026-12-02T07:10:23+00:00",
+   "last_seen": "2026-12-02T10:10:34+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
