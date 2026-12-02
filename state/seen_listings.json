@@ -29,7 +29,7 @@
    "last_success": "2026-12-01T22:10:20+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-01T22:40:18+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-01T22:20:18+00:00"
   },
   "studapart": {
@@ -6826,7 +6826,7 @@
     "url": "https://www.bienici.com/annonce/ag690011-548238104"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag690011-550936772": {
    "also": [],
@@ -13984,7 +13984,7 @@
     "url": "https://www.bienici.com/annonce/ag692498-554447300"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag692498-555660416": {
    "also": [],
@@ -85148,7 +85148,7 @@
     "url": "https://www.immojeune.com/colocation/lyon-09-69/colocation-renove-a-neuf-proximite-gare-de-vaise_4080483.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4080486": {
    "also": [],
@@ -85187,7 +85187,7 @@
     "url": "https://www.immojeune.com/location-etudiant/lyon-06-69/studio-de-standing-carre-d-or-1ere-occupation_4080486.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4080492": {
    "also": [],
@@ -85228,7 +85228,7 @@
     "url": "https://www.immojeune.com/location-etudiant/lyon-02-69/beau-t1-meuble-avec-balcon_4080492.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4080514": {
    "also": [],
@@ -85320,7 +85320,7 @@
     "url": "https://www.immojeune.com/location-etudiant/lyon-03-69/appartement-lyon-3eme-25m2-650-euros-tcc_4080531.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4080551": {
    "also": [],
@@ -91551,7 +91551,7 @@
    "checked": "2026-12-01T22:00:38+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T21:00:43+00:00",
-   "last_seen": "2026-12-01T21:10:19+00:00",
+   "last_seen": "2026-12-02T00:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -92082,7 +92082,7 @@
    "checked": "2026-11-25T17:01:04+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T00:00:35+00:00",
-   "last_seen": "2026-11-25T06:00:41+00:00",
+   "last_seen": "2026-12-02T00:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -92113,7 +92113,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7zis1c"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:80bq6w": {
    "also": [],
@@ -98733,6 +98733,42 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:k2z9pi": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-02T00:10:19+00:00",
+   "last_seen": "2026-12-02T00:10:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 6 pièces de 95 m². Disponible dès 2026-12-18",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-01a69cab761e2bacd419a5301835dce4/6628975/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 710,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "k2z9pi",
+    "surface_m2": 95,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 6 pièces de 95 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/k2z9pi"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:ka4nwr": {
    "also": [],
    "checked": "2026-11-28T17:00:35+00:00",
@@ -98966,7 +99002,7 @@
    "checked": "2026-12-01T22:00:38+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T21:00:43+00:00",
-   "last_seen": "2026-12-01T21:10:19+00:00",
+   "last_seen": "2026-12-02T00:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -107238,7 +107274,7 @@
    "checked": "2026-12-01T22:00:38+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T21:00:43+00:00",
-   "last_seen": "2026-12-01T21:10:19+00:00",
+   "last_seen": "2026-12-02T00:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -129350,7 +129386,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/t1-place-grandclement-rc-sur-cour-calme-tbe-345-cc/particulier/1237979405A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1286858274": {
    "also": [],
@@ -129564,7 +129600,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1288423499A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1288493164": {
    "also": [
@@ -129610,7 +129646,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1288493164A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1289071757": {
    "also": [],
@@ -130215,7 +130251,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1295136193A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1295190752": {
    "also": [],
@@ -130258,7 +130294,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1295190752A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1295336086": {
    "also": [],
@@ -130317,7 +130353,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1295421112A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1295435666": {
    "also": [],
@@ -130707,7 +130743,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/chambre/1295880136A1KILHCM000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1295909639": {
    "also": [],
@@ -130764,7 +130800,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1296002791A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1296003023": {
    "also": [
@@ -131247,7 +131283,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1296494901A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1296494944": {
    "also": [
@@ -131897,7 +131933,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1296923082A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1296941885": {
    "also": [],
@@ -132038,7 +132074,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297023177A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297041754": {
    "also": [
@@ -132082,7 +132118,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297041754A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297041755": {
    "also": [],
@@ -132251,7 +132287,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297093312A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297103144": {
    "also": [],
@@ -132340,7 +132376,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297120712A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297123457": {
    "also": [],
@@ -132401,7 +132437,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297138401A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297143268": {
    "also": [],
@@ -132651,7 +132687,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297289718A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297297223": {
    "also": [
@@ -132694,7 +132730,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297297223A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297299663": {
    "also": [],
@@ -133113,7 +133149,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297390427A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297390428": {
    "also": [],
@@ -133220,7 +133256,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297399565A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297413427": {
    "also": [],
@@ -133371,7 +133407,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297450760A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297469876": {
    "also": [],
@@ -133410,7 +133446,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297469876A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297470468": {
    "also": [],
@@ -133777,7 +133813,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297517021A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297526306": {
    "also": [],
@@ -133858,7 +133894,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297529373A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297537590": {
    "also": [
@@ -134295,7 +134331,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297573663A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297573668": {
    "also": [],
@@ -134941,7 +134977,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297634139A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297634496": {
    "also": [],
@@ -135144,7 +135180,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/duplex-triplex/1297652349A1KILHDU000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297659051": {
    "also": [
@@ -135320,7 +135356,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297669327A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297676594": {
    "also": [],
@@ -135450,7 +135486,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297682148A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297682174": {
    "also": [],
@@ -135510,7 +135546,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297685686A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297685801": {
    "also": [
@@ -135842,7 +135878,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297719095A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297719335": {
    "also": [
@@ -135985,7 +136021,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297722928A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297726115": {
    "also": [],
@@ -136392,7 +136428,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297758028A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297758029": {
    "also": [],
@@ -136812,7 +136848,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/chambre/1297764963A1KILHCM000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297766491": {
    "also": [],
@@ -137207,7 +137243,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297796163A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297799016": {
    "also": [],
@@ -138465,7 +138501,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297839787A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297843872": {
    "also": [],
@@ -138728,7 +138764,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297856772A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297856773": {
    "also": [],
@@ -138770,7 +138806,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297856773A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297856774": {
    "also": [],
@@ -138812,7 +138848,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297856774A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297863033": {
    "also": [],
@@ -139254,7 +139290,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297879560A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297879561": {
    "also": [],
@@ -139444,7 +139480,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297883542A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297921342": {
    "also": [],
@@ -139488,7 +139524,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297921342A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297921343": {
    "also": [],
@@ -139570,7 +139606,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297921344A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297921707": {
    "also": [],
@@ -140491,7 +140527,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297955850A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297958937": {
    "also": [],
@@ -142610,7 +142646,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298080092A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298080138": {
    "also": [],
