@@ -19365,7 +19365,9 @@
    "status": "stale"
   },
   "bienici:ag694538-564156380": {
-   "also": [],
+   "also": [
+    "paruvendu:1298153763"
+   ],
    "checked": "2026-12-01T16:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T15:50:19+00:00",
@@ -142101,7 +142103,7 @@
    "checked": "2026-12-01T15:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-11-29T12:30:18+00:00",
-   "last_seen": "2026-12-01T14:40:20+00:00",
+   "last_seen": "2026-12-02T02:50:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -142137,7 +142139,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298057134A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298059466": {
    "also": [],
@@ -143934,6 +143936,15 @@
    "dup_of": "bienici:netty-company53836wbe-appt-14657",
    "first_seen": "2026-12-02T01:10:19+00:00",
    "last_seen": "2026-12-02T01:10:19+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298153763": {
+   "also": [],
+   "dup_of": "bienici:ag694538-564156380",
+   "first_seen": "2026-12-02T02:50:22+00:00",
+   "last_seen": "2026-12-02T02:50:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
