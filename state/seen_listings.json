@@ -29,7 +29,7 @@
    "last_success": "2026-12-02T07:40:20+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-02T07:40:30+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-02T07:40:20+00:00"
   },
   "studapart": {
@@ -89445,6 +89445,43 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:40wqj8": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-02T08:10:20+00:00",
+   "last_seen": "2026-12-02T08:10:20+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 3 pièces de 70 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-ba666ee299702f16d5c119acab353e96/6566276/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 570,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "40wqj8",
+    "surface_m2": 70,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 3 pièces de 70 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/40wqj8"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:44lf3z": {
    "also": [],
    "checked": "2026-11-25T12:01:14+00:00",
@@ -98988,7 +99025,7 @@
    "checked": "2026-12-01T11:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T10:20:22+00:00",
-   "last_seen": "2026-12-01T13:20:30+00:00",
+   "last_seen": "2026-12-02T08:10:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -99020,7 +99057,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/kaiocn"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:kg1e9r": {
    "also": [],
@@ -103621,7 +103658,7 @@
    "checked": "2026-12-02T05:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T04:50:19+00:00",
-   "last_seen": "2026-12-02T05:00:43+00:00",
+   "last_seen": "2026-12-02T08:10:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143466,7 +143503,7 @@
    "checked": "2026-12-02T03:05:34+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T10:00:53+00:00",
-   "last_seen": "2026-12-02T04:50:23+00:00",
+   "last_seen": "2026-12-02T08:10:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143505,7 +143542,7 @@
    "checked": "2026-12-02T03:05:34+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T10:00:53+00:00",
-   "last_seen": "2026-12-02T04:50:23+00:00",
+   "last_seen": "2026-12-02T08:10:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143545,7 +143582,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-30372469",
    "first_seen": "2026-12-01T10:00:53+00:00",
-   "last_seen": "2026-12-02T04:50:23+00:00",
+   "last_seen": "2026-12-02T08:10:20+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143555,7 +143592,7 @@
    "checked": "2026-12-02T03:05:34+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T10:00:53+00:00",
-   "last_seen": "2026-12-02T04:50:23+00:00",
+   "last_seen": "2026-12-02T08:10:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143629,7 +143666,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES42280147-184",
    "first_seen": "2026-12-01T19:30:21+00:00",
-   "last_seen": "2026-12-02T04:50:23+00:00",
+   "last_seen": "2026-12-02T08:10:20+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
