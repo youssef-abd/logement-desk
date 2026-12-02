@@ -29,7 +29,7 @@
    "last_success": "2026-12-02T16:50:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 10,
+   "blocked_runs": 11,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-02T16:40:21+00:00",
    "last_error": "blocked",
@@ -16872,7 +16872,7 @@
    "checked": "2026-12-02T16:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T15:10:24+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": 50,
     "city": "lyon",
@@ -19583,7 +19583,7 @@
    "checked": "2026-12-02T13:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T12:10:21+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": 141,
     "city": "lyon",
@@ -23757,7 +23757,7 @@
    "checked": "2026-12-02T16:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T15:10:24+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -34486,7 +34486,7 @@
    "checked": "2026-12-02T13:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T12:10:21+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": 160,
     "city": "lyon",
@@ -44876,7 +44876,7 @@
    "checked": "2026-12-02T13:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T12:10:21+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": 37,
     "city": "lyon",
@@ -86755,7 +86755,7 @@
    "checked": "2026-12-02T17:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T00:00:42+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -92882,6 +92882,44 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:7euudg": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-02T18:20:21+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 87 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-28088f750caa0f1558860bb392276fdf/6493206/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 613,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "7euudg",
+    "surface_m2": 87,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 87 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/villeurbanne/a/7euudg"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:7ezv61": {
    "also": [],
    "checked": "2026-12-02T15:00:45+00:00",
@@ -94288,6 +94326,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:9een1a": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-02T18:20:21+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Maison 3 pièces de 90 m². Disponible dès 2027-01-01",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-1387414f2e4c7adc67b58a7eb352cdfc/6649104/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 640,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "9een1a",
+    "surface_m2": 90,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Maison 3 pièces de 90 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/9een1a"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:9fm3x0": {
    "also": [],
@@ -102393,7 +102469,7 @@
    "checked": "2026-11-26T11:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T18:10:21+00:00",
-   "last_seen": "2026-11-26T03:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -102425,7 +102501,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/myi008"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:n19qgy": {
    "also": [],
@@ -102925,7 +103001,7 @@
    "checked": "2026-12-02T16:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T15:20:21+00:00",
-   "last_seen": "2026-12-02T15:20:21+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -110140,7 +110216,7 @@
    "checked": "2026-12-02T03:05:34+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T17:40:20+00:00",
-   "last_seen": "2026-12-02T00:20:33+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -110170,7 +110246,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/zlj7fj"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:zm1tak": {
    "also": [],
@@ -146300,7 +146376,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-564156380",
    "first_seen": "2026-12-02T02:50:22+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -146581,7 +146657,7 @@
    "checked": "2026-12-02T09:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T08:50:22+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -146666,7 +146742,7 @@
    "checked": "2026-12-02T10:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T09:10:20+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -146819,7 +146895,7 @@
    "checked": "2026-12-02T13:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T12:10:21+00:00",
-   "last_seen": "2026-12-02T15:10:24+00:00",
+   "last_seen": "2026-12-02T18:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
