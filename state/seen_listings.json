@@ -29,7 +29,7 @@
    "last_success": "2026-12-02T10:50:19+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-02T12:10:20+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-02T10:50:19+00:00"
   },
   "studapart": {
@@ -19413,7 +19413,9 @@
    "status": "active"
   },
   "bienici:ag694538-564348779": {
-   "also": [],
+   "also": [
+    "paruvendu:1298174008"
+   ],
    "checked": "2026-12-02T13:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T12:10:21+00:00",
@@ -96181,6 +96183,42 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:dzikko": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-02T13:10:19+00:00",
+   "last_seen": "2026-12-02T13:10:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 1 pièce de 57 m². Disponible dès 2026-12-18",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-a54194d1de60debf615597df1990e587/6647295/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 910,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "dzikko",
+    "surface_m2": 57,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 1 pièce de 57 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/dzikko"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:e0fmzl": {
    "also": [],
    "checked": "2026-11-26T10:01:00+00:00",
@@ -102377,7 +102415,7 @@
    "checked": "2026-11-25T14:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T13:10:23+00:00",
-   "last_seen": "2026-11-25T16:10:25+00:00",
+   "last_seen": "2026-12-02T13:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -102407,7 +102445,7 @@
     "url": "https://www.lacartedescolocs.fr/colivings/fr/auvergne-rhone-alpes/lyon/a/p3koul"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:p3s5l0": {
    "also": [],
@@ -144032,7 +144070,7 @@
    "checked": "2026-12-01T23:00:54+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T05:50:19+00:00",
-   "last_seen": "2026-12-02T09:50:23+00:00",
+   "last_seen": "2026-12-02T13:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -145080,6 +145118,24 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298171874A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298173939": {
+   "also": [],
+   "dup_of": "studapart:residence_595",
+   "first_seen": "2026-12-02T13:10:19+00:00",
+   "last_seen": "2026-12-02T13:10:19+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298174008": {
+   "also": [],
+   "dup_of": "bienici:ag694538-564348779",
+   "first_seen": "2026-12-02T13:10:19+00:00",
+   "last_seen": "2026-12-02T13:10:19+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
@@ -149077,7 +149133,8 @@
   "studapart:residence_595": {
    "also": [
     "leboncoin:3316017926",
-    "immojeune:u3998769"
+    "immojeune:u3998769",
+    "paruvendu:1298173939"
    ],
    "checked": "2026-12-01T23:00:54+00:00",
    "dup_of": null,
