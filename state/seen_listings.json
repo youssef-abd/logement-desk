@@ -29,7 +29,7 @@
    "last_success": "2026-12-01T22:10:20+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-02T00:50:20+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "HTTPError",
    "last_success": "2026-12-01T22:20:18+00:00"
   },
   "studapart": {
@@ -2289,7 +2289,7 @@
   },
   "bienici:ag421262-562397000": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T12:40:28+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -5847,7 +5847,7 @@
   },
   "bienici:ag690006-561275840": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -5888,7 +5888,7 @@
    "also": [
     "leboncoin:3316940793"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -6047,7 +6047,7 @@
   },
   "bienici:ag690006-562763018": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T22:20:20+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -6087,7 +6087,7 @@
   },
   "bienici:ag690006-562763024": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T22:20:20+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -6593,7 +6593,7 @@
   },
   "bienici:ag690011-544680668": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -6753,7 +6753,7 @@
   },
   "bienici:ag690011-546033767": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -6830,7 +6830,7 @@
   },
   "bienici:ag690011-550936772": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -6903,7 +6903,7 @@
   },
   "bienici:ag690011-554138387": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -6945,7 +6945,7 @@
    "also": [
     "leboncoin:3289053300"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -6984,7 +6984,7 @@
   },
   "bienici:ag690011-557443232": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -7068,7 +7068,7 @@
   },
   "bienici:ag690011-557836976": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -7184,7 +7184,7 @@
   },
   "bienici:ag690011-559686092": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -7284,7 +7284,7 @@
    "checked": "2026-12-01T19:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T18:10:23+00:00",
-   "last_seen": "2026-12-01T21:20:22+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
    "listing": {
     "charges": 40,
     "city": "lyon",
@@ -7984,7 +7984,7 @@
    "also": [
     "leboncoin:3316579078"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8026,7 +8026,7 @@
   },
   "bienici:ag690014-551507594": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8146,7 +8146,7 @@
   },
   "bienici:ag690014-554463782": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8186,7 +8186,7 @@
   },
   "bienici:ag690014-554463797": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8228,7 +8228,7 @@
    "also": [
     "leboncoin:3292429112"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8281,7 +8281,7 @@
     "paruvendu:1298060104",
     "paruvendu:1298049768"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8701,7 +8701,7 @@
   },
   "bienici:ag690049-522001496": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8861,7 +8861,7 @@
   },
   "bienici:ag690049-549873836": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8903,7 +8903,7 @@
   },
   "bienici:ag690049-554296400": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8945,7 +8945,7 @@
   },
   "bienici:ag690049-555035252": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -8989,7 +8989,7 @@
   },
   "bienici:ag690049-557816759": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -9031,7 +9031,7 @@
   },
   "bienici:ag690049-558070577": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -9076,7 +9076,7 @@
     "leboncoin:3280766923",
     "leboncoin:3294404951"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -9662,7 +9662,7 @@
   },
   "bienici:ag690169-561204131": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -9873,7 +9873,7 @@
   },
   "bienici:ag691538-471069614": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10000,7 +10000,7 @@
   },
   "bienici:ag691538-554478341": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10046,7 +10046,7 @@
    "also": [
     "leboncoin:3292501644"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10132,7 +10132,7 @@
   },
   "bienici:ag691538-559171145": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10215,7 +10215,7 @@
    "also": [
     "leboncoin:3307989280"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10497,7 +10497,7 @@
   },
   "bienici:ag691942-550241471": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10542,7 +10542,7 @@
   },
   "bienici:ag691942-551718200": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10619,7 +10619,7 @@
   },
   "bienici:ag691942-559796552": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10662,7 +10662,7 @@
   },
   "bienici:ag691942-559893977": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10747,7 +10747,7 @@
   },
   "bienici:ag691942-562397054": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T12:40:28+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10875,7 +10875,7 @@
   },
   "bienici:ag692371-408361832": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10915,7 +10915,7 @@
   },
   "bienici:ag692371-528535517": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10955,7 +10955,7 @@
   },
   "bienici:ag692371-539742308": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -10995,7 +10995,7 @@
   },
   "bienici:ag692371-547135712": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11035,7 +11035,7 @@
   },
   "bienici:ag692371-556485740": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11230,7 +11230,7 @@
   },
   "bienici:ag692481-528763949": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11374,7 +11374,7 @@
   },
   "bienici:ag692481-548270402": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11413,7 +11413,7 @@
    "also": [
     "paruvendu:1296998830"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11453,7 +11453,7 @@
   },
   "bienici:ag692481-554327879": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11493,7 +11493,7 @@
   },
   "bienici:ag692481-555669809": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11533,7 +11533,7 @@
   },
   "bienici:ag692481-556099613": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11607,7 +11607,7 @@
   },
   "bienici:ag692481-556720433": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11724,7 +11724,7 @@
   },
   "bienici:ag692481-560494064": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -11764,7 +11764,7 @@
   },
   "bienici:ag692481-560743862": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -12005,7 +12005,7 @@
   },
   "bienici:ag692498-525305660": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -12081,7 +12081,7 @@
   },
   "bienici:ag692498-525696593": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -12342,7 +12342,7 @@
   },
   "bienici:ag692498-538221575": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -12754,7 +12754,7 @@
   },
   "bienici:ag692498-540981317": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13089,7 +13089,7 @@
   },
   "bienici:ag692498-545744555": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13498,7 +13498,7 @@
     "leboncoin:3269653253",
     "paruvendu:1298025617"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13540,7 +13540,7 @@
    "also": [
     "leboncoin:3284132682"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13580,7 +13580,7 @@
   },
   "bienici:ag692498-553236458": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13622,7 +13622,7 @@
   },
   "bienici:ag692498-553236467": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13664,7 +13664,7 @@
   },
   "bienici:ag692498-553236470": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13706,7 +13706,7 @@
   },
   "bienici:ag692498-553236485": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13748,7 +13748,7 @@
   },
   "bienici:ag692498-553236521": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -13790,7 +13790,7 @@
   },
   "bienici:ag692498-553267277": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -19369,7 +19369,7 @@
    "checked": "2026-12-01T16:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T15:50:19+00:00",
-   "last_seen": "2026-12-01T21:50:21+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
    "listing": {
     "charges": 90,
     "city": "lyon",
@@ -23286,7 +23286,7 @@
     "leboncoin:3315998300",
     "paruvendu:1297775520"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T04:00:34+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -23329,7 +23329,7 @@
     "leboncoin:3315998299",
     "paruvendu:1297775519"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T04:00:34+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -47529,7 +47529,7 @@
   },
   "bienici:hektor-archeconsultant-237": {
    "also": [],
-   "checked": "2026-12-01T07:00:39+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T14:00:51+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -52272,11 +52272,10 @@
    "also": [
     "paruvendu:1296841260"
    ],
-   "checked": "2026-11-25T15:00:58+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "gone": "2026-11-25T15:00:58+00:00",
-   "last_seen": "2026-11-25T08:00:43+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -52312,7 +52311,7 @@
     "url": "https://www.bienici.com/annonce/ics-anj_ANJALYS_loc-GES20790068-713"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "bienici:ics-anj_ANJALYS_loc-GES20800202-713": {
    "also": [
@@ -55880,10 +55879,10 @@
   },
   "bienici:ics-sag_SAGITER_loc-GES10470025-144": {
    "also": [],
-   "checked": "2026-11-30T22:00:35+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-01T00:01:26+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
    "listing": {
     "charges": 37,
     "city": "lyon",
@@ -55919,7 +55918,7 @@
     "url": "https://www.bienici.com/annonce/ics-sag_SAGITER_loc-GES10470025-144"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "bienici:ics-sag_SAGITER_loc-GES11180002-144": {
    "also": [],
@@ -56511,6 +56510,49 @@
     "tags": [],
     "title": "1 pièce(s) 27.63 m² Lyon 9e",
     "url": "https://www.bienici.com/annonce/ics-sag_SAGITER_loc-LAPP10019245"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:ics-sag_SAGITER_loc-LAPP10019246": {
+   "also": [],
+   "checked": "2026-12-02T01:00:37+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-02T01:00:37+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
+   "listing": {
+    "charges": 136,
+    "city": "lyon",
+    "description": "VILLEURBANNE - GRATTE-CIEL  | AGRÉABLE T2 MEUBLÉ AVEC PARKING COLLECTIF - À PROXIMITÉ MÉTRO A - Idéalement situé à Villeurbanne, dans le quartier recherché de Gratte-Ciel, découvrez cet agréable appartement T2 meublé, offrant un cadre de vie pratique et confortable, à proximité immédiate des commerces et des transports en commun.\n\nAu sein d'une résidence bénéficiant d'un parking collectif, cet appartement séduit par son agencement fonctionnel et ses espaces de vie agréables.\n\nDès l'entrée, vous ",
+    "district": "Villeurbanne",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019246_box.ics.fr_sag_SAGITER_pod_location_photo_nouveau-IMG_1056-18179449339274941104.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019246_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1058-10846069738026717768.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019246_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1052-3231601164425016528.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019246_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1059-16921836472419831740.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019246_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1055-11337673112555853737.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019246_box.ics.fr_sag_SAGITER_pod_location_photo_Huit_panneaux_muraux_color_s_au-dessus_du_lit-13384836046079226265.jpg"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "SAGI-TER",
+    "published_at": "2026-12-02T00:39:07.251Z",
+    "rent_cc": 850,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "ics-sag_SAGITER_loc-LAPP10019246",
+    "surface_m2": 40.7,
+    "tags": [],
+    "title": "2 pièce(s) 40.7 m² Villeurbanne",
+    "url": "https://www.bienici.com/annonce/ics-sag_SAGITER_loc-LAPP10019246"
    },
    "notified": false,
    "status": "active"
@@ -57350,7 +57392,7 @@
   },
   "bienici:immo-facile-30029248": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T14:00:38+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -57554,7 +57596,7 @@
   },
   "bienici:immo-facile-30373082": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T14:00:38+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -59569,7 +59611,7 @@
   },
   "bienici:immo-facile-49166602": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T13:00:44+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -62635,7 +62677,7 @@
   },
   "bienici:immo-facile-56273206": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T14:00:38+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -63295,7 +63337,7 @@
    "also": [
     "paruvendu:1297955849"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T14:00:38+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -68694,7 +68736,7 @@
   },
   "bienici:immo-facile-61674746": {
    "also": [],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T19:01:04+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -70826,7 +70868,7 @@
    "also": [
     "leboncoin:3317305933"
    ],
-   "checked": "2026-12-01T08:01:10+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T19:01:04+00:00",
    "last_seen": "2026-12-01T23:00:54+00:00",
@@ -85676,7 +85718,7 @@
    "checked": "2026-12-01T13:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:40:20+00:00",
-   "last_seen": "2026-12-01T21:50:21+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -85718,7 +85760,7 @@
    "checked": "2026-12-01T13:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:40:20+00:00",
-   "last_seen": "2026-12-01T21:50:21+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -88103,7 +88145,7 @@
    "checked": "2026-12-01T19:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T18:50:19+00:00",
-   "last_seen": "2026-12-01T21:50:21+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -92006,7 +92048,7 @@
    "checked": "2026-12-01T21:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:16:06+00:00",
-   "last_seen": "2026-12-01T21:50:21+00:00",
+   "last_seen": "2026-12-02T01:00:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -92079,7 +92121,7 @@
   },
   "lacartedescolocs:7zis1c": {
    "also": [],
-   "checked": "2026-11-25T17:01:04+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T00:00:35+00:00",
    "last_seen": "2026-12-02T00:10:19+00:00",
@@ -98735,6 +98777,7 @@
   },
   "lacartedescolocs:k2z9pi": {
    "also": [],
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T00:10:19+00:00",
    "last_seen": "2026-12-02T00:10:19+00:00",
@@ -105190,7 +105233,7 @@
   },
   "lacartedescolocs:uyi3ye": {
    "also": [],
-   "checked": "2026-11-25T18:00:47+00:00",
+   "checked": "2026-12-02T01:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T00:10:18+00:00",
    "last_seen": "2026-12-02T00:20:33+00:00",
