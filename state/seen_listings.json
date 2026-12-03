@@ -29,7 +29,7 @@
    "last_success": "2026-12-03T11:10:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-03T10:20:50+00:00",
    "last_error": "blocked",
@@ -133740,7 +133740,9 @@
    "status": "active"
   },
   "leboncoin:3317886363": {
-   "also": [],
+   "also": [
+    "paruvendu:1298217766"
+   ],
    "dup_of": null,
    "first_seen": "2026-11-25T21:50:21+00:00",
    "last_seen": "2026-11-26T01:40:21+00:00",
@@ -150113,6 +150115,15 @@
    "dup_of": "bienici:ag692371-556485740",
    "first_seen": "2026-12-03T11:00:53+00:00",
    "last_seen": "2026-12-03T11:00:53+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298217766": {
+   "also": [],
+   "dup_of": "leboncoin:3317886363",
+   "first_seen": "2026-12-03T11:30:21+00:00",
+   "last_seen": "2026-12-03T11:30:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
