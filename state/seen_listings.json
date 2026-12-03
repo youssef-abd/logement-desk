@@ -29,7 +29,7 @@
    "last_success": "2026-12-03T20:30:26+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-03T21:50:23+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-03T20:30:26+00:00"
   },
   "studapart": {
@@ -15956,7 +15956,7 @@
    "checked": "2026-12-03T17:00:57+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T17:00:57+00:00",
-   "last_seen": "2026-12-03T20:10:20+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": {
     "charges": 73,
     "city": "lyon",
@@ -113186,7 +113186,7 @@
    "checked": "2026-12-03T21:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T20:10:20+00:00",
-   "last_seen": "2026-12-03T20:10:20+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139114,7 +139114,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297289718A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297297223": {
    "also": [
@@ -147547,7 +147547,7 @@
    "checked": "2026-12-03T13:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T11:50:21+00:00",
-   "last_seen": "2026-12-03T20:10:20+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -149668,7 +149668,7 @@
    "checked": "2026-12-03T09:00:54+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T05:50:19+00:00",
-   "last_seen": "2026-12-03T20:10:20+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151106,7 +151106,7 @@
    "also": [],
    "dup_of": "studapart:residence_595",
    "first_seen": "2026-12-02T13:10:19+00:00",
-   "last_seen": "2026-12-03T20:10:20+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151115,7 +151115,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-564348779",
    "first_seen": "2026-12-02T13:10:19+00:00",
-   "last_seen": "2026-12-03T20:10:20+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151709,7 +151709,7 @@
    "checked": "2026-12-03T11:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T10:30:35+00:00",
-   "last_seen": "2026-12-03T19:50:23+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151752,7 +151752,7 @@
    "checked": "2026-12-03T11:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T10:30:35+00:00",
-   "last_seen": "2026-12-03T19:50:23+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151796,7 +151796,7 @@
    "checked": "2026-12-03T11:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T10:30:35+00:00",
-   "last_seen": "2026-12-03T19:50:23+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151838,7 +151838,7 @@
    "checked": "2026-12-03T11:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T10:30:35+00:00",
-   "last_seen": "2026-12-03T19:50:23+00:00",
+   "last_seen": "2026-12-03T23:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
