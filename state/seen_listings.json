@@ -29,7 +29,7 @@
    "last_success": "2026-12-03T02:10:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-03T01:40:21+00:00",
    "last_error": "blocked",
@@ -11113,6 +11113,45 @@
     "tags": [],
     "title": "A LOUER - APPARTEMENT T3 DE 63.43 m² - RUE DAVID 69003 LYON",
     "url": "https://www.bienici.com/annonce/ag691942-564105029"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:ag691943-564539624": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-03T02:30:22+00:00",
+   "last_seen": "2026-12-03T02:30:22+00:00",
+   "listing": {
+    "charges": 287.99,
+    "city": "lyon",
+    "description": "Découvrez « Pressensé Park », votre nouvelle résidence à Vénissieux, à proximité immédiate du 8e arrondissement de Lyon. Une adresse qui conjugue le confort du neuf et les avantages de la vie en ville.\n\nProfitez d'un environnement réunissant toutes les commodités du quotidien : commerces, établissements scolaires, équipements sportifs et services de proximité. A quelques pas de la résidence, les tramways T4 et T6 facilitent vos déplacements, avec notamment un accès à Lyon-Part-Dieu en 14 minutes",
+    "district": "Vénissieux",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag691943-564539624_photos.ubiflow.net_691943_564539624_photos_1.jpg_INSOON_EB_5512801818_20261203021611",
+     "https://file.bienici.com/photo/ag691943-564539624_photos.ubiflow.net_691943_564539624_photos_2.jpg_INSOON_EB_5512801818_20261203021611",
+     "https://file.bienici.com/photo/ag691943-564539624_photos.ubiflow.net_691943_564539624_photos_3.jpg_INSOON_EB_5512801818_20261203021611",
+     "https://file.bienici.com/photo/ag691943-564539624_photos.ubiflow.net_691943_564539624_photos_4.jpg_INSOON_EB_5512801818_20261203021611"
+    ],
+    "postal_code": "69200",
+    "poster": "agence",
+    "poster_name": "LYON MÉTROPOLE HABITAT",
+    "published_at": "2026-12-03T02:09:26.476Z",
+    "rent_cc": 989.2,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "ag691943-564539624",
+    "surface_m2": 62,
+    "tags": [],
+    "title": "Location T3 neuf de 62,10 m² avec terrasse et jardin privé",
+    "url": "https://www.bienici.com/annonce/ag691943-564539624"
    },
    "notified": false,
    "status": "active"
@@ -91651,7 +91690,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/44lf3z"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:46ol3e": {
    "also": [],
