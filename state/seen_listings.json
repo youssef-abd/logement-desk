@@ -29,7 +29,7 @@
    "last_success": "2026-12-03T08:10:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 3,
+   "blocked_runs": 4,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-03T08:10:21+00:00",
    "last_error": "blocked",
@@ -11126,7 +11126,7 @@
    "checked": "2026-12-03T03:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T02:30:22+00:00",
-   "last_seen": "2026-12-03T05:30:24+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
    "listing": {
     "charges": 287.99,
     "city": "lyon",
@@ -42728,7 +42728,8 @@
   },
   "bienici:citya-immobilier-96150595500016-GES03840021-142": {
    "also": [
-    "paruvendu:1298130329"
+    "paruvendu:1298130329",
+    "paruvendu:1298210594"
    ],
    "checked": "2026-12-02T21:00:59+00:00",
    "dup_of": null,
@@ -75952,7 +75953,9 @@
    "status": "stale"
   },
   "bienici:netty-company53336hnt-appt-2276": {
-   "also": [],
+   "also": [
+    "paruvendu:1298210676"
+   ],
    "checked": "2026-12-03T03:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
@@ -97037,7 +97040,7 @@
    "checked": "2026-12-02T09:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:16:06+00:00",
-   "last_seen": "2026-12-02T11:40:20+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -97067,7 +97070,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/b402a0"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:b424wz": {
    "also": [],
@@ -106125,7 +106128,7 @@
    "checked": "2026-12-03T00:00:38+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T23:10:19+00:00",
-   "last_seen": "2026-12-03T05:30:24+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -149101,6 +149104,301 @@
    "last_seen": "2026-12-03T06:30:24+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298210285": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 3 690 € CC* Appartement 20 m 2 Lyon 3 1 pièce Ascenseur DPE : D 250 kWh/m².an 10 kg CO 2 /m².an Beau studio meublé rénové de 19 m². appartement de 20 m2 à louer sur lyon studio meublé rénové de 19 m² avec parking – lyon 3? montchat quartier montchat – lyon 69003 idéal étudiant(e), interne, jeune actif(ve) ou professionnel en mobilité... 123loger.com 500 annonces 03/12/2026 Voir Contacter",
+    "district": "Lyon 3e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/86/47/L2MtNmIxMTA1ODQwODY1YzdkYTIxMGYwMTgzLThjOTU2NGJiZDc3OGIzYmQ0ZmMyY2ViNTg1ODNhMTZkMTI2MjgxMzE5MjAyY2NiNTc4YjRkMzM3NDg4ZWI1YTQuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/dc/cf/L2MtNmIxMTA1ODQwODY1YzdkYTIxMGYwMTgzLWUwNWRhMDBlZTZhZjMxNWM4ODg3ZTQ5NzhjYTNmYjU1NmIyZTI1NDU3MzlmNGFmMmQwMjAzOWIyYjEwMjc5Y2EuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/bb/bd/L2MtNmIxMTA1ODQwODY1YzdkYTIxMGYwMTgzLTEyY2IzZmEzZGUwYmE3MDc5NjM5NzA4ZTM3NzU2YTViMTFhOWMyMWI5NjJkNGQxZTRhZjNkZDA4NGI4MmZmMjAuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-03",
+    "rent_cc": 690,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298210285",
+    "surface_m2": 20.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement - 1 pièce(s) - 20 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298210285A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298210393": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 5 1 190 € CC* Appartement 48 m 2 Lyon 6 2 pièces DPE : D 250 kWh/m².an 10 kg CO 2 /m².an Beau 2p meublé 49m² lumineux et idéalement situé. appartement de 48 m2 à louer sur lyon À louer lyon 6eme f2 . 49m2 2eme étage très lumineux , idéalement situé , 5 mn parc de la tête d'or , et du cours vitton et commerces , refait à neuf :... 123loger.com 500 annonces 03/12/2026 Voir Contacter",
+    "district": "Lyon 6e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/be/34/L2MtNmIxMTA1Yzg3NzZkNWI2YTAzMDNjMzI3LWJkZDc0MzNiNTcyMGFjNzI4MzQxYzQxNjFmMmEzMGJkMjEyMDMxNTVjODU4M2NiYmU4MDAyOGE1MGZiZDc4MmUuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/91/7a/L2MtNmIxMTA1Yzg3NzZkNWI2YTAzMDNjMzI3LTE1YTZhZjgwYTBjZjU0M2QxMmUwNjVjMWYxODYyMjU4NWUxZDY2NDJjMjI2MDgxZDRmYTE1MDc2OGZiYzUwYjIuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/49/de/L2MtNmIxMTA1Yzg3NzZkNWI2YTAzMDNjMzI3LWMyOGVjNjIxZDVkMzJlYzJlNmY5NmRjZmJiYzI3NDdmYTBhOTQwYjg1NzY2ODEzOGE5Yzk5ODc4YTY0MjliMjUuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/12/bc/L2MtNmIxMTA1Yzg3NzZkNWI2YTAzMDNjMzI3LWEyMTdjMzZlNmUwYzA2OTJiMDZhMjhmOTRlMmZhYmI2Nzc3MDhjMjQ1MmZhNDU2NWJhN2FjMTllZWMwYTMwYTMuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/1d/9d/L2MtNmIxMTA1Yzg3NzZkNWI2YTAzMDNjMzI3LTNlYzlhOTQxMmNmYWRiODU3NmNlNmQ3NjQwOWE4NjA2Y2UxZTA3OGIxY2NiZjE0YjUzZmEwODY4NGIxOThlZWMuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-03",
+    "rent_cc": 1190,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298210393",
+    "surface_m2": 48.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 48 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298210393A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298210404": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "5 730 € CC* Appartement 43 m 2 Lyon 6 2 pièces DPE : D 250 kWh/m².an 50 kg CO 2 /m².an Beau 2p 43m² quartier charmette. appartement de 43 m2 à louer sur lyon appartement type f 2 de 43 mètre carré quartier charmette salle de bain douche cuisine salon chambre 23 mètre carré double vitrage isolation chauffage électrique proche... 123loger.com 500 annonces 03/12/2026 Voir Contacter",
+    "district": "Lyon 6e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/54/8c/L2MtNmIxMTA1ZDA3NzZkNWI2YTAzMDNjMzJkLTk1NzZjNmJjNmZlNTlmMmU2YzdmYjE1OTRmNTY3ZWY1ZWMzNWQ1NjZjNmJkZmIyYzk3NjcyMDA4YWU3MjA1YzMuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/07/a7/L2MtNmIxMTA1ZDA3NzZkNWI2YTAzMDNjMzJkLTY2MGM2NDQ4MTE3ZTgzMjYzMTIzZWE5MTA2MGI2MTEwYmQ1YWM1MjU2NzY2NmQ3YjFhNWY5OTg0ZGJmZWY0YWYuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/f4/d6/L2MtNmIxMTA1ZDA3NzZkNWI2YTAzMDNjMzJkLTk3OGNlZWY0YjhkNjE0YTY1YjdlZTI1YmVhYjZlNDhlZDc2Yjg0MTg4NjFmNTI0YWI3MjlmYTU5MzM3OGZhZGEuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/97/b4/L2MtNmIxMTA1ZDA3NzZkNWI2YTAzMDNjMzJkLTkxMmQwYjE4MzYyYzExMzQ2ZTkwNmY3YzYxZjFmZDI4OGYzZGFmNzNiOWVmNzY4MGU5NjM2YWQzNDIxMzM0ZWEuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/38/90/L2MtNmIxMTA1ZDA3NzZkNWI2YTAzMDNjMzJkLTNhZGY3M2UyMTY2ZTFkMmQwMTM2ZjMwYmRmOGQ5ZWFjYWQ4N2Y3NWIyYWYyYjkzNmUxMTEzYmVmZGVjM2NkMDUuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-03",
+    "rent_cc": 730,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298210404",
+    "surface_m2": 43.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 43 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298210404A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298210454": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 3 735 € CC* Appartement 30 m 2 Lyon 4 2 pièces DPE : B 110 kWh/m².an 10 kg CO 2 /m².an Beau 2p meublé 30m² très bon état. appartement de 30 m2 à louer sur lyon f1 meublé très bon état proche de toutes commodités et métro lyon croix rousse cuisine équipée salon avec clic clac armoire grand bureau et nombreux rangements... 123loger.com 500 annonces 03/12/2026 Voir Contacter",
+    "district": "Lyon 4e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/67/59/L2MtNmIxMTA1ZWMwODY1YzdkYTIxMGYwMWJmLTU2OGNmYjM1ODhjYTg1NTJkMTllYThkZTc1NWMwMDczMTM0ZGRlZTE0MmIzODA5NzE0ODYxOGJmMDJmZjc4MmEuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/0e/04/L2MtNmIxMTA1ZWMwODY1YzdkYTIxMGYwMWJmLWI1MDk2ODRlZWFmYWZiMTg3NzhiZDBlMmI5M2JkMmM5NTI2MWNjNjNiYjM0ZWQ1OTMzNDk1YTFlYjc5NzFlMjAuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/96/8e/L2MtNmIxMTA1ZWMwODY1YzdkYTIxMGYwMWJmLWMxYjNkMjE5YjM0NWM0ZjZlZDA5NGQyY2UzZjk0OWRmYzhjMDliYjNmZjQxNWMyZDQ2Y2ExZGQzOTRjY2U3OWYuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-03",
+    "rent_cc": 735,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298210454",
+    "surface_m2": 30.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 30 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298210454A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298210460": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 3 825 € CC* Appartement 54 m 2 Lyon 2 2 pièces DPE : E 250 kWh/m².an 70 kg CO 2 /m².an Beau t2 54m² confluence. appartement de 54 m2 à louer sur lyon loue t2 54 m² situé au rez de chaussée d'un immeuble construit en 1999 sécurisé par badge vigik et double porte d'entrée. rue quivogne, à proximité du centre commercial... 123loger.com 500 annonces 03/12/2026 Voir Contacter",
+    "district": "Lyon 2e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/88/bd/L2MtNmIxMTA1ZjAwODY1YzdkYTIxMGYwMWMxLTEyMWJhZmZkMTgzNmZiNjI2YjY1ODc0YjZlNWExNjliMTcyNjZhZDExNzhmNmRjOTIwOTVmNzY0MmIzNGVhNDEuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/2c/1d/L2MtNmIxMTA1ZjAwODY1YzdkYTIxMGYwMWMxLWM1MzNhZThlMmE0ZTlhZTMwYThjNTZlOGRjYzg2MGRhOWU1MzNkMzE4NWI4OTZlZjY1ZjA5MjU2MjEyMGYyMmUuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/a4/24/L2MtNmIxMTA1ZjAwODY1YzdkYTIxMGYwMWMxLWJkZTI0MWI0YTE1YTM4OTNlZDA4NDM4MDMwYjk5YTBiNDc3NTEzYjk3YTgxM2ZhYzFjYTk1N2IzOWRjZmNjYmUuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-03",
+    "rent_cc": 825,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298210460",
+    "surface_m2": 54.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 54 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298210460A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298210592": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 6 1 200 € CC* Appartement 50 m 2 Lyon 7 2 pièces DPE : E 330 kWh/m².an 50 kg CO 2 /m².an Beau 2p meublé 50m² équipé et décoré. appartement de 50 m2 à louer sur lyon a 10 mn à pied de gare part dieu, et 1 min du métro garibaldi, beau 2 pièces équipé et décoré, premier etage. 50 m2 + cave. cuisine indépendante et buanderie... 123loger.com 500 annonces 03/12/2026 Voir Contacter",
+    "district": "Lyon 7e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/bd/35/L2MtNmIxMTA2NDM2ZWJiMzI0ZDg0MDg5YmU5LTc3ZmU3NjA5ZjExZjdhMzU2OTEzN2FhZTFjYTVhYzI5N2UyZjBlMzgyN2FjMTc3YjUxOTZmYmIzMjkwN2YyOTkuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/b3/f7/L2MtNmIxMTA2NDM2ZWJiMzI0ZDg0MDg5YmU5LWEwYTE5ODg0NTNjOWE0NzIwMjNmMjk5NDQwZWNkYWYxNWYyNDlhNDIwZGNlNDA4MDEyMDRlNjhhNWQzZWQzMTEuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/b7/80/L2MtNmIxMTA2NDM2ZWJiMzI0ZDg0MDg5YmU5LWZjYjI3MmRkY2M3MzgyZmZjOTE1YjI4NDJiYjc4ZTg0MzgwODAzYTIwZGJkOTk3MzRjMGYxZGMzM2U3YTkzODQuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/1e/38/L2MtNmIxMTA2NDM2ZWJiMzI0ZDg0MDg5YmU5LWI4Y2IxNDIzZGE2ZTRmZjFjYmUyNDNmOGExYjk1MGIyYjdlNGRlYjA1NTI0MTUxYTQ5MzUwYzk2MTc2Y2U0YTMuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/37/bf/L2MtNmIxMTA2NDM2ZWJiMzI0ZDg0MDg5YmU5LTk3MDc0ZTllOGZkMThkYzUxYTU1NmMxNTgxZDQyYjExNmQxNDJjYmZlOGRjNDJlMDk1YjdkNjM4ODE4NmQxZTYuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/03/8d/L2MtNmIxMTA2NDM2ZWJiMzI0ZDg0MDg5YmU5LTdlODA2ZWQ5NGRmY2QzNjQxMjk0MmU5MjYzYWVhMTkyMjlkNjA4ZjczMDEzOTlmNjM5M2VlN2VkM2Q2OGZmMzUuanBnPzIwMjYxMjAzMDkzMDU2_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-03",
+    "rent_cc": 1200,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298210592",
+    "surface_m2": 50.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 50 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298210592A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298210594": {
+   "also": [],
+   "dup_of": "bienici:citya-immobilier-96150595500016-GES03840021-142",
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298210676": {
+   "also": [],
+   "dup_of": "bienici:netty-company53336hnt-appt-2276",
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298210728": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-03T08:40:21+00:00",
+   "last_seen": "2026-12-03T08:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 5 750 € CC* Appartement 24 m 2 Lyon 1 1 pièce DPE : D 250 kWh/m².an 50 kg CO 2 /m².an Beau studio 24m2 tout équipé saint vincent à lyon. appartement de 24 m2 à louer sur lyon très joli studio, tout équipé, dans bel ancien proximité place sathonay 69001 lyon belle salle de bain, placard, cuisine toute équipée, vaisselle .. libre... 123loger.com 500 annonces 03/12/2026 Voir Contacter",
+    "district": "Lyon 1er",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/55/84/L2MtNmIxMTA2OWNjYTI1OWIyNTNiMDcwYzA3LTRkZTNjNDRmYWEwY2EwZTZkYTZjYmIwMWYzNWFlNmQwZDgxZDJhMmFhNTViMzdmZDc2ODAxMDZkMjExYmFlOTUuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/c7/2c/L2MtNmIxMTA2OWNjYTI1OWIyNTNiMDcwYzA3LWY1YjdiYjNlODNiMjdiNGU4YzY4ZjEwYjliYWE4NGFhYjQ1ZTQ2YmFlZmNmOTEyNWNkZjJlNzRhYzc1Zjk5MWMuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/c8/6a/L2MtNmIxMTA2OWNjYTI1OWIyNTNiMDcwYzA3LWRmMTY5NWRiOWViMjE3MDgxY2E0YmQ0MDJhZTA2M2I0NjU0YjEyZjgwODUxNDAyZTMzMTAzZGQxODMzOWM3MDEuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/d7/89/L2MtNmIxMTA2OWNjYTI1OWIyNTNiMDcwYzA3LTA4ZGJiNzI2MmE1ZjVlMzIxNDM5Yjg3M2FlYjE2Zjg3NDA3ODE5NzY1MmI1ZTUwYTM5ZWI2YjQ0YmQyODNiY2UuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/4f/68/L2MtNmIxMTA2OWNjYTI1OWIyNTNiMDcwYzA3LWJkYWZmNGM3NDlmYThjNThkOTE4MWM0MzkwMDdmNzE4YTZiMDZkODBkMjRjNDY0YzkxZmU4NGI0ZDA1OWQyOTUuanBnPzIwMjYxMjAzMDkzMDUx_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-03",
+    "rent_cc": 750,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298210728",
+    "surface_m2": 24.0,
+    "tags": [],
+    "title": "Appartement - 1 pièce(s) - 24 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298210728A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
