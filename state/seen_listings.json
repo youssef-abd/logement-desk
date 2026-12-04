@@ -29,7 +29,7 @@
    "last_success": "2026-12-04T11:50:19+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-04T13:40:21+00:00",
    "last_error": "blocked",
@@ -58,9 +58,9 @@
   },
   "studapart": {
    "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "TimeoutError",
    "last_success": "2026-12-04T13:00:45+00:00"
   }
  },
@@ -8986,6 +8986,7 @@
   },
   "bienici:ag690014-564920984": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -9024,6 +9025,7 @@
   },
   "bienici:ag690014-564921017": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -9063,6 +9065,7 @@
   },
   "bienici:ag690014-564921035": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -9102,6 +9105,7 @@
   },
   "bienici:ag690014-564921044": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -16160,7 +16164,7 @@
    "checked": "2026-12-04T10:01:12+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T15:40:22+00:00",
-   "last_seen": "2026-12-04T10:20:19+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 31,
     "city": "lyon",
@@ -19550,7 +19554,7 @@
    "checked": "2026-12-04T08:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T12:20:21+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -19595,7 +19599,7 @@
    "checked": "2026-12-04T08:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T12:20:21+00:00",
-   "last_seen": "2026-12-04T10:20:19+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -21870,7 +21874,7 @@
    "checked": "2026-12-04T08:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T12:20:21+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 140,
     "city": "lyon",
@@ -21912,7 +21916,7 @@
    "checked": "2026-12-04T08:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T12:20:21+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 50,
     "city": "lyon",
@@ -25031,7 +25035,7 @@
    "checked": "2026-12-04T03:01:21+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:50:21+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 60,
     "city": "lyon",
@@ -36818,7 +36822,7 @@
    "checked": "2026-12-04T02:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T01:40:29+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 6,
     "city": "lyon",
@@ -39306,7 +39310,7 @@
   },
   "bienici:citya-immobilier-5040-GES27970018-171": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -46822,7 +46826,7 @@
    "checked": "2026-12-04T08:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T12:20:21+00:00",
-   "last_seen": "2026-12-04T10:20:19+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 50,
     "city": "lyon",
@@ -48458,6 +48462,7 @@
   },
   "bienici:hektor-1_virginie-france-immobilier-48": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -48878,7 +48883,7 @@
    "checked": "2026-12-04T10:01:12+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T15:40:22+00:00",
-   "last_seen": "2026-12-04T10:20:19+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 60,
     "city": "lyon",
@@ -50752,7 +50757,7 @@
    "checked": "2026-12-04T10:01:12+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T15:40:22+00:00",
-   "last_seen": "2026-12-04T10:20:19+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 50,
     "city": "lyon",
@@ -51677,6 +51682,7 @@
   },
   "bienici:hektor-groupe-hapi_1-397": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -70762,7 +70768,7 @@
   },
   "bienici:immo-facile-61288420": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -70888,7 +70894,7 @@
   },
   "bienici:immo-facile-61371894": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -70969,7 +70975,7 @@
   },
   "bienici:immo-facile-61483279": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -71178,7 +71184,7 @@
   },
   "bienici:immo-facile-61521396": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -71268,7 +71274,7 @@
    "also": [
     "leboncoin:3271811641"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -71437,7 +71443,7 @@
   },
   "bienici:immo-facile-61567143": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -71558,7 +71564,7 @@
   },
   "bienici:immo-facile-61569184": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -71604,7 +71610,7 @@
    "also": [
     "paruvendu:1298241457"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -71735,7 +71741,7 @@
    "also": [
     "leboncoin:3308320172"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -71909,7 +71915,7 @@
   },
   "bienici:immo-facile-61641059": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72206,7 +72212,7 @@
    "also": [
     "leboncoin:3292429702"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72297,7 +72303,7 @@
     "paruvendu:1296583130",
     "paruvendu:1294190194"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72547,7 +72553,7 @@
    "also": [
     "leboncoin:3300995089"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72627,7 +72633,7 @@
    "also": [
     "leboncoin:3303371523"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72712,7 +72718,7 @@
    "also": [
     "leboncoin:3305753837"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72801,7 +72807,7 @@
     "leboncoin:3306189051",
     "leboncoin:3284934445"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72882,7 +72888,7 @@
    "also": [
     "leboncoin:3308001409"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72929,7 +72935,7 @@
    "also": [
     "leboncoin:3308024808"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -72978,9 +72984,10 @@
     "leboncoin:3316711436",
     "paruvendu:1297826253"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
+   "gone": "2026-12-04T14:01:23+00:00",
    "last_seen": "2026-12-04T08:01:10+00:00",
    "listing": {
     "charges": 45,
@@ -73019,13 +73026,13 @@
     "url": "https://www.bienici.com/annonce/immo-facile-61734050"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:immo-facile-61736582": {
    "also": [
     "leboncoin:3308413078"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -73068,7 +73075,7 @@
   },
   "bienici:immo-facile-61745769": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -73113,7 +73120,7 @@
    "also": [
     "paruvendu:1297581625"
    ],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -73156,7 +73163,7 @@
   },
   "bienici:immo-facile-61751798": {
    "also": [],
-   "checked": "2026-12-03T21:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-04T12:00:38+00:00",
@@ -73882,6 +73889,49 @@
     "tags": [],
     "title": "À LOUER - Studio Meublé 31,3 m² à Bron - Place du 11 Novembre 1918",
     "url": "https://www.bienici.com/annonce/immo-facile-61818144"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:immo-facile-61822900": {
+   "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-04T14:01:23+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
+   "listing": {
+    "charges": 50,
+    "city": "lyon",
+    "description": "A Lyon 7ème, nous proposons un T2 de 48m2 carrez entièrement meublée.  L'appartement est composé d'un espace séjour avec un hall d'entrée, une chambre, une cuisine, une salle de bain et un balcon.<br>Situé au 2eme étage, l'appartement est loué entièrement meublé : frigo-congélateur, plaque de cuisson, lave vaisselle, micro-onde, TV, machine à laver, literie, canapé.<br>L'appartement est idéalement situé, à proximité de station de métro B Jean Macé vous permettant d'accéder :<br>La gare Part Dieu",
+    "district": "Lyon 7e",
+    "flags": [
+     "agency_fees",
+     "charges_hc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/immo-facile-61822900_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_2_2_9_0_0_61822900a.jpg_DATEMAJ_04_12_2026-14_02_48",
+     "https://file.bienici.com/photo/immo-facile-61822900_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_2_2_9_0_0_61822900b.jpg_DATEMAJ_04_12_2026-14_02_48",
+     "https://file.bienici.com/photo/immo-facile-61822900_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_2_2_9_0_0_61822900c.jpg_DATEMAJ_04_12_2026-14_02_48",
+     "https://file.bienici.com/photo/immo-facile-61822900_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_2_2_9_0_0_61822900d.jpg_DATEMAJ_04_12_2026-14_02_48",
+     "https://file.bienici.com/photo/immo-facile-61822900_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_2_2_9_0_0_61822900e.jpg_DATEMAJ_04_12_2026-14_02_48",
+     "https://file.bienici.com/photo/immo-facile-61822900_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_2_2_9_0_0_61822900f.jpg_DATEMAJ_04_12_2026-14_02_48"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "Néoloc – Catanéo groupe",
+    "published_at": "2026-12-04T13:35:17.345Z",
+    "rent_cc": 1200,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "immo-facile-61822900",
+    "surface_m2": 48.28,
+    "tags": [],
+    "title": "T2 meublé - Ref 1054",
+    "url": "https://www.bienici.com/annonce/immo-facile-61822900"
    },
    "notified": false,
    "status": "active"
@@ -75545,7 +75595,7 @@
    "checked": "2026-12-04T08:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T13:00:47+00:00",
-   "last_seen": "2026-12-04T10:40:26+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": 95,
     "city": "lyon",
@@ -90971,7 +91021,7 @@
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T00:00:43+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -91012,7 +91062,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61762027",
    "first_seen": "2026-12-04T00:00:43+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -91022,7 +91072,7 @@
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T00:00:43+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -91063,7 +91113,7 @@
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T00:00:43+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -91104,7 +91154,7 @@
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T00:00:43+00:00",
-   "last_seen": "2026-12-04T10:01:12+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -91146,7 +91196,7 @@
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T00:00:43+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -91187,7 +91237,7 @@
    "checked": "2026-12-04T02:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T01:40:29+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -94909,6 +94959,7 @@
   },
   "lacartedescolocs:3p1u86": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:10:17+00:00",
    "last_seen": "2026-12-04T13:10:17+00:00",
@@ -98442,6 +98493,7 @@
   },
   "lacartedescolocs:8jjxfw": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -101606,6 +101658,7 @@
   },
   "lacartedescolocs:cs8hsw": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -108825,10 +108878,10 @@
   },
   "lacartedescolocs:oi7zhw": {
    "also": [],
-   "checked": "2026-12-03T15:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T14:00:36+00:00",
-   "last_seen": "2026-12-03T17:20:38+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -108858,7 +108911,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/oi7zhw"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:oirkir": {
    "also": [],
@@ -109631,7 +109684,7 @@
    "checked": "2026-12-04T11:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T11:00:39+00:00",
-   "last_seen": "2026-12-04T11:00:39+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137561,10 +137614,10 @@
   },
   "paruvendu:1237979405": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T11:00:44+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137594,7 +137647,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/t1-place-grandclement-rc-sur-cour-calme-tbe-345-cc/particulier/1237979405A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1286858274": {
    "also": [],
@@ -137720,7 +137773,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-60158265",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -137772,10 +137825,10 @@
     "bienici:citya-immobilier-96150595500016-GES24150003-142",
     "bienici:citya-immobilier-96150595500016-GES24150002-142"
    ],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137808,17 +137861,17 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1288423499A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1288493164": {
    "also": [
     "leboncoin:3308532657",
     "bienici:ag695206-563004083"
    ],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137854,14 +137907,14 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1288493164A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1289071757": {
    "also": [],
-   "checked": "2026-12-03T08:00:41+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T09:00:39+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137896,7 +137949,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/duplex-triplex/1289071757A1KILHDU000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1289437939": {
    "also": [
@@ -138097,13 +138150,14 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES70600051-171",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1292541213": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -138147,6 +138201,7 @@
   },
   "paruvendu:1292542253": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -138238,7 +138293,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES43460006-184",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138390,7 +138445,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES86190265-171",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138399,7 +138454,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61667021",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138408,7 +138463,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930008-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138516,10 +138571,10 @@
   },
   "paruvendu:1295136193": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -138554,14 +138609,14 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1295136193A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1295190752": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -138597,13 +138652,13 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1295190752A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1295336086": {
    "also": [],
    "dup_of": "bienici:ag694498-555076373",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138612,17 +138667,17 @@
    "also": [],
    "dup_of": "bienici:ag694498-561718664",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1295421112": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -138656,7 +138711,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1295421112A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1295435666": {
    "also": [],
@@ -138671,7 +138726,7 @@
    "also": [],
    "dup_of": "bienici:ag603630-522427874",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138732,7 +138787,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES99260015-184",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138741,7 +138796,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES99260015-184",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138792,7 +138847,7 @@
    "also": [],
    "dup_of": "bienici:ag311656-551190590",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138840,7 +138895,7 @@
    "also": [],
    "dup_of": "bienici:ag694422-551069222",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138849,7 +138904,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61554212",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138858,7 +138913,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES67270068-175",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138909,7 +138964,7 @@
    "also": [],
    "dup_of": "bienici:safti-1-1710874",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -138918,7 +138973,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES28300039-171",
    "first_seen": "2026-11-29T11:00:39+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139012,10 +139067,10 @@
   },
   "paruvendu:1295880136": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139046,10 +139101,11 @@
     "url": "https://www.paruvendu.fr/immobilier/location/chambre/1295880136A1KILHCM000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1295882953": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -139109,10 +139165,10 @@
   },
   "paruvendu:1296002791": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139144,7 +139200,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1296002791A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1296003023": {
    "also": [
@@ -139262,13 +139318,14 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES45450109-745",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1296169740": {
    "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
    "last_seen": "2026-12-04T13:20:21+00:00",
@@ -139323,7 +139380,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES43460054-184",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139332,7 +139389,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES43460067-184",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139350,7 +139407,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930002-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139359,7 +139416,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930002-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139368,7 +139425,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930008-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139377,7 +139434,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930002-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139386,7 +139443,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930008-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139395,7 +139452,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930008-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139404,7 +139461,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930008-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139422,7 +139479,7 @@
    "also": [],
    "dup_of": "bienici:hektor-accorimm69100-4015",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139613,7 +139670,7 @@
    "also": [],
    "dup_of": "bienici:safti-1-1728521",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139640,7 +139697,7 @@
    "also": [],
    "dup_of": "bienici:netty-company53836wbe-appt-3304",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139693,10 +139750,10 @@
   },
   "paruvendu:1296494901": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139733,7 +139790,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1296494901A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1296494944": {
    "also": [
@@ -139868,7 +139925,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930008-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139913,7 +139970,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930002-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -139973,7 +140030,7 @@
    "also": [],
    "dup_of": "bienici:netty-company34197fuz-appt-2884",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -140049,7 +140106,7 @@
    "also": [],
    "dup_of": "bienici:ics-rci_RCI_loc-GES99560058-787",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -140416,7 +140473,7 @@
    "also": [],
    "dup_of": "bienici:iad-france-2131957",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -140425,7 +140482,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-59269584",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -140461,7 +140518,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-557609273",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -140488,7 +140545,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES20220004-171",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T16:40:42+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -140635,7 +140692,7 @@
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T18:40:21+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -140669,7 +140726,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297042985A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297052697": {
    "also": [],
@@ -141060,7 +141117,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES51810021-184",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T12:00:48+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -141119,10 +141176,10 @@
    "also": [
     "leboncoin:3317759503"
    ],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141155,16 +141212,16 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297289718A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297297223": {
    "also": [
     "bienici:immo-facile-44354600"
    ],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141198,13 +141255,13 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297297223A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297299663": {
    "also": [],
    "dup_of": "bienici:immo-facile-61727895",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -141425,7 +141482,7 @@
    "also": [],
    "dup_of": "bienici:netty-company35817qai-appt-1977",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -141581,10 +141638,10 @@
    "also": [
     "bienici:citya-immobilier-5041-GES56300079-184"
    ],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141617,13 +141674,13 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297390427A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297390428": {
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES15500011-171",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -141690,10 +141747,10 @@
   },
   "paruvendu:1297399565": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141724,7 +141781,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297399565A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297413427": {
    "also": [],
@@ -141823,7 +141880,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES52370143-184",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -141879,10 +141936,10 @@
   },
   "paruvendu:1297469876": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141914,13 +141971,13 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297469876A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297470468": {
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES60160016-175",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -142047,7 +142104,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES42330052-184",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -142243,10 +142300,10 @@
   },
   "paruvendu:1297517021": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -142281,7 +142338,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297517021A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297526306": {
    "also": [],
@@ -142324,10 +142381,10 @@
     "bienici:ag440414-560567540",
     "leboncoin:3311126403"
    ],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -142362,7 +142419,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297529373A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297537590": {
    "also": [
@@ -142751,7 +142808,7 @@
    "also": [],
    "dup_of": "bienici:ag696985-560827109",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -142863,7 +142920,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-52622512",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -142872,7 +142929,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-52622556",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -142881,7 +142938,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-60193384",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -142890,7 +142947,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61751779",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -142998,7 +143055,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES14260056-171",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143007,7 +143064,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES26800093-171",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143016,7 +143073,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES76850237-171",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143261,7 +143318,7 @@
    "also": [],
    "dup_of": "bienici:ag696097-560904521",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143380,7 +143437,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5045-GES04120042-173",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143405,10 +143462,10 @@
   },
   "paruvendu:1297634139": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143445,13 +143502,13 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297634139A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297634496": {
    "also": [],
    "dup_of": "bienici:netty-company55016ajm-appt-2246",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143478,7 +143535,7 @@
    "also": [],
    "dup_of": "bienici:netty-company55016ajm-appt-2257",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143610,10 +143667,10 @@
   },
   "paruvendu:1297652349": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143648,7 +143705,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/duplex-triplex/1297652349A1KILHDU000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297659051": {
    "also": [
@@ -143786,10 +143843,10 @@
   },
   "paruvendu:1297669327": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -143824,7 +143881,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297669327A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297676594": {
    "also": [],
@@ -143879,7 +143936,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-30578588300029-GES60390039-894",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143888,7 +143945,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES02810021-175",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -143897,7 +143954,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES52880420-184",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -144301,17 +144358,17 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-LAPP5116900",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1297719095": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -144346,7 +144403,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297719095A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297719335": {
    "also": [
@@ -144857,10 +144914,10 @@
     "bienici:citya-immobilier-30578588300029-GES30350021-894",
     "leboncoin:3313140367"
    ],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T11:10:18+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -144896,7 +144953,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297758028A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297758029": {
    "also": [],
@@ -145280,10 +145337,10 @@
    "also": [
     "leboncoin:3315516352"
    ],
-   "checked": "2026-12-03T08:00:41+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T15:40:26+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -145316,7 +145373,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/chambre/1297764963A1KILHCM000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297766491": {
    "also": [],
@@ -145364,7 +145421,7 @@
    "also": [],
    "dup_of": "bienici:ag696718-562064249",
    "first_seen": "2026-11-23T06:40:20+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -145373,7 +145430,7 @@
    "also": [],
    "dup_of": "bienici:ag696718-562064234",
    "first_seen": "2026-11-23T06:40:20+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -145718,7 +145775,7 @@
    "checked": "2026-12-03T22:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T12:10:23+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -145750,7 +145807,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297799016A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297799444": {
    "also": [],
@@ -146862,7 +146919,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-96150595500016-GES71270057-142",
    "first_seen": "2026-11-24T19:30:26+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -146880,7 +146937,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES18050038-171",
    "first_seen": "2026-11-24T19:30:26+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -146898,7 +146955,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES79000051-171",
    "first_seen": "2026-11-24T13:10:29+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -146907,7 +146964,7 @@
    "also": [],
    "dup_of": "bienici:ag696825-557544227",
    "first_seen": "2026-11-24T13:00:44+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -146925,7 +146982,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES57410006-175",
    "first_seen": "2026-11-24T19:30:26+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -147141,10 +147198,10 @@
   },
   "paruvendu:1297854965": {
    "also": [],
-   "checked": "2026-12-03T18:00:39+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T08:50:31+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -147181,7 +147238,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297854965A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297856771": {
    "also": [],
@@ -147196,10 +147253,10 @@
    "also": [
     "bienici:apimo-83519740"
    ],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T22:20:19+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -147234,14 +147291,14 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297856772A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297856773": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T22:20:19+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -147276,7 +147333,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297856773A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297856774": {
    "also": [],
@@ -147324,7 +147381,7 @@
    "also": [],
    "dup_of": "bienici:ag440414-557669600",
    "first_seen": "2026-11-25T06:00:41+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -147846,7 +147903,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-30578588300029-GES53430346-894",
    "first_seen": "2026-11-25T12:01:14+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -147864,17 +147921,17 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES41100010-171",
    "first_seen": "2026-11-25T19:20:20+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1297883218": {
    "also": [],
-   "checked": "2026-11-26T22:00:32+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T12:50:21+00:00",
-   "last_seen": "2026-11-27T02:30:21+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -147908,14 +147965,14 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297883218A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297883542": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T13:00:46+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -147950,7 +148007,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297883542A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297921342": {
    "also": [],
@@ -148586,7 +148643,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES52490004-184",
    "first_seen": "2026-11-26T19:20:18+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -148595,7 +148652,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES59340254-171",
    "first_seen": "2026-11-26T11:20:20+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -148613,17 +148670,17 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-47750692700060-GES19890021-746",
    "first_seen": "2026-11-26T19:20:18+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1297927604": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T19:20:18+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -148659,14 +148716,14 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297927604A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297928161": {
    "also": [],
-   "checked": "2026-12-03T09:00:54+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T13:00:39+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -148701,7 +148758,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/chambre/1297928161A1KILHCM000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297931656": {
    "also": [],
@@ -148952,17 +149009,17 @@
    "also": [],
    "dup_of": "bienici:immo-facile-58637580",
    "first_seen": "2026-11-27T06:30:21+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1297955850": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T06:30:21+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -148997,7 +149054,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297955850A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297958937": {
    "also": [],
@@ -149698,10 +149755,10 @@
   },
   "paruvendu:1297978184": {
    "also": [],
-   "checked": "2026-12-03T07:00:45+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T15:20:25+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -149735,7 +149792,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297978184A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1297978629": {
    "also": [],
@@ -149792,7 +149849,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61784145",
    "first_seen": "2026-11-28T10:30:18+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -149879,7 +149936,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-45977298",
    "first_seen": "2026-11-28T10:00:33+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -149888,7 +149945,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES71600031-171",
    "first_seen": "2026-11-28T19:30:29+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -149897,17 +149954,17 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES01800053-175",
    "first_seen": "2026-11-28T19:30:29+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1298022416": {
    "also": [],
-   "checked": "2026-12-03T09:00:54+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-28T13:00:38+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -149940,7 +149997,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298022416A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298022473": {
    "also": [],
@@ -150526,7 +150583,7 @@
    "checked": "2026-12-03T21:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-11-29T12:30:18+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -150562,7 +150619,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298057134A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298059466": {
    "also": [],
@@ -150578,7 +150635,7 @@
    "checked": "2026-12-03T21:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-11-29T13:20:21+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -150610,7 +150667,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298059467A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298059468": {
    "also": [],
@@ -151264,10 +151321,10 @@
   },
   "paruvendu:1298082474": {
    "also": [],
-   "checked": "2026-12-03T06:00:42+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T10:20:20+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151302,7 +151359,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298082474A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298082475": {
    "also": [],
@@ -151468,10 +151525,10 @@
   },
   "paruvendu:1298091183": {
    "also": [],
-   "checked": "2026-12-03T18:00:39+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T19:20:32+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151507,7 +151564,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298091183A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298094577": {
    "also": [],
@@ -151630,10 +151687,10 @@
   },
   "paruvendu:1298095155": {
    "also": [],
-   "checked": "2026-12-03T04:00:38+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T00:40:29+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151666,7 +151723,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298095155A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298108358": {
    "also": [],
@@ -151681,7 +151738,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5045-GES04120042-173",
    "first_seen": "2026-12-01T06:30:22+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151699,7 +151756,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-43147254",
    "first_seen": "2026-12-01T05:50:19+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151757,10 +151814,10 @@
   },
   "paruvendu:1298129767": {
    "also": [],
-   "checked": "2026-12-03T15:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T10:00:53+00:00",
-   "last_seen": "2026-12-03T09:00:54+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151792,7 +151849,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298129767A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298129770": {
    "also": [],
@@ -151839,17 +151896,17 @@
    "also": [],
    "dup_of": "bienici:immo-facile-30372469",
    "first_seen": "2026-12-01T10:00:53+00:00",
-   "last_seen": "2026-12-03T09:00:54+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1298129795": {
    "also": [],
-   "checked": "2026-12-03T15:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T10:00:53+00:00",
-   "last_seen": "2026-12-03T09:00:54+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151881,13 +151938,13 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298129795A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298130329": {
    "also": [],
    "dup_of": "bienici:citya-immobilier-96150595500016-GES03840021-142",
    "first_seen": "2026-12-01T10:40:18+00:00",
-   "last_seen": "2026-12-03T09:00:54+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151923,7 +151980,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES42280147-184",
    "first_seen": "2026-12-01T19:30:21+00:00",
-   "last_seen": "2026-12-03T09:00:54+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151941,7 +151998,7 @@
    "also": [],
    "dup_of": "bienici:ag695206-559675925",
    "first_seen": "2026-12-01T13:00:49+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -152031,10 +152088,10 @@
   },
   "paruvendu:1298131815": {
    "also": [],
-   "checked": "2026-12-03T19:00:49+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T13:00:49+00:00",
-   "last_seen": "2026-12-03T10:00:50+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -152068,7 +152125,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298131815A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298136850": {
    "also": [],
@@ -152409,7 +152466,7 @@
    "also": [],
    "dup_of": "bienici:netty-company55016ajm-appt-2261",
    "first_seen": "2026-12-02T06:30:22+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -152418,7 +152475,7 @@
    "also": [],
    "dup_of": "bienici:netty-company55016ajm-appt-2263",
    "first_seen": "2026-12-02T06:30:22+00:00",
-   "last_seen": "2026-12-03T11:00:53+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -152427,7 +152484,7 @@
    "also": [],
    "dup_of": "bienici:ag690014-563121194",
    "first_seen": "2026-12-02T06:30:22+00:00",
-   "last_seen": "2026-12-03T10:20:31+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -152759,7 +152816,7 @@
    "checked": "2026-12-03T23:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T10:30:21+00:00",
-   "last_seen": "2026-12-03T14:50:22+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -152795,7 +152852,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298168170A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298168258": {
    "also": [],
@@ -152844,7 +152901,7 @@
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T10:30:21+00:00",
-   "last_seen": "2026-12-03T14:50:22+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -152879,14 +152936,14 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298168417A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298168544": {
    "also": [],
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T10:30:21+00:00",
-   "last_seen": "2026-12-03T17:50:23+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -152921,13 +152978,13 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298168544A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298171612": {
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES60080028-175",
    "first_seen": "2026-12-02T19:30:23+00:00",
-   "last_seen": "2026-12-03T17:50:23+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -152945,7 +153002,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES14460071-171",
    "first_seen": "2026-12-02T14:00:42+00:00",
-   "last_seen": "2026-12-04T10:50:21+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -152954,7 +153011,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES32210140-171",
    "first_seen": "2026-12-02T19:30:23+00:00",
-   "last_seen": "2026-12-03T17:50:23+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -152973,7 +153030,7 @@
    "checked": "2026-12-04T08:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T19:30:23+00:00",
-   "last_seen": "2026-12-04T05:50:18+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -153053,7 +153110,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-24907274",
    "first_seen": "2026-12-02T19:30:23+00:00",
-   "last_seen": "2026-12-04T07:10:18+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -153156,7 +153213,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-564348779",
    "first_seen": "2026-12-02T13:10:19+00:00",
-   "last_seen": "2026-12-04T08:30:25+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -153370,7 +153427,7 @@
    "checked": "2026-12-04T02:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T06:30:24+00:00",
-   "last_seen": "2026-12-04T10:20:19+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -154096,17 +154153,17 @@
    "also": [],
    "dup_of": "bienici:immo-facile-59159750",
    "first_seen": "2026-12-03T14:10:57+00:00",
-   "last_seen": "2026-12-03T19:20:19+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
   },
   "paruvendu:1298222596": {
    "also": [],
-   "checked": "2026-12-03T15:00:44+00:00",
+   "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T14:10:57+00:00",
-   "last_seen": "2026-12-03T19:20:19+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -154138,7 +154195,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298222596A1KILHAP000"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "paruvendu:1298222629": {
    "also": [],
@@ -154676,6 +154733,50 @@
     "tags": [],
     "title": "Appartement - 3 pièce(s) - 42 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298256479A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298258928": {
+   "also": [],
+   "checked": "2026-12-04T14:01:23+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-04T14:01:23+00:00",
+   "last_seen": "2026-12-04T14:01:23+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 12 615 € CC* Appartement 22 m 2 Lyon 1 1 pièce DPE : C 203 kWh/m².an 7 kg CO 2 /m².an À Lyon 1, appartement F1 meublé disponible de suite. Comprend un séjour, kitchenette équipée, salle de bain et WC. Immeuble sécurisé avec digicode et double vitrage. Proche de toutes commodités. LOC'A 51 annonces 04/12/2026 Voir Contacter",
+    "district": "Lyon 1er",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/a1/c3/L2JpZW5zLzM0MzEzNDg1LzZiMTI4MjljNzMxMDU_MjAyNjEyMDQxMTIwMDA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/71/5f/L2JpZW5zLzM0MzEzNDg1LzZiMTI4MjlkNGRhMTU_MjAyNjEyMDQxMTIwMDA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/a8/2f/L2JpZW5zLzM0MzEzNDg1LzZiMTI4MjllMzljMzk_MjAyNjEyMDQxMTIwMDA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/dd/2f/L2JpZW5zLzM0MzEzNDg1LzZiMTI4MjllYzcxYWM_MjAyNjEyMDQxMTIwMDA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/c4/83/L2JpZW5zLzM0MzEzNDg1LzZiMTI4MjlmZDNkNjQ_MjAyNjEyMDQxMTIwMDA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/26/22/L2JpZW5zLzM0MzEzNDg1LzZiMTI4MmEwODdmYjg_MjAyNjEyMDQxMTIwMDA_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-12-04",
+    "rent_cc": 615,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298258928",
+    "surface_m2": 22.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement - 1 pièce(s) - 22 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298258928A1KILHAP000"
    },
    "notified": false,
    "status": "active"
