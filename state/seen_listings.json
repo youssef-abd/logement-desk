@@ -29,7 +29,7 @@
    "last_success": "2026-12-04T17:50:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-04T18:10:21+00:00",
    "last_error": "blocked",
@@ -101029,6 +101029,43 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:bg6v76": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-04T18:50:22+00:00",
+   "last_seen": "2026-12-04T18:50:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 91 m². Disponible dès 2027-01-01",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-6a35a7b8bd92a428f6b5f770319e7768/6656466/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 525,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "bg6v76",
+    "surface_m2": 91,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 91 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/bg6v76"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:blsk3g": {
    "also": [],
    "checked": "2026-12-03T22:00:43+00:00",
@@ -144677,7 +144714,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297686093A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297697403": {
    "also": [],
