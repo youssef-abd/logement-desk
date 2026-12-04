@@ -29,7 +29,7 @@
    "last_success": "2026-12-03T23:40:20+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-04T00:00:20+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-03T23:40:20+00:00"
   },
   "studapart": {
@@ -11364,7 +11364,7 @@
    "checked": "2026-12-03T23:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T02:30:22+00:00",
-   "last_seen": "2026-12-03T21:00:44+00:00",
+   "last_seen": "2026-12-04T00:10:22+00:00",
    "listing": {
     "charges": 287.99,
     "city": "lyon",
@@ -96784,6 +96784,44 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:84qczb": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-04T00:10:22+00:00",
+   "last_seen": "2026-12-04T00:10:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 5 pièces de 107 m². Disponible dès 2026-12-21",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-f4980cbfe6246c1228b4b242a854feef/6647620/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 690,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "84qczb",
+    "surface_m2": 107,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 5 pièces de 107 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/84qczb"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:858q4d": {
    "also": [],
    "checked": "2026-12-02T15:00:45+00:00",
@@ -98308,7 +98346,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/a9748k"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:a9qpa9": {
    "also": [],
@@ -99220,7 +99258,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/blsk3g"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:bn1erk": {
    "also": [],
@@ -99916,7 +99954,7 @@
    "checked": "2026-12-03T15:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T00:00:42+00:00",
-   "last_seen": "2026-12-03T21:00:44+00:00",
+   "last_seen": "2026-12-04T00:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -101329,7 +101367,7 @@
    "checked": "2026-12-03T15:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T20:50:19+00:00",
-   "last_seen": "2026-12-03T21:00:44+00:00",
+   "last_seen": "2026-12-04T00:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -103832,7 +103870,7 @@
    "checked": "2026-12-03T18:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T18:00:39+00:00",
-   "last_seen": "2026-12-03T21:00:44+00:00",
+   "last_seen": "2026-12-04T00:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -106712,7 +106750,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/nuto64"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:nvh0cc": {
    "also": [],
@@ -110521,7 +110559,7 @@
    "checked": "2026-12-03T18:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T18:00:39+00:00",
-   "last_seen": "2026-12-03T21:00:44+00:00",
+   "last_seen": "2026-12-04T00:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -113017,7 +113055,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/xi0lpx"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:xj0k48": {
    "also": [],
@@ -114003,7 +114041,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/z126qw"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:z4lehb": {
    "also": [],
@@ -151280,7 +151318,7 @@
    "checked": "2026-12-03T13:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T19:30:23+00:00",
-   "last_seen": "2026-12-03T21:10:22+00:00",
+   "last_seen": "2026-12-04T00:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
