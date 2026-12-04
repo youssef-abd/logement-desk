@@ -29,7 +29,7 @@
    "last_success": "2026-12-04T05:50:18+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-04T04:30:45+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-04T05:50:18+00:00"
   },
   "studapart": {
@@ -90263,7 +90263,7 @@
    "checked": "2026-12-04T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T00:00:43+00:00",
-   "last_seen": "2026-12-04T03:01:21+00:00",
+   "last_seen": "2026-12-04T06:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -107038,7 +107038,7 @@
    "checked": "2026-12-03T21:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T20:50:21+00:00",
-   "last_seen": "2026-12-04T03:01:21+00:00",
+   "last_seen": "2026-12-04T06:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -107831,6 +107831,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:opu8st": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-04T06:10:19+00:00",
+   "last_seen": "2026-12-04T06:10:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 5 pièces de 116 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-538e76d7b479bc64c0d3d2d2986c6975/892382/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 680,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "opu8st",
+    "surface_m2": 116,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 5 pièces de 116 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/opu8st"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:ostivk": {
    "also": [],
@@ -151530,7 +151568,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298168544A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298171612": {
    "also": [],
