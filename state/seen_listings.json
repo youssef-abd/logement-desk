@@ -29,7 +29,7 @@
    "last_success": "2026-12-04T08:50:18+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-04T09:10:18+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-04T08:50:18+00:00"
   },
   "studapart": {
@@ -84735,6 +84735,46 @@
    "notified": false,
    "status": "active"
   },
+  "immojeune:3981337": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-04T09:10:19+00:00",
+   "last_seen": "2026-12-04T09:10:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 3e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/db6ef369bb16751a11f0a9b6f280421c45a72ffb-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/721181d046a4619cfea4ffe77a6a580c6bcdbcf7-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/75514cd4a6a99a5d0c788138c0a6cd75494a12c8-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/c3a859d6128c3201c748ff3316f9a873d1199ee2-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/021e5fd420f048af302fae9271f6d799d0d9d8b8-570x366.webp"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 735.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "3981337",
+    "surface_m2": 10.0,
+    "tags": [
+     "colocation"
+    ],
+    "title": "Chambre à louer en colocation - Lyon 69...",
+    "url": "https://www.immojeune.com/colocation/lyon-03-69/chambre-a-louer-en-colocation-lyon-69003_3981337.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "immojeune:3998516": {
    "also": [],
    "checked": "2026-12-04T09:00:48+00:00",
@@ -107385,7 +107425,7 @@
    "checked": "2026-12-03T21:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T20:50:21+00:00",
-   "last_seen": "2026-12-04T06:10:19+00:00",
+   "last_seen": "2026-12-04T09:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -108184,7 +108224,7 @@
    "checked": "2026-12-04T07:01:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T06:10:19+00:00",
-   "last_seen": "2026-12-04T06:10:19+00:00",
+   "last_seen": "2026-12-04T09:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
