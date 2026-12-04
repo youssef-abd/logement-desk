@@ -29,7 +29,7 @@
    "last_success": "2026-12-04T11:50:19+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-04T11:20:39+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-04T11:50:19+00:00"
   },
   "studapart": {
@@ -11449,7 +11449,7 @@
    "checked": "2026-12-04T03:01:21+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T02:50:21+00:00",
-   "last_seen": "2026-12-04T09:00:48+00:00",
+   "last_seen": "2026-12-04T12:10:22+00:00",
    "listing": {
     "charges": 136.93,
     "city": "lyon",
@@ -30481,7 +30481,7 @@
    "also": [],
    "dup_of": "immojeune:4082092",
    "first_seen": "2026-12-04T02:50:21+00:00",
-   "last_seen": "2026-12-04T09:00:48+00:00",
+   "last_seen": "2026-12-04T12:10:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -42266,7 +42266,9 @@
    "status": "active"
   },
   "bienici:citya-immobilier-5041-GES55390009-184": {
-   "also": [],
+   "also": [
+    "paruvendu:1298260323"
+   ],
    "checked": "2026-12-04T10:01:12+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T17:00:57+00:00",
@@ -84913,7 +84915,7 @@
    "checked": "2026-12-04T10:01:12+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T09:10:19+00:00",
-   "last_seen": "2026-12-04T09:10:19+00:00",
+   "last_seen": "2026-12-04T12:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -84954,7 +84956,7 @@
    "checked": "2026-12-04T09:00:48+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T09:00:48+00:00",
-   "last_seen": "2026-12-04T09:00:48+00:00",
+   "last_seen": "2026-12-04T12:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -92736,7 +92738,7 @@
    "checked": "2026-11-27T12:00:36+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T12:00:36+00:00",
-   "last_seen": "2026-11-27T15:00:39+00:00",
+   "last_seen": "2026-12-04T12:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -92768,7 +92770,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/1659ty"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:1675so": {
    "also": [],
@@ -108512,7 +108514,7 @@
    "checked": "2026-12-04T07:01:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T06:10:19+00:00",
-   "last_seen": "2026-12-04T09:10:19+00:00",
+   "last_seen": "2026-12-04T12:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -154123,6 +154125,15 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298258934A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298260323": {
+   "also": [],
+   "dup_of": "bienici:citya-immobilier-5041-GES55390009-184",
+   "first_seen": "2026-12-04T12:10:22+00:00",
+   "last_seen": "2026-12-04T12:10:22+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "paruvendu:1298260353": {
