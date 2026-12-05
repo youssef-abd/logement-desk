@@ -29,7 +29,7 @@
    "last_success": "2026-12-05T09:20:19+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-05T12:10:19+00:00",
    "last_error": "blocked",
@@ -92016,7 +92016,7 @@
     "url": "https://www.immojeune.com/colocation/lyon-09-69/colocation-renove-a-neuf-proximite-gare-de-vaise_4082022.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4082030": {
    "also": [],
@@ -92066,7 +92066,7 @@
     "url": "https://www.immojeune.com/location-etudiant/lyon-03-69/appartement-lyon-3eme-25m2-650-euros-tcc_4082031.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4082045": {
    "also": [],
@@ -92149,7 +92149,7 @@
     "url": "https://www.immojeune.com/colocation/lyon-06-69/chambre-en-coloc-lyon-6_4082055.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4082072": {
    "also": [],
@@ -108341,6 +108341,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:lul6ia": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-05T12:10:27+00:00",
+   "last_seen": "2026-12-05T12:10:27+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 90 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-dafb7148f236f2a30812ce9bda197dae/6657568/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 500,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "lul6ia",
+    "surface_m2": 90,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 90 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/lul6ia"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:lxa4dq": {
    "also": [],
