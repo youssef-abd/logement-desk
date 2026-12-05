@@ -29,7 +29,7 @@
    "last_success": "2026-12-05T18:40:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-05T19:00:21+00:00",
    "last_error": "blocked",
@@ -38019,7 +38019,9 @@
    "status": "active"
   },
   "bienici:citya-immobilier-30578588300029-GES70020042-894": {
-   "also": [],
+   "also": [
+    "paruvendu:1298298786"
+   ],
    "checked": "2026-12-05T10:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T16:40:19+00:00",
@@ -39509,7 +39511,9 @@
    "status": "active"
   },
   "bienici:citya-immobilier-5040-GES05560008-171": {
-   "also": [],
+   "also": [
+    "paruvendu:1298299038"
+   ],
    "checked": "2026-12-05T15:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T22:00:46+00:00",
@@ -40254,7 +40258,9 @@
    "status": "active"
   },
   "bienici:citya-immobilier-5040-GES39400034-171": {
-   "also": [],
+   "also": [
+    "paruvendu:1298299039"
+   ],
    "checked": "2026-12-05T11:00:35+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T18:00:41+00:00",
@@ -99919,7 +99925,7 @@
    "checked": "2026-12-05T11:00:35+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T18:50:21+00:00",
-   "last_seen": "2026-12-05T07:30:32+00:00",
+   "last_seen": "2026-12-05T19:20:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -157405,11 +157411,38 @@
    "notified": true,
    "status": "active"
   },
+  "paruvendu:1298298786": {
+   "also": [],
+   "dup_of": "bienici:citya-immobilier-30578588300029-GES70020042-894",
+   "first_seen": "2026-12-05T19:20:19+00:00",
+   "last_seen": "2026-12-05T19:20:19+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298299038": {
+   "also": [],
+   "dup_of": "bienici:citya-immobilier-5040-GES05560008-171",
+   "first_seen": "2026-12-05T19:20:19+00:00",
+   "last_seen": "2026-12-05T19:20:19+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298299039": {
+   "also": [],
+   "dup_of": "bienici:citya-immobilier-5040-GES39400034-171",
+   "first_seen": "2026-12-05T19:20:19+00:00",
+   "last_seen": "2026-12-05T19:20:19+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
   "paruvendu:1298299040": {
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES00570186-175",
    "first_seen": "2026-12-05T12:00:51+00:00",
-   "last_seen": "2026-12-05T16:01:04+00:00",
+   "last_seen": "2026-12-05T19:20:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -157541,11 +157574,52 @@
    "notified": false,
    "status": "active"
   },
+  "paruvendu:1298300200": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-05T19:20:19+00:00",
+   "last_seen": "2026-12-05T19:20:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 6 940 € CC* Appartement 48 m 2 Lyon 7 2 pièces 1 chambre DPE : D 250 kWh/m².an 50 kg CO 2 /m².an À Lyon 07, appartement T2 de 48 m² à louer. Composé de 2 pièces, il dispose d'un grand séjour, d'une cuisine équipée et de toilettes indépendantes. Internet inclus, ascenseur et accessibilité. Disponibilité immédiate. LOCService 800 annonces 05/12/2026 Voir Contacter",
+    "district": "Lyon 7e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/d6/ec/LzU2MjA4Ni81NjUwODcyNTMvcGhvdG9zLzEuanBnPzIwMjYxMjA1MjAxNjE4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/6d/71/LzU2MjA4Ni81NjUwODcyNTMvcGhvdG9zLzIuanBnPzIwMjYxMjA1MjAxNjE4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/ae/ff/LzU2MjA4Ni81NjUwODcyNTMvcGhvdG9zLzMuanBnPzIwMjYxMjA1MjAxNjE4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/c4/2d/LzU2MjA4Ni81NjUwODcyNTMvcGhvdG9zLzQuanBnPzIwMjYxMjA1MjAxNjE4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/e5/ea/LzU2MjA4Ni81NjUwODcyNTMvcGhvdG9zLzUuanBnPzIwMjYxMjA1MjAxNjE4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/a3/ae/LzU2MjA4Ni81NjUwODcyNTMvcGhvdG9zLzYuanBnPzIwMjYxMjA1MjAxNjE4_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "LOCService",
+    "published_at": "2026-12-05",
+    "rent_cc": 940,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298300200",
+    "surface_m2": 48.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 48 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298300200A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "paruvendu:1298300207": {
    "also": [],
    "dup_of": "bienici:netty-company56656msb-appt-2002",
    "first_seen": "2026-12-05T13:01:00+00:00",
-   "last_seen": "2026-12-05T16:01:04+00:00",
+   "last_seen": "2026-12-05T19:20:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
