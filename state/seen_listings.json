@@ -29,7 +29,7 @@
    "last_success": "2026-12-05T12:20:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-05T14:20:37+00:00",
    "last_error": "blocked",
@@ -99868,7 +99868,7 @@
    "checked": "2026-12-05T09:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T08:50:21+00:00",
-   "last_seen": "2026-12-05T12:00:51+00:00",
+   "last_seen": "2026-12-05T15:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -101309,6 +101309,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:atspgx": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-05T15:10:21+00:00",
+   "last_seen": "2026-12-05T15:10:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 5 pièces de 80 m². Disponible dès 2026-12-22",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-07989162da0fd4c3f37f56a79889be6d/6657934/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 580,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "atspgx",
+    "surface_m2": 80,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 5 pièces de 80 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/atspgx"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:au14g4": {
    "also": [],
@@ -114889,7 +114926,7 @@
    "checked": "2026-12-05T12:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T12:00:51+00:00",
-   "last_seen": "2026-12-05T12:00:51+00:00",
+   "last_seen": "2026-12-05T15:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -156814,7 +156851,7 @@
    "also": [],
    "dup_of": "bienici:iad-france-2174092",
    "first_seen": "2026-12-05T05:50:21+00:00",
-   "last_seen": "2026-12-05T12:00:51+00:00",
+   "last_seen": "2026-12-05T15:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
