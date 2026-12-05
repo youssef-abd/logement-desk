@@ -29,7 +29,7 @@
    "last_success": "2026-12-04T23:50:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-05T00:50:22+00:00",
    "last_error": "blocked",
@@ -9082,7 +9082,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": 40,
     "city": "lyon",
@@ -9121,7 +9121,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": 23,
     "city": "lyon",
@@ -9161,7 +9161,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": 23,
     "city": "lyon",
@@ -9201,7 +9201,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": 25,
     "city": "lyon",
@@ -49114,7 +49114,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": 45,
     "city": "lyon",
@@ -52334,7 +52334,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": 60,
     "city": "lyon",
@@ -85221,7 +85221,7 @@
    "also": [],
    "dup_of": "leboncoin:3317592391",
    "first_seen": "2026-12-02T12:00:43+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -92133,6 +92133,88 @@
    "notified": false,
    "status": "active"
   },
+  "immojeune:4082225": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-05T01:40:19+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 1er",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/39836462f7460e5971885a598884c0f71ba56c87-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/a5a04dffb66585ddb6b3864ecdd6c4c9bbf10a94-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/984447d8e8dc2c91d65a2e5306f9abc1a53acb8e-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/e4ba26a06a497b456d16a0cae2457b047dcbe4e8-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/8b2005f38db69da5cc46ed5586190430ec8e9ab7-570x366.webp"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 700.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "4082225",
+    "surface_m2": 12.0,
+    "tags": [
+     "colocation",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Chambre à louer en colocation - Lyon 69...",
+    "url": "https://www.immojeune.com/colocation/lyon-01-69/chambre-a-louer-en-colocation-lyon-69001_4082225.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "immojeune:4082226": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-05T01:40:19+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 1er",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/eb8a5ca4e424da97d14397877b0fecd2dc2cd81b-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/3206a4886d9f6d66fe224391b3be95bb598e66bf-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/1954596b5aed41f835d0a85b251568cb772d64ef-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/763d8238ae8d98c700f1d3a36d46ff124d2ee61b-570x366.webp",
+     "https://www.immojeunepro.com/bundles/boresidence/uploads/documents/570x366/c874bec4ba2938f71dc61abb71de8487058985a8-570x366.webp"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 750.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "4082226",
+    "surface_m2": 16.0,
+    "tags": [
+     "colocation"
+    ],
+    "title": "Chambre à louer en colocation - Lyon 69...",
+    "url": "https://www.immojeune.com/colocation/lyon-01-69/chambre-a-louer-en-colocation-lyon-69001_4082226.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "immojeune:u1470872": {
    "also": [],
    "dup_of": "bienici:ag752861-426261598",
@@ -94688,7 +94770,7 @@
    "checked": "2026-12-04T17:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:10:20+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -95893,7 +95975,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/3tully"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:3vsc8t": {
    "also": [],
@@ -97337,7 +97419,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/5qlkg9"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:5qregk": {
    "also": [],
@@ -111110,7 +111192,7 @@
    "checked": "2026-12-04T23:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:16:06+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -111754,7 +111836,7 @@
    "checked": "2026-12-04T23:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T22:20:20+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139249,7 +139331,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139293,7 +139375,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -140197,7 +140279,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -140417,7 +140499,7 @@
    "checked": "2026-12-04T14:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T13:20:21+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141186,7 +141268,7 @@
    "also": [],
    "dup_of": "bienici:nestenn-1-99938981961",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -141553,7 +141635,7 @@
    "also": [],
    "dup_of": "paruvendu:1297138401",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -153584,7 +153666,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-564156380",
    "first_seen": "2026-12-02T02:50:22+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -153865,7 +153947,7 @@
    "checked": "2026-12-04T15:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T08:50:22+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -154508,7 +154590,7 @@
    "also": [],
    "dup_of": "bienici:ag690006-552959189",
    "first_seen": "2026-12-02T18:00:51+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -155960,7 +156042,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-30578588300029-GES40400043-894",
    "first_seen": "2026-12-04T19:30:20+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -155969,7 +156051,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES58550223-171",
    "first_seen": "2026-12-04T19:30:20+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -155987,7 +156069,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES98630006-184",
    "first_seen": "2026-12-04T19:30:20+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -155996,7 +156078,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES02830010-175",
    "first_seen": "2026-12-04T19:30:20+00:00",
-   "last_seen": "2026-12-04T22:30:21+00:00",
+   "last_seen": "2026-12-05T01:40:19+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
