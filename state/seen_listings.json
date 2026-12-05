@@ -29,7 +29,7 @@
    "last_success": "2026-12-05T09:20:19+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 3,
+   "blocked_runs": 4,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-05T10:00:24+00:00",
    "last_error": "blocked",
@@ -6820,7 +6820,7 @@
    "checked": "2026-12-04T22:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T21:50:32+00:00",
-   "last_seen": "2026-12-05T07:20:25+00:00",
+   "last_seen": "2026-12-05T10:30:18+00:00",
    "listing": {
     "charges": 35,
     "city": "lyon",
@@ -26005,7 +26005,7 @@
    "checked": "2026-12-05T02:00:35+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T08:30:25+00:00",
-   "last_seen": "2026-12-05T07:00:44+00:00",
+   "last_seen": "2026-12-05T10:30:18+00:00",
    "listing": {
     "charges": 50,
     "city": "lyon",
@@ -54814,7 +54814,7 @@
    "checked": "2026-12-05T05:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T12:00:38+00:00",
-   "last_seen": "2026-12-05T07:00:44+00:00",
+   "last_seen": "2026-12-05T10:30:18+00:00",
    "listing": {
     "charges": 45,
     "city": "lyon",
@@ -76949,7 +76949,7 @@
    "checked": "2026-12-05T02:00:35+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T08:30:25+00:00",
-   "last_seen": "2026-12-05T07:00:44+00:00",
+   "last_seen": "2026-12-05T10:30:18+00:00",
    "listing": {
     "charges": 89,
     "city": "lyon",
@@ -142755,7 +142755,7 @@
    "also": [],
    "dup_of": "bienici:ag696101-556516265",
    "first_seen": "2026-11-25T02:50:20+00:00",
-   "last_seen": "2026-12-05T07:20:25+00:00",
+   "last_seen": "2026-12-05T10:30:18+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -156282,7 +156282,7 @@
    "also": [],
    "dup_of": "bienici:laforet-immo-facile-53035017",
    "first_seen": "2026-12-04T09:30:20+00:00",
-   "last_seen": "2026-12-05T07:20:25+00:00",
+   "last_seen": "2026-12-05T10:30:18+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -156897,6 +156897,87 @@
     ],
     "title": "Appartement - 1 pièce(s) - 18 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298293989A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298296772": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-05T10:30:18+00:00",
+   "last_seen": "2026-12-05T10:30:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 8 900 € CC* Appartement 38 m 2 Lyon 3 1 pièce DPE : E 243 kWh/m².an 52 kg CO 2 /m².an Situé à Lyon 3, ce spacieux studio de 38m² comprend une entrée, un séjour, une cuisine équipée, une salle de douche et des WC. L'immeuble est sécurisé avec interphone et digicode. Garage inclus et commodités à proximité. LOC'A 51 annonces 05/12/2026 Voir Contacter",
+    "district": "Lyon 3e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/03/c9/L2JpZW5zLzM0MzE4MjMxLzZiMTNkNzFlMWU5OTA_MjAyNjEyMDUxMTIxMzc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/98/3d/L2JpZW5zLzM0MzE4MjMxLzZiMTNkNzIxMjFiNTA_MjAyNjEyMDUxMTIxMzc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/9e/5d/L2JpZW5zLzM0MzE4MjMxLzZiMTNkNzJkNDhmZjc_MjAyNjEyMDUxMTIxMzc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/de/6c/L2JpZW5zLzM0MzE4MjMxLzZiMTNkNzE5NWQzMmM_MjAyNjEyMDUxMTIxMzc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/ad/73/L2JpZW5zLzM0MzE4MjMxLzZiMTNkNzFjMWI5YWM_MjAyNjEyMDUxMTIxMzc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/10/c6/L2JpZW5zLzM0MzE4MjMxLzZiMTNkNzI0N2YwNTg_MjAyNjEyMDUxMTIxMzc_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-12-05",
+    "rent_cc": 900,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298296772",
+    "surface_m2": 38.0,
+    "tags": [],
+    "title": "Appartement - 1 pièce(s) - 38 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298296772A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298298075": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-05T10:30:18+00:00",
+   "last_seen": "2026-12-05T10:30:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 10 490 € CC* Chambre 11 m 2 Vénissieux (69) 1 pièce DPE : D 228 kWh/m².an 49 kg CO 2 /m².an Chambre meublée - venissieux. 490€ cc / mois - a visiter !! venissieux quartier parilly chambre meublée toutes charges comprises ( chauffage, eau et edf), colocation dans appartement avec cuisine et sanitaire à partager, placards, double... LOC'A 51 annonces 05/12/2026 Voir Contacter * Loyer mensuel charges comprises. M'envoyer les prochaines annonces Recevoir les nouvelles an",
+    "district": null,
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/14/7c/L2JpZW5zLzM0MzE4MjQwLzZiMTNlMWIwNGZlMjI_MjAyNjEyMDUxMTIyMTQ_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/5f/b8/L2JpZW5zLzM0MzE4MjQwLzZiMTNlMWIyMzZmNDU_MjAyNjEyMDUxMTIyMTQ_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/f3/52/L2JpZW5zLzM0MzE4MjQwLzZiMTNlMWI5NzBiODY_MjAyNjEyMDUxMTIyMTQ_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/22/c5/L2JpZW5zLzM0MzE4MjQwLzZiMTNlMWM3YmMxMTA_MjAyNjEyMDUxMTIyMTQ_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/72/97/L2JpZW5zLzM0MzE4MjQwLzZiMTNlMWM4YTFjNzY_MjAyNjEyMDUxMTIyMTQ_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69200",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-12-05",
+    "rent_cc": 490,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298298075",
+    "surface_m2": 11.0,
+    "tags": [],
+    "title": "Chambre - 1 pièce(s) - 11 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/chambre/1298298075A1KILHCM000"
    },
    "notified": false,
    "status": "active"
