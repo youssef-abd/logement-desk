@@ -29,7 +29,7 @@
    "last_success": "2026-12-06T19:10:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-06T19:20:41+00:00",
    "last_error": "blocked",
@@ -159259,9 +159259,53 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-47750692700060-GES07500010-746",
    "first_seen": "2026-12-06T10:50:18+00:00",
-   "last_seen": "2026-12-06T10:50:18+00:00",
+   "last_seen": "2026-12-06T19:30:21+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298339129": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-06T19:30:21+00:00",
+   "last_seen": "2026-12-06T19:30:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 10 625 € CC* Appartement 24 m 2 Lyon 7 1 pièce 1 chambre DPE : E 330 kWh/m².an 11 kg CO 2 /m².an À Lyon 07, studio meublé de 24 m² à louer, disponible immédiatement. Logement réservé aux étudiants et proposé entre particuliers via LocService. Inscrivez-vous pour candidater directement auprès du propriétaire. LOCService 800 annonces 06/12/2026 Voir Contacter",
+    "district": "Lyon 7e",
+    "flags": [
+     "available_now",
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/58/d9/LzU2MjA4Ni81NjUyNjY3NzMvcGhvdG9zLzEuanBnPzIwMjYxMjA2MjAxNjI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/1e/6a/LzU2MjA4Ni81NjUyNjY3NzMvcGhvdG9zLzIuanBnPzIwMjYxMjA2MjAxNjI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/c4/fe/LzU2MjA4Ni81NjUyNjY3NzMvcGhvdG9zLzMuanBnPzIwMjYxMjA2MjAxNjI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/43/a9/LzU2MjA4Ni81NjUyNjY3NzMvcGhvdG9zLzQuanBnPzIwMjYxMjA2MjAxNjI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/aa/14/LzU2MjA4Ni81NjUyNjY3NzMvcGhvdG9zLzUuanBnPzIwMjYxMjA2MjAxNjI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/af/ac/LzU2MjA4Ni81NjUyNjY3NzMvcGhvdG9zLzYuanBnPzIwMjYxMjA2MjAxNjI3_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "LOCService",
+    "published_at": "2026-12-06",
+    "rent_cc": 625,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298339129",
+    "surface_m2": 24.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement - 1 pièce(s) - 24 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298339129A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "paruvendu:1298341373": {
