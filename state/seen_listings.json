@@ -29,7 +29,7 @@
    "last_success": "2026-12-07T10:40:22+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-07T11:10:20+00:00",
    "last_error": "blocked",
@@ -53031,6 +53031,45 @@
    "notified": false,
    "status": "stale"
   },
+  "bienici:hektor-immo7-transaction-1578": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-07T12:40:20+00:00",
+   "last_seen": "2026-12-07T12:40:20+00:00",
+   "listing": {
+    "charges": 19,
+    "city": "lyon",
+    "description": "BEAU T2 MEUBLE A 2 PAS DU METRO B<br> Vous allez aimer :<br> - la rue piétonne allant jusqu'au métro et la Gare d'Oullins<br> - l'emplacement privilégié en plein coeur d'Oullins - Renaissance<br> - le centre-ville vivant, commerçant et dynamique<br> - la Grande Rue d'Oullins avec ses restaurants, cafés et son marché<br> - tous les commerces et services accessibles à pied (boulangeries, supermarchés, pharmacie, banques, mairie,...)<br> - le théâtre de la Renaissance à quelques pas<br> - les quais",
+    "district": "Oullins",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/hektor-immo7-transaction-1578_immo-7-transactions.staticlbi.com_original_images_biens_1_88fc8d623b6e008f26805dd84a5ffc08_photo_e743d01e96633228afdd1053579109c2.jpg",
+     "https://file.bienici.com/photo/hektor-immo7-transaction-1578_immo-7-transactions.staticlbi.com_original_images_biens_1_88fc8d623b6e008f26805dd84a5ffc08_photo_476b36d571fd2c2a8ebb9e5f05696f69.jpg",
+     "https://file.bienici.com/photo/hektor-immo7-transaction-1578_immo-7-transactions.staticlbi.com_original_images_biens_1_88fc8d623b6e008f26805dd84a5ffc08_photo_2e963c1a72e31b1915dd17045d413800.jpg",
+     "https://file.bienici.com/photo/hektor-immo7-transaction-1578_immo-7-transactions.staticlbi.com_original_images_biens_1_88fc8d623b6e008f26805dd84a5ffc08_photo_ecb0f875d7aa2c5dab20ed4c80ec5a8d.jpg",
+     "https://file.bienici.com/photo/hektor-immo7-transaction-1578_immo-7-transactions.staticlbi.com_original_images_biens_1_88fc8d623b6e008f26805dd84a5ffc08_photo_77c18f09adf8def222ce0d1c47e95e96.jpg",
+     "https://file.bienici.com/photo/hektor-immo7-transaction-1578_immo-7-transactions.staticlbi.com_original_images_biens_1_88fc8d623b6e008f26805dd84a5ffc08_photo_7fea1d73e68382a4482bc99756777488.jpg"
+    ],
+    "postal_code": "69600",
+    "poster": "agence",
+    "poster_name": "Immo 7 Transactions Brignais",
+    "published_at": "2026-12-07T12:16:10.568Z",
+    "rent_cc": 799,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "hektor-immo7-transaction-1578",
+    "surface_m2": 42.8,
+    "tags": [],
+    "title": "BEAU T2 MEUBLE  A 2 PAS DU METRO B",
+    "url": "https://www.bienici.com/annonce/hektor-immo7-transaction-1578"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:hektor-immo7-transaction-672": {
    "also": [],
    "checked": "2026-11-26T06:00:46+00:00",
@@ -104446,6 +104485,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:c43hc4": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-07T12:40:20+00:00",
+   "last_seen": "2026-12-07T12:40:20+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 58 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-7ea7e48c3eef953a217666bf4c00cda4/6327201/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 511,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "c43hc4",
+    "surface_m2": 58,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 58 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/c43hc4"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:c5i7mc": {
    "also": [],
