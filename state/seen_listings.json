@@ -29,7 +29,7 @@
    "last_success": "2026-12-07T13:50:19+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 7,
+   "blocked_runs": 8,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-07T13:20:42+00:00",
    "last_error": "blocked",
@@ -51298,6 +51298,15 @@
    "dup_of": "paruvendu:1296488548",
    "first_seen": "2026-11-25T16:40:19+00:00",
    "last_seen": "2026-12-07T14:00:45+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "bienici:hektor-adequatimmobilier-2002132": {
+   "also": [],
+   "dup_of": "paruvendu:1298113807",
+   "first_seen": "2026-12-07T14:40:20+00:00",
+   "last_seen": "2026-12-07T14:40:20+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -156730,7 +156739,9 @@
    "status": "active"
   },
   "paruvendu:1298113807": {
-   "also": [],
+   "also": [
+    "bienici:hektor-adequatimmobilier-2002132"
+   ],
    "checked": "2026-12-06T23:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T05:50:19+00:00",
