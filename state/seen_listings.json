@@ -29,9 +29,9 @@
    "last_success": "2026-12-07T16:50:22+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-07T15:40:19+00:00",
+   "cooldown_until": "2026-12-07T18:00:22+00:00",
    "last_error": "blocked",
    "last_success": "2026-11-26T01:40:21+00:00"
   },
@@ -51486,7 +51486,7 @@
    "also": [],
    "dup_of": "paruvendu:1298113807",
    "first_seen": "2026-12-07T14:40:20+00:00",
-   "last_seen": "2026-12-07T14:40:20+00:00",
+   "last_seen": "2026-12-07T17:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -103731,7 +103731,7 @@
    "checked": "2026-12-01T10:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T17:30:24+00:00",
-   "last_seen": "2026-12-01T00:01:26+00:00",
+   "last_seen": "2026-12-07T17:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -103762,7 +103762,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/afinnx"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:aj8dpw": {
    "also": [],
@@ -162243,6 +162243,48 @@
    "last_seen": "2026-12-07T15:01:52+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298380650": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-07T17:40:22+00:00",
+   "last_seen": "2026-12-07T17:40:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 4 700 € CC* Appartement 42 m 2 Lyon 2 2 pièces 1 chambre Ascenseur DPE : C Au sein d'une belle résidence (avec ascenseur/gardien/digico. au sein d'une belle résidence (avec ascenseur/gardien/digicode) proche de toutes commodités, convivial appartement 2 pièces de 42m² au 3ème étage. bien agencé & chauffé au gaz, il est... Particulier 07/12/2026 Voir Contacter",
+    "district": "Lyon 2e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/b8/74/L21lZGlhLXBhL1dJMTcvOC8yL1dJMTc4MjczMDgxXzEuanBlZz8yMDI2MTIwNzE4MzIzMg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/66/67/L21lZGlhLXBhL1dJMTcvOC8yL1dJMTc4MjczMDgxXzIuanBlZz8yMDI2MTIwNzE4MzIzMg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/32/ed/L21lZGlhLXBhL1dJMTcvOC8yL1dJMTc4MjczMDgxXzMuanBlZz8yMDI2MTIwNzE4MzIzMg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/9b/e7/L21lZGlhLXBhL1dJMTcvOC8yL1dJMTc4MjczMDgxXzQuanBlZz8yMDI2MTIwNzE4MzIzMg_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69002",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-07",
+    "rent_cc": 700,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298380650",
+    "surface_m2": 42.0,
+    "tags": [
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement - 2 pièce(s) - 42 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298380650A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
