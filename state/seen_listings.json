@@ -29,7 +29,7 @@
    "last_success": "2026-12-07T20:04:24+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 10,
+   "blocked_runs": 11,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-07T20:24:24+00:00",
    "last_error": "blocked",
@@ -1929,7 +1929,7 @@
    "checked": "2026-12-07T19:01:36+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T19:01:36+00:00",
-   "last_seen": "2026-12-07T19:01:36+00:00",
+   "last_seen": "2026-12-07T22:10:29+00:00",
    "listing": {
     "charges": 150,
     "city": "lyon",
@@ -76398,7 +76398,7 @@
    "checked": "2026-12-07T19:01:36+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T19:01:36+00:00",
-   "last_seen": "2026-12-07T19:01:36+00:00",
+   "last_seen": "2026-12-07T22:10:29+00:00",
    "listing": {
     "charges": 10,
     "city": "lyon",
@@ -105535,7 +105535,7 @@
    "checked": "2026-12-07T19:01:36+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T19:01:36+00:00",
-   "last_seen": "2026-12-07T19:01:36+00:00",
+   "last_seen": "2026-12-07T22:10:29+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -108009,6 +108009,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:fedmcl": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-07T22:10:29+00:00",
+   "last_seen": "2026-12-07T22:10:29+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 6 pièces de 150 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-192095e6be5369cf8431dd8cf96d8ad9/6324207/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 525,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "fedmcl",
+    "surface_m2": 150,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 6 pièces de 150 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/fedmcl"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:ffadkm": {
    "also": [],
@@ -146179,7 +146216,7 @@
    "also": [],
    "dup_of": "bienici:nestenn-1-99938981961",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-07T19:01:36+00:00",
+   "last_seen": "2026-12-07T22:10:29+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -148503,7 +148540,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1297529373A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1297537590": {
    "also": [
@@ -149166,7 +149203,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES02520306-184",
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-07T19:01:36+00:00",
+   "last_seen": "2026-12-07T22:10:29+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -163136,7 +163173,7 @@
    "also": [],
    "dup_of": "bienici:ag752345-557485331",
    "first_seen": "2026-12-07T15:01:52+00:00",
-   "last_seen": "2026-12-07T19:01:36+00:00",
+   "last_seen": "2026-12-07T22:10:29+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
