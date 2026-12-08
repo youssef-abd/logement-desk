@@ -29,7 +29,7 @@
    "last_success": "2026-12-08T11:30:31+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 10,
+   "blocked_runs": 11,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-08T10:00:21+00:00",
    "last_error": "blocked",
@@ -22836,7 +22836,7 @@
    "checked": "2026-12-07T21:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T20:20:21+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": {
     "charges": 68,
     "city": "lyon",
@@ -22880,7 +22880,7 @@
    "checked": "2026-12-07T21:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T20:20:21+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": {
     "charges": 80,
     "city": "lyon",
@@ -22920,7 +22920,7 @@
    "checked": "2026-12-07T21:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T20:20:21+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": {
     "charges": 60,
     "city": "lyon",
@@ -22964,7 +22964,7 @@
    "checked": "2026-12-07T21:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T20:20:21+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": {
     "charges": 60,
     "city": "lyon",
@@ -98033,6 +98033,43 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:0xd8mv": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-08T11:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 5 pièces de 80 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-66fb88e5377645dc584de68684733f5e/6664692/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 500,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "0xd8mv",
+    "surface_m2": 80,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 5 pièces de 80 m²",
+    "url": "https://www.lacartedescolocs.fr/sous-locations/fr/auvergne-rhone-alpes/lyon/a/0xd8mv"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:0xfxs3": {
    "also": [],
    "checked": "2026-12-04T07:01:46+00:00",
@@ -120616,7 +120653,7 @@
    "checked": "2026-12-01T12:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T11:30:26+00:00",
-   "last_seen": "2026-12-01T14:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -120645,7 +120682,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/vimou1"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:vjt37f": {
    "also": [],
@@ -121138,7 +121175,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/w92ohk"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:waldty": {
    "also": [],
@@ -157338,7 +157375,7 @@
    "checked": "2026-12-08T10:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-11-28T13:00:38+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -162296,7 +162333,7 @@
    "also": [],
    "dup_of": "foncia:331728254",
    "first_seen": "2026-12-05T13:01:00+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -162873,7 +162910,7 @@
    "checked": "2026-12-08T09:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T13:01:00+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -163529,7 +163566,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-47750692700060-GES07500010-746",
    "first_seen": "2026-12-06T10:50:18+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -163539,7 +163576,7 @@
    "checked": "2026-12-08T07:01:19+00:00",
    "dup_of": null,
    "first_seen": "2026-12-06T19:30:21+00:00",
-   "last_seen": "2026-12-08T08:40:20+00:00",
+   "last_seen": "2026-12-08T11:40:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
