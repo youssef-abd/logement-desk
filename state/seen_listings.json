@@ -29,7 +29,7 @@
    "last_success": "2026-12-08T05:20:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-08T05:20:40+00:00",
    "last_error": "blocked",
@@ -681,7 +681,7 @@
    "checked": "2026-12-07T15:01:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T15:01:52+00:00",
-   "last_seen": "2026-12-08T03:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
    "listing": {
     "charges": 35,
     "city": "lyon",
@@ -11495,7 +11495,7 @@
    "checked": "2026-12-07T15:01:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T15:01:52+00:00",
-   "last_seen": "2026-12-08T03:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
    "listing": {
     "charges": 120,
     "city": "lyon",
@@ -23422,7 +23422,7 @@
    "also": [],
    "dup_of": "paruvendu:1298241454",
    "first_seen": "2026-12-07T15:01:52+00:00",
-   "last_seen": "2026-12-08T03:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -64830,7 +64830,9 @@
    "status": "active"
   },
   "bienici:immo-facile-44590888": {
-   "also": [],
+   "also": [
+    "paruvendu:1298395738"
+   ],
    "checked": "2026-12-07T14:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T14:00:45+00:00",
@@ -76571,7 +76573,9 @@
    "status": "active"
   },
   "bienici:immo-facile-61849910": {
-   "also": [],
+   "also": [
+    "paruvendu:1298397535"
+   ],
    "checked": "2026-12-07T19:01:36+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T19:01:36+00:00",
@@ -79922,11 +79926,13 @@
    "status": "active"
   },
   "bienici:nestenn-1-99939829933": {
-   "also": [],
+   "also": [
+    "paruvendu:1298396858"
+   ],
    "checked": "2026-12-07T19:01:36+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T18:10:23+00:00",
-   "last_seen": "2026-12-08T03:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
    "listing": {
     "charges": 25,
     "city": "lyon",
@@ -79962,11 +79968,13 @@
    "status": "active"
   },
   "bienici:nestenn-1-99939841062": {
-   "also": [],
+   "also": [
+    "paruvendu:1298392559"
+   ],
    "checked": "2026-12-07T19:01:36+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T18:10:23+00:00",
-   "last_seen": "2026-12-08T03:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
    "listing": {
     "charges": 150,
     "city": "lyon",
@@ -81742,7 +81750,9 @@
    "status": "active"
   },
   "bienici:netty-company53836wbe-appt-2772": {
-   "also": [],
+   "also": [
+    "paruvendu:1298389310"
+   ],
    "checked": "2026-12-07T18:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T18:00:42+00:00",
@@ -161448,7 +161458,7 @@
    "also": [],
    "dup_of": "bienici:laforet-immo-facile-53035017",
    "first_seen": "2026-12-04T09:30:20+00:00",
-   "last_seen": "2026-12-08T03:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -162081,7 +162091,7 @@
    "checked": "2026-12-07T14:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T10:30:18+00:00",
-   "last_seen": "2026-12-08T03:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -162123,7 +162133,7 @@
    "checked": "2026-12-07T14:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T10:30:18+00:00",
-   "last_seen": "2026-12-08T03:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -163849,6 +163859,60 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298380650A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298389310": {
+   "also": [],
+   "dup_of": "bienici:netty-company53836wbe-appt-2772",
+   "first_seen": "2026-12-08T06:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298392559": {
+   "also": [],
+   "dup_of": "bienici:nestenn-1-99939841062",
+   "first_seen": "2026-12-08T06:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298395738": {
+   "also": [],
+   "dup_of": "bienici:immo-facile-44590888",
+   "first_seen": "2026-12-08T06:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298396858": {
+   "also": [],
+   "dup_of": "bienici:nestenn-1-99939829933",
+   "first_seen": "2026-12-08T06:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298397535": {
+   "also": [],
+   "dup_of": "bienici:immo-facile-61849910",
+   "first_seen": "2026-12-08T06:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298397539": {
+   "also": [],
+   "dup_of": "studapart:residence_866",
+   "first_seen": "2026-12-08T06:30:21+00:00",
+   "last_seen": "2026-12-08T06:30:21+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
@@ -168164,7 +168228,8 @@
   },
   "studapart:residence_866": {
    "also": [
-    "bienici:immo-facile-61851342"
+    "bienici:immo-facile-61851342",
+    "paruvendu:1298397539"
    ],
    "checked": "2026-12-07T13:00:42+00:00",
    "dup_of": null,
