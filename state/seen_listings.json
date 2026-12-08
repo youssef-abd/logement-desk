@@ -29,7 +29,7 @@
    "last_success": "2026-12-08T14:40:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 7,
+   "blocked_runs": 8,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-08T14:21:23+00:00",
    "last_error": "blocked",
@@ -27342,6 +27342,15 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "bienici:ag696914-565793897": {
+   "also": [],
+   "dup_of": "paruvendu:1298168170",
+   "first_seen": "2026-12-08T15:40:25+00:00",
+   "last_seen": "2026-12-08T15:40:25+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
   },
   "bienici:ag696985-539751638": {
    "also": [],
@@ -105826,7 +105835,7 @@
    "checked": "2026-12-02T09:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T15:40:19+00:00",
-   "last_seen": "2026-12-01T21:40:21+00:00",
+   "last_seen": "2026-12-08T15:40:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -105857,7 +105866,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/af0hum"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:afinnx": {
    "also": [],
@@ -110807,7 +110816,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/hdjpsw"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:hinu4m": {
    "also": [],
@@ -113467,6 +113476,43 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:lco490": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-08T15:40:25+00:00",
+   "last_seen": "2026-12-08T15:40:25+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 58 m². Disponible dès 2027-01-09",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-b55fd6a7d38177deda44ed82d4f9d1e8/6665062/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 546,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "lco490",
+    "surface_m2": 58,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 58 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/lco490"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:lenzuq": {
    "also": [],
    "checked": "2026-12-01T19:00:43+00:00",
@@ -115781,7 +115827,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/oa5oi0"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:oae72d": {
    "also": [],
@@ -121147,7 +121193,7 @@
    "checked": "2026-12-08T12:01:21+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T11:30:26+00:00",
-   "last_seen": "2026-12-08T11:40:20+00:00",
+   "last_seen": "2026-12-08T15:40:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -160680,7 +160726,9 @@
    "status": "active"
   },
   "paruvendu:1298168170": {
-   "also": [],
+   "also": [
+    "bienici:ag696914-565793897"
+   ],
    "checked": "2026-12-08T05:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T10:30:21+00:00",
