@@ -29,7 +29,7 @@
    "last_success": "2026-12-09T06:00:50+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 7,
+   "blocked_runs": 8,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-09T05:10:21+00:00",
    "last_error": "blocked",
@@ -40894,7 +40894,7 @@
    "checked": "2026-12-08T22:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T21:10:23+00:00",
-   "last_seen": "2026-12-09T03:30:20+00:00",
+   "last_seen": "2026-12-09T06:30:20+00:00",
    "listing": {
     "charges": 102,
     "city": "lyon",
@@ -52513,7 +52513,9 @@
    "status": "stale"
   },
   "bienici:hektor-accorimm69100-3640": {
-   "also": [],
+   "also": [
+    "paruvendu:1298426541"
+   ],
    "checked": "2026-12-08T17:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:02:56+00:00",
@@ -122592,7 +122594,7 @@
    "checked": "2026-12-09T01:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T00:10:18+00:00",
-   "last_seen": "2026-12-09T03:30:20+00:00",
+   "last_seen": "2026-12-09T06:30:20+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -167492,6 +167494,55 @@
     "tags": [],
     "title": "Appartement - 2 pièce(s) - 40 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298413473A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298426541": {
+   "also": [],
+   "dup_of": "bienici:hektor-accorimm69100-3640",
+   "first_seen": "2026-12-09T06:30:20+00:00",
+   "last_seen": "2026-12-09T06:30:20+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298426767": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-09T06:30:20+00:00",
+   "last_seen": "2026-12-09T06:30:20+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 12 800 € CC* Appartement 47 m 2 Villeurbanne (69) 2 pièces 1 chambre DPE : E 262 kWh/m².an 10 kg CO 2 /m².an Bien situé dans une charmante copropriété haussmannienne, ce T2 bis de 47 m² offre un séjour lumineux avec parquet et cheminée, une cuisine semi équipée, une grande chambre, un bureau, salle d'eau et WC. Proche des transports et commerces. ARTHURIMMO.COM LYON 6 36 annonces 360 Visite 360° 09/12/2026 Voir Contacter Recevez les nouvelles annonces dès leur publication",
+    "district": "Lyon 6e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/d6/70/L2NhY2hlL2IwZTkyMzUxZTUxYTNkZjQwMTVkNzUzODBiYmU3NGU4XzYxZGNjMWZkZTZfMTkyMC1iaWcuanBnPzIwMjYxMjA5MDcyMzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/26/df/L2NhY2hlLzNhZmUzM2JjYjVmNWYzNTQ1ODY2MzA5NTgxODYxOTIzXzMxNTU2MDAzYThfMTkyMC1iaWcuanBnPzIwMjYxMjA5MDcyMzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/58/88/L2NhY2hlLzdkMjNmZjRlYTE5OTNiMjk0OGQyZTNjOWUyYjNmMDAyXzk3MWU4OWVhYjFfMTkyMC1iaWcuanBnPzIwMjYxMjA5MDcyMzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/2e/1f/L2NhY2hlLzllODlhMWVmNWZlZDI1MzIzYWRiZTQwYzMwN2IzNTQxX2U3Y2RmMzRlNDBfMTkyMC1iaWcuanBnPzIwMjYxMjA5MDcyMzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/de/98/L2NhY2hlLzE5NmVkMDNkNjdhZDAxMWYxNjk3OWRmNjEyYzY3ZDI3Xzc5YjVhYjVmNDlfMTkyMC1iaWcuanBnPzIwMjYxMjA5MDcyMzM5_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "ARTHURIMMO.COM LYON 6",
+    "published_at": "2026-12-09",
+    "rent_cc": 800,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298426767",
+    "surface_m2": 47.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 47 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298426767A1KILHAP000"
    },
    "notified": false,
    "status": "active"
