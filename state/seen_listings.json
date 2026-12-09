@@ -29,7 +29,7 @@
    "last_success": "2026-12-09T09:00:50+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-09T09:40:22+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-09T09:20:22+00:00"
   },
   "studapart": {
@@ -1973,7 +1973,7 @@
    "checked": "2026-12-08T19:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T18:50:21+00:00",
-   "last_seen": "2026-12-09T07:10:21+00:00",
+   "last_seen": "2026-12-09T10:10:26+00:00",
    "listing": {
     "charges": 80,
     "city": "lyon",
@@ -27596,7 +27596,7 @@
    "also": [],
    "dup_of": "paruvendu:1298168170",
    "first_seen": "2026-12-08T15:40:25+00:00",
-   "last_seen": "2026-12-09T07:10:21+00:00",
+   "last_seen": "2026-12-09T10:10:26+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -105070,7 +105070,7 @@
    "checked": "2026-12-09T00:01:22+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:16:06+00:00",
-   "last_seen": "2026-12-08T13:20:24+00:00",
+   "last_seen": "2026-12-09T10:10:26+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -105100,7 +105100,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7wnp8p"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:7xlnjn": {
    "also": [],
@@ -107472,7 +107472,7 @@
    "checked": "2026-12-02T11:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T10:10:34+00:00",
-   "last_seen": "2026-12-02T13:20:22+00:00",
+   "last_seen": "2026-12-09T10:10:26+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -107503,7 +107503,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/anhvum"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:atspgx": {
    "also": [],
@@ -114432,7 +114432,7 @@
    "checked": "2026-12-08T11:01:09+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T10:10:29+00:00",
-   "last_seen": "2026-12-08T13:20:24+00:00",
+   "last_seen": "2026-12-09T10:10:26+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -114463,7 +114463,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/ko6bui"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:kq41cq": {
    "also": [],
@@ -153451,7 +153451,7 @@
    "checked": "2026-12-08T21:02:20+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-09T06:10:21+00:00",
+   "last_seen": "2026-12-09T10:10:26+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -162192,7 +162192,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298146387A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298153254": {
    "also": [],
