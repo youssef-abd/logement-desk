@@ -29,7 +29,7 @@
    "last_success": "2026-12-09T12:10:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-09T14:10:19+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-09T12:20:37+00:00"
   },
   "studapart": {
@@ -27477,6 +27477,45 @@
     ],
     "title": "Charmant T2 meublé – Secteur Jean Macé / Lyon 7ème",
     "url": "https://www.bienici.com/annonce/ag696893-565498670"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:ag696893-566017565": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-09T15:10:22+00:00",
+   "last_seen": "2026-12-09T15:10:22+00:00",
+   "listing": {
+    "charges": 130,
+    "city": "lyon",
+    "description": "Situé au 6ème étage d'un immeuble moderne, ce T3 de 56 m2 vous accueille au cœur du 7ème arrondissement de Lyon, avenue Berthelot.\n\nIl s'ouvre sur un bel espace de vie de 24m2 réunissant un séjour agréable et une cuisine ouverte, meublée et semi-équipée (plaques à induction et hotte), le tout prolongé par une loggia de 1,60 m2. Un dégagement dessert ensuite l'espace nuit composé de deux chambres en parquet, ainsi qu'une grande salle de douche avec sanitaires. Pour plus de praticité au quotidien,",
+    "district": "Lyon 7e",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag696893-566017565_photos.ubiflow.net_696893_566017565_photos_1.jpg_INSOON_EB_5512801818_20261209143917",
+     "https://file.bienici.com/photo/ag696893-566017565_photos.ubiflow.net_696893_566017565_photos_2.jpg_INSOON_EB_5512801818_20261209143917",
+     "https://file.bienici.com/photo/ag696893-566017565_photos.ubiflow.net_696893_566017565_photos_3.jpg_INSOON_EB_5512801818_20261209143917",
+     "https://file.bienici.com/photo/ag696893-566017565_photos.ubiflow.net_696893_566017565_photos_4.jpg_INSOON_EB_5512801818_20261209143917",
+     "https://file.bienici.com/photo/ag696893-566017565_photos.ubiflow.net_696893_566017565_photos_5.jpg_INSOON_EB_5512801818_20261209143917",
+     "https://file.bienici.com/photo/ag696893-566017565_photos.ubiflow.net_696893_566017565_photos_6.jpg_INSOON_EB_5512801818_20261209143917"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "Rlm",
+    "published_at": "2026-12-09T14:24:57.327Z",
+    "rent_cc": 939.24,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "ag696893-566017565",
+    "surface_m2": 56,
+    "tags": [],
+    "title": "T3 de 56m2 au 6ème étage avec ascenseur et cave - Avenue Berthelot",
+    "url": "https://www.bienici.com/annonce/ag696893-566017565"
    },
    "notified": false,
    "status": "active"
@@ -105471,7 +105510,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7ezv61"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:7iw080": {
    "also": [],
@@ -106316,7 +106355,7 @@
    "checked": "2026-12-09T05:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T14:10:21+00:00",
-   "last_seen": "2026-12-08T18:10:44+00:00",
+   "last_seen": "2026-12-09T15:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -106347,7 +106386,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/88asqf"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:8957td": {
    "also": [],
@@ -109519,7 +109558,7 @@
    "checked": "2026-12-08T17:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T15:40:20+00:00",
-   "last_seen": "2026-12-08T18:10:44+00:00",
+   "last_seen": "2026-12-09T15:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -109551,7 +109590,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/c3bogv"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:c3fca9": {
    "also": [],
@@ -109893,7 +109932,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/cdlby0"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:cgo2dv": {
    "also": [],
@@ -111496,7 +111535,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/epde60"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:et3tbw": {
    "also": [],
@@ -116998,7 +117037,7 @@
     "url": "https://www.lacartedescolocs.fr/sous-locations/fr/auvergne-rhone-alpes/lyon/a/moz17o"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:msy9sa": {
    "also": [],
@@ -126034,7 +126073,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/ypgq4z"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:yphzik": {
    "also": [],
@@ -126388,7 +126427,7 @@
    "checked": "2026-12-08T23:00:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T02:30:23+00:00",
-   "last_seen": "2026-12-08T18:10:44+00:00",
+   "last_seen": "2026-12-09T15:10:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -126420,7 +126459,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/z8isby"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:z9h0hj": {
    "also": [],
@@ -169066,6 +169105,49 @@
    "last_seen": "2026-12-09T12:50:20+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298454776": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-09T15:10:22+00:00",
+   "last_seen": "2026-12-09T15:10:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 13 590 € CC* Appartement 25 m 2 Saint-Fons (69) 1 pièce DPE : C 234 kWh/m².an 7 kg CO 2 /m².an Bien situé à Saint-Fons, studio rénové de 25 m². Coin nuit indépendant sur mezzanine, kitchenette équipée et salle de douche. Grand placard, chauffage électrique et double vitrage. Sécurisé par digicode. LOC'A 53 annonces 09/12/2026 Voir Contacter",
+    "district": null,
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/b1/75/L2JpZW5zLzM0MzM2MDY5LzZiMTk2NDk5NzY2YzE_MjAyNjEyMDkxNjA5Mjc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/79/01/L2JpZW5zLzM0MzM2MDY5LzZiMTk2NGFhM2UzZGI_MjAyNjEyMDkxNjA5Mjc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/d5/f8/L2JpZW5zLzM0MzM2MDY5LzZiMTk2NGI0YjViZTE_MjAyNjEyMDkxNjA5Mjc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/cc/4a/L2JpZW5zLzM0MzM2MDY5LzZiMTk2NGNiOTlkNzk_MjAyNjEyMDkxNjA5Mjc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/92/bf/L2JpZW5zLzM0MzM2MDY5LzZiMTk2NGQyNWE0YWM_MjAyNjEyMDkxNjA5Mjc_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/bc/34/L2JpZW5zLzM0MzM2MDY5LzZiMTk2NGRhMzA5ZTk_MjAyNjEyMDkxNjA5Mjc_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69190",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-12-09",
+    "rent_cc": 590,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298454776",
+    "surface_m2": 25.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Appartement - 1 pièce(s) - 25 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298454776A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
