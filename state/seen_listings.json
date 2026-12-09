@@ -29,7 +29,7 @@
    "last_success": "2026-12-09T21:40:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-09T21:00:23+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "HTTPError",
    "last_success": "2026-12-09T21:40:23+00:00"
   },
   "studapart": {
@@ -1203,7 +1203,7 @@
   },
   "bienici:ag313862-565528496": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -7324,6 +7324,160 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:ag690006-566103701": {
+   "also": [],
+   "checked": "2026-12-09T22:00:52+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-09T22:00:52+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
+   "listing": {
+    "charges": 40,
+    "city": "lyon",
+    "description": "Au 7ème étage avec ascenseur, découvrez ce T2 lumineux avec Balcon de 47 m² composé d'une entrée, d'une cuisine indépendante et aménagée et équipée (meubles hauts et bas, de plaques, d'une hotte, d'un four), d'un séjour avec parquet et accès au balcon, d'une chambre, d'une salle d'eau, et d'un WC séparé.\n\nLogement soumis à l'encadrement des loyers :\n- Loyer de référence : 635.31 €\n- Loyer de référence majoré : 762.37 €\n\nContact : Antoine\n\nLes informations sur les risques auxquels ce bien est exp",
+    "district": "Lyon 7e",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag690006-566103701_photos.ubiflow.net_690006_566103701_photos_1.jpg_INSOON_EB_5512801818_20261209213719",
+     "https://file.bienici.com/photo/ag690006-566103701_photos.ubiflow.net_690006_566103701_photos_2.jpg_INSOON_EB_5512801818_20261209213719",
+     "https://file.bienici.com/photo/ag690006-566103701_photos.ubiflow.net_690006_566103701_photos_3.jpg_INSOON_EB_5512801818_20261209213719"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "Galyo",
+    "published_at": "2026-12-09T21:43:27.012Z",
+    "rent_cc": 790,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "ag690006-566103701",
+    "surface_m2": 47,
+    "tags": [],
+    "title": "T2 avec balcon Avenue Berthelot 69007 Lyon",
+    "url": "https://www.bienici.com/annonce/ag690006-566103701"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:ag690006-566103740": {
+   "also": [],
+   "checked": "2026-12-09T22:00:52+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-09T22:00:52+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
+   "listing": {
+    "charges": 35,
+    "city": "lyon",
+    "description": "RUE DE L'ALMA 69001 LYON - METRO CROIX-ROUSSE\nProche de toutes les commodités, commerces et transports en commun\n\nAppartement T3 en entresol composé d'une entrée, d'un coin cuisine ouvert sur un séjour lumineux, de deux chambres avec placards, d'un bureau, d'une salle de bains (avec branchement lave-linge) et de wc indépendants.\n\nBien soumis à l'encadrement des loyers :\n- Loyer de référence : 841.34 €\n- Loyer de référence majoré : 1 012.24 €\n\nContact : Antoine\n\nLes informations sur les risques a",
+    "district": "Lyon 1er",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag690006-566103740_photos.ubiflow.net_690006_566103740_photos_1.jpg_INSOON_EB_5512801818_20261209213756",
+     "https://file.bienici.com/photo/ag690006-566103740_photos.ubiflow.net_690006_566103740_photos_2.jpg_INSOON_EB_5512801818_20261209213756",
+     "https://file.bienici.com/photo/ag690006-566103740_photos.ubiflow.net_690006_566103740_photos_3.jpg_INSOON_EB_5512801818_20261209213756",
+     "https://file.bienici.com/photo/ag690006-566103740_photos.ubiflow.net_690006_566103740_photos_4.jpg_INSOON_EB_5512801818_20261209213756",
+     "https://file.bienici.com/photo/ag690006-566103740_photos.ubiflow.net_690006_566103740_photos_5.jpg_INSOON_EB_5512801818_20261209213756",
+     "https://file.bienici.com/photo/ag690006-566103740_photos.ubiflow.net_690006_566103740_photos_6.jpg_INSOON_EB_5512801818_20261209213756"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "Galyo",
+    "published_at": "2026-12-09T21:43:27.012Z",
+    "rent_cc": 1020,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "ag690006-566103740",
+    "surface_m2": 65,
+    "tags": [],
+    "title": "T3 RUE DE L'ALMA LYON 1ER",
+    "url": "https://www.bienici.com/annonce/ag690006-566103740"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:ag690006-566103743": {
+   "also": [],
+   "checked": "2026-12-09T22:00:52+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-09T22:00:52+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
+   "listing": {
+    "charges": 25,
+    "city": "lyon",
+    "description": "RUE D'ESSLING 69003 LYON - PROXIMITE GARE PART-DIEU\nProche de toutes les commodités, commerces et transports en commun\n\nAppartement T2 de 52.58 m² au 1er étage composé d'une entrée, d'une cuisine aménagée (meubles hauts et bas) ouverte sur la pièce de vie avec parquet et cheminée décorative, d'une chambre, d'une salle d'eau et de wc indépendants.\n\nBien soumis à l'encadrement des loyers :\n- Loyer de référence : 757.15 €\n- Loyer de référence majoré : 909.63 €\n\nContact : Pauline\n\nLes informations s",
+    "district": "Lyon 3e",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag690006-566103743_photos.ubiflow.net_690006_566103743_photos_1.jpg_INSOON_EB_5512801818_20261209213757",
+     "https://file.bienici.com/photo/ag690006-566103743_photos.ubiflow.net_690006_566103743_photos_2.jpg_INSOON_EB_5512801818_20261209213758",
+     "https://file.bienici.com/photo/ag690006-566103743_photos.ubiflow.net_690006_566103743_photos_3.jpg_INSOON_EB_5512801818_20261209213758",
+     "https://file.bienici.com/photo/ag690006-566103743_photos.ubiflow.net_690006_566103743_photos_4.jpg_INSOON_EB_5512801818_20261209213758",
+     "https://file.bienici.com/photo/ag690006-566103743_photos.ubiflow.net_690006_566103743_photos_5.jpg_INSOON_EB_5512801818_20261209213758"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "Galyo",
+    "published_at": "2026-12-09T21:43:27.012Z",
+    "rent_cc": 795,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "ag690006-566103743",
+    "surface_m2": 52,
+    "tags": [],
+    "title": "T2 RUE D'ESSLING LYON 3EME",
+    "url": "https://www.bienici.com/annonce/ag690006-566103743"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:ag690006-566103746": {
+   "also": [],
+   "checked": "2026-12-09T22:00:52+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-09T22:00:52+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
+   "listing": {
+    "charges": 60,
+    "city": "lyon",
+    "description": "RUE OCTAVIO MEY 69005 LYON - GARE SAINT-PAUL / QUAIS DE SAONE\nProche de toutes les commodités, commerces et transports en commun\n\nMagnifique appartement T2 de 61.13m², au 3ème étage avec ascenseur, composé d'une entrée, d'une cuisine, d'un séjour lumineux avec parquet et cheminée décorative donnant sur un balcon de 1.68 m², d'une chambre avec placards, d'une salle d'eau et de wc indépendants.\n\nBien soumis à l'encadrement des loyers :\n- Loyer de référence : 880.27 €\n- Loyer de référence majoré : ",
+    "district": "Lyon 5e",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag690006-566103746_photos.ubiflow.net_690006_566103746_photos_1.jpg_INSOON_EB_5512801818_20261209213759",
+     "https://file.bienici.com/photo/ag690006-566103746_photos.ubiflow.net_690006_566103746_photos_2.jpg_INSOON_EB_5512801818_20261209213759",
+     "https://file.bienici.com/photo/ag690006-566103746_photos.ubiflow.net_690006_566103746_photos_3.jpg_INSOON_EB_5512801818_20261209213759",
+     "https://file.bienici.com/photo/ag690006-566103746_photos.ubiflow.net_690006_566103746_photos_4.jpg_INSOON_EB_5512801818_20261209213759"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "Galyo",
+    "published_at": "2026-12-09T21:43:27.012Z",
+    "rent_cc": 895,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "ag690006-566103746",
+    "surface_m2": 61,
+    "tags": [],
+    "title": "T2 RUE OCTAVIO MEY LYON 5EME",
+    "url": "https://www.bienici.com/annonce/ag690006-566103746"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:ag690011-526945859": {
    "also": [],
    "dup_of": null,
@@ -12909,7 +13063,7 @@
   },
   "bienici:ag692371-562204652": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T10:30:35+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -18081,7 +18235,7 @@
   },
   "bienici:ag693262-561205439": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -18367,7 +18521,7 @@
   },
   "bienici:ag693901-554294897": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -18411,7 +18565,7 @@
    "also": [
     "leboncoin:3302655737"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -18490,7 +18644,7 @@
   },
   "bienici:ag694137-519300158": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -18529,7 +18683,7 @@
   },
   "bienici:ag694137-529378292": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -18568,7 +18722,7 @@
   },
   "bienici:ag694137-541487447": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -18847,9 +19001,10 @@
   },
   "bienici:ag694137-559982903": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
+   "gone": "2026-12-09T22:00:52+00:00",
    "last_seen": "2026-12-09T13:00:59+00:00",
    "listing": {
     "charges": 70,
@@ -18883,11 +19038,11 @@
     "url": "https://www.bienici.com/annonce/ag694137-559982903"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag694137-561130640": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -19468,7 +19623,7 @@
   },
   "bienici:ag694241-554533625": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -19550,7 +19705,7 @@
   },
   "bienici:ag694422-548212271": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -19595,7 +19750,7 @@
     "paruvendu:1295683468",
     "leboncoin:3311520608"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -19636,7 +19791,7 @@
   },
   "bienici:ag694422-555271049": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -21388,7 +21543,7 @@
    "also": [
     "paruvendu:1293650545"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -21636,7 +21791,7 @@
     "paruvendu:1297004551",
     "foncia:331718525"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22436,7 +22591,7 @@
   },
   "bienici:ag695206-556380422": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22478,7 +22633,7 @@
   },
   "bienici:ag695206-556380425": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22520,7 +22675,7 @@
   },
   "bienici:ag695206-557481422": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22564,7 +22719,7 @@
    "also": [
     "leboncoin:3316353822"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22610,7 +22765,7 @@
    "also": [
     "leboncoin:3287746125"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22695,7 +22850,7 @@
   },
   "bienici:ag695206-559174658": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22783,7 +22938,7 @@
     "leboncoin:3279637179",
     "paruvendu:1298131768"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22825,7 +22980,7 @@
   },
   "bienici:ag695206-560803880": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22909,7 +23064,7 @@
    "also": [
     "leboncoin:3302680476"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -22993,7 +23148,7 @@
   },
   "bienici:ag695206-561573332": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -23035,7 +23190,7 @@
   },
   "bienici:ag695206-561573347": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -23792,7 +23947,7 @@
   },
   "bienici:ag696097-554497058": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -23877,7 +24032,7 @@
    "also": [
     "paruvendu:1297619350"
    ],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -24295,7 +24450,7 @@
   },
   "bienici:ag696321-561144836": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -24712,7 +24867,7 @@
   },
   "bienici:ag696593-554477000": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -24993,7 +25148,7 @@
    "also": [
     "leboncoin:3274677907"
    ],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -25083,7 +25238,7 @@
     "leboncoin:3316663978",
     "leboncoin:3308383099"
    ],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -25127,7 +25282,7 @@
    "also": [
     "leboncoin:3308409461"
    ],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -25169,7 +25324,7 @@
   },
   "bienici:ag696596-559836413": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -25211,7 +25366,7 @@
   },
   "bienici:ag696596-560398949": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -25294,7 +25449,7 @@
   },
   "bienici:ag696596-561171329": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -25512,7 +25667,7 @@
   },
   "bienici:ag696680-523535387": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -25638,7 +25793,7 @@
    "also": [
     "leboncoin:3279330691"
    ],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -25683,7 +25838,7 @@
    "also": [
     "paruvendu:1296630317"
    ],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -26031,7 +26186,7 @@
   },
   "bienici:ag696718-551090318": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -26073,7 +26228,7 @@
    "also": [
     "leboncoin:3308503156"
    ],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -26594,7 +26749,7 @@
   },
   "bienici:ag696789-545203583": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -27174,7 +27329,7 @@
   },
   "bienici:ag696825-562562588": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T04:25:29+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -29658,7 +29813,7 @@
   },
   "bienici:ag752345-562383482": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T11:40:18+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -40567,10 +40722,10 @@
   },
   "bienici:citya-immobilier-47750692700060-GES01910004-746": {
    "also": [],
-   "checked": "2026-12-08T11:01:09+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-08T14:01:23+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": 47,
     "city": "lyon",
@@ -40606,7 +40761,7 @@
     "url": "https://www.bienici.com/annonce/citya-immobilier-47750692700060-GES01910004-746"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "bienici:citya-immobilier-47750692700060-GES07460025-746": {
    "also": [
@@ -40833,11 +40988,10 @@
   },
   "bienici:citya-immobilier-47750692700060-GES09530039-746": {
    "also": [],
-   "checked": "2026-12-08T21:02:20+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:42:17+00:00",
-   "gone": "2026-12-08T21:02:20+00:00",
-   "last_seen": "2026-12-08T14:01:23+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": 130,
     "city": "lyon",
@@ -40872,7 +41026,7 @@
     "url": "https://www.bienici.com/annonce/citya-immobilier-47750692700060-GES09530039-746"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "bienici:citya-immobilier-47750692700060-GES11190046-746": {
    "also": [],
@@ -41485,7 +41639,7 @@
    "checked": "2026-12-09T15:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T21:10:23+00:00",
-   "last_seen": "2026-12-09T18:30:32+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": 102,
     "city": "lyon",
@@ -43836,6 +43990,46 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:citya-immobilier-5040-GES88900116-171": {
+   "also": [],
+   "checked": "2026-12-09T22:00:52+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-09T22:00:52+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
+   "listing": {
+    "charges": 200,
+    "city": "lyon",
+    "description": "EXCLUSIVITÉ - APPARTEMENT 2 PIÈCES NEUF - VENISSIEUX (69200)\n\nVotre Cabinet Citya Barioz vous propose à la location, proche du tramway Gare de Vénissieux (ligne T4), au 17 rue Paul Bert à VENISSIEUX (69200), cet appartement de 2 pièces nu de 48,92 m².\nIl se situe dans un immeuble de haut standing sécurisé. Ce bien dispose d'un grand séjour de 29 m² donnant sur un balcon (8,94 m²), d'une cuisine aménagée et équipée (plaque, four, hotte et mobiliers), d'une chambre, d'une salle de bains et d'un WC",
+    "district": "Vénissieux",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/citya-immobilier-5040-GES88900116-171_box.ics.fr_cit_CITYA_BARIOZ_tic_location_photo_filigrane-horizon_2-2843585580293682797.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5040-GES88900116-171_box.ics.fr_cit_CITYA_BARIOZ_tic_location_photo_filigrane-boitrand-6041511477127500681.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5040-GES88900116-171_box.ics.fr_cit_CITYA_BARIOZ_tic_location_photo_filigrane-horizon-3532440429777454999.jpg"
+    ],
+    "postal_code": "69200",
+    "poster": "agence",
+    "poster_name": "Citya Barioz",
+    "published_at": null,
+    "rent_cc": 854.69,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "citya-immobilier-5040-GES88900116-171",
+    "surface_m2": 48.92,
+    "tags": [],
+    "title": "2 pièce(s) 48.92 m² Vénissieux",
+    "url": "https://www.bienici.com/annonce/citya-immobilier-5040-GES88900116-171"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:citya-immobilier-5040-GES95250150-43": {
    "also": [],
    "checked": "2026-12-09T07:00:47+00:00",
@@ -44390,7 +44584,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930014-184": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -44428,7 +44622,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930016-184": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -44466,7 +44660,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930037-184": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -44509,7 +44703,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930039-184": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -44590,7 +44784,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930041-184": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -44628,7 +44822,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930051-184": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -46796,6 +46990,49 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:citya-immobilier-5042-GES51110082-175": {
+   "also": [],
+   "checked": "2026-12-09T22:00:52+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-09T22:00:52+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
+   "listing": {
+    "charges": 80,
+    "city": "lyon",
+    "description": "CITYA BOURGUIGNON PALLUAT - A LOUER RUE COSTE à Caluire et Cuire (69300), appartement 3 pièces de 62,60 m² situé au 5ème étage (avec ascenseur) d'une résidence sécurisée des années 90.\n\n/!\\ LOGEMENT NON MEUBLE /!\\\n\nL'appartement se compose d'un hall d'entrée, d'un spacieux séjour, d'une cuisine indépendante, de deux chambres, d'une salle de bain. Un grand balcon complète le bien. \n\nEau froide comprise dans les charges. \nChauffage et eau chaude individuels. \n\nDisponibilité : Mi-septembre 2026.  L",
+    "district": "Caluire-et-Cuire",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/citya-immobilier-5042-GES51110082-175_box.ics.fr_cit_CITYA_BOURGUIGNON_tic_location_photo_filigrane-IMG_1709-2638830543562549969.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5042-GES51110082-175_box.ics.fr_cit_CITYA_BOURGUIGNON_tic_location_photo_filigrane-IMG_1719-4504682189154048952.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5042-GES51110082-175_box.ics.fr_cit_CITYA_BOURGUIGNON_tic_location_photo_filigrane-IMG_1724-8390969387999518344.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5042-GES51110082-175_box.ics.fr_cit_CITYA_BOURGUIGNON_tic_location_photo_filigrane-IMG_1713-1950582390635348470.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5042-GES51110082-175_box.ics.fr_cit_CITYA_BOURGUIGNON_tic_location_photo_filigrane-IMG_1715-10327578272760682475.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5042-GES51110082-175_box.ics.fr_cit_CITYA_BOURGUIGNON_tic_location_photo_filigrane-IMG_1718-10652386055231799201.jpg"
+    ],
+    "postal_code": "69300",
+    "poster": "agence",
+    "poster_name": "Citya Bourguignon Palluat",
+    "published_at": null,
+    "rent_cc": 990,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "citya-immobilier-5042-GES51110082-175",
+    "surface_m2": 62.6,
+    "tags": [],
+    "title": "3 pièce(s) 62.6 m² Caluire-et-Cuire",
+    "url": "https://www.bienici.com/annonce/citya-immobilier-5042-GES51110082-175"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:citya-immobilier-5042-GES53320118-175": {
    "also": [
     "paruvendu:1297967008"
@@ -47874,7 +48111,7 @@
   },
   "bienici:era-2-61788122": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T11:40:18+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -50315,7 +50552,7 @@
   },
   "bienici:gedeon-34324244": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -55609,7 +55846,7 @@
   },
   "bienici:hektor-immo7-transaction-1582": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T14:00:45+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -57564,7 +57801,7 @@
   },
   "bienici:hektor-pericles-martin-immobilier-net-1573": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T11:00:39+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -58972,7 +59209,7 @@
   },
   "bienici:ics-anj_ANJALYS_loc-GES10250008-713": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T00:40:31+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -60960,7 +61197,7 @@
   },
   "bienici:ics-rci_RCI_loc-GES01150053-787": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T00:40:31+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -61941,7 +62178,7 @@
   },
   "bienici:ics-rci_RCI_loc-GES62890132-375": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T01:00:39+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -62423,7 +62660,7 @@
   },
   "bienici:ics-rci_RCI_loc-GES90010108-787": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T01:00:39+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -66809,7 +67046,7 @@
    "also": [
     "paruvendu:1298395738"
    ],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T14:00:45+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -72886,7 +73123,7 @@
   },
   "bienici:immo-facile-59711259": {
    "also": [],
-   "checked": "2026-12-09T05:00:46+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:02:56+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -81036,7 +81273,7 @@
   },
   "bienici:laforet-immo-facile-53058787": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -81765,7 +82002,7 @@
    "checked": "2026-12-09T13:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:40:20+00:00",
-   "last_seen": "2026-12-09T18:50:32+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": 73.49,
     "city": "lyon",
@@ -82801,7 +83038,7 @@
   },
   "bienici:nestenn-1-99939821239": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T11:40:18+00:00",
    "last_seen": "2026-12-09T21:00:47+00:00",
@@ -85466,7 +85703,7 @@
    "checked": "2026-12-09T13:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:40:20+00:00",
-   "last_seen": "2026-12-09T18:50:32+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": 62,
     "city": "lyon",
@@ -85508,7 +85745,7 @@
    "checked": "2026-12-09T13:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:40:20+00:00",
-   "last_seen": "2026-12-09T18:50:32+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": 65,
     "city": "lyon",
@@ -85552,7 +85789,7 @@
    "checked": "2026-12-09T13:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:40:20+00:00",
-   "last_seen": "2026-12-09T18:50:32+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": 15,
     "city": "lyon",
@@ -85590,7 +85827,7 @@
    "checked": "2026-12-09T13:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:40:20+00:00",
-   "last_seen": "2026-12-09T18:50:32+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": 30,
     "city": "lyon",
@@ -86404,7 +86641,7 @@
   },
   "bienici:netty-company56478ntg-appt-2826": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -86446,7 +86683,7 @@
   },
   "bienici:netty-company56478ntg-appt-2848": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -86488,7 +86725,7 @@
   },
   "bienici:netty-company56478ntg-appt-3218": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -100340,7 +100577,7 @@
   },
   "immojeune:u3998713": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T09:00:39+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -100381,7 +100618,7 @@
   },
   "immojeune:u3998714": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T09:00:39+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -100576,7 +100813,7 @@
   },
   "immojeune:u3998766": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T09:00:39+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -100617,7 +100854,7 @@
   },
   "immojeune:u3998767": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T09:00:39+00:00",
    "last_seen": "2026-12-09T19:01:10+00:00",
@@ -106299,7 +106536,7 @@
    "checked": "2026-12-09T19:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T18:40:18+00:00",
-   "last_seen": "2026-12-09T18:50:32+00:00",
+   "last_seen": "2026-12-09T22:00:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -167287,7 +167524,7 @@
   },
   "paruvendu:1298298075": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T10:30:18+00:00",
    "last_seen": "2026-12-09T19:30:22+00:00",
@@ -169074,7 +169311,7 @@
   },
   "paruvendu:1298397892": {
    "also": [],
-   "checked": "2026-12-09T04:01:06+00:00",
+   "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T07:20:30+00:00",
    "last_seen": "2026-12-09T20:50:21+00:00",
@@ -173829,7 +174066,7 @@
     "url": "https://www.studapart.com/fr/logement-Lyon/Logement-en-colocation-pour-4-personnes-de-90m2/property/f3179e16-2014-430e-bf15-58d541f83fd8"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "studapart:f39c1a17-1d54-46b5-8322-bbe630e3df0e": {
    "also": [],
