@@ -29,7 +29,7 @@
    "last_success": "2026-12-10T03:50:22+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-10T03:40:22+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-10T03:50:22+00:00"
   },
   "studapart": {
@@ -8359,7 +8359,7 @@
     "url": "https://www.bienici.com/annonce/ag690011-563166731"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag690011-564124196": {
    "also": [],
@@ -56722,7 +56722,7 @@
     "url": "https://www.bienici.com/annonce/hektor-limmon-2793"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:hektor-limmon-2807": {
    "also": [],
@@ -87557,7 +87557,7 @@
     "url": "https://www.bienici.com/annonce/netty-company56656msb-appt-3145"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:netty-company56656msb-appt-3154": {
    "also": [],
@@ -87832,7 +87832,7 @@
     "url": "https://www.bienici.com/annonce/netty-csimgroupe69-appt-3134"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:netty-csimgroupe69-appt-3232": {
    "also": [],
@@ -87998,7 +87998,7 @@
     "url": "https://www.bienici.com/annonce/netty-guerinimmo-appt-2375"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:netty-immokalis-appt-2033": {
    "also": [],
@@ -170261,7 +170261,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298403526A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298403528": {
    "also": [],
@@ -170302,7 +170302,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298403528A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298403531": {
    "also": [],
@@ -170342,7 +170342,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298403531A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298403533": {
    "also": [],
@@ -170392,7 +170392,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298403535A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298403537": {
    "also": [],
@@ -170756,7 +170756,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-57801934",
    "first_seen": "2026-12-09T07:10:21+00:00",
-   "last_seen": "2026-12-10T01:50:22+00:00",
+   "last_seen": "2026-12-10T05:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -171105,7 +171105,7 @@
    "also": [],
    "dup_of": "bienici:ag690006-563018636",
    "first_seen": "2026-12-09T10:30:24+00:00",
-   "last_seen": "2026-12-10T01:50:22+00:00",
+   "last_seen": "2026-12-10T05:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
