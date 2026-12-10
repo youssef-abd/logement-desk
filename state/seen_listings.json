@@ -29,7 +29,7 @@
    "last_success": "2026-12-10T10:00:53+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-10T10:30:21+00:00",
    "last_error": "blocked",
@@ -21218,6 +21218,15 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:ag694498-566205020": {
+   "also": [],
+   "dup_of": "leboncoin:3317873836",
+   "first_seen": "2026-12-10T11:20:22+00:00",
+   "last_seen": "2026-12-10T11:20:22+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
   "bienici:ag694538-513492011": {
    "also": [],
    "dup_of": null,
@@ -38661,7 +38670,7 @@
    "checked": "2026-12-10T08:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T13:50:19+00:00",
-   "last_seen": "2026-12-10T08:20:21+00:00",
+   "last_seen": "2026-12-10T11:20:22+00:00",
    "listing": {
     "charges": 100,
     "city": "lyon",
@@ -50619,7 +50628,7 @@
    "checked": "2026-12-10T08:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T13:50:19+00:00",
-   "last_seen": "2026-12-10T08:20:21+00:00",
+   "last_seen": "2026-12-10T11:20:22+00:00",
    "listing": {
     "charges": 50,
     "city": "lyon",
@@ -79735,7 +79744,7 @@
    "checked": "2026-12-10T08:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T13:50:19+00:00",
-   "last_seen": "2026-12-10T08:20:21+00:00",
+   "last_seen": "2026-12-10T11:20:22+00:00",
    "listing": {
     "charges": 100,
     "city": "lyon",
@@ -90836,7 +90845,7 @@
    "checked": "2026-12-10T11:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T09:30:19+00:00",
-   "last_seen": "2026-12-10T08:20:21+00:00",
+   "last_seen": "2026-12-10T11:20:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -91452,7 +91461,7 @@
    "also": [],
    "dup_of": "leboncoin:3317592391",
    "first_seen": "2026-12-02T12:00:43+00:00",
-   "last_seen": "2026-12-10T08:20:21+00:00",
+   "last_seen": "2026-12-10T11:20:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -91498,7 +91507,7 @@
    "checked": "2026-12-10T10:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T14:00:39+00:00",
-   "last_seen": "2026-12-10T08:20:21+00:00",
+   "last_seen": "2026-12-10T11:20:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -91533,7 +91542,7 @@
    "checked": "2026-12-10T05:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T10:50:19+00:00",
-   "last_seen": "2026-12-10T08:20:21+00:00",
+   "last_seen": "2026-12-10T11:20:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -150724,7 +150733,9 @@
    "status": "active"
   },
   "leboncoin:3317873836": {
-   "also": [],
+   "also": [
+    "bienici:ag694498-566205020"
+   ],
    "dup_of": null,
    "first_seen": "2026-11-25T21:30:20+00:00",
    "last_seen": "2026-11-26T01:40:21+00:00",
