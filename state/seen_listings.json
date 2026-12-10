@@ -29,7 +29,7 @@
    "last_success": "2026-12-10T06:50:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-10T08:10:26+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-10T06:50:23+00:00"
   },
   "studapart": {
@@ -7285,7 +7285,9 @@
    "status": "stale"
   },
   "bienici:ag690006-564935729": {
-   "also": [],
+   "also": [
+    "paruvendu:1298479543"
+   ],
    "checked": "2026-12-10T02:01:09+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T21:50:32+00:00",
@@ -45690,7 +45692,7 @@
     "url": "https://www.bienici.com/annonce/citya-immobilier-5041-GES52490004-184"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:citya-immobilier-5041-GES52880420-184": {
    "also": [
@@ -117048,7 +117050,7 @@
    "checked": "2026-12-08T15:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T10:20:22+00:00",
-   "last_seen": "2026-12-08T17:10:20+00:00",
+   "last_seen": "2026-12-10T09:10:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -117080,7 +117082,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/kaiocn"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:kg1e9r": {
    "also": [],
@@ -171950,6 +171952,44 @@
    "notified": true,
    "status": "active"
   },
+  "paruvendu:1298479319": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-10T09:10:19+00:00",
+   "last_seen": "2026-12-10T09:10:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 3 850 € CC* Appartement 29 m 2 Lyon 8 1 pièce DPE : D 180 kWh/m².an 50 kg CO 2 /m².an Dans le quartier de Mermoz, appartement meublé de 29 m² à louer. Il dispose d'une pièce de vie lumineuse, d'une alcôve, d'une salle d'eau, ainsi que d'un box fermé et d'une cave. Idéalement situé avec un accès rapide au métro et au périphérique. 123loger.com 500 annonces 10/12/2026 Voir Contacter",
+    "district": "Lyon 8e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/66/03/L2MtNmIxYTQwMTA3YjY3NTllN2M1MDBlNzRiLWViZjQwYWI5NjVjNGM1ZjM3YmQwNGI0YjUwYTMwZTE3MmRkOGRlM2MwNTg2ZjI5OGRmODdmOWM5YTk1Yzg5MTcuanBnPzIwMjYxMjEwMDk1NzI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/e8/a8/L2MtNmIxYTQwMTA3YjY3NTllN2M1MDBlNzRiLTM1NzM2YmY0YzQ0NjhlOTM2NTFkOWRmODlhZWFkMjkxMGI1YWI4YjFjYjE2Yzg3OGIyNjMxMjM4ZjZlMTdiMzEuanBnPzIwMjYxMjEwMDk1NzI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/76/43/L2MtNmIxYTQwMTA3YjY3NTllN2M1MDBlNzRiLWU5YmQ1NjQwOWFhNTBjOTgxMzEyM2JkMzU5NjQ2NDIyODg4MTE3YTZlZGYxYzMwMjVlZDkyMDM3MTdkNjM0NmEuanBnPzIwMjYxMjEwMDk1NzI3_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-10",
+    "rent_cc": 850,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298479319",
+    "surface_m2": 29.0,
+    "tags": [],
+    "title": "Appartement - 1 pièce(s) - 29 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298479319A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "paruvendu:1298479363": {
    "also": [],
    "checked": "2026-12-10T09:00:45+00:00",
@@ -171991,6 +172031,15 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298479363A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298479543": {
+   "also": [],
+   "dup_of": "bienici:ag690006-564935729",
+   "first_seen": "2026-12-10T09:10:19+00:00",
+   "last_seen": "2026-12-10T09:10:19+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "paruvendu:1298479558": {
