@@ -29,9 +29,9 @@
    "last_success": "2026-12-10T10:00:53+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-10T08:10:26+00:00",
+   "cooldown_until": "2026-12-10T10:30:21+00:00",
    "last_error": "blocked",
    "last_success": "2026-11-26T01:40:21+00:00"
   },
@@ -51,10 +51,10 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
-   "last_success": "2026-12-10T06:50:23+00:00"
+   "last_error": null,
+   "last_success": "2026-12-10T10:10:21+00:00"
   },
   "studapart": {
    "blocked_runs": 0,
@@ -7331,7 +7331,7 @@
    "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T22:00:52+00:00",
-   "last_seen": "2026-12-10T07:10:21+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": 40,
     "city": "lyon",
@@ -7368,7 +7368,7 @@
    "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T22:00:52+00:00",
-   "last_seen": "2026-12-10T07:10:21+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": 35,
     "city": "lyon",
@@ -7408,7 +7408,7 @@
    "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T22:00:52+00:00",
-   "last_seen": "2026-12-10T07:10:21+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": 25,
     "city": "lyon",
@@ -7447,7 +7447,7 @@
    "checked": "2026-12-09T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T22:00:52+00:00",
-   "last_seen": "2026-12-10T07:10:21+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": 60,
     "city": "lyon",
@@ -52747,6 +52747,48 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:hektor-396932-296": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-10T10:10:21+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
+   "listing": {
+    "charges": 180,
+    "city": "lyon",
+    "description": "PREMIER CONTACT UNIQUEMENT PAR MESSAGE VIA CE SITE, MERCI DE VOTRE COMPREHENSION.<br> Disponible le 7 janvier.<br> Eau froide, eau chaude et chauffage compris dans le loyer.<br> 3 rue de Nazareth - Spacieux T2 entièrement meublé et équipé, de 54,96m2 au 5ème étage avec ascenseur dans une résidence avec gardien et accès sécurisé.<br> La chambre et le salon bénéficient d'une climatisation réversible.<br> L'appartement se compose d'une entrée avec placards et cellier aménagés, un séjour lumineux av",
+    "district": "Lyon 3e",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/hektor-396932-296_rhone-patrimoine.staticlbi.com_original_images_biens_1_29cb102056bf6d8b648b43fd569bee70_photo_0552fa45a7c2b5d0206ab54ee7b6b752.jpg",
+     "https://file.bienici.com/photo/hektor-396932-296_rhone-patrimoine.staticlbi.com_original_images_biens_1_29cb102056bf6d8b648b43fd569bee70_photo_2b93a845448a99e2a2cff6dcefed72f3.jpg",
+     "https://file.bienici.com/photo/hektor-396932-296_rhone-patrimoine.staticlbi.com_original_images_biens_1_29cb102056bf6d8b648b43fd569bee70_photo_4d0e3ce869779b3c4de6d77a459817ab.jpg",
+     "https://file.bienici.com/photo/hektor-396932-296_rhone-patrimoine.staticlbi.com_original_images_biens_1_29cb102056bf6d8b648b43fd569bee70_photo_41ae47817250279de86c13dbf15a6b1b.jpg",
+     "https://file.bienici.com/photo/hektor-396932-296_rhone-patrimoine.staticlbi.com_original_images_biens_1_29cb102056bf6d8b648b43fd569bee70_photo_90d0ecea60afe3a778028187bb024bab.jpg",
+     "https://file.bienici.com/photo/hektor-396932-296_rhone-patrimoine.staticlbi.com_original_images_biens_1_29cb102056bf6d8b648b43fd569bee70_photo_c2212f03224a18973b3edc65ba54c351.jpg"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "Rhone Patrimoine Immobilier",
+    "published_at": "2026-12-10T09:23:17.554Z",
+    "rent_cc": 1049.91,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "hektor-396932-296",
+    "surface_m2": 54.96,
+    "tags": [],
+    "title": "T2 meublé de 54,96m2 avec balcon et garage",
+    "url": "https://www.bienici.com/annonce/hektor-396932-296"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:hektor-396932-85": {
    "also": [],
    "dup_of": null,
@@ -86064,7 +86106,7 @@
    "checked": "2026-12-10T06:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:40:20+00:00",
-   "last_seen": "2026-12-10T07:10:21+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": 62,
     "city": "lyon",
@@ -107879,7 +107921,7 @@
    "checked": "2026-12-09T16:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:16:06+00:00",
-   "last_seen": "2026-12-09T13:10:40+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -107909,7 +107951,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7wnp8p"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:7xlnjn": {
    "also": [],
@@ -117317,7 +117359,7 @@
    "checked": "2026-12-09T11:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T10:10:29+00:00",
-   "last_seen": "2026-12-09T13:10:40+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -117348,7 +117390,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/ko6bui"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:kq41cq": {
    "also": [],
@@ -150614,7 +150656,7 @@
    "checked": "2026-12-10T09:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -150693,7 +150735,7 @@
    "checked": "2026-12-10T09:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -150958,7 +151000,7 @@
    "checked": "2026-12-10T03:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151050,7 +151092,7 @@
    "also": [],
    "dup_of": "bienici:ag261285-529910132",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151101,7 +151143,7 @@
    "also": [],
    "dup_of": "bienici:ag697112-535198871",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151263,7 +151305,7 @@
    "checked": "2026-12-10T09:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151482,7 +151524,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-30578588300029-LAPP5116171",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -151707,7 +151749,7 @@
    "checked": "2026-12-10T03:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151883,7 +151925,7 @@
    "checked": "2026-12-10T06:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -152109,7 +152151,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-56238865",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -152803,7 +152845,7 @@
    "checked": "2026-12-10T06:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -153048,7 +153090,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-556342760",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -153175,7 +153217,7 @@
    "also": [],
    "dup_of": "bienici:ag694498-539604626",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -153194,7 +153236,7 @@
    "checked": "2026-12-10T06:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -153701,7 +153743,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-58798199",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -153719,7 +153761,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-59373614",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -153970,7 +154012,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES01894005-175",
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -154089,7 +154131,7 @@
    "checked": "2026-12-10T06:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -155390,7 +155432,7 @@
    "checked": "2026-12-10T06:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:13:43+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -157943,7 +157985,7 @@
    "checked": "2026-12-10T10:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T11:00:54+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -160081,7 +160123,7 @@
    "checked": "2026-12-10T03:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T16:40:23+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -161934,7 +161976,7 @@
    "checked": "2026-12-09T20:01:14+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T02:00:39+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -162339,7 +162381,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-47750692700060-GES19070020-746",
    "first_seen": "2026-11-27T10:40:19+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -162970,7 +163012,7 @@
    "checked": "2026-12-10T00:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-11-28T13:00:38+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -163446,7 +163488,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES19920013-171",
    "first_seen": "2026-11-29T11:00:39+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -164734,7 +164776,7 @@
    "checked": "2026-12-10T00:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T05:50:19+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -164976,7 +165018,7 @@
    "checked": "2026-12-10T08:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:40:20+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -165425,7 +165467,7 @@
    "also": [],
    "dup_of": "bienici:netty-company53836wbe-appt-14657",
    "first_seen": "2026-12-02T01:10:19+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -167475,7 +167517,7 @@
    "checked": "2026-12-10T05:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T17:20:38+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -167569,7 +167611,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61570498",
    "first_seen": "2026-12-04T02:40:21+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -167930,7 +167972,7 @@
    "also": [],
    "dup_of": "foncia:331728254",
    "first_seen": "2026-12-05T13:01:00+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -168507,7 +168549,7 @@
    "checked": "2026-12-09T23:01:23+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T13:01:00+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -169762,7 +169804,7 @@
    "checked": "2026-12-09T19:01:10+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T10:40:22+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -170584,7 +170626,7 @@
    "checked": "2026-12-10T08:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T19:20:22+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -170829,7 +170871,7 @@
    "checked": "2026-12-10T01:01:03+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T06:30:20+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -170878,7 +170920,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-47017963",
    "first_seen": "2026-12-09T06:20:29+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -171071,7 +171113,7 @@
    "checked": "2026-12-10T04:01:07+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T09:20:22+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -171113,7 +171155,7 @@
    "checked": "2026-12-10T04:01:07+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T09:20:22+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -171158,7 +171200,7 @@
    "checked": "2026-12-10T04:01:07+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T09:20:22+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -171201,7 +171243,7 @@
    "checked": "2026-12-10T04:01:07+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T09:20:22+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -171243,7 +171285,7 @@
    "checked": "2026-12-10T04:01:07+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T09:20:22+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -171287,7 +171329,7 @@
    "checked": "2026-12-10T04:01:07+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T09:20:22+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -171436,7 +171478,7 @@
    "checked": "2026-12-10T06:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:30:23+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -171478,7 +171520,7 @@
    "checked": "2026-12-10T06:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:30:23+00:00",
-   "last_seen": "2026-12-10T06:50:23+00:00",
+   "last_seen": "2026-12-10T10:10:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
