@@ -29,7 +29,7 @@
    "last_success": "2026-12-11T07:30:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 7,
+   "blocked_runs": 8,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-11T09:00:19+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-11T07:30:23+00:00"
   },
   "studapart": {
@@ -110433,7 +110433,7 @@
    "checked": "2026-12-10T11:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:16:06+00:00",
-   "last_seen": "2026-12-10T13:10:24+00:00",
+   "last_seen": "2026-12-11T10:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -110463,7 +110463,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7wnp8p"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:7xlnjn": {
    "also": [],
@@ -120060,7 +120060,7 @@
    "checked": "2026-12-10T11:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T10:10:29+00:00",
-   "last_seen": "2026-12-10T13:10:24+00:00",
+   "last_seen": "2026-12-11T10:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -120091,7 +120091,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/ko6bui"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:kq41cq": {
    "also": [],
@@ -153300,7 +153300,9 @@
    "status": "active"
   },
   "leboncoin:3317871521": {
-   "also": [],
+   "also": [
+    "paruvendu:1298515643"
+   ],
    "dup_of": null,
    "first_seen": "2026-11-25T21:30:20+00:00",
    "last_seen": "2026-11-26T01:40:21+00:00",
@@ -153460,7 +153462,8 @@
   },
   "leboncoin:3317886363": {
    "also": [
-    "paruvendu:1298217766"
+    "paruvendu:1298217766",
+    "paruvendu:1298518315"
    ],
    "dup_of": null,
    "first_seen": "2026-11-25T21:50:21+00:00",
@@ -175920,6 +175923,15 @@
    "notified": false,
    "status": "active"
   },
+  "paruvendu:1298515643": {
+   "also": [],
+   "dup_of": "leboncoin:3317871521",
+   "first_seen": "2026-12-11T10:10:23+00:00",
+   "last_seen": "2026-12-11T10:10:23+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
   "paruvendu:1298515654": {
    "also": [],
    "checked": "2026-12-11T09:00:59+00:00",
@@ -175957,6 +175969,15 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298515654A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298518315": {
+   "also": [],
+   "dup_of": "leboncoin:3317886363",
+   "first_seen": "2026-12-11T10:10:23+00:00",
+   "last_seen": "2026-12-11T10:10:23+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
