@@ -9,9 +9,9 @@
   },
   "foncia": {
    "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "TimeoutError",
    "last_success": "2026-12-11T19:50:21+00:00"
   },
   "immojeune": {
@@ -29,7 +29,7 @@
    "last_success": "2026-12-11T19:50:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 7,
+   "blocked_runs": 8,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-11T19:30:20+00:00",
    "last_error": "blocked",
@@ -113751,7 +113751,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/9fm3x0"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:9h5045": {
    "also": [],
@@ -118744,7 +118744,7 @@
     "url": "https://www.lacartedescolocs.fr/locations/fr/auvergne-rhone-alpes/lyon/a/ffiucl"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:fftivy": {
    "also": [],
@@ -119808,7 +119808,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/h2u9fq"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:h741db": {
    "also": [],
@@ -127703,6 +127703,44 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:rbw6tq": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T20:40:22+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 7 pièces de 115 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-690cce0e23f88d896dd5573b0d43606d/1240468/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 650,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "rbw6tq",
+    "surface_m2": 115,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 7 pièces de 115 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/rbw6tq"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:rdyay4": {
    "also": [],
    "checked": "2026-12-03T13:00:47+00:00",
@@ -132076,7 +132114,7 @@
    "checked": "2026-12-11T05:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T23:20:21+00:00",
-   "last_seen": "2026-12-11T17:30:22+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -158587,7 +158625,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-60603233",
    "first_seen": "2026-11-21T11:54:54+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174034,7 +174072,7 @@
    "also": [],
    "dup_of": "bienici:laforet-immo-facile-53035017",
    "first_seen": "2026-12-04T09:30:20+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174354,7 +174392,7 @@
    "checked": "2026-12-11T13:01:04+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T21:40:21+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -174709,7 +174747,7 @@
    "checked": "2026-12-11T08:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T10:30:18+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -174785,7 +174823,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES00570186-175",
    "first_seen": "2026-12-05T12:00:51+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174837,7 +174875,7 @@
    "checked": "2026-12-11T11:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T13:20:20+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -177082,7 +177120,7 @@
    "also": [],
    "dup_of": "bienici:ag340369-565747037",
    "first_seen": "2026-12-08T15:20:20+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -177259,7 +177297,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-57801934",
    "first_seen": "2026-12-09T07:10:21+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -178638,7 +178676,7 @@
    "also": [],
    "dup_of": "bienici:ag690011-564175991",
    "first_seen": "2026-12-10T11:00:39+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -178656,7 +178694,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES88900116-171",
    "first_seen": "2026-12-10T11:00:39+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -178665,7 +178703,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES01890015-184",
    "first_seen": "2026-12-10T11:00:39+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -178674,7 +178712,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES53130047-184",
    "first_seen": "2026-12-10T11:00:39+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -179528,7 +179566,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES00380238-175",
    "first_seen": "2026-12-11T14:40:20+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -179546,7 +179584,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES56820017-175",
    "first_seen": "2026-12-11T14:40:20+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -179555,7 +179593,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5040-GES37300799-171",
    "first_seen": "2026-12-11T14:40:20+00:00",
-   "last_seen": "2026-12-11T17:40:20+00:00",
+   "last_seen": "2026-12-11T20:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
