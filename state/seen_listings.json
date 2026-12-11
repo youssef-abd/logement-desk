@@ -29,9 +29,9 @@
    "last_success": "2026-12-11T19:50:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-11T19:30:20+00:00",
+   "cooldown_until": "2026-12-11T21:40:21+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-11T17:10:25+00:00"
   },
@@ -123767,7 +123767,7 @@
    "checked": "2026-12-11T16:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T21:20:23+00:00",
-   "last_seen": "2026-12-11T09:40:30+00:00",
+   "last_seen": "2026-12-11T21:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -129116,7 +129116,7 @@
    "checked": "2026-12-05T15:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T21:20:20+00:00",
-   "last_seen": "2026-12-05T09:40:24+00:00",
+   "last_seen": "2026-12-11T21:20:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -129147,7 +129147,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/sdidyg"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:se2ku7": {
    "also": [],
@@ -134117,6 +134117,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:yrxlmb": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T21:20:21+00:00",
+   "last_seen": "2026-12-11T21:20:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 6 pièces de 104 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-aa4620a7e9bdef5c214664335aaeee3d/6674393/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 630,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "yrxlmb",
+    "surface_m2": 104,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 6 pièces de 104 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/yrxlmb"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:yvxef8": {
    "also": [],
@@ -174067,7 +174105,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298256472A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298256476": {
    "also": [],
