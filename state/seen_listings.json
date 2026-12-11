@@ -29,10 +29,10 @@
    "last_success": "2026-12-11T16:40:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "blocked_runs": 1,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "blocked",
    "last_success": "2026-12-11T17:10:25+00:00"
   },
   "logicimmo": {
@@ -58882,7 +58882,7 @@
    "checked": "2026-12-11T15:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T14:20:20+00:00",
-   "last_seen": "2026-12-11T14:20:20+00:00",
+   "last_seen": "2026-12-11T17:20:32+00:00",
    "listing": {
     "charges": 70,
     "city": "lyon",
@@ -177526,7 +177526,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES50430002-175",
    "first_seen": "2026-12-09T19:20:20+00:00",
-   "last_seen": "2026-12-11T14:20:20+00:00",
+   "last_seen": "2026-12-11T17:20:32+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -177682,7 +177682,7 @@
    "checked": "2026-12-11T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:30:23+00:00",
-   "last_seen": "2026-12-11T14:20:20+00:00",
+   "last_seen": "2026-12-11T17:20:32+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -177723,7 +177723,7 @@
    "also": [],
    "dup_of": "bienici:netty-company55016ajm-appt-2265",
    "first_seen": "2026-12-09T12:50:20+00:00",
-   "last_seen": "2026-12-11T14:20:20+00:00",
+   "last_seen": "2026-12-11T17:20:32+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -177732,7 +177732,7 @@
    "also": [],
    "dup_of": "bienici:ics-sag_SAGITER_loc-LAPP10019246",
    "first_seen": "2026-12-09T12:50:20+00:00",
-   "last_seen": "2026-12-11T14:20:20+00:00",
+   "last_seen": "2026-12-11T17:20:32+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -177741,7 +177741,7 @@
    "also": [],
    "dup_of": "bienici:netty-company55016ajm-appt-2269",
    "first_seen": "2026-12-09T12:50:20+00:00",
-   "last_seen": "2026-12-11T14:20:20+00:00",
+   "last_seen": "2026-12-11T17:20:32+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -177750,7 +177750,7 @@
    "also": [],
    "dup_of": "bienici:ag755239-330287626",
    "first_seen": "2026-12-09T12:50:20+00:00",
-   "last_seen": "2026-12-11T14:20:20+00:00",
+   "last_seen": "2026-12-11T17:20:32+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -179471,6 +179471,44 @@
     "tags": [],
     "title": "Appartement - 1 pièce(s) - 20 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298528351A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298530087": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T17:20:32+00:00",
+   "last_seen": "2026-12-11T17:20:32+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 3 505 € CC* Appartement 32 m 2 Lyon 2 2 pièces Appartement splendide spacieux meublé t2. bel appartement récemment rénové, lumineux et chaleureux, alliant le charme du parquet en bois à des équipements modernes. il se compose de : une belle pièce de vie lumineuse avec espace salon/salle à... Particulier 11/12/2026 Voir Contacter",
+    "district": "Lyon 2e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/e9/78/L21lZGlhLXBhL1dJMTcvOC8yL1dJMTc4Mjg2MjA3XzEuanBlZz8yMDI2MTIxMTE4MTIxMw_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/fe/1f/L21lZGlhLXBhL1dJMTcvOC8yL1dJMTc4Mjg2MjA3XzIuanBlZz8yMDI2MTIxMTE4MTIxMw_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/bd/8a/L21lZGlhLXBhL1dJMTcvOC8yL1dJMTc4Mjg2MjA3XzMuanBlZz8yMDI2MTIxMTE4MTIxMw_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69002",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-11",
+    "rent_cc": 505,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298530087",
+    "surface_m2": 32.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 32 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298530087A1KILHAP000"
    },
    "notified": false,
    "status": "active"
