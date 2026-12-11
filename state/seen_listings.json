@@ -29,7 +29,7 @@
    "last_success": "2026-12-11T10:30:27+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-11T11:10:19+00:00",
    "last_error": "blocked",
@@ -51,9 +51,9 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "HTTPError",
+   "last_error": null,
    "last_success": "2026-12-11T10:30:27+00:00"
   },
   "studapart": {
@@ -8646,7 +8646,7 @@
    "checked": "2026-12-11T10:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T16:50:19+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": {
     "charges": 35,
     "city": "lyon",
@@ -86001,7 +86001,7 @@
    "checked": "2026-12-11T10:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T16:50:19+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": {
     "charges": 16,
     "city": "lyon",
@@ -113157,6 +113157,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:arpw76": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T11:10:23+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 75 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-1e165dccc34b694d0972e1ba834d276b/6306299/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 650,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "arpw76",
+    "surface_m2": 75,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 75 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/arpw76"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:atspgx": {
    "also": [],
@@ -174508,7 +174546,7 @@
    "checked": "2026-12-10T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T09:20:22+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -174612,7 +174650,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-47750692700060-LAPP5117323",
    "first_seen": "2026-12-09T19:20:20+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174630,7 +174668,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES50430002-175",
    "first_seen": "2026-12-09T19:20:20+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174639,7 +174677,7 @@
    "also": [],
    "dup_of": "bienici:netty-company56058ckb-appt-5886",
    "first_seen": "2026-12-09T12:30:23+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174648,7 +174686,7 @@
    "also": [],
    "dup_of": "bienici:hektor-2_metropole69490-1166",
    "first_seen": "2026-12-09T12:30:23+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174658,7 +174696,7 @@
    "checked": "2026-12-11T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:30:23+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -174784,7 +174822,7 @@
    "checked": "2026-12-11T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T12:30:23+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -174825,7 +174863,7 @@
    "also": [],
    "dup_of": "bienici:netty-company55016ajm-appt-2265",
    "first_seen": "2026-12-09T12:50:20+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174834,7 +174872,7 @@
    "also": [],
    "dup_of": "bienici:ics-sag_SAGITER_loc-LAPP10019246",
    "first_seen": "2026-12-09T12:50:20+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174843,7 +174881,7 @@
    "also": [],
    "dup_of": "bienici:netty-company55016ajm-appt-2269",
    "first_seen": "2026-12-09T12:50:20+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -174852,7 +174890,7 @@
    "also": [],
    "dup_of": "bienici:ag755239-330287626",
    "first_seen": "2026-12-09T12:50:20+00:00",
-   "last_seen": "2026-12-11T08:10:22+00:00",
+   "last_seen": "2026-12-11T11:10:23+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -175354,7 +175392,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298479557A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298479558": {
    "also": [],
@@ -175438,7 +175476,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298479583A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298479604": {
    "also": [],
