@@ -29,7 +29,7 @@
    "last_success": "2026-12-11T01:30:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-11T02:10:20+00:00",
    "last_error": "blocked",
@@ -22285,7 +22285,9 @@
    "status": "stale"
   },
   "bienici:ag694538-566297474": {
-   "also": [],
+   "also": [
+    "paruvendu:1298505735"
+   ],
    "checked": "2026-12-10T18:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T17:50:24+00:00",
@@ -169036,7 +169038,7 @@
    "also": [],
    "dup_of": "bienici:ag691943-564539624",
    "first_seen": "2026-12-03T02:50:22+00:00",
-   "last_seen": "2026-12-09T01:10:23+00:00",
+   "last_seen": "2026-12-11T02:50:18+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -175483,6 +175485,15 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298502188A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298505735": {
+   "also": [],
+   "dup_of": "bienici:ag694538-566297474",
+   "first_seen": "2026-12-11T02:50:18+00:00",
+   "last_seen": "2026-12-11T02:50:18+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "studapart:08e20664-7672-4ba4-a8f9-e4fc4b6e0c38": {
