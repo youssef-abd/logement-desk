@@ -29,7 +29,7 @@
    "last_success": "2026-12-11T13:40:19+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-11T13:21:04+00:00",
    "last_error": "blocked",
@@ -94730,6 +94730,42 @@
    "notified": false,
    "status": "active"
   },
+  "immojeune:3890658": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T14:50:18+00:00",
+   "last_seen": "2026-12-11T14:50:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "room",
+    "match": false,
+    "photos": [
+     "https://www.immojeune.com/uploads/housing/570x366/34eda485999854e57499cb2485e10402f719f1fd-570x366.jpeg",
+     "https://www.immojeune.com/uploads/housing/570x366/88386c2205924758f21d9446c750f3faab14cc0b-570x366.jpeg",
+     "https://www.immojeune.com/uploads/housing/570x366/73a9f2eae16d8785cc52b0f55f9d183fe96c7f02-570x366.jpeg"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 490.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "3890658",
+    "surface_m2": 17.0,
+    "tags": [],
+    "title": "Chambre + kitchenette + salle de bain L...",
+    "url": "https://www.immojeune.com/location-etudiant/lyon-08-69/chambre-kitchenette-salle-de-bain-lyon8-monplaisir_3890658.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "immojeune:3895990": {
    "also": [
     "bienici:ag752861-566221970"
@@ -96000,6 +96036,47 @@
     ],
     "title": "Agréable chambre de 10 m² à louer à Vil...",
     "url": "https://www.immojeune.com/colocation/villeurbanne-69/agreable-chambre-de-10-m-a-louer-a-villeurbanne-lyo34_4066868.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "immojeune:4069762": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T14:50:18+00:00",
+   "last_seen": "2026-12-11T14:50:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 7e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://www.immojeune.com/uploads/housing/570x366/f83f390c5180308f2628e25e828ba5be79b23db1-570x366.jpg",
+     "https://www.immojeune.com/uploads/housing/570x366/58ea431531b18802d8f71f853c7c89f409734300-570x366.jpg",
+     "https://www.immojeune.com/uploads/housing/570x366/8c522b7059d410724114258d7c77ad54e996d688-570x366.jpg",
+     "https://www.immojeune.com/uploads/housing/570x366/c996bc28fdef69ebb8173d7c4d7949f21f4491b8-570x366.jpg",
+     "https://www.immojeune.com/uploads/housing/570x366/197619b1916f64367584588bc074ddd02c9e524d-570x366.jpg"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 650.0,
+    "rooms": 1,
+    "source": "immojeune",
+    "source_id": "4069762",
+    "surface_m2": 30.0,
+    "tags": [
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "T1 lumineux gerland",
+    "url": "https://www.immojeune.com/location-etudiant/lyon-07-69/t1-lumineux-gerland_4069762.html"
    },
    "notified": false,
    "status": "active"
@@ -110161,6 +110238,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:73k290": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T14:50:18+00:00",
+   "last_seen": "2026-12-11T14:50:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 3 pièces de 50 m². Disponible dès 2027-01-05",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-8b1fb9a19b8126f14feb39e6e7b9ce83/6673099/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 425,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "73k290",
+    "surface_m2": 50,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 3 pièces de 50 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/73k290"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:75g7ut": {
    "also": [],
