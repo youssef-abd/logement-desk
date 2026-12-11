@@ -29,7 +29,7 @@
    "last_success": "2026-12-11T16:40:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-11T19:30:20+00:00",
    "last_error": "blocked",
@@ -69601,7 +69601,7 @@
    "checked": "2026-12-11T17:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T16:20:22+00:00",
-   "last_seen": "2026-12-11T16:20:22+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
    "listing": {
     "charges": 55,
     "city": "lyon",
@@ -82587,7 +82587,7 @@
    "checked": "2026-12-11T17:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T16:20:22+00:00",
-   "last_seen": "2026-12-11T16:20:22+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
    "listing": {
     "charges": 20,
     "city": "lyon",
@@ -82630,7 +82630,7 @@
    "checked": "2026-12-11T17:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T16:20:22+00:00",
-   "last_seen": "2026-12-11T16:20:22+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
    "listing": {
     "charges": 20,
     "city": "lyon",
@@ -82672,7 +82672,7 @@
    "checked": "2026-12-11T17:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T16:20:22+00:00",
-   "last_seen": "2026-12-11T16:20:22+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
    "listing": {
     "charges": 100,
     "city": "lyon",
@@ -82704,6 +82704,48 @@
     ],
     "title": "A LOUER, Studio meublé  dans une résidence étudiante (LYON 7ème)",
     "url": "https://www.bienici.com/annonce/immo-facile-61866860"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:immo-facile-61866889": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T19:30:21+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
+   "listing": {
+    "charges": 110,
+    "city": "lyon",
+    "description": "Colocation meublée à Villeurbanne (69100) ? 4 chambres disponibles dans un appartement refait à neuf avec balcon<br>NÉOLOC vous propose à la location une colocation meublée de quatre chambres, située au 1 rue du Tonquin, 69100 Villeurbanne. <br>Entièrement rénové, cet appartement de 94,42 m² se trouve au 7? étage avec ascenseur et dispose d'un balcon à partager<br>Chaque colocataire dispose de sa chambre meublée, où il peut profiter de son intimité après la journée. <br>Le balcon offre un espace",
+    "district": "Villeurbanne",
+    "flags": [
+     "charges_cc",
+     "charges_hc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://file.bienici.com/photo/immo-facile-61866889_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_6_6_8_8_9_61866889a.jpg_DATEMAJ_11_12_2026-16_28_08",
+     "https://file.bienici.com/photo/immo-facile-61866889_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_6_6_8_8_9_61866889b.jpg_DATEMAJ_11_12_2026-16_28_08",
+     "https://file.bienici.com/photo/immo-facile-61866889_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_6_6_8_8_9_61866889c.jpg_DATEMAJ_11_12_2026-16_28_08",
+     "https://file.bienici.com/photo/immo-facile-61866889_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_6_6_8_8_9_61866889d.jpg_DATEMAJ_11_12_2026-16_28_08",
+     "https://file.bienici.com/photo/immo-facile-61866889_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_6_6_8_8_9_61866889e.jpg_DATEMAJ_11_12_2026-16_28_08",
+     "https://file.bienici.com/photo/immo-facile-61866889_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_6_6_8_8_9_61866889f.jpg_DATEMAJ_11_12_2026-16_28_08"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "Néoloc – Catanéo groupe",
+    "published_at": "2026-12-11T19:11:36.186Z",
+    "rent_cc": 540,
+    "rooms": 5,
+    "source": "bienici",
+    "source_id": "immo-facile-61866889",
+    "surface_m2": 94.48,
+    "tags": [],
+    "title": "COLOCATION MEUBLEE",
+    "url": "https://www.bienici.com/annonce/immo-facile-61866889"
    },
    "notified": false,
    "status": "active"
@@ -86514,6 +86556,45 @@
     "tags": [],
     "title": "Appartement de 75m2, 2 chambres, stationnement, balcon, Monplaisir",
     "url": "https://www.bienici.com/annonce/nestenn-1-99939841062"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:nestenn-1-99939847892": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-11T19:30:21+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
+   "listing": {
+    "charges": 1,
+    "city": "lyon",
+    "description": "Secteur Charmilles MermozTOUTES LES DEMANDES SONT ÉTUDIÉES  ET TOUS LES DOSSIERS DOIVENT ETRES DEPOSES SUR LA PLATEFORME GARANTME, ASSUREUR DE L AGENCE. <br>Secteur Charmilles Mermoz<br>Dans une petite copropriété de 7 habitations, nous vous proposons un appartement type 3 pièces avec une terrasse et un parking privé.<br>Vous rentrerez dans la pièce de vie avec une cuisine ouverte ouvrant sur la terrasse, deux chambres, une salle d'eau avec WC.<br>L'appartement est traversant, possède sa place d",
+    "district": "Bron",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": null,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/nestenn-1-99939847892_media.immo-facile.com_office15_nestennbron_220921_catalog_images_pr_p_3_9_8_4_7_8_9_2_39847892a.jpg_DATEMAJ_11_12_2026-17_02_19",
+     "https://file.bienici.com/photo/nestenn-1-99939847892_media.immo-facile.com_office15_nestennbron_220921_catalog_images_pr_p_3_9_8_4_7_8_9_2_39847892b.jpg_DATEMAJ_11_12_2026-17_02_19",
+     "https://file.bienici.com/photo/nestenn-1-99939847892_media.immo-facile.com_office15_nestennbron_220921_catalog_images_pr_p_3_9_8_4_7_8_9_2_39847892c.jpg_DATEMAJ_11_12_2026-17_02_19",
+     "https://file.bienici.com/photo/nestenn-1-99939847892_media.immo-facile.com_office15_nestennbron_220921_catalog_images_pr_p_3_9_8_4_7_8_9_2_39847892d.jpg_DATEMAJ_11_12_2026-17_02_20",
+     "https://file.bienici.com/photo/nestenn-1-99939847892_media.immo-facile.com_office15_nestennbron_220921_catalog_images_pr_p_3_9_8_4_7_8_9_2_39847892e.jpg_DATEMAJ_11_12_2026-17_02_20",
+     "https://file.bienici.com/photo/nestenn-1-99939847892_media.immo-facile.com_office15_nestennbron_220921_catalog_images_pr_p_3_9_8_4_7_8_9_2_39847892f.jpg_DATEMAJ_11_12_2026-17_02_20"
+    ],
+    "postal_code": "69500",
+    "poster": "agence",
+    "poster_name": "NESTENN Bron",
+    "published_at": "2026-12-11T19:15:33.783Z",
+    "rent_cc": 981,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "nestenn-1-99939847892",
+    "surface_m2": 55.61,
+    "tags": [],
+    "title": "Appartement 3 pièces en rez de jardin avec Parking Proche métro - 69500 BRON",
+    "url": "https://www.bienici.com/annonce/nestenn-1-99939847892"
    },
    "notified": false,
    "status": "active"
@@ -94593,7 +94674,7 @@
    "checked": "2026-12-11T17:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:50:43+00:00",
-   "last_seen": "2026-12-11T16:20:22+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -107630,7 +107711,7 @@
    "checked": "2026-12-11T17:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:10:20+00:00",
-   "last_seen": "2026-12-11T16:20:22+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -116644,7 +116725,7 @@
    "checked": "2026-12-11T17:00:40+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T16:20:22+00:00",
-   "last_seen": "2026-12-11T16:20:22+00:00",
+   "last_seen": "2026-12-11T19:30:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
