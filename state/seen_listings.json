@@ -29,7 +29,7 @@
    "last_success": "2026-12-12T08:20:32+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-12T08:50:21+00:00",
    "last_error": "blocked",
@@ -60853,7 +60853,7 @@
    "checked": "2026-12-12T01:00:41+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T00:10:32+00:00",
-   "last_seen": "2026-12-12T06:20:20+00:00",
+   "last_seen": "2026-12-12T09:20:20+00:00",
    "listing": {
     "charges": 90,
     "city": "lyon",
@@ -90578,7 +90578,7 @@
    "checked": "2026-12-11T18:00:48+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T18:00:48+00:00",
-   "last_seen": "2026-12-12T06:20:20+00:00",
+   "last_seen": "2026-12-12T09:20:20+00:00",
    "listing": {
     "charges": 140,
     "city": "lyon",
@@ -173712,7 +173712,7 @@
    "also": [],
    "dup_of": "bienici:ag691943-564539624",
    "first_seen": "2026-12-03T02:50:22+00:00",
-   "last_seen": "2026-12-12T06:20:20+00:00",
+   "last_seen": "2026-12-12T09:20:20+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -180178,7 +180178,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-566297474",
    "first_seen": "2026-12-11T02:50:18+00:00",
-   "last_seen": "2026-12-12T06:20:20+00:00",
+   "last_seen": "2026-12-12T09:20:20+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -180784,6 +180784,40 @@
    "last_seen": "2026-12-12T06:30:22+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298554455": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-12T09:20:20+00:00",
+   "last_seen": "2026-12-12T09:20:20+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 600 € CC* Appartement 50 m 2 Saint-Fons (69) 2 pièces Dame seule, retraitée rcherche t2 meublé vers givors69 . je recherche 1. t2 de préférence entre particulier chauffage individuel de préférence électrique ou alentours de givors ..meme petite ville, je suis véhiculée merci Particulier 5 niveaux d'expérience : Il est calculé automatiquement à partir de l'utilisation du site paruvendu.fr Nouvel inscrit Habitué Confirmé Expert Maestro En savoir + 12/12/2026 Voir Contacter",
+    "district": null,
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": true,
+    "photos": [],
+    "postal_code": "69190",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-12",
+    "rent_cc": 600,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298554455",
+    "surface_m2": 50.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 50 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298554455A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "paruvendu:1298555297": {
