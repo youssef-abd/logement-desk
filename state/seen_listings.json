@@ -29,7 +29,7 @@
    "last_success": "2026-12-12T14:30:28+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-12T15:40:29+00:00",
    "last_error": "blocked",
@@ -111395,7 +111395,7 @@
    "checked": "2026-12-12T14:00:34+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T13:20:20+00:00",
-   "last_seen": "2026-12-12T13:40:19+00:00",
+   "last_seen": "2026-12-12T16:40:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -122880,7 +122880,7 @@
    "checked": "2026-12-12T14:00:34+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T13:40:19+00:00",
-   "last_seen": "2026-12-12T13:40:19+00:00",
+   "last_seen": "2026-12-12T16:40:21+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -135445,6 +135445,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:z7bic4": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-12T16:40:21+00:00",
+   "last_seen": "2026-12-12T16:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 3 pièces de 84 m². Disponible dès 2026-12-21",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-8740eb2ffae06a5196c4f2d6e83338af/6676471/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 550,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "z7bic4",
+    "surface_m2": 84,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 3 pièces de 84 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/z7bic4"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:z88hwe": {
    "also": [],
