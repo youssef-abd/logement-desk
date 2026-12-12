@@ -29,7 +29,7 @@
    "last_success": "2026-12-12T11:30:19+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-12T13:20:38+00:00",
    "last_error": "blocked",
@@ -111355,7 +111355,7 @@
    "checked": "2026-12-06T06:00:36+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T13:20:20+00:00",
-   "last_seen": "2026-12-05T22:50:20+00:00",
+   "last_seen": "2026-12-12T13:40:19+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -111385,7 +111385,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/60fm63"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:60pup0": {
    "also": [],
@@ -122796,6 +122796,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:k1sisn": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-12T13:40:19+00:00",
+   "last_seen": "2026-12-12T13:40:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Immeuble 4 pièces de 86 m²",
+    "district": "Villeurbanne",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-47bbd49cd240831b7c47c2077407e3fe/6675884/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 500,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "k1sisn",
+    "surface_m2": 86,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Immeuble 4 pièces de 86 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/villeurbanne/a/k1sisn"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:k1vhf2": {
    "also": [],
