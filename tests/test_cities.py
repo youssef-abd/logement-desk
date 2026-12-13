@@ -132,3 +132,21 @@ def test_an_already_stored_listing_picks_up_its_city_and_district_when_seen_agai
     e["listing"]["city"] = None  # as stored before cities existed
     run(p, state, NOW, fetchers={"paruvendu": lambda prof: [make_listing(source="paruvendu", postal_code=None, district=None)]}, cities=["angers-49"], registry=reg)
     assert e["listing"]["district"] == "Angers" and e["listing"]["city"] == "angers-49"
+
+
+def test_pap_gets_its_address_from_the_place_code_but_only_when_pap_is_on(profile):
+    o = cities.options_for(ANGERS, (), 43584)
+    assert o["pap"]["urls"] == ["https://www.pap.fr/annonce/location-appartement-meuble-angers-49-g43584", "https://www.pap.fr/annonce/location-appartement-angers-49-g43584"]
+    assert "pap" not in cities.options_for(ANGERS) and "pap" not in cities.options_for(ANGERS, (), None)
+    looked = []
+    def lookup(c):
+        looked.append(c["name"])
+        return 7
+    reg = {"grenoble": {**REG["grenoble"], "dept": "38", "lat": 45.18, "lng": 5.72}}
+    p = cities.plan(profile, reg, [ANGERS, "grenoble"], pap_for=lookup, zones_for=lambda c: [])
+    assert looked == [] and all("pap" not in x[3] for x in p)  # PAP is off in this profile: no lookup request
+    profile["sources"]["pap"] = {"enabled": True}
+    p = {x[0]: x[3] for x in cities.plan(profile, reg, [ANGERS, "grenoble"], pap_for=lookup, zones_for=lambda c: [])}
+    assert p["angers-49"]["pap"]["urls"][0].endswith("-angers-49-g7") and p["grenoble"]["pap"]["urls"][1].endswith("-grenoble-38-g7")
+    assert "foncia" in p["grenoble"] and p["grenoble"]["bienici"] == reg["grenoble"]["sources"]["bienici"]  # the verified options are kept
+    assert cities.plan(profile, REG, [ANGERS], pap_for=lambda c: None, zones_for=lambda c: [])[0][3].get("pap") is None

@@ -23,7 +23,7 @@ def slug(s):
     return "-".join("".join(c if c.isalnum() else " " for c in s).split())
 
 
-def options_for(c, zones=()):
+def options_for(c, zones=(), pap_id=None):
     """The per-source options for a city record {name, dept, postal_codes, lat, lng, region}, built from each site's address pattern."""
     name, dept, sl = c["name"], c["dept"], slug(c["name"])
     pv = "https://www.paruvendu.fr/immobilier/recherche/location/appartement/"
@@ -38,7 +38,22 @@ def options_for(c, zones=()):
         out["lacartedescolocs"] = {"url": f"https://www.lacartedescolocs.fr/colocations/fr/{c['region']}/{sl}"}
     if zones:
         out["bienici"] = {"zone_ids": list(zones)}
+    if pap_id:  # PAP's address carries its own place code: .../location-appartement-grenoble-38-g43606
+        base = f"https://www.pap.fr/annonce/location-appartement-%s{sl}-{dept}-g{pap_id}"
+        out["pap"] = {"urls": [base % "meuble-", base % ""]}
     return out
+
+
+def pap_place(c):
+    """PAP's place code for the city (its own search suggestion service); None when it cannot be found."""
+    try:
+        req = urllib.request.Request("https://www.pap.fr/json/ac-geo?q=" + urllib.parse.quote(c["name"]), headers={"User-Agent": "Mozilla/5.0 logement-run", "X-Requested-With": "XMLHttpRequest"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            found = json.load(r)
+    except Exception:
+        return None
+    want = f"{slug(c['name'])} ({c['dept']})"
+    return next((x["id"] for x in found if isinstance(x, dict) and slug(str(x.get("name", ""))).replace("-", " ") == slug(want).replace("-", " ") and isinstance(x.get("id"), int)), None)
 
 
 def bienici_zones(c):
@@ -60,10 +75,11 @@ def _valid(c):
             and isinstance(c.get("postal_codes"), list) and c["postal_codes"] and isinstance(c.get("lat"), (int, float)) and isinstance(c.get("lng"), (int, float)))
 
 
-def plan(profile, registry, wanted, zones_for=bienici_zones):
+def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place):
     """[(key, name, postal_codes, per-source overrides or None for the profile's own settings)] for the wanted cities.
     An entry is a key (Lyon, or a city whose options were verified in the registry) or a full city record, whose options are then built
     from the address patterns. Unusable entries are ignored; with nothing usable the run falls back to the home city."""
+    pap_on = bool(profile.get("sources", {}).get("pap", {}).get("enabled"))  # the lookup is one request: only when PAP is on
     out, seen = [], set()
     for item in wanted or [HOME]:
         key = item if isinstance(item, str) else (item.get("key") if isinstance(item, dict) else None)
@@ -74,9 +90,13 @@ def plan(profile, registry, wanted, zones_for=bienici_zones):
             out.append((HOME, "Lyon", list(profile["areas"].get("allowed_postal_codes") or []), None))
         elif key in registry:
             c = registry[key]
-            out.append((key, c["name"], list(c["postal_codes"]), c.get("sources", {})))
+            known = dict(c.get("sources", {}))
+            pid = pap_for(c) if pap_on and "pap" not in known and c.get("dept") else None  # PAP was not part of the verified list
+            if pid:
+                known["pap"] = options_for(c, (), pid)["pap"]
+            out.append((key, c["name"], list(c["postal_codes"]), known))
         elif _valid(item):
-            out.append((key, item["name"], list(item["postal_codes"]), options_for(item, zones_for(item))))
+            out.append((key, item["name"], list(item["postal_codes"]), options_for(item, zones_for(item), pap_for(item) if pap_on else None)))
     return out or [(HOME, "Lyon", list(profile["areas"].get("allowed_postal_codes") or []), None)]
 
 
