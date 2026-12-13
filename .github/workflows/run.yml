@@ -47,6 +47,11 @@ jobs:
       - name: Chrome for the browser-based sources (deep sweep only)
         if: inputs.deep
         run: playwright install --with-deps chromium
+      - name: Scrapling stealth browser for PAP (deep sweep only)
+        if: inputs.deep
+        run: |
+          pip install -q "scrapling[fetchers]"
+          scrapling install
       - name: Scrape
         env:
           CHECK_FLAG: ${{ inputs.mode == 'check' && '--check' || '' }}
