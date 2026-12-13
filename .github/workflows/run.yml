@@ -34,6 +34,8 @@ jobs:
       PYTHONUTF8: "1"
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # the tip when the job starts, not the commit at dispatch time: a run that waited behind another one must see its saved state
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
