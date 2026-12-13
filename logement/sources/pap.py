@@ -8,6 +8,7 @@ from ..listing import Listing
 
 SLEEP = time.sleep
 SPLIT = '<div class="col-1-3">'
+SPLIT_MARK = "search-list-item"
 LINK = re.compile(r'href="(/annonces/[^"]*-r(\d+))"')
 PRICE = re.compile(r'class="item-price[^"]*"[^>]*>\s*([\d.\s ]+?)\s*(?:&nbsp;|\s)*(?:€|&euro;)', re.I)
 PLACE = re.compile(r'<span class="h1">\s*([^<]+?)\s*</span>')
@@ -53,14 +54,55 @@ def parse_html(html, max_photos, furnished_search=None):
     return out
 
 
+CHALLENGE = re.compile(r"just a moment|checking your browser|verify you are human|access denied", re.I)
+
+
+class _Browser:
+    """Scrapling's stealth browser with its Cloudflare solver: PAP shows a Cloudflare challenge page to plain requests and to GitHub's servers,
+    and this passes it (tested from a GitHub runner on 2026-12-13). Opened on first use; the caller closes it."""
+
+    def __init__(self):
+        self.sess = None
+
+    def get(self, url):
+        if self.sess is None:
+            from scrapling.fetchers import StealthySession
+
+            self.sess = StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=90000)
+            self.sess.__enter__()
+        page = self.sess.fetch(url)
+        raw = getattr(page, "html_content", None)
+        html = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else str(raw if raw is not None else page.body)
+        if page.status in (404, 410):
+            return ""
+        if page.status in (403, 429, 503) or (CHALLENGE.search(html[:3000]) and SPLIT_MARK not in html):
+            raise Blocked(f"HTTP {page.status}")
+        return html
+
+    def close(self):
+        if self.sess is not None:
+            self.sess.__exit__(None, None, None)
+            self.sess = None
+
+
 def fetch(profile):
     opts = profile["sources"]["pap"]
+    browser = _Browser() if opts.get("scrapling") else None
+    get = browser.get if browser else relay.get
+    try:
+        return _fetch(profile, opts, get)
+    finally:
+        if browser:
+            browser.close()
+
+
+def _fetch(profile, opts, get):
     pages = opts.get("deep_pages", 4) if profile.get("deep", False) else 1
     out, seen = [], set()
     for url in opts["urls"]:
         for n in range(1, pages + 1):
             try:
-                items = parse_html(relay.get(page_url(url, n)), profile["max_photos"], True if "meuble" in url else None)
+                items = parse_html(get(page_url(url, n)), profile["max_photos"], True if "meuble" in url else None)
             except Blocked:
                 if n == 1 and not out:
                     raise

@@ -72,3 +72,53 @@ def test_relay_without_config_counts_as_blocked(monkeypatch):
     monkeypatch.delenv("PUSH_TOKEN", raising=False)
     with pytest.raises(Blocked):
         relay.get("https://www.pap.fr/x")
+
+
+def test_scrapling_mode_uses_the_browser_for_every_page_and_always_closes_it(monkeypatch):
+    log = []
+
+    class FakeBrowser:
+        def get(self, url):
+            log.append(url)
+            return CARD if url.endswith("g1") else CARD_2
+
+        def close(self):
+            log.append("closed")
+
+    def no_relay(url):
+        raise AssertionError("the relay must not be used")
+    monkeypatch.setattr(pap, "_Browser", FakeBrowser)
+    monkeypatch.setattr(relay, "get", no_relay)
+    monkeypatch.setattr(pap, "SLEEP", lambda s: None)
+    p = {"max_photos": 3, "deep": True, "sources": {"pap": {"scrapling": True, "urls": ["https://x/meuble-lyon-g1"], "deep_pages": 2}}}
+    assert len(pap.fetch(p)) == 2 and log == ["https://x/meuble-lyon-g1", "https://x/meuble-lyon-g1-2", "closed"]
+    log.clear()
+
+    class Failing(FakeBrowser):
+        def get(self, url):
+            raise Blocked("403")
+    monkeypatch.setattr(pap, "_Browser", Failing)
+    with pytest.raises(Blocked):
+        pap.fetch(p)
+    assert log == ["closed"]
+
+
+def test_the_browser_turns_a_challenge_page_into_blocked_and_a_listing_page_into_html():
+    class Page:
+        def __init__(self, status, html):
+            self.status, self.html_content = status, html
+
+    class Sess:
+        def __init__(self, page):
+            self.page = page
+
+        def fetch(self, url):
+            return self.page
+    b = pap._Browser()
+    for page, expect in ((Page(200, "<html>" + CARD + "</html>"), "html"), (Page(404, "x"), ""), (Page(403, "x"), "blocked"), (Page(200, "<title>Just a moment...</title>"), "blocked")):
+        b.sess = Sess(page)
+        if expect == "blocked":
+            with pytest.raises(Blocked):
+                b.get("https://x")
+        else:
+            assert (b.get("https://x") != "") == (expect == "html")
