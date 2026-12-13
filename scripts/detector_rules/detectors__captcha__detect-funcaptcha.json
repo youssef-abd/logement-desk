@@ -1,0 +1,141 @@
+{
+  "id": "detect-funcaptcha",
+  "name": "FunCaptcha (Arkose Labs)",
+  "author": "Scrapfly",
+  "enabled": true,
+  "category": "CAPTCHA",
+  "difficulty": "High",
+  "lastUpdated": "2026-11-12",
+  "version": "1.4.0",
+  "minExtensionVersion": "2.8",
+  "website": "https://www.arkoselabs.com/",
+  "icon": "funcaptcha_official.png",
+  "description": "Interactive game-based CAPTCHA by Arkose Labs",
+  "detection": {
+    "cookie": [],
+    "header": [],
+    "url": [
+      {
+        "id": "arkose-client-api",
+        "confidence": 100,
+        "description": "Official personalized Arkose client API, loaded from an Arkose host",
+        "text": "^https?://[a-z0-9](?:[a-z0-9-]*[a-z0-9])?-api\\.arkoselabs\\.com/v2/[a-z0-9_-]+/api\\.js(?:[?#]|$)",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": false,
+        "textScope": "all"
+      },
+      {
+        "id": "funcaptcha-legacy-api",
+        "confidence": 100,
+        "description": "Legacy vendor-bound FunCaptcha API resource",
+        "text": "^https?://api\\.funcaptcha\\.com/fc/(?:api/nojs/|gt2/)",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": false,
+        "textScope": "all"
+      },
+      {
+        "id": "arkose-enforcement-frame",
+        "confidence": 100,
+        "description": "Versioned enforcement frame document the client API loads from an Arkose host",
+        "text": "^https://[a-z0-9](?:[a-z0-9-]*[a-z0-9])?-api\\.arkoselabs\\.com/v2/[0-9]+\\.[0-9]+\\.[0-9]+/enforcement\\.[a-f0-9]+\\.html(?:[?#]|$)",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": false,
+        "textScope": "all"
+      },
+      {
+        "id": "arkose-session-request",
+        "confidence": 100,
+        "description": "Session token request to the gt2 public-key route on an Arkose host",
+        "text": "^https://[a-z0-9](?:[a-z0-9-]*[a-z0-9])?-api\\.arkoselabs\\.com/fc/gt2/public_key/[A-Za-z0-9-]+(?:[/?#]|$)",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": false,
+        "textScope": "all"
+      },
+      {
+        "id": "arkose-vendor-host",
+        "confidence": 100,
+        "description": "Request to an Arkose Labs host (iframe, cdn or status.arkoselabs.com)",
+        "text": "^https://(?:iframe|cdn|status)\\.arkoselabs\\.com/",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": true,
+        "textScope": "all"
+      },
+      {
+        "id": "arkose-sri-params",
+        "confidence": 100,
+        "description": "SRI parameters request to an Arkose client host (/params/sri/)",
+        "text": "^https://[a-z0-9](?:[a-z0-9-]*[a-z0-9])?-api\\.arkoselabs\\.com/params/sri/[A-Za-z0-9-]+(?:[/?#]|$)",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": true,
+        "textScope": "all"
+      }
+    ],
+    "content": [
+      {
+        "id": "funcaptcha-source-reference",
+        "confidence": 10,
+        "description": "Script identifier reference only, not execution or vendor verification",
+        "text": "funcaptcha",
+        "textRegex": false,
+        "textWholeWord": true,
+        "textCaseSensitive": false,
+        "scope": "scripts",
+        "checkScripts": true,
+        "standalone": true
+      }
+    ],
+    "dom": [
+      {
+        "id": "funcaptcha-container",
+        "selector": "#FunCaptcha",
+        "confidence": 20,
+        "description": "Legacy vendor-named container; copyable markup, not challenge visibility",
+        "selectorRegex": false,
+        "selectorWholeWord": false,
+        "selectorCaseSensitive": true
+      },
+      {
+        "id": "funcaptcha-challenge-frame",
+        "selector": "iframe[src^='https://client-api.arkoselabs.com/fc/'], iframe[src^='http://client-api.arkoselabs.com/fc/'], iframe[src^='//client-api.arkoselabs.com/fc/'], iframe[src^='https://api.funcaptcha.com/fc/'], iframe[src^='http://api.funcaptcha.com/fc/'], iframe[src^='//api.funcaptcha.com/fc/']",
+        "confidence": 50,
+        "description": "Vendor-authority challenge frame markup; loading and visibility unconfirmed",
+        "selectorRegex": false,
+        "selectorWholeWord": false,
+        "selectorCaseSensitive": true
+      }
+    ],
+    "window": []
+  },
+  "combinations": [
+    {
+      "id": "arkose-resource-container",
+      "name": "Official client API and vendor-named container",
+      "confidence": 65,
+      "when": { "all": [{ "pattern": "arkose-client-api" }, { "pattern": "funcaptcha-container" }] }
+    },
+    {
+      "id": "arkose-resource-session",
+      "name": "Official client API and an Arkose session token request",
+      "confidence": 75,
+      "when": { "all": [{ "pattern": "arkose-client-api" }, { "pattern": "arkose-session-request" }] }
+    },
+    {
+      "id": "arkose-resource-frame",
+      "name": "Official client API and an Arkose challenge or enforcement frame",
+      "confidence": 80,
+      "when": { "all": [{ "pattern": "arkose-client-api" }, { "any": [{ "pattern": "funcaptcha-challenge-frame" }, { "pattern": "arkose-enforcement-frame" }] }] }
+    },
+    {
+      "id": "arkose-resource-frame-container",
+      "name": "Official client API, enforcement frame and session token request",
+      "confidence": 100,
+      "when": { "all": [{ "pattern": "arkose-client-api" }, { "pattern": "arkose-enforcement-frame" }, { "pattern": "arkose-session-request" }] }
+    }
+  ]
+}

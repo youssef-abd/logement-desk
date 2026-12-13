@@ -1,0 +1,195 @@
+{
+  "id": "detect-f5",
+  "name": "F5 BIG-IP ASM",
+  "author": "Scrapfly",
+  "enabled": true,
+  "category": "Anti-Bot",
+  "difficulty": "Medium",
+  "lastUpdated": "2026-11-12",
+  "version": "2.4.0",
+  "minExtensionVersion": "3.1.9",
+  "website": "https://www.f5.com/",
+  "icon": "f5_official.png",
+  "description": "F5 BIG-IP Application Security Manager (ASM) - Web application firewall and bot protection",
+  "detection": {
+    "cookie": [
+      {
+        "id": "ts-asm-cookie",
+        "name": "^TS01[0-9a-f]{6,8}(?:_[0-9]+)?$",
+        "nameRegex": true,
+        "value": "^01[0-9a-f]{40,}$",
+        "valueRegex": true,
+        "valueCaseSensitive": true,
+        "confidence": 100,
+        "description": "BIG-IP ASM session cookie (TS01xxxxxx) with its 01-prefixed value",
+        "nameScope": "all",
+        "valueScope": "all"
+      },
+      {
+        "id": "ts-legacy-cookie",
+        "name": "^TS[0-9a-f]{8}(?:_[0-9]+)?$",
+        "nameRegex": true,
+        "confidence": 20,
+        "standalone": false,
+        "description": "Older BIG-IP ASM TSxxxxxxxx cookie name (also matches TS01 names)",
+        "nameScope": "all",
+        "valueScope": "all"
+      },
+      {
+        "id": "tspd-cookie",
+        "name": "^TSPD_101(?:_[A-Za-z0-9]{1,16})?$",
+        "nameRegex": true,
+        "nameCaseSensitive": true,
+        "confidence": 70,
+        "description": "BIG-IP ASM client-side challenge cookie (TSPD_101 default prefix, e.g. TSPD_101_DID)",
+        "nameScope": "all",
+        "valueScope": "all"
+      },
+      {
+        "id": "bigip-server-cookie",
+        "name": "^BIGipServer[A-Za-z0-9_.~-]+$",
+        "nameRegex": true,
+        "confidence": 40,
+        "standalone": false,
+        "description": "BIG-IP LTM persistence cookie (load balancer, not WAF)",
+        "nameScope": "all",
+        "valueScope": "all"
+      },
+      {
+        "id": "f5-avr-cookie",
+        "name": "^f5avr[0-9a-z_]+$",
+        "nameRegex": true,
+        "confidence": 30,
+        "standalone": false,
+        "description": "BIG-IP AVR analytics cookie",
+        "nameScope": "all",
+        "valueScope": "all"
+      }
+    ],
+    "content": [
+      {
+        "id": "asm-support-id",
+        "confidence": 30,
+        "standalone": false,
+        "description": "BIG-IP ASM block page support ID",
+        "text": "Your support ID is:? ?[0-9]{15,20}",
+        "textRegex": true,
+        "textCaseSensitive": false,
+        "scope": "page"
+      }
+    ]
+  },
+  "notes": {
+    "detection_tips": [
+      "TS* cookies are commonly used for session persistence",
+      "BIGipServer* cookies indicate load balancing",
+      "F5 ASM often modifies response headers",
+      "Look for encoded values in cookies starting with 'TS'"
+    ]
+  },
+  "combinations": [
+    {
+      "id": "f5-asm-ltm",
+      "name": "ASM cookie behind a BIG-IP load balancer",
+      "confidence": 85,
+      "when": {
+        "all": [
+          {
+            "any": [
+              {
+                "pattern": "ts-asm-cookie"
+              },
+              {
+                "pattern": "ts-legacy-cookie"
+              }
+            ]
+          },
+          {
+            "pattern": "bigip-server-cookie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f5-asm-block",
+      "name": "ASM block page",
+      "confidence": 100,
+      "when": {
+        "all": [
+          {
+            "pattern": "asm-support-id"
+          },
+          {
+            "pattern": "ts-asm-cookie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f5-asm-avr",
+      "name": "ASM cookie with BIG-IP analytics",
+      "confidence": 80,
+      "when": {
+        "all": [
+          {
+            "any": [
+              {
+                "pattern": "ts-asm-cookie"
+              },
+              {
+                "pattern": "ts-legacy-cookie"
+              }
+            ]
+          },
+          {
+            "pattern": "f5-avr-cookie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f5-asm-block-legacy",
+      "name": "ASM block page with a legacy or load-balancer cookie",
+      "confidence": 95,
+      "when": {
+        "all": [
+          {
+            "pattern": "asm-support-id"
+          },
+          {
+            "any": [
+              {
+                "pattern": "ts-legacy-cookie"
+              },
+              {
+                "pattern": "bigip-server-cookie"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "f5-asm-challenge",
+      "name": "ASM cookie with its client-side challenge cookie",
+      "confidence": 95,
+      "when": {
+        "all": [
+          {
+            "pattern": "tspd-cookie"
+          },
+          {
+            "any": [
+              {
+                "pattern": "ts-asm-cookie"
+              },
+              {
+                "pattern": "ts-legacy-cookie"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

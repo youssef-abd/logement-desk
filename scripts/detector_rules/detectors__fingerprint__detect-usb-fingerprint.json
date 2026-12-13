@@ -1,0 +1,33 @@
+{
+  "id": "detect-usb-fingerprint",
+  "name": "USB API Fingerprint",
+  "author": "Scrapfly",
+  "enabled": true,
+  "category": "Fingerprint",
+  "difficulty": "Low",
+  "lastUpdated": "2026-10-03",
+  "version": "1.2.0",
+  "minExtensionVersion": "2.8",
+  "website": "https://developer.mozilla.org/en-US/docs/Web/API/USB_API",
+  "icon": "usb_fingerprint.png",
+  "description": "WebUSB enumeration and device identity access, also used by legitimate device applications",
+  "detection": {
+    "js_hooks": [
+      { "id": "usb-enumeration", "description": "Requests previously authorized USB devices; results unobserved", "enabled": true, "confidence": 20, "standalone": true, "target": "USB.prototype.getDevices", "optional": true, "windowPath": "navigator.usb" },
+      { "id": "usb-request", "description": "Requests a USB device selection; permission outcome unobserved", "enabled": true, "confidence": 5, "standalone": true, "target": "USB.prototype.requestDevice", "optional": true, "windowPath": "navigator.usb" },
+      { "id": "usb-vendor", "description": "Reads a USB device vendor identifier", "enabled": true, "confidence": 10, "standalone": true, "target": "USBDevice.prototype.vendorId", "optional": true },
+      { "id": "usb-product", "description": "Reads a USB device product identifier", "enabled": true, "confidence": 10, "standalone": true, "target": "USBDevice.prototype.productId", "optional": true },
+      { "id": "usb-serial", "description": "Reads a USB device serial number; returned value unobserved", "enabled": true, "confidence": 25, "standalone": true, "target": "USBDevice.prototype.serialNumber", "optional": true }
+    ],
+    "content": [
+      { "id": "usb-source", "text": "navigator.usb", "scope": "scripts", "checkScripts": true, "standalone": true, "description": "Script reference to navigator.usb; usage unconfirmed", "confidence": 10, "textRegex": false, "textWholeWord": true, "textCaseSensitive": true },
+      { "id": "usb-enumeration-source", "text": "getDevices", "scope": "scripts", "checkScripts": true, "standalone": true, "description": "Script reference to getDevices; API and usage unconfirmed", "confidence": 5, "textRegex": false, "textWholeWord": true, "textCaseSensitive": true },
+      { "id": "usb-request-source", "text": "requestDevice", "scope": "scripts", "checkScripts": true, "standalone": true, "description": "Script reference to requestDevice; API and usage unconfirmed", "confidence": 5, "textRegex": false, "textWholeWord": true, "textCaseSensitive": true }
+    ]
+  },
+  "combinations": [
+    { "id": "usb-device-model", "name": "USB enumeration with vendor and product identity reads", "confidence": 30, "when": { "all": [{ "pattern": "usb-enumeration" }, { "pattern": "usb-vendor" }, { "pattern": "usb-product" }] } },
+    { "id": "usb-device-serial", "name": "USB enumeration with serial number access", "confidence": 40, "when": { "all": [{ "pattern": "usb-enumeration" }, { "pattern": "usb-serial" }] } },
+    { "id": "usb-device-profile", "name": "USB enumeration with model and serial identity reads", "confidence": 50, "when": { "all": [{ "pattern": "usb-enumeration" }, { "pattern": "usb-vendor" }, { "pattern": "usb-product" }, { "pattern": "usb-serial" }] } }
+  ]
+}

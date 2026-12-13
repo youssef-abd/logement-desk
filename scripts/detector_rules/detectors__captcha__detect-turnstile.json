@@ -1,0 +1,156 @@
+{
+  "id": "detect-turnstile",
+  "name": "Cloudflare Turnstile",
+  "author": "Scrapfly",
+  "enabled": true,
+  "category": "CAPTCHA",
+  "difficulty": "Low",
+  "lastUpdated": "2026-11-12",
+  "version": "1.3.0",
+  "minExtensionVersion": "2.8.8",
+  "website": "https://www.cloudflare.com/products/turnstile/",
+  "icon": "cloudflare_official.png",
+  "description": "Cloudflare's CAPTCHA alternative, embedded as a widget on any site, Cloudflare-proxied or not",
+  "detection": {
+    "url": [
+      {
+        "id": "turnstile-api-resource",
+        "confidence": 60,
+        "description": "Official Turnstile JavaScript API resource on Cloudflare's challenge hosts",
+        "text": "^https://challenges\\.(?:cloudflare\\.com|cloudflare-cn\\.com|fed\\.cloudflare\\.com)/turnstile/v0/(?:b/[a-f0-9]+/)?api\\.js(?:[?#]|$)",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": true,
+        "textScope": "all",
+        "standalone": true
+      },
+      {
+        "id": "turnstile-widget-frame-url",
+        "confidence": 60,
+        "description": "Turnstile widget frame request on a Cloudflare challenge host",
+        "text": "^https://(?:(?:hagen|brunhild)\\.)?challenges\\.(?:cloudflare\\.com|cloudflare-cn\\.com|fed\\.cloudflare\\.com)/cdn-cgi/challenge-platform/(?:h/[a-z0-9]+/)?turnstile/(?:if|f)/",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": true,
+        "textScope": "all",
+        "standalone": true
+      },
+      {
+        "id": "turnstile-challenge-subhost",
+        "confidence": 60,
+        "description": "Request to a Turnstile challenge host (hagen. or brunhild.challenges.cloudflare.com)",
+        "text": "^https://(?:hagen|brunhild)\\.challenges\\.cloudflare\\.com/",
+        "textRegex": true,
+        "textWholeWord": false,
+        "textCaseSensitive": true,
+        "textScope": "all",
+        "standalone": true
+      }
+    ],
+    "content": [
+      {
+        "id": "turnstile-script-reference",
+        "confidence": 10,
+        "description": "Script reference to the turnstile namespace; integration and execution unconfirmed",
+        "text": "turnstile",
+        "textRegex": false,
+        "textWholeWord": true,
+        "textCaseSensitive": true,
+        "scope": "scripts",
+        "checkScripts": true,
+        "standalone": true
+      }
+    ],
+    "dom": [
+      {
+        "id": "turnstile-configured-widget",
+        "selector": ".cf-turnstile[data-sitekey]",
+        "confidence": 40,
+        "description": "Documented implicit-render container with a sitekey attribute; key validity unconfirmed",
+        "standalone": true
+      },
+      {
+        "id": "turnstile-response-field",
+        "selector": "input[type='hidden'][name='cf-turnstile-response']",
+        "confidence": 50,
+        "description": "Hidden response field the API adds outside its closed shadow root; token value is never read",
+        "standalone": true
+      }
+    ],
+    "window": [
+      {
+        "id": "turnstile-runtime-render",
+        "path": "turnstile.render",
+        "condition": "typeof function",
+        "confidence": 30,
+        "description": "Turnstile render API presence, not execution",
+        "standalone": true
+      },
+      {
+        "id": "turnstile-runtime-execute",
+        "path": "turnstile.execute",
+        "condition": "typeof function",
+        "confidence": 30,
+        "description": "Turnstile execute API presence, not execution",
+        "standalone": true
+      }
+    ],
+    "payload": [
+      {
+        "id": "openai-turnstile-required-response",
+        "body": "response",
+        "text": "\"turnstile\"\\s*:\\s*\\{\\s*\"required\"\\s*:\\s*true",
+        "textRegex": true,
+        "textCaseSensitive": true,
+        "confidence": 60,
+        "description": "OpenAI Sentinel response asking for a Turnstile check (turnstile.required: true); OpenAI's own Turnstile on ChatGPT, not Cloudflare's widget",
+        "urlPattern": "^https://(?:sentinel\\.openai\\.com|chatgpt\\.com)/[a-z0-9-]{3,20}/sentinel/(?:chat-requirements(?:/prepare)?|req)(?:[?#]|$)",
+        "urlRegex": true,
+        "methods": ["POST"]
+      },
+      {
+        "id": "openai-turnstile-answer",
+        "text": "\"turnstile\"\\s*:\\s*\"(?=[A-Za-z0-9+/=_-]{20})",
+        "textRegex": true,
+        "textCaseSensitive": true,
+        "confidence": 50,
+        "description": "Turnstile answer sent to ChatGPT's Sentinel (chat-requirements/finalize); OpenAI's own Turnstile",
+        "urlPattern": "^https://chatgpt\\.com/[a-z0-9-]{3,20}/sentinel/chat-requirements/finalize(?:[?#]|$)",
+        "urlRegex": true,
+        "methods": ["POST"]
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "id": "turnstile-resource-widget",
+      "name": "Official API resource and configured widget container",
+      "when": { "all": [{ "pattern": "turnstile-api-resource" }, { "pattern": "turnstile-configured-widget" }] },
+      "confidence": 75
+    },
+    {
+      "id": "turnstile-resource-runtime",
+      "name": "Official API resource and Turnstile runtime API",
+      "when": { "all": [{ "pattern": "turnstile-api-resource" }, { "any": [{ "pattern": "turnstile-runtime-render" }, { "pattern": "turnstile-runtime-execute" }] }] },
+      "confidence": 80
+    },
+    {
+      "id": "turnstile-resource-frame",
+      "name": "Official API resource and a Turnstile widget frame request",
+      "when": { "all": [{ "pattern": "turnstile-api-resource" }, { "pattern": "turnstile-widget-frame-url" }] },
+      "confidence": 85
+    },
+    {
+      "id": "turnstile-complete-integration",
+      "name": "Official API resource, widget frame and response field",
+      "when": { "all": [{ "pattern": "turnstile-api-resource" }, { "pattern": "turnstile-widget-frame-url" }, { "pattern": "turnstile-response-field" }] },
+      "confidence": 95
+    },
+    {
+      "id": "openai-turnstile-asked-answered",
+      "name": "OpenAI Sentinel asked for a Turnstile check and got its answer",
+      "when": { "all": [{ "pattern": "openai-turnstile-required-response" }, { "pattern": "openai-turnstile-answer" }] },
+      "confidence": 90
+    }
+  ]
+}

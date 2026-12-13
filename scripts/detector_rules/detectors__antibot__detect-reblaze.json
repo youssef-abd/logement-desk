@@ -1,0 +1,197 @@
+{
+  "id": "detect-reblaze",
+  "name": "Reblaze",
+  "author": "Scrapfly",
+  "enabled": true,
+  "category": "Anti-Bot",
+  "difficulty": "Low",
+  "lastUpdated": "2026-11-12",
+  "version": "2.2.0",
+  "minExtensionVersion": "2.8",
+  "website": "https://www.reblaze.com/",
+  "icon": "reblaze_official.png",
+  "description": "Reblaze cloud-based web security platform with bot management",
+  "detection": {
+    "cookie": [
+      {
+        "id": "rbzid-cookie",
+        "name": "^rbzid$",
+        "nameRegex": true,
+        "confidence": 80,
+        "description": "Reblaze visitor id cookie",
+        "nameScope": "all",
+        "valueScope": "all"
+      },
+      {
+        "id": "rbz-session-cookie",
+        "name": "^rbzsessionid$",
+        "nameRegex": true,
+        "confidence": 100,
+        "description": "Reblaze session cookie",
+        "nameScope": "all",
+        "valueScope": "all"
+      },
+      {
+        "id": "rbz-aux-cookie",
+        "name": "^rbz(?!id$|sessionid$)[a-z0-9_]{2,20}$",
+        "nameRegex": true,
+        "confidence": 30,
+        "standalone": false,
+        "description": "Other rbz* cookies (not rbzid or rbzsessionid)",
+        "nameScope": "all",
+        "valueScope": "all"
+      }
+    ],
+    "url": [
+      {
+        "id": "reblaze-lib-script",
+        "confidence": 100,
+        "description": "Reblaze active-challenge library (<name>.ac_v2.lib.js)",
+        "text": "^https?://[^/?#]+/[A-Za-z0-9_-]{3,40}\\.ac_v2\\.lib\\.js(?:[?#]|$)",
+        "textRegex": true,
+        "textCaseSensitive": false,
+        "textScope": "all"
+      },
+      {
+        "id": "reblaze-passive-challenge",
+        "confidence": 100,
+        "description": "Reblaze passive challenge script at its fixed first-party path",
+        "text": "^https?://[^/?#]+/c3650cdf-216a-4ba2-80b0-9d6c540b105e58d2670b-ea0f-484e-b88c-0e2c1499ec9bd71e4b42-8570-44e3-89b6-845326fa43b6(?:[?#]|$)",
+        "textRegex": true,
+        "textCaseSensitive": false,
+        "textScope": "all"
+      }
+    ],
+    "content": [
+      {
+        "id": "rbzns-reference",
+        "confidence": 10,
+        "description": "Reblaze namespace in page scripts",
+        "text": "rbzns",
+        "textWholeWord": true,
+        "textCaseSensitive": true,
+        "scope": "scripts",
+        "checkScripts": true
+      },
+      {
+        "id": "rbz-bereshit-reference",
+        "confidence": 20,
+        "standalone": false,
+        "description": "Reblaze challenge config key (rbzns.bereshit)",
+        "text": "bereshit",
+        "textWholeWord": true,
+        "textCaseSensitive": true,
+        "scope": "scripts",
+        "checkScripts": true
+      }
+    ],
+    "window": [
+      {
+        "id": "rbzns-object",
+        "path": "rbzns",
+        "condition": "typeof object",
+        "confidence": 75,
+        "description": "Reblaze namespace object (window.rbzns)"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "id": "reblaze-challenge-runtime",
+      "name": "Challenge library with its namespace",
+      "confidence": 100,
+      "when": {
+        "all": [
+          {
+            "pattern": "reblaze-lib-script"
+          },
+          {
+            "any": [
+              {
+                "pattern": "rbzns-object"
+              },
+              {
+                "pattern": "rbzns-reference"
+              },
+              {
+                "pattern": "rbz-bereshit-reference"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "reblaze-session",
+      "name": "Reblaze cookies with its namespace or library",
+      "confidence": 90,
+      "when": {
+        "all": [
+          {
+            "any": [
+              {
+                "pattern": "rbzid-cookie"
+              },
+              {
+                "pattern": "rbz-session-cookie"
+              },
+              {
+                "pattern": "rbz-aux-cookie"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "pattern": "rbzns-object"
+              },
+              {
+                "pattern": "reblaze-lib-script"
+              },
+              {
+                "pattern": "rbzns-reference"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "reblaze-cookie-pair",
+      "name": "Reblaze id and session cookies",
+      "confidence": 85,
+      "when": {
+        "all": [
+          {
+            "pattern": "rbzid-cookie"
+          },
+          {
+            "any": [
+              {
+                "pattern": "rbz-session-cookie"
+              },
+              {
+                "pattern": "rbz-aux-cookie"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "reblaze-namespace-config",
+      "name": "Reblaze namespace running with its challenge config",
+      "confidence": 90,
+      "when": {
+        "all": [
+          {
+            "pattern": "rbzns-object"
+          },
+          {
+            "pattern": "rbz-bereshit-reference"
+          }
+        ]
+      }
+    }
+  ]
+}
