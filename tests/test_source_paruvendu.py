@@ -168,3 +168,25 @@ def test_city_page_postal_code_fills_cards_without_an_area(monkeypatch):
     profile = {"max_photos": 3, "sources": {"paruvendu": {"urls": ["https://www.paruvendu.fr/immobilier/recherche/location/appartement/oullins-69600/"]}}}
     [l] = pv.fetch(profile)
     assert l.postal_code == "69600"
+
+
+def test_a_404_after_a_full_last_page_is_the_end_of_the_results_not_an_error(monkeypatch):
+    import urllib.error
+    calls = []
+
+    def fake_get(url):
+        calls.append(url)
+        if "p=2" in url:
+            raise urllib.error.HTTPError(url, 404, "Not found", {}, None)
+        return "<html>" + CARD_1 + "</html>"
+
+    monkeypatch.setattr(pv, "_get", fake_get)
+    monkeypatch.setattr(pv, "SLEEP", lambda s: None)
+    monkeypatch.setattr(pv, "PAGE_SIZE", 1)
+    prof = {"max_photos": 1, "deep": True, "sources": {"paruvendu": {"urls": ["https://x/caluire/"], "deep_pages": 3}}}
+    assert len(pv.fetch(prof)) == 1 and len(calls) == 2
+    def first_404(url):
+        raise urllib.error.HTTPError(url, 404, "Not found", {}, None)
+    monkeypatch.setattr(pv, "_get", first_404)
+    with pytest.raises(urllib.error.HTTPError):
+        pv.fetch(prof)  # a 404 on the first page is a wrong address: still an error

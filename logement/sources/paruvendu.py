@@ -99,14 +99,23 @@ def _get(url):
         raise
 
 
+def _page(url, n, max_photos):
+    """Results of page n+1. A search that ends exactly on a full page answers the next page with a 404: that is the end, not a failure."""
+    try:
+        return parse_html(_get(page_url(url, n + 1)), max_photos)
+    except urllib.error.HTTPError as e:
+        if e.code == 404 and n > 0:
+            return []
+        raise
+
+
 def fetch(profile):
     opts = profile["sources"]["paruvendu"]
     urls = opts.get("urls") or [opts["url"]]
     pages = opts.get("deep_pages", 8) if profile.get("deep", False) else 1
     out, seen = [], set()
     for url in urls:
-        got = collect(lambda n: parse_html(_get(page_url(url, n + 1)), profile["max_photos"]),
-                      pages, PAGE_SIZE, lambda l: l.source_id, sleep=lambda s: SLEEP(s), pause=1.5)
+        got = collect(lambda n: _page(url, n, profile["max_photos"]), pages, PAGE_SIZE, lambda l: l.source_id, sleep=lambda s: SLEEP(s), pause=1.5)
         m = re.search(r"-(\d{5})/?$", url.split("?")[0])  # city pages end with the postal code
         for l in got:
             if m and l.postal_code is None:
