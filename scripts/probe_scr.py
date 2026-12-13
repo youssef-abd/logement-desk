@@ -19,10 +19,6 @@ VARIANTS = {
     "real_chrome+humanize+allow_webgl": {"real_chrome": True, "humanize": True, "allow_webgl": True},
 }
 for label, extra in VARIANTS.items():
-    extra = {k: v for k, v in extra.items() if k in accepted}
-    if not extra:
-        print("SCR", label, "SKIPPED (option not available)")
-        continue
     try:
         sess = StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=90000, **extra)
         sess.__enter__()
