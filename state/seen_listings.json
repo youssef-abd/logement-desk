@@ -29,7 +29,7 @@
    "last_success": "2026-12-14T00:50:28+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 3,
+   "blocked_runs": 4,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-14T03:00:31+00:00",
    "last_error": "blocked",
@@ -8764,7 +8764,7 @@
     "url": "https://www.bienici.com/annonce/ag690011-566511959"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag690014-518924150": {
    "also": [],
@@ -10326,7 +10326,7 @@
     "url": "https://www.bienici.com/annonce/ag690014-566438984"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag690014-566439026": {
    "also": [],
@@ -17989,7 +17989,7 @@
     "url": "https://www.bienici.com/annonce/ag692498-566441084"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag692498-566446718": {
    "also": [],
@@ -18028,7 +18028,7 @@
     "url": "https://www.bienici.com/annonce/ag692498-566446718"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag692957-533443610": {
    "also": [],
@@ -59985,7 +59985,7 @@
     "url": "https://www.bienici.com/annonce/hektor-limmon-2821"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:hektor-lyon3-2342": {
    "also": [],
@@ -88512,7 +88512,7 @@
     "url": "https://www.bienici.com/annonce/netty-bumper-appt-3987"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:netty-company34197fuz-appt-2658": {
    "also": [],
@@ -96886,7 +96886,7 @@
     "url": "https://www.immojeune.com/colocation/villeurbanne-69/colocation-1-chambre-10m2-t3-refait-neuf_3232924.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:3236724": {
    "also": [
@@ -107156,7 +107156,7 @@
     "url": "https://www.immojeune.com/colocation/lyon-09-69/colocation-renove-a-neuf-proximite-gare-de-vaise_4085852.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4085859": {
    "also": [],
@@ -107198,7 +107198,7 @@
     "url": "https://www.immojeune.com/colocation/lyon-06-69/chambre-en-coloc-lyon-6_4085859.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4086023": {
    "also": [],
@@ -114271,7 +114271,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/6rk10k"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:6t6khw": {
    "also": [],
@@ -123899,6 +123899,42 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:h7h4oe": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-14T03:30:19+00:00",
+   "last_seen": "2026-12-14T03:30:19+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Appartement 6 pièces de 100 m²",
+    "district": "Nanterre",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-aa5add1a074c4bdc796dc83a97a787d3/6623426/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 895,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "h7h4oe",
+    "surface_m2": 100,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 6 pièces de 100 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/ile-de-france/nanterre/a/h7h4oe"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:h96osp": {
    "also": [],
