@@ -16,7 +16,7 @@
   },
   "immojeune": {
    "blocked_runs": 0,
-   "consecutive_failures": 3,
+   "consecutive_failures": 4,
    "cooldown_until": null,
    "last_error": "EmptyResult",
    "last_success": "2026-12-18T16:00:53+00:00"
@@ -29,10 +29,10 @@
    "last_success": "2026-12-18T19:10:28+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "blocked_runs": 1,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "blocked",
    "last_success": "2026-12-18T18:37:10+00:00"
   },
   "logicimmo": {
@@ -40855,7 +40855,7 @@
    "checked": "2026-12-18T17:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-18T16:30:30+00:00",
-   "last_seen": "2026-12-18T16:30:30+00:00",
+   "last_seen": "2026-12-18T19:40:38+00:00",
    "listing": {
     "charges": 50,
     "city": "nanterre-92",
@@ -80371,6 +80371,48 @@
    "notified": false,
    "status": "stale"
   },
+  "bienici:immo-facile-61441258": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T19:40:38+00:00",
+   "last_seen": "2026-12-18T19:40:38+00:00",
+   "listing": {
+    "charges": 45,
+    "city": "nanterre-92",
+    "description": "Nanterre, à proximité de la Place de la boule,<br>Appartement de 30 m² situé au sein d'une résidence contemporaine construite en 2009 sur la rue des suisses. Idéalement localié à 5 minute du centre-ville, et de toutes les commodités.<br>Cet appartement lumineux est foctionnel. Il se compose d'un vaste séjour parqueté de 21 m² s'ouvre sur un agréable extérieur. Il intègre une cuisine américaine. Son entrée avec placard dessert une salle d' eau avec WC. Ce Studio offre des prestations de qualité a",
+    "district": "Nanterre",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/immo-facile-61441258_media.immo-facile.com_office8_apnanterre_catalog_images_pr_p_6_1_4_4_1_2_5_8_61441258a.jpg_DATEMAJ_16_12_2026-16_14_13",
+     "https://file.bienici.com/photo/immo-facile-61441258_media.immo-facile.com_office8_apnanterre_catalog_images_pr_p_6_1_4_4_1_2_5_8_61441258b.jpg_DATEMAJ_16_12_2026-16_14_13",
+     "https://file.bienici.com/photo/immo-facile-61441258_media.immo-facile.com_office8_apnanterre_catalog_images_pr_p_6_1_4_4_1_2_5_8_61441258c.jpg_DATEMAJ_16_12_2026-16_14_13",
+     "https://file.bienici.com/photo/immo-facile-61441258_media.immo-facile.com_office8_apnanterre_catalog_images_pr_p_6_1_4_4_1_2_5_8_61441258d.jpg_DATEMAJ_16_12_2026-16_14_13",
+     "https://file.bienici.com/photo/immo-facile-61441258_media.immo-facile.com_office8_apnanterre_catalog_images_pr_p_6_1_4_4_1_2_5_8_61441258e.jpg_DATEMAJ_16_12_2026-16_14_13",
+     "https://file.bienici.com/photo/immo-facile-61441258_media.immo-facile.com_office8_apnanterre_catalog_images_pr_p_6_1_4_4_1_2_5_8_61441258f.jpg_DATEMAJ_16_12_2026-16_14_13"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "AGENCE PRINCIPALE Nanterre",
+    "published_at": "2026-12-18T19:08:47.197Z",
+    "rent_cc": 995,
+    "rooms": 1,
+    "source": "bienici",
+    "source_id": "immo-facile-61441258",
+    "surface_m2": 30.51,
+    "tags": [],
+    "title": "Appartement Nanterre 1 pièce(s) 30.32 m2",
+    "url": "https://www.bienici.com/annonce/immo-facile-61441258"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:immo-facile-61454005": {
    "also": [],
    "checked": "2026-11-22T23:00:31+00:00",
@@ -82566,7 +82608,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-18T07:10:48+00:00",
-   "last_seen": "2026-12-18T16:30:30+00:00",
+   "last_seen": "2026-12-18T19:40:38+00:00",
    "listing": {
     "charges": 20,
     "city": "nanterre-92",
