@@ -29,10 +29,10 @@
    "last_success": "2026-12-18T19:10:28+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 3,
-   "consecutive_failures": 4,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
+   "last_error": null,
    "last_success": "2026-12-18T18:37:10+00:00"
   },
   "logicimmo": {
@@ -143013,6 +143013,45 @@
    "notified": false,
    "status": "stale"
   },
+  "leboncoin:3277846958": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T21:02:34+00:00",
+   "last_seen": "2026-12-18T21:02:34+00:00",
+   "listing": {
+    "charges": 140.0,
+    "city": "lyon",
+    "description": "Appartement 3 pièces 56 m²\n\nA LOUER - LYON 8, rue des Alouettes, très bel appartement de type Meublé et Equipé de 55,6m².\nÀ quelques minutes du métro Grange Blanche, \nSitué au 8ème étage d'un immeuble avec ascenseur.\nBénéficiant d'un emplacement privilégié et d'un environnement agréable, cet appartement offre un cadre de vie confortable et fonctionnel, idéal pour profiter pleinement de la vie lyonnaise\nL'appartement se compose d'une entrée, d'une cuisine, d'un séjour lumineux prolongé par un bal",
+    "district": "Lyon 69008",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/9e/d1/37/9ed1371fb225e60cd193bdc5ceb7d8d9c8878502.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/38/98/1b/38981b260c9a5ca195970ed76f96c18eed5e4884.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/31/d6/89/31d689cf5a0bc6486cd3615b76fae5ab12f8df1d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/20/f5/e520f5f53dc078dd0c82c6942d468795583cc633.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/7c/b7/ca7cb7d12636f9f8cc6ad9fddddb9c200924e8c7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3e/bd/09/3ebd092702a22c7448b8da1c3edf27e4aca22ccc.jpg?rule=ad-large"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "RÉGIE LESCUYER & ASSOCIÉS",
+    "published_at": "2026-11-22 09:47:16",
+    "rent_cc": 965.0,
+    "rooms": 3,
+    "source": "leboncoin",
+    "source_id": "3277846958",
+    "surface_m2": 56.0,
+    "tags": [],
+    "title": "Appartement 3 pièces 56 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3277846958"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3278135457": {
    "also": [],
    "dup_of": "bienici:ag696596-551380436",
@@ -145067,6 +145106,49 @@
    "notified": false,
    "status": "stale"
   },
+  "leboncoin:3294143522": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T21:02:34+00:00",
+   "last_seen": "2026-12-18T21:02:34+00:00",
+   "listing": {
+    "charges": 85.0,
+    "city": "lyon",
+    "description": "COLOCATION / PLACE CARNOT - RUE DUHAMEL 69002 LYON\n\nEmplacement idéal pour cette colocation dans la presqu'île de Lyon, (2ème arrondissement) au pied de la place Carnot, à proximité immédiate des commerces et à deux pas du métro Perrache.\n\nLa colocation est au 4ème étage et offre 105,06 m² de surface répartis de la manière suivantes :\n\nSéjour/cuisine équipé ouverte, 5 chambres avec leur salle d'eau privative et 2 WC indépendants.\nL'ensemble entièrement meublé et équipé.\n\nLa chambre avec salle d'",
+    "district": "Lyon 69002",
+    "flags": [
+     "agency_fees",
+     "available_now",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/85/9a/c3/859ac301c053c9cbef8c91607777c4ecf6b97274.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e2/0e/21/e20e21c2fdd44bf5dcaf0a2874daf509def13b76.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/49/03/31/4903318f6b350bdae7d9c997eaa245ee8e17e9f0.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/7d/0e/d8/7d0ed8bdf634afb6c1038b7280459ca80efa6e16.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e9/6b/19/e96b1936f8a93c429a2149aef0a5c2c3a28c93f2.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/15/27/ec/1527ec82eabf514a7fdd10c752f5c4c6daa57e6c.jpg?rule=ad-large"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "CILEAD CABINET IMMOBILIER",
+    "published_at": "2026-10-24 10:38:16",
+    "rent_cc": 725.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3294143522",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre 1 pièce 15 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3294143522"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3294404951": {
    "also": [],
    "dup_of": "bienici:ag690049-560470706",
@@ -146418,7 +146500,7 @@
    "also": [],
    "dup_of": "bienici:ag754025-557437889",
    "first_seen": "2026-11-23T14:30:19+00:00",
-   "last_seen": "2026-11-23T14:30:19+00:00",
+   "last_seen": "2026-12-18T21:02:34+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -163210,6 +163292,49 @@
    "notified": true,
    "status": "active"
   },
+  "leboncoin:3318779756": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T21:02:34+00:00",
+   "last_seen": "2026-12-18T21:02:34+00:00",
+   "listing": {
+    "charges": 25.0,
+    "city": "lyon",
+    "description": "LYON 6E – BROTTEAUX – T2bis MEUBLÉ DE 53 M²\n\nExclusivité Orpi Côté Mont D'Or. Au cœur du quartier des Brotteaux, l'appartement se trouve au 4e étage d'un immeuble de 1900 rénové en 2018. Ce T2bis meublé de 53,26 m² (loi Carrez) est proposé en parfait état.\n\nPRISE DE RENDEZ-VOUS UNIQUEMENT VIA LE FORMULAIRE DE CONTACT DE L'AGENCE.\nUn email automatique vous sera envoyé afin de réserver votre créneau de visite.\n\nLa pièce de vie est un séjour de 20,25 m². Il est complété par une cuisine équipée de 8",
+    "district": "Lyon 69006",
+    "flags": [
+     "agency_fees",
+     "charges_cc",
+     "charges_hc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/33/b1/55/33b1559d795d2604c3ac28ea2a39260aac185f89.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/4d/c6/80/4dc68018b161530e7684bfdc7dbf06295fee2b5e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/65/f0/d5/65f0d55b4d3ae92840a15ebfd110c8c1413a47bc.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f3/94/9a/f3949abe693fb015cc807e3cc6d6c84dfcef4364.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/6e/90/7d/6e907d97ff547773013faee9ba0eab38df75ef1c.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/4b/5e/c3/4b5ec33069b7fd211a34fdd12a344bfa0f051b5c.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "ORPI 4F Gestion Coté Mont D'Or",
+    "published_at": "2026-11-27 15:10:43",
+    "rent_cc": 995.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3318779756",
+    "surface_m2": 53.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 53 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3318779756"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3319023493": {
    "also": [],
    "dup_of": null,
@@ -164906,6 +165031,48 @@
     "tags": [],
     "title": "Appartement quartier Clos Jouve / Chartreux",
     "url": "https://www.leboncoin.fr/ad/locations/3331859835"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331878226": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T21:02:34+00:00",
+   "last_seen": "2026-12-18T21:02:34+00:00",
+   "listing": {
+    "charges": 70.0,
+    "city": "lyon",
+    "description": "Location d'appartement meublé\n\nOqoro est heureux de vous présenter ce T1 de 34m2 situé au 10 rue du Major Martin dans le 1er arrondissement de Lyon.\n\n🏠 L'APPARTEMENT\nCet appartement typiquement lyonnais s'ouvre sur une spacieuse pièce de vie avec cuisine ouverte. Celle-ci dispose d'un canapé, d'une table basse, d'un bureau et d'une table avec 4 chaises.\nLa cuisine est récente et équipée d'un four, de plaques de cuisson, d'un évier, d'un micro-ondes, d'un réfrigérateur avec congélateur et de tous",
+    "district": "Lyon 69001",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1b/5e/f0/1b5ef01cc6627e364806782651cd92efea80a07f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c7/14/00/c714004b79436054dacb5a41dfc9667e9969307a.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/40/46/b8/4046b85192aa77927ace65dc9aee3410db608ce7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/35/91/95/359195725c3c9a8f0a680bd8d6ec9f4645cb615b.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/71/8b/dc718b9e902a84d68c737ef2c86ab204d4665646.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/40/86/76/408676e5e579d0116e5c76d96eccebe8210af7c0.jpg?rule=ad-large"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "OQORO",
+    "published_at": "2026-12-18 21:44:37",
+    "rent_cc": 911.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3331878226",
+    "surface_m2": 34.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 34 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3331878226"
    },
    "notified": false,
    "status": "active"
