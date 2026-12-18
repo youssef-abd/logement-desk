@@ -16,9 +16,9 @@
   },
   "immojeune": {
    "blocked_runs": 0,
-   "consecutive_failures": 4,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "EmptyResult",
+   "last_error": null,
    "last_success": "2026-12-18T16:00:53+00:00"
   },
   "lacartedescolocs": {
@@ -29,7 +29,7 @@
    "last_success": "2026-12-18T16:00:53+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 3,
+   "blocked_runs": 4,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-18T17:20:51+00:00",
    "last_error": "blocked",
@@ -61,7 +61,7 @@
    "consecutive_failures": 0,
    "cooldown_until": null,
    "last_error": null,
-   "last_success": "2026-12-18T15:00:56+00:00"
+   "last_success": "2026-12-18T18:01:15+00:00"
   }
  },
  "listings": {
@@ -31267,7 +31267,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -31308,7 +31308,7 @@
    "checked": "2026-12-18T16:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-18T14:30:49+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -31350,7 +31350,7 @@
    "checked": "2026-12-18T16:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -37957,7 +37957,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": 50,
     "city": "nanterre-92",
@@ -38037,7 +38037,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": 161,
     "city": "nanterre-92",
@@ -50534,7 +50534,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-15T19:01:06+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": 101,
     "city": "nanterre-92",
@@ -50905,6 +50905,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "bienici:era-2-61884469": {
+   "also": [],
+   "checked": "2026-12-18T18:01:15+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-18T18:01:15+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
+   "listing": {
+    "charges": 65,
+    "city": "nanterre-92",
+    "description": "Studio de 16 m² à louer ? Nanterre, Place de la Boule<br>Votre agence ERA Immobilier vous propose à la location ce studio non meublé de 16 m², idéalement situé à proximité de la Place de la Boule et à 15 minutes de La Défense.<br>Il se compose d'une pièce de vie lumineuse avec une cuisine aménagée et équipée, ainsi que d'une salle d'eau avec WC.<br>À proximité des commerces, des transports en commun et de toutes les commodités, ce studio est idéal pour un étudiant ou un jeune actif.<br>À visiter",
+    "district": "Nanterre",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/era-2-61884469_media.immo-facile.com_office8_eraagence_1023_catalog_images_pr_p_6_1_8_8_4_4_6_9_61884469a.jpg_DATEMAJ_17_12_2026-15_54_58",
+     "https://file.bienici.com/photo/era-2-61884469_media.immo-facile.com_office8_eraagence_1023_catalog_images_pr_p_6_1_8_8_4_4_6_9_61884469b.jpg_DATEMAJ_17_12_2026-15_54_58",
+     "https://file.bienici.com/photo/era-2-61884469_media.immo-facile.com_office8_eraagence_1023_catalog_images_pr_p_6_1_8_8_4_4_6_9_61884469c.jpg_DATEMAJ_17_12_2026-15_54_58",
+     "https://file.bienici.com/photo/era-2-61884469_media.immo-facile.com_office8_eraagence_1023_catalog_images_pr_p_6_1_8_8_4_4_6_9_61884469d.jpg_DATEMAJ_17_12_2026-15_54_58"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "ERA AGENCE DU PLATEAU",
+    "published_at": "2026-12-18T17:39:05.591Z",
+    "rent_cc": 730,
+    "rooms": 1,
+    "source": "bienici",
+    "source_id": "era-2-61884469",
+    "surface_m2": 16,
+    "tags": [],
+    "title": "Appartement Nanterre 1 pièce(s) 16 m2",
+    "url": "https://www.bienici.com/annonce/era-2-61884469"
+   },
+   "notified": false,
+   "status": "active"
   },
   "bienici:gedeon-32312559": {
    "also": [],
@@ -76107,7 +76145,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": 90,
     "city": "nanterre-92",
@@ -84360,7 +84398,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": 55,
     "city": "nanterre-92",
@@ -96853,7 +96891,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -96896,7 +96934,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -96939,7 +96977,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -96982,7 +97020,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -97150,7 +97188,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -97413,7 +97451,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -99151,7 +99189,7 @@
    "also": [],
    "dup_of": "bienici:ag923443-555280502",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -99294,7 +99332,7 @@
    "also": [],
    "dup_of": "bienici:ag923443-558036212",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -99306,7 +99344,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -100802,7 +100840,7 @@
    "also": [],
    "dup_of": "bienici:ag923443-562395158",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -101686,7 +101724,7 @@
    "also": [],
    "dup_of": "bienici:ag923443-562961651",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -101695,7 +101733,7 @@
    "also": [],
    "dup_of": "bienici:ag923443-562949264",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -104599,7 +104637,7 @@
    "also": [],
    "dup_of": "bienici:ag923443-564523202",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -104608,7 +104646,7 @@
    "also": [],
    "dup_of": "bienici:ag923443-562961651",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108314,7 +108352,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-543327803",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108323,7 +108361,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-543327815",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108341,7 +108379,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506965022",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108350,7 +108388,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506965043",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108359,7 +108397,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506965124",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108368,7 +108406,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506965139",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108377,7 +108415,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506965154",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108386,7 +108424,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506964806",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108395,7 +108433,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506964812",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -108405,7 +108443,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -115556,7 +115594,7 @@
   },
   "lacartedescolocs:79z4vc": {
    "also": [],
-   "checked": "2026-12-18T12:00:47+00:00",
+   "checked": "2026-12-18T18:01:15+00:00",
    "dup_of": null,
    "first_seen": "2026-12-18T11:20:24+00:00",
    "last_seen": "2026-12-18T17:20:27+00:00",
@@ -121038,7 +121076,7 @@
   },
   "lacartedescolocs:cllh7k": {
    "also": [],
-   "checked": "2026-12-18T12:00:47+00:00",
+   "checked": "2026-12-18T18:01:15+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-18T17:20:27+00:00",
@@ -188780,7 +188818,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -188820,7 +188858,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -188903,7 +188941,7 @@
    "also": [],
    "dup_of": "immojeune:4066995",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -189484,7 +189522,7 @@
    "also": [],
    "dup_of": "immojeune:3236724",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -189494,7 +189532,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -189692,7 +189730,7 @@
    "also": [],
    "dup_of": "immojeune:3208076",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -189783,7 +189821,7 @@
    "also": [],
    "dup_of": "immojeune:3169582",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -189852,7 +189890,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -190216,7 +190254,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -190297,7 +190335,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -190377,7 +190415,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-17T04:01:08+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -190418,7 +190456,7 @@
    "also": [],
    "dup_of": "immojeune:3140373",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -190428,7 +190466,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -190583,7 +190621,7 @@
    "checked": "2026-12-18T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -190664,7 +190702,7 @@
    "also": [],
    "dup_of": "immojeune:4062439",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -190937,7 +190975,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -191145,7 +191183,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -191264,7 +191302,7 @@
    "also": [],
    "dup_of": "immojeune:3169567",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -191557,7 +191595,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -192053,7 +192091,7 @@
    "also": [],
    "dup_of": "immojeune:3305477",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -192185,7 +192223,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-14T04:01:03+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -192429,7 +192467,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -192639,7 +192677,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -193009,7 +193047,7 @@
    "also": [],
    "dup_of": "immojeune:3140380",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -193538,7 +193576,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506964806",
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -193547,7 +193585,7 @@
    "also": [],
    "dup_of": "bienici:ag752861-506964806",
    "first_seen": "2026-12-17T15:00:53+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -193557,7 +193595,7 @@
    "checked": "2026-12-18T15:00:56+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
-   "last_seen": "2026-12-18T15:00:56+00:00",
+   "last_seen": "2026-12-18T18:01:15+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
