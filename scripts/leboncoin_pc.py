@@ -1,5 +1,7 @@
 """Leboncoin from this PC's own IP. Run by hand, or via the "Run Leboncoin now" button on the desk, which opens
-this (a logement-leboncoin:// link registered once, pointing straight at this script).
+this (a logement-leboncoin:// link registered once, pointing straight at pythonw.exe running this script: no
+console window, runs quietly). Progress and the result are reported to the desk's /api/leboncoin-status instead
+of a window, so there's something to look at there rather than nothing at all.
 
 The plain API is refused by DataDome even from a clean residential IP (tested 2026-12-18), but a real, normally-
 launched Chrome clears its device check on page load, and the session cookie it earns is then accepted over
@@ -89,14 +91,31 @@ def git(*args):
     subprocess.run(["git", *args], cwd=ROOT, check=True, capture_output=True, text=True)
 
 
+def _push_token():
+    return json.load(open(os.path.join(ROOT, ".vapid.json"), encoding="utf-8"))["push_token"]
+
+
 def publish(payload):
-    token = json.load(open(os.path.join(ROOT, ".vapid.json"), encoding="utf-8"))["push_token"]
     req = urllib.request.Request(
         DESK_URL.rstrip("/") + "/api/ingest", data=json.dumps(payload).encode("utf-8"), method="POST",
-        headers={"x-push-token": token, "content-type": "application/json", "user-agent": "logement-leboncoin-pc"},
+        headers={"x-push-token": _push_token(), "content-type": "application/json", "user-agent": "logement-leboncoin-pc"},
     )
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.loads(r.read())
+
+
+def push_status(state, **fields):
+    """Tells the desk what this run is doing, so clicking the button has something to look at there instead of
+    a console window. Never lets a reporting failure break the actual run: best-effort only."""
+    body = {"state": state, "at": datetime.now(timezone.utc).isoformat(timespec="seconds"), **fields}
+    req = urllib.request.Request(
+        DESK_URL.rstrip("/") + "/api/leboncoin-status", data=json.dumps(body).encode("utf-8"), method="POST",
+        headers={"x-push-token": _push_token(), "content-type": "application/json", "user-agent": "logement-leboncoin-pc"},
+    )
+    try:
+        urllib.request.urlopen(req, timeout=10).read()
+    except Exception:
+        pass
 
 
 def main():
@@ -163,28 +182,19 @@ def main():
     out = publish(payload)
     print({k: out.get(k) for k in ("ok", "stored", "fresh", "sent")})
 
-
-class _Tee:
-    """Everything printed also lands in leboncoin_pc.log, so a run is verifiable afterward, not just trusted by eye."""
-
-    def __init__(self, *streams):
-        self.streams = streams
-
-    def write(self, s):
-        for stream in self.streams:
-            stream.write(s)
-
-    def flush(self):
-        for stream in self.streams:
-            stream.flush()
+    lbc = res["report"].get("leboncoin", {})
+    push_status(lbc.get("status", "error"), fetched=lbc.get("fetched"), kept=lbc.get("kept"), new=len(res["alerts"]))
 
 
 if __name__ == "__main__":
-    os.system("title Logement: Leboncoin (this PC)")
-    log = open(os.path.join(ROOT, "leboncoin_pc.log"), "w", encoding="utf-8")
-    sys.stdout = sys.stderr = _Tee(sys.stdout, log)
+    # Launched via pythonw.exe (the registered logement-leboncoin:// handler): there is no console at all, so
+    # sys.stdout/stderr are None by default. Everything printed goes to the log file instead, nothing is lost,
+    # just nothing pops up on screen.
+    sys.stdout = sys.stderr = open(os.path.join(ROOT, "leboncoin_pc.log"), "w", encoding="utf-8")
+    push_status("running")
     try:
         main()  # run() already reports a blocked fetch as {"status": "blocked"} without raising; an occasional
-                # challenge just shows up in the printed report above, nothing further to catch here
-    finally:
-        input("\n---- done, press enter to close ----")  # launched as a visible window: keep it open to read the result
+                # challenge just shows up in the printed report and the pushed status, nothing further to catch here
+    except Exception as e:
+        push_status("error", message=f"{type(e).__name__}: {e}"[:200])
+        raise

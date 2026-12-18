@@ -253,7 +253,7 @@ async function runRefresh() {
 }
 function openSettings() {
   $("code").value = S.token; const m = me(); $("me-name").value = m.name || ""; $("me-phone").value = m.phone || ""; $("me-visale").value = m.visale || "";
-  $("dlg").showModal(); pushRefresh(); if (S.token) { runRefresh(); cityRefresh(); }
+  $("dlg").showModal(); pushRefresh(); if (S.token) { runRefresh(); cityRefresh(); lbcStatusRefresh(); }
 }
 
 // the budget and furnished filters start from the owner's own criteria and can be loosened up to what the run collects
@@ -359,6 +359,23 @@ $("dlgsave").addEventListener("click", () => {
 $("pushbtn").addEventListener("click", pushToggle);
 $("pushtest").addEventListener("click", async () => { try { const r = await api("/api/push/test", { method: "POST" }); $("pushmsg").textContent = `Test sent to ${r.sent} of ${r.devices} device(s).`; } catch (e) { $("pushmsg").textContent = e.message; } });
 $("runbtn").addEventListener("click", async () => { try { await api("/api/run", { method: "POST" }); $("runmsg").textContent = "Run started."; $("runbtn").disabled = true; } catch (e) { $("runmsg").textContent = e.message; } });
+
+// Leboncoin (this PC): the button hands off to the OS (logement-leboncoin://), which runs it with no window;
+// this polls the desk for what that run reports, so there is something to look at instead of nothing at all.
+function renderLbcStatus(s) {
+  if (!s) { $("lbcstatus").textContent = ""; return; }
+  const when = ago(s.at);
+  $("lbcstatus").textContent =
+    s.state === "running" ? "Running…" :
+    s.state === "ok" ? `Done: ${s.fetched} found, ${s.kept} kept, ${s.new} new · ${when}` :
+    s.state === "blocked" ? `Blocked this time, try again later · ${when}` :
+    `Error: ${s.message || "unknown"} · ${when}`;
+}
+async function lbcStatusRefresh(pollMs) {
+  try { renderLbcStatus((await api("/api/leboncoin-status")).status); } catch (e) { return; }
+  if (pollMs !== undefined && pollMs < 60000) setTimeout(() => lbcStatusRefresh(pollMs + 1500), 1500);
+}
+$("lbcrun").addEventListener("click", () => setTimeout(() => lbcStatusRefresh(0), 800));
 document.addEventListener("visibilitychange", () => { if (document.hidden) ls.set("ld-lastvisit", String(Date.now())); });
 if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
 $("rank").open = window.matchMedia("(min-width: 901px)").matches; // the ranking starts folded on a phone so the listings come first
