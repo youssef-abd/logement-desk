@@ -25,9 +25,9 @@ jobs:
         env:
           DESK_URL: ${{ secrets.DESK_URL }}
           PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
-        run: python scripts/probe_lbc_routes.py relay
+        run: PYTHONPATH=. python scripts/probe_lbc_routes.py relay
       - name: Stealth browser route
         run: |
           pip install -q "scrapling[fetchers]"
           scrapling install
-          python scripts/probe_lbc_routes.py scrapling
+          PYTHONPATH=. python scripts/probe_lbc_routes.py scrapling
