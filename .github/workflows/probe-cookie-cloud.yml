@@ -1,0 +1,20 @@
+name: probe-cookie-cloud
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TEST_LBC_COOKIE: ${{ secrets.TEST_LBC_COOKIE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q curl_cffi
+      - run: python scripts/probe_cookie_cloud.py
