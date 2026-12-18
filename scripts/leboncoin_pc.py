@@ -40,6 +40,7 @@ DEBUG_PORT = 9222
 PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLeboncoinPC"), "ChromeLeboncoinPC")
 STATE_PATH = os.path.join(ROOT, "state", "seen_listings.json")
 COOKIE_PATH = os.path.join(ROOT, "leboncoin_cookie.json")  # gitignored: a device-tied session credential, not for the repo
+LOCK_PATH = os.path.join(ROOT, "leboncoin_pc.lock")
 CHROME_PATHS = (
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
     r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
@@ -77,6 +78,31 @@ def launch_chrome(playwright):
     browser = playwright.chromium.connect_over_cdp(f"http://127.0.0.1:{DEBUG_PORT}")
     browser._leboncoin_pc_proc = proc  # closed by the caller alongside the browser
     return browser
+
+
+LOCK_MAX_AGE = 180  # seconds; comfortably longer than even a slow (Chrome-fallback) run
+
+
+def acquire_lock():
+    """False if another instance is already running (a fresh lock file exists). A lock older than
+    LOCK_MAX_AGE is treated as stale (a crashed previous run left it behind), not a live instance. Without
+    this, two near-simultaneous launches (seen in testing: a double Start-Process call) race on the same
+    Chrome profile directory and debug port and both fail."""
+    try:
+        if time.time() - os.path.getmtime(LOCK_PATH) < LOCK_MAX_AGE:
+            return False
+    except OSError:
+        pass  # no lock file yet
+    with open(LOCK_PATH, "w", encoding="utf-8") as f:
+        f.write(str(os.getpid()))
+    return True
+
+
+def release_lock():
+    try:
+        os.remove(LOCK_PATH)
+    except OSError:
+        pass
 
 
 def narrowed_profile(profile):
@@ -191,6 +217,10 @@ if __name__ == "__main__":
     # sys.stdout/stderr are None by default. Everything printed goes to the log file instead, nothing is lost,
     # just nothing pops up on screen.
     sys.stdout = sys.stderr = open(os.path.join(ROOT, "leboncoin_pc.log"), "w", encoding="utf-8")
+    if not acquire_lock():
+        print("another run is already in progress; exiting")
+        push_status("error", message="another run was already in progress")
+        sys.exit(0)
     push_status("running")
     try:
         main()  # run() already reports a blocked fetch as {"status": "blocked"} without raising; an occasional
@@ -198,3 +228,5 @@ if __name__ == "__main__":
     except Exception as e:
         push_status("error", message=f"{type(e).__name__}: {e}"[:200])
         raise
+    finally:
+        release_lock()

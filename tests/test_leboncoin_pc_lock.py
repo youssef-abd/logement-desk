@@ -1,0 +1,36 @@
+"""scripts/leboncoin_pc.py is a standalone script, not part of the logement package, but its single-instance
+lock is simple, pure logic worth testing directly: a race here means two Chrome launches fight over the same
+profile directory and debug port (seen for real in testing) rather than one cleanly skipping."""
+import importlib.util
+import os
+import sys
+import time
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+spec = importlib.util.spec_from_file_location("leboncoin_pc", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts", "leboncoin_pc.py"))
+leboncoin_pc = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(leboncoin_pc)
+
+
+def test_a_second_instance_is_refused_while_the_first_lock_is_fresh(tmp_path, monkeypatch):
+    monkeypatch.setattr(leboncoin_pc, "LOCK_PATH", str(tmp_path / "x.lock"))
+    assert leboncoin_pc.acquire_lock() is True
+    assert leboncoin_pc.acquire_lock() is False  # the exact race seen in testing: a second near-simultaneous launch
+
+
+def test_an_old_lock_is_treated_as_a_crashed_previous_run_not_a_live_one(tmp_path, monkeypatch):
+    lock = tmp_path / "x.lock"
+    monkeypatch.setattr(leboncoin_pc, "LOCK_PATH", str(lock))
+    monkeypatch.setattr(leboncoin_pc, "LOCK_MAX_AGE", 0.05)
+    assert leboncoin_pc.acquire_lock() is True
+    time.sleep(0.1)
+    assert leboncoin_pc.acquire_lock() is True  # stale now: treated as a crash, not a live second instance
+
+
+def test_release_frees_it_for_the_next_run(tmp_path, monkeypatch):
+    monkeypatch.setattr(leboncoin_pc, "LOCK_PATH", str(tmp_path / "x.lock"))
+    assert leboncoin_pc.acquire_lock() is True
+    leboncoin_pc.release_lock()
+    assert leboncoin_pc.acquire_lock() is True
+    leboncoin_pc.release_lock()  # idempotent: removing an already-removed lock must not raise
+    leboncoin_pc.release_lock()
