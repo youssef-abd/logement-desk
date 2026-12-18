@@ -5,6 +5,7 @@ import { allowedUrl, relay } from "../lib/relay.js";
 test("only https urls on the allowed hosts pass", () => {
   assert.equal(allowedUrl("https://www.pap.fr/annonce/x"), "https://www.pap.fr/annonce/x");
   assert.equal(allowedUrl("https://fr.foncia.com/location/lyon-69"), "https://fr.foncia.com/location/lyon-69");
+  assert.equal(allowedUrl("https://www.leboncoin.fr/recherche?category=10"), "https://www.leboncoin.fr/recherche?category=10");
   for (const bad of ["http://www.pap.fr/x", "https://evil.test/", "https://www.pap.fr.evil.test/", "https://u:p@www.pap.fr/x", "not a url", ""]) {
     assert.equal(allowedUrl(bad), null, bad);
   }

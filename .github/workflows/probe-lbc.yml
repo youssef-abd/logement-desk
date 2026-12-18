@@ -20,4 +20,14 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
-      - run: python scripts/probe_lbc.py
+      - run: python scripts/probe_lbc.py --quick
+      - name: Relay route
+        env:
+          DESK_URL: ${{ secrets.DESK_URL }}
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+        run: python scripts/probe_lbc_routes.py relay
+      - name: Stealth browser route
+        run: |
+          pip install -q "scrapling[fetchers]"
+          scrapling install
+          python scripts/probe_lbc_routes.py scrapling

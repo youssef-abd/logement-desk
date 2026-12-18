@@ -1,6 +1,6 @@
 // A fetch relay: some listing sites refuse GitHub's servers but answer Cloudflare's, so the Python run asks the desk to fetch for it.
 // Only these hosts, only https, only GET: the relay is not an open proxy.
-export const RELAY_HOSTS = ["www.pap.fr", "fr.foncia.com"];
+export const RELAY_HOSTS = ["www.pap.fr", "fr.foncia.com", "www.leboncoin.fr"];
 
 export function allowedUrl(raw) {
   let u;
