@@ -29,10 +29,10 @@
    "last_success": "2026-12-18T19:10:28+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
-   "consecutive_failures": 4,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
+   "last_error": null,
    "last_success": "2026-12-18T18:37:10+00:00"
   },
   "logicimmo": {
@@ -149737,6 +149737,47 @@
    "notified": false,
    "status": "stale"
   },
+  "leboncoin:3310555162": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T20:25:09+00:00",
+   "last_seen": "2026-12-18T20:25:09+00:00",
+   "listing": {
+    "charges": 90.0,
+    "city": "lyon",
+    "description": "APPARTEMENT T2 50.62m2 - DAUPHINE LACASSAGNE - MEUBLE\n\nNous vous précisons qu'une pré-étude de votre dossier sera effectuée avant l'organisation d'une visite sur place. Pour déposer votre dossier, rendez-vous directement sur notre site internet, sur la page de l'annonce, via le bouton 'Déposer ma candidature sur Seventee'.\n LYON 3 - dauphine lacassagne - Situé dans un secteur calme, à proximité du tram T3 ainsi que des lignes de bus C13 et C9, venez découvrir cet agréable appartement T2 meublé s",
+    "district": "Lyon 69003",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/17/38/8d/17388d1a4046f3157529bd607a63ac946a4d40d7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/80/fb/f580fb6e1057216f36e5f46485e1d63a246306bd.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f3/9d/51/f39d51c34c0e3d0ca716efcecedbce371ae7dce1.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/44/e8/5944e84386b3e653e36b9fa25e2c9b9fd00ad6f2.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/9a/25/a4/9a25a447a3cc08c07f41f3372792cc35ef56cd5d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e8/ed/5e/e8ed5eaec39c6d2bfcdc91e0a39a699c5e7fe7e2.jpg?rule=ad-large"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "REGIE FRANCOIS GOFFIN",
+    "published_at": "2026-11-16 09:14:25",
+    "rent_cc": 830.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3310555162",
+    "surface_m2": 50.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 50 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3310555162"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3310597996": {
    "also": [],
    "dup_of": null,
@@ -163079,6 +163120,44 @@
    "notified": true,
    "status": "active"
   },
+  "leboncoin:3318070055": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T20:25:09+00:00",
+   "last_seen": "2026-12-18T20:25:09+00:00",
+   "listing": {
+    "charges": 41.0,
+    "city": "lyon",
+    "description": "Studio 1 pièce 19 m²\n\nPRENEZ VOTRE RENDEZ-VOUS : Cliquez sur 'Contacter l'agence' ou 'Envoyer un message'. Un lien vous sera envoyé par SMS et par mail afin de pré-valider votre dossier pour obtenir un rendez-vous.\n\n17 PASSAGE DES ALOUETTES\nQUARTIER GRANGE BLANCHE, PROCHE TRANSPORTS EN COMMUN (Tram T2/T5 et Metro D) ET FACULTÉS, au 1er étage avec ascenseur, découvrez ce studio, récemment rénové, composé d'une pièce de vie d'une cuisine semi-ouverte et d'une Salle d'eau avec WC .\nEau froide compr",
+    "district": "Lyon 69008",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "studio",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/90/a1/c9/90a1c9e46512603d55fa0d05547aaa4511c9013b.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b6/95/28/b695281c8c259f2a87df9d9eac963dc1f6cf6a57.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/07/6f/02/076f02742b43a915e2f814d90a6b11fd71870790.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/2d/c6/ca2dc68526962176a3991e0cb72d65bc069e0a80.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/b3/58/53b358e7e2d1d91cb6e2af2f27adac1ca18ecc8f.jpg?rule=ad-large"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "Régie Simonneau Lyon 6e",
+    "published_at": "2026-11-26 11:47:32",
+    "rent_cc": 451.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3318070055",
+    "surface_m2": 19.0,
+    "tags": [],
+    "title": "Studio 1 pièce 19 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3318070055"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3318086101": {
    "also": [],
    "dup_of": null,
@@ -163675,6 +163754,46 @@
    "notified": true,
    "status": "active"
   },
+  "leboncoin:3326894059": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T20:25:09+00:00",
+   "last_seen": "2026-12-18T20:25:09+00:00",
+   "listing": {
+    "charges": 60.0,
+    "city": "lyon",
+    "description": "Appartement 1 pièce 36 m²\n\nPREMIER CONTACT UNIQUEMENT PAR MESSAGE VIA CE SITE, MERCI DE VOTRE COMPREHENSION.\n Libre dès à présent.\n 7 rue des Trois-Maries - T1 de 36,08m2 entièrement rénové. Situé au 1er étage, dans un bâtiment classé monument historique (non soumis à DPE).\n Pour les amoureux des traboules, des vieilles pierres et des grandes hauteurs sous plafond avec belles poutres...\n Il se compose d'une spacieuse pièce à vivre avec son coin cuisine aménagée, et une salle de bains avec baigno",
+    "district": "Lyon 69005",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c2/69/91/c26991ffd8510d81236ffec017177ba7456c453d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/21/1c/8e/211c8eea38fa681c5f3de147652c76d7da967a02.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/95/5b/ac/955baccedc8d07c6cf0b2ebc7c875f6a1b57da01.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/99/cd/f7/99cdf7495b5dedc5087d23aa9ac7eb8e7817a5fe.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/8c/a5/6a/8ca56aea8a0a9c8a294cfd632f5587f1211df412.jpg?rule=ad-large"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "Rhône Patrimoine Immobilier Lyon 5",
+    "published_at": "2026-12-10 12:26:24",
+    "rent_cc": 774.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3326894059",
+    "surface_m2": 36.0,
+    "tags": [],
+    "title": "Appartement 1 pièce 36 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3326894059"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3327068258": {
    "also": [],
    "dup_of": "bienici:apimo-85030168",
@@ -163990,6 +164109,49 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "leboncoin:3328514730": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T20:25:09+00:00",
+   "last_seen": "2026-12-18T20:25:09+00:00",
+   "listing": {
+    "charges": 76.0,
+    "city": "lyon",
+    "description": "Appartement\n\nQuartier Jet d'eau, proche transport rapide - Dans résidence de 2008: 'Villapolonia' avec jardin privatif, à proximité de toutes commodités,venez visiter ce joli studio meublé disposant d'un jardin privatif. Le chauffage et l'eau chaude sont compris dans les charges.Pour visiter, merci de remplir le formulaire de contact. Ensuite vous recevrez un lien pour déposer votre dossier en ligne. Une conseillère reviendra vers vous rapidement après étude de vos documents pour programmer une ",
+    "district": "Lyon 69008",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/95/04/3d/95043dddaa8518ec4f286699f65e5599e203eae8.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c6/f5/06/c6f506734f1f1ac5b5f89235a8a59cde52424cba.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/a6/a2/fa/a6a2fa768cece51bed60959097608ec27b8c0809.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/2c/37/7f/2c377f37b76928a95821a88420282804f6be238c.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/93/1d/ca931da5259385be0f0d4a63d385a13c081c160c.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/22/98/5d/22985dce3e72444fea71a67180b5b51d78fab128.jpg?rule=ad-large"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "Lamy Lyon Part-Dieu",
+    "published_at": "2026-12-13 08:18:36",
+    "rent_cc": 617.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3328514730",
+    "surface_m2": 24.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement 1 pièce 24 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3328514730"
+   },
+   "notified": false,
+   "status": "active"
   },
   "leboncoin:3331703522": {
    "also": [],
@@ -164669,6 +164831,44 @@
     ],
     "title": "Appartement 1 pièce 40 m²",
     "url": "https://www.leboncoin.fr/ad/locations/3331845365"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331859835": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T20:25:09+00:00",
+   "last_seen": "2026-12-18T20:25:09+00:00",
+   "listing": {
+    "charges": 30.0,
+    "city": "lyon",
+    "description": "Appartement meublé de 2 pièces de 52 m² (38 m2 carrez) situé au 4ème et dernier étage, dans le quartier du clos Jouve. \nCet appartement comprend 1 chambre avec velux, et 1 salle de bain. \nLa cuisine est ouverte sur le séjour, créant un espace de vie fluide et agréable.\nChauffage électrique individuel. \nN'hésitez pas à me contacter pour plus d'informations ou de photos\nDisponible immédiatement \nTous les commerces sont à proximité\n\nAfin de limiter les visites, nous nous permettons de demander un d",
+    "district": "Lyon 69004",
+    "flags": [
+     "available_now"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b2/bf/93/b2bf933de739da155caa875142a4b373d3d5a20d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/54/72/b3/5472b32b35113ceb35e099b611e1b11ab3ac3e90.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/2a/5e/dc/2a5edc67dd92edc9f8a77b4c3fd723b799c47eca.jpg?rule=ad-large"
+    ],
+    "postal_code": "69004",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-18 20:52:37",
+    "rent_cc": 800.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3331859835",
+    "surface_m2": 52.0,
+    "tags": [],
+    "title": "Appartement quartier Clos Jouve / Chartreux",
+    "url": "https://www.leboncoin.fr/ad/locations/3331859835"
    },
    "notified": false,
    "status": "active"
