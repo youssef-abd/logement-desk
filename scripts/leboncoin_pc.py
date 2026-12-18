@@ -96,7 +96,8 @@ def main():
     deep = "--deep" in sys.argv[1:]
     from playwright.sync_api import sync_playwright
 
-    git("pull", "--rebase", "-q")  # start from what the cloud run last saved, so this merges in rather than overwrites
+    git("pull", "--rebase", "--autostash", "-q")  # start from what the cloud run last saved, so this merges in
+                                                   # rather than overwrites; autostash so a dirty tree doesn't crash this
     profile = narrowed_profile(load_profile())
     state = store.load(STATE_PATH)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")

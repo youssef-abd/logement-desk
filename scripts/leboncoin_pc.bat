@@ -1,7 +1,11 @@
 @echo off
-rem Task Scheduler entry point: runs leboncoin_pc.py with the project's own venv, logging each cycle so a
-rem failure (occasional DataDome challenge, a dead git credential, Chrome not launching) is diagnosable
-rem later rather than silently vanishing. Logs rotate by just keeping the last run's output, not accumulating.
+rem Launched by clicking "Run Leboncoin now" on the desk page (a registered logement-leboncoin:// URL handler,
+rem set up once). Logs to leboncoin_pc.log so a run is verifiable afterward, not just trusted by eye, and also
+rem prints it to the console right away since you're watching this one live.
 cd /d "%~dp0.."
-"%~dp0..\.venv\Scripts\python.exe" "%~dp0leboncoin_pc.py" >> "%~dp0..\leboncoin_pc.log" 2>&1
-echo ---- %date% %time% ---- >> "%~dp0..\leboncoin_pc.log"
+title Logement: Leboncoin (this PC)
+"%~dp0..\.venv\Scripts\python.exe" "%~dp0leboncoin_pc.py" > "%~dp0..\leboncoin_pc.log" 2>&1
+type "%~dp0..\leboncoin_pc.log"
+echo.
+echo ---- done, press any key to close ----
+pause >nul
