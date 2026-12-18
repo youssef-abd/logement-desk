@@ -1,4 +1,5 @@
 import json
+import os
 import time
 
 from ..errors import Blocked, DriftError
@@ -45,6 +46,21 @@ def parse_ad(ad, max_photos):
 
 
 def fetch(profile):
+    """Tries the cookie shared from the PC's last real-Chrome refresh first (the LBC_COOKIE secret, set only
+    when the owner's own click on the desk button actually minted a fresh one — a human decides every time a
+    credential reaches here, there is no schedule). A cookie earned on a residential IP was confirmed, 2026-12-
+    18, to still be accepted when replayed from here. Falls back to the plain client when there is no shared
+    cookie yet, or DataDome no longer accepts it (rarely works on its own, but harmless to still try)."""
+    cookie = os.environ.get("LBC_COOKIE")
+    if cookie:
+        try:
+            return fetch_with_cached_cookie(cookie, profile)
+        except Blocked:
+            pass  # the shared cookie is stale and nothing has refreshed it since: fall through to the plain client
+    return _fetch_plain(profile)
+
+
+def _fetch_plain(profile):
     import lbc
     from lbc.exceptions import DatadomeError, RequestError
 

@@ -31,6 +31,7 @@ jobs:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       DESK_URL: ${{ secrets.DESK_URL }}
       PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+      LBC_COOKIE: ${{ secrets.LBC_COOKIE }}  # shared only when the owner's own PC-button click mints a fresh one; unset is fine, Leboncoin falls back to its usual (mostly-blocked) plain call
       PYTHONUTF8: "1"
     steps:
       - uses: actions/checkout@v4

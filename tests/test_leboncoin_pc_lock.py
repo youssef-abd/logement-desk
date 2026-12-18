@@ -34,3 +34,19 @@ def test_release_frees_it_for_the_next_run(tmp_path, monkeypatch):
     assert leboncoin_pc.acquire_lock() is True
     leboncoin_pc.release_lock()  # idempotent: removing an already-removed lock must not raise
     leboncoin_pc.release_lock()
+
+
+def test_push_cookie_secret_reads_the_cookie_and_shells_out_to_gh(tmp_path, monkeypatch):
+    cookie_path = tmp_path / "cookie.json"
+    cookie_path.write_text('{"cookie": "datadome=abc123"}', encoding="utf-8")
+    monkeypatch.setattr(leboncoin_pc, "COOKIE_PATH", str(cookie_path))
+    calls = []
+    monkeypatch.setattr(leboncoin_pc.subprocess, "run", lambda *a, **k: calls.append((a, k)))
+    leboncoin_pc.push_cookie_secret()
+    assert calls[0][0][0] == ["gh", "secret", "set", "LBC_COOKIE", "-R", leboncoin_pc.GITHUB_REPO]
+    assert calls[0][1]["input"] == "datadome=abc123"
+
+
+def test_push_cookie_secret_is_best_effort_and_never_raises(tmp_path, monkeypatch):
+    monkeypatch.setattr(leboncoin_pc, "COOKIE_PATH", str(tmp_path / "missing.json"))
+    leboncoin_pc.push_cookie_secret()  # no cookie file at all: must not raise

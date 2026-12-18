@@ -219,3 +219,26 @@ def test_fetch_via_browser_saves_the_cookie_it_earned_only_when_asked_to():
     assert saved == ["datadome=abc"]  # FakeContext.cookies() below returns this fixed cookie
     page2 = FakePage(answers=[answer(raw_ad("1"))])
     leboncoin.fetch_via_browser(profile(), lambda: FakeBrowser(page2))  # no save_cookie given: must not raise
+
+
+# ---- fetch(): the cloud run's normal entry point now tries a cookie shared from the PC first ----
+
+def test_fetch_uses_the_shared_cookie_when_present_and_never_touches_the_plain_client(monkeypatch):
+    monkeypatch.setenv("LBC_COOKIE", "datadome=shared")
+    seen = []
+    monkeypatch.setattr(leboncoin, "fetch_with_cached_cookie", lambda cookie, prof: seen.append(cookie) or ["x"])
+    monkeypatch.setattr(leboncoin, "_fetch_plain", lambda prof: pytest.fail("the plain client must not run while the shared cookie works"))
+    assert leboncoin.fetch(profile()) == ["x"] and seen == ["datadome=shared"]
+
+
+def test_fetch_falls_back_to_the_plain_client_when_the_shared_cookie_is_stale_or_absent(monkeypatch):
+    monkeypatch.setenv("LBC_COOKIE", "datadome=stale")
+    def blocked(cookie, prof):
+        raise errors.Blocked("datadome")
+    monkeypatch.setattr(leboncoin, "fetch_with_cached_cookie", blocked)
+    monkeypatch.setattr(leboncoin, "_fetch_plain", lambda prof: ["fallback"])
+    assert leboncoin.fetch(profile()) == ["fallback"]
+
+    monkeypatch.delenv("LBC_COOKIE", raising=False)  # no secret shared yet at all
+    monkeypatch.setattr(leboncoin, "fetch_with_cached_cookie", lambda cookie, prof: pytest.fail("no cookie to try"))
+    assert leboncoin.fetch(profile()) == ["fallback"]

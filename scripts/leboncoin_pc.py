@@ -36,6 +36,7 @@ from logement.run import run  # noqa: E402
 from logement.sources import leboncoin  # noqa: E402
 
 DESK_URL = os.environ.get("DESK_URL", "https://logement-3168d2.pages.dev")
+GITHUB_REPO = "youssef-abd/logement-desk"
 DEBUG_PORT = 9222
 PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLeboncoinPC"), "ChromeLeboncoinPC")
 STATE_PATH = os.path.join(ROOT, "state", "seen_listings.json")
@@ -144,6 +145,19 @@ def push_status(state, **fields):
         pass
 
 
+def push_cookie_secret():
+    """Shares the just-refreshed cookie with the cloud run, so its next 10-minute pass can also use it
+    instead of the usual (mostly-blocked) plain call. Only called when this PC run actually made Chrome
+    mint a fresh one (see main()): a human clicking the button is what puts a credential in the cloud,
+    never a schedule. Best-effort, like push_status."""
+    try:
+        cookie = json.load(open(COOKIE_PATH, encoding="utf-8"))["cookie"]
+        subprocess.run(["gh", "secret", "set", "LBC_COOKIE", "-R", GITHUB_REPO], input=cookie,
+                        capture_output=True, text=True, check=True)
+    except Exception as e:
+        print(f"could not share the cookie with the cloud run: {e}")
+
+
 def main():
     deep = "--deep" in sys.argv[1:]
 
@@ -157,6 +171,7 @@ def main():
     # longer accepts it): most runs instead reuse the cookie from the last real visit over plain HTTP, in
     # under a second. `launched` records what (if anything) got started, so it's torn down correctly below.
     launched = {}
+    cookie_mtime_before = os.path.getmtime(COOKIE_PATH) if os.path.exists(COOKIE_PATH) else None
 
     def lazy_launch_chrome():
         from playwright.sync_api import sync_playwright
@@ -177,6 +192,10 @@ def main():
             finally:
                 launched["browser"]._leboncoin_pc_proc.terminate()
                 launched["pw_cm"].__exit__(None, None, None)
+
+    cookie_mtime_after = os.path.getmtime(COOKIE_PATH) if os.path.exists(COOKIE_PATH) else None
+    if cookie_mtime_after is not None and cookie_mtime_after != cookie_mtime_before:
+        push_cookie_secret()
 
     for name, r in res["report"].items():
         extra = f" fetched={r['fetched']} kept={r['kept']}" if r["status"] == "ok" else ""
