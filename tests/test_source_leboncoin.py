@@ -1,3 +1,4 @@
+import json
 from types import SimpleNamespace as NS
 
 from logement.sources.leboncoin import parse_ad
@@ -103,6 +104,9 @@ class FakeContext:
     def new_page(self):
         return self._page
 
+    def cookies(self, url):
+        return [{"name": "datadome", "value": "abc"}]
+
 
 class FakeBrowser:
     def __init__(self, page):
@@ -170,3 +174,48 @@ def test_a_changed_response_shape_is_reported_as_drift_not_silently_zero():
     page = FakePage(answers=[{"status": 200, "text": "not json"}])
     with pytest.raises(errors.DriftError):
         leboncoin.fetch_via_browser(profile(), lambda: FakeBrowser(page))
+
+
+# ---- cookie cache: a fast path that skips Chrome when the last cookie still works ----
+
+def test_cached_cookie_path_never_touches_the_browser_when_it_still_works(tmp_path, monkeypatch):
+    cookie_path = tmp_path / "cookie.json"
+    cookie_path.write_text(json.dumps({"cookie": "datadome=abc"}))
+    calls = []
+
+    def fake_fetch(cookie, prof):
+        calls.append(cookie)
+        import lbc
+        return [leboncoin.parse_ad(lbc.Ad._build(raw_ad("1"), client=None), 3)]
+    monkeypatch.setattr(leboncoin, "fetch_with_cached_cookie", fake_fetch)
+
+    def must_not_launch():
+        pytest.fail("Chrome must not launch while the cached cookie still works")
+    out = leboncoin.fetch_fast(profile(), must_not_launch, str(cookie_path))
+    assert [l.source_id for l in out] == ["1"] and calls == ["datadome=abc"]
+
+
+def test_a_missing_or_expired_cookie_falls_back_to_the_browser_and_saves_a_fresh_one(tmp_path, monkeypatch):
+    cookie_path = tmp_path / "cookie.json"  # does not exist yet: no cached cookie at all
+
+    def always_blocked(cookie, prof):
+        raise errors.Blocked("datadome")
+    monkeypatch.setattr(leboncoin, "fetch_with_cached_cookie", always_blocked)
+    page = FakePage(answers=[answer(raw_ad("1"))])
+    out = leboncoin.fetch_fast(profile(), lambda: FakeBrowser(page), str(cookie_path))
+    assert [l.source_id for l in out] == ["1"]
+    assert json.loads(cookie_path.read_text())["cookie"]  # fetch_via_browser's save_cookie wrote a fresh one
+
+    cookie_path.write_text(json.dumps({"cookie": "stale"}))  # now a cookie exists but DataDome no longer accepts it
+    page2 = FakePage(answers=[answer(raw_ad("2"))])
+    out2 = leboncoin.fetch_fast(profile(), lambda: FakeBrowser(page2), str(cookie_path))
+    assert [l.source_id for l in out2] == ["2"]
+
+
+def test_fetch_via_browser_saves_the_cookie_it_earned_only_when_asked_to():
+    page = FakePage(answers=[answer(raw_ad("1"))])
+    saved = []
+    leboncoin.fetch_via_browser(profile(), lambda: FakeBrowser(page), save_cookie=saved.append)
+    assert saved == ["datadome=abc"]  # FakeContext.cookies() below returns this fixed cookie
+    page2 = FakePage(answers=[answer(raw_ad("1"))])
+    leboncoin.fetch_via_browser(profile(), lambda: FakeBrowser(page2))  # no save_cookie given: must not raise

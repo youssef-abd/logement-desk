@@ -1,9 +1,14 @@
-"""Leboncoin from this PC's own IP, meant to run on a schedule (Task Scheduler, "wake the computer to run this
-task"). The plain API is refused by DataDome even from a clean residential IP (tested 2026-12-18), but a real,
-normally-launched Chrome clears its device check on page load; logement.sources.leboncoin.fetch_via_browser then
-runs our own search as an in-page fetch, which carries that page's cookie. Reuses the exact same dedupe/state/
-alert pipeline as the cloud run (a narrowed profile with only Leboncoin enabled): nothing about the other 7
-sources is touched, and listings merge in rather than replace what the cloud side has already stored there.
+"""Leboncoin from this PC's own IP. Run by hand, or via the "Run Leboncoin now" button on the desk, which opens
+this (a logement-leboncoin:// link registered once, pointing straight at this script).
+
+The plain API is refused by DataDome even from a clean residential IP (tested 2026-12-18), but a real, normally-
+launched Chrome clears its device check on page load, and the session cookie it earns is then accepted over
+plain HTTP too (curl_cffi, the safari_ios TLS profile — the chrome profile with the same cookie was refused;
+tested 2026-12-18). So most runs cost no Chrome launch at all: leboncoin.fetch_fast tries the cookie cached from
+the last real visit first, and only falls back to a fresh Chrome visit when there is none yet or it stopped
+working. Reuses the exact same dedupe/state/alert pipeline as the cloud run (a narrowed profile with only
+Leboncoin enabled): nothing about the other 7 sources is touched, and listings merge in rather than replace what
+the cloud side has already stored there.
 
 Usage: python scripts/leboncoin_pc.py [--deep]
 Needs: Chrome installed, this checkout's profile.json and .vapid.json (both private, already on this machine),
@@ -32,6 +37,7 @@ DESK_URL = os.environ.get("DESK_URL", "https://logement-3168d2.pages.dev")
 DEBUG_PORT = 9222
 PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLeboncoinPC"), "ChromeLeboncoinPC")
 STATE_PATH = os.path.join(ROOT, "state", "seen_listings.json")
+COOKIE_PATH = os.path.join(ROOT, "leboncoin_cookie.json")  # gitignored: a device-tied session credential, not for the repo
 CHROME_PATHS = (
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
     r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
@@ -95,7 +101,6 @@ def publish(payload):
 
 def main():
     deep = "--deep" in sys.argv[1:]
-    from playwright.sync_api import sync_playwright
 
     git("pull", "--rebase", "--autostash", "-q")  # start from what the cloud run last saved, so this merges in
                                                    # rather than overwrites; autostash so a dirty tree doesn't crash this
@@ -103,18 +108,30 @@ def main():
     state = store.load(STATE_PATH)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
-    with sync_playwright() as p:
-        browser = None
-        try:
-            browser = launch_chrome(p)
-            fetcher = lambda prof: leboncoin.fetch_via_browser(prof, lambda: browser)  # noqa: E731
-            res = run(profile, state, now, fetchers={"leboncoin": fetcher}, deep=deep)
-        finally:
-            if browser is not None:
-                try:
-                    browser.close()
-                finally:
-                    browser._leboncoin_pc_proc.terminate()
+    # Chrome only actually launches if fetch_fast decides it needs to (no cached cookie yet, or DataDome no
+    # longer accepts it): most runs instead reuse the cookie from the last real visit over plain HTTP, in
+    # under a second. `launched` records what (if anything) got started, so it's torn down correctly below.
+    launched = {}
+
+    def lazy_launch_chrome():
+        from playwright.sync_api import sync_playwright
+
+        pw_cm = sync_playwright()
+        pw = pw_cm.__enter__()
+        launched["pw_cm"] = pw_cm
+        launched["browser"] = launch_chrome(pw)
+        return launched["browser"]
+
+    try:
+        fetcher = lambda prof: leboncoin.fetch_fast(prof, lazy_launch_chrome, COOKIE_PATH)  # noqa: E731
+        res = run(profile, state, now, fetchers={"leboncoin": fetcher}, deep=deep)
+    finally:
+        if "browser" in launched:
+            try:
+                launched["browser"].close()
+            finally:
+                launched["browser"]._leboncoin_pc_proc.terminate()
+                launched["pw_cm"].__exit__(None, None, None)
 
     for name, r in res["report"].items():
         extra = f" fetched={r['fetched']} kept={r['kept']}" if r["status"] == "ok" else ""
