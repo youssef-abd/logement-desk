@@ -29,10 +29,10 @@
    "last_success": "2026-12-18T19:10:28+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
-   "consecutive_failures": 1,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
+   "last_error": null,
    "last_success": "2026-12-18T18:37:10+00:00"
   },
   "logicimmo": {
@@ -163207,6 +163207,42 @@
    "last_seen": "2026-12-11T17:10:25+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "leboncoin:3319023493": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T20:31:27+00:00",
+   "last_seen": "2026-12-18T20:31:27+00:00",
+   "listing": {
+    "charges": 35.0,
+    "city": "lyon",
+    "description": "Je propose en location ce studio meublé de 31 m² situé au 4ème étage d'un immeuble de 7 étages, dans le 6eme arrondissement de Lyon. Construction récente, ce bien offre un espace de vie lumineux et agréable.\nCe studio comprend une pièce principale, une salle de bain et une cuisine équipée. L'appartement bénéficie d'une belle luminosité et d'une exposition sud, offrant une ambiance chaleureuse et accueillante.\n- Construction récente\n- Ascenseur\n- Interphone\n- Orientation sud\n- Accès à un jardin\n-",
+    "district": "Lyon 69006",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/6f/03/17/6f031718a024301bcf5bf03138b1eb67d1c6cd70.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/37/b0/47/37b0474b7b492961143e14ec8e3be4096c4bb8b7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fa/4f/27/fa4f27557b6a78314e6f6beeb186e6a49a4ebdcb.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-11-27 21:29:35",
+    "rent_cc": 835.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3319023493",
+    "surface_m2": 31.0,
+    "tags": [],
+    "title": "Location T1",
+    "url": "https://www.leboncoin.fr/ad/locations/3319023493"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3320725098": {
