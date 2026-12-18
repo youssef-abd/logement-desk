@@ -29,10 +29,10 @@
    "last_success": "2026-12-18T19:10:28+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
-   "consecutive_failures": 4,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
+   "last_error": null,
    "last_success": "2026-12-18T18:37:10+00:00"
   },
   "logicimmo": {
@@ -141579,7 +141579,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-22T14:10:18+00:00",
-   "last_seen": "2026-11-22T14:10:18+00:00",
+   "last_seen": "2026-12-18T19:34:47+00:00",
    "listing": {
     "charges": 50.0,
     "city": "lyon",
@@ -141612,7 +141612,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/2915295735"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3123750094": {
    "also": [],
@@ -148165,6 +148165,47 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "leboncoin:3307624905": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T19:34:47+00:00",
+   "last_seen": "2026-12-18T19:34:47+00:00",
+   "listing": {
+    "charges": 49.0,
+    "city": "lyon",
+    "description": "LYON 7ème/Garibaldi\nVotre agence Century 21 Part-Dieu vous propose à Lyon 7, à deux pas de la station de métro Garibaldi (ligne D), au coeur d'une petite rue calme, un appartement de type 2 en location meublée avec 2 balcons. Vous apprécierez la luminosité et le parfait état de ce bien situé dans un immeuble récent offrant un séjour s'ouvrant sur la cuisine équipée avec accès aux balcons, sa chambre avec salle d'eau attenante et ses WC séparés.\nDPE EN COURS\nLes informations sur les risques auxqu",
+    "district": "Lyon 69007",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ef/0b/6a/ef0b6af64a4512b99ceffbaa75013315e154b061.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/74/cd/a8/74cda8b476cabdefb29d5afa9d7f528b2732cff8.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/0c/4d/20/0c4d2082685c485ca2f7948860a4b56ed85ad7e6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c6/a0/cd/c6a0cd0496f83d7c55dc2c091970a4888efd69f9.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/57/84/91/578491ab488d103db88fd22e9a3f774067cdc724.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/5b/51/53/5b5153d8decbbcafa1f76980aec417ccc1ed0773.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "CENTURY 21 PART DIEU",
+    "published_at": "2026-11-12 05:14:42",
+    "rent_cc": 960.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3307624905",
+    "surface_m2": 43.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 43 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3307624905"
+   },
+   "notified": false,
+   "status": "active"
   },
   "leboncoin:3307699289": {
    "also": [],
@@ -163050,6 +163091,50 @@
    "notified": false,
    "status": "stale"
   },
+  "leboncoin:3320726096": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T19:34:47+00:00",
+   "last_seen": "2026-12-18T19:34:47+00:00",
+   "listing": {
+    "charges": 60.0,
+    "city": "lyon",
+    "description": "Appartement 1 pièce 14 m²\n\nRue Bechevelin 69007 Lyon - Quartier Guillotière \n Appartement meublé, refait, au 3ème et dernier étage d'un immeuble sécurisé comprenant une pièce de vie avec coin nuit, une cuisine meublée neuve avec plaque de cuisson, frigo, machine à laver. \n Une salle de bains avec WC.\n Appartement climatisé. \n Eau et électricité individuels. \n Disponible immédiatement \n Loyer : 600 EUR + 60EUR de charges d'immeuble \n Dépôt de garantie : 1 200EUR \n Honoraires agence : 380EUR \n\nSur",
+    "district": "Lyon 69007",
+    "flags": [
+     "agency_fees",
+     "available_now"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3e/28/59/3e2859cdafbd5fef2803678dcc37728d79dca5e0.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/30/06/25/300625126fa57ae7118e8f87edd1f3c4bf15c392.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/da/c0/a5/dac0a5797cb213822d8a97dc09d291668eec21e4.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f6/e2/68/f6e268c89c2d56aa6dd83c5a32323f8ab2222943.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/55/4c/00/554c007ae00b2240bb0a5ab58a0fa1adee67e4a3.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f1/42/77/f142775e9e53715da277a5c4981ccf016599d246.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "REGIE CASTAN-MARCILLAT",
+    "published_at": "2026-11-30 12:13:49",
+    "rent_cc": 660.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3320726096",
+    "surface_m2": 14.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement 1 pièce 14 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3320726096"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3320782716": {
    "also": [],
    "dup_of": null,
@@ -164304,6 +164389,207 @@
     "tags": [],
     "title": "F2 vue sur place Jean Jaurès",
     "url": "https://www.leboncoin.fr/ad/locations/3331828859"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331829243": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T19:34:47+00:00",
+   "last_seen": "2026-12-18T19:34:47+00:00",
+   "listing": {
+    "charges": 35.0,
+    "city": "lyon",
+    "description": "Au coeur de la Croix-Rousse, appartement de type 2 dénommée GREGE entièrement meublé et équipée situé au rdc, dans un immeuble neuf en copropriété  de 5 étages. \nCet appartement moderne d'environ 32  m² est agencé pour vous offrir intimité, praticité et convivialité. Il se compose d’une entrée directe sur une grande pièce à vivre de 17 m² avec cuisine ouverte, aménagée et entièrement équipée, d’une chambre avec coin bureau de 10 m² avec placards sur mesure et sa salle de douche attenante, d’un W",
+    "district": "Lyon 69004",
+    "flags": [
+     "charges_hc",
+     "garant"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fb/a1/d5/fba1d599bbcacf29aef3cd28c38397b87b7e9fb7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/86/4f/c2/864fc23b9486050c0a413223e5faca2a1f8660da.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b8/9d/69/b89d69ce72587683a8838aa147c0c7a26bcafce1.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/af/6d/87/af6d8708ae65350383a55472ca2812da32620898.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1e/3c/7d/1e3c7db7eb587f0d37780d14486405caea07201f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/a9/94/53a994550f329f16831b75d4b2723536026fda51.jpg?rule=ad-large"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "ASSET MDB",
+    "published_at": "2026-12-18 19:37:20",
+    "rent_cc": 820.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3331829243",
+    "surface_m2": 32.0,
+    "tags": [],
+    "title": "Très joli T2 meublé belles prestations quartier Croix Rousse LYON",
+    "url": "https://www.leboncoin.fr/ad/locations/3331829243"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331831095": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T19:34:47+00:00",
+   "last_seen": "2026-12-18T19:34:47+00:00",
+   "listing": {
+    "charges": 50.0,
+    "city": "lyon",
+    "description": "A saisir Studette au coeur du 6 ème, au pied du métro MASSENA. Dans immeuble de standing style art déco avec interphone, caméras.\nla studette est meublée. Le loyer est de 450 euros CC.\nen étage élevé avec ascenseur.\nChauffage collectif et l eau froide est compris dans les charges.\nIdéale pour les étudiants.\nLibre au 01/01/2027 possible avant",
+    "district": "Lyon 69006",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/7d/65/51/7d655109f75dbab68b7b45bebf9edecfa948b837.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-18 19:42:22",
+    "rent_cc": 450.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3331831095",
+    "surface_m2": 12.0,
+    "tags": [],
+    "title": "A saisir Studette Massena",
+    "url": "https://www.leboncoin.fr/ad/locations/3331831095"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331833608": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T19:34:47+00:00",
+   "last_seen": "2026-12-18T19:34:47+00:00",
+   "listing": {
+    "charges": 0.0,
+    "city": "lyon",
+    "description": "Location d'un appartement T2 meublé de 27 m2.\nTerrasse fermée en rez-de-jardin, jardin d'immeuble fermé et sécurisé.\nParking privatif en sous-sol.\nRésidence calme située dans le 8e à proximité du Bachut et de toutes\nles commodités (bus, métro, tram, commerces et autres distractions,\nUniversité Lyon 3, IAE, La Martinière Monplaisir, le tout à quelques minutes).\nSéjour avec bureau, table, canapé convertible, chaises, placard, bibliothèque.\nPartie cuisine équipée avec plaque vitrocéramique, micro-o",
+    "district": "Lyon 69008",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/bf/2e/40/bf2e40802d97214ee01ec687be00aa8cc5ce6017.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/df/9e/9c/df9e9ceae72d54544295c51dabf01e6b8d164ef7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/92/07/fb/9207fbff49f070025a0e1f5afebbe513a0cde8f4.jpg?rule=ad-large"
+    ],
+    "postal_code": "69008",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-18 19:47:05",
+    "rent_cc": 920.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3331833608",
+    "surface_m2": 27.0,
+    "tags": [],
+    "title": "Appartement T2 meublé, rez-de-jardin, garage",
+    "url": "https://www.leboncoin.fr/ad/locations/3331833608"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331844996": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T19:34:47+00:00",
+   "last_seen": "2026-12-18T19:34:47+00:00",
+   "listing": {
+    "charges": 70.0,
+    "city": "lyon",
+    "description": "Appartement / 2 pièces 58.22 m2\n\nRésidence quartier Vieux Lyon - Charme de l'ancien - 5 minutes à pied de la gare Saint Paul -      In'li Aura vous propose un 2 PIECES en location de 58 M², Montée Saint Barthélémy Lyon 05, au 2 ème étage avec ascenseur, stationnement sur la voie publique, une cave , il se compose de :\n\n- Une cuisine ouverte, meublée et équipée d'une plaque de cuisson et d'une hotte\n- Une pièce de vie\n- Une chambre avec un placard de rangement\n- Une salle de bain avec une douche ",
+    "district": "Lyon 69005",
+    "flags": [
+     "agency_fees_no",
+     "garant_no",
+     "visale"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/6d/4b/08/6d4b08632eec70e061a3149af324a9fad54e8478.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/44/5a/79445afc88763854f201309d8352a9ed37b1c48a.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/a5/f8/cc/a5f8cc4439bf17a7d98e6f534e1a979542141ad8.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/48/9f/02/489f026afdbc090388223a3f0e41bd0fc7b45c1c.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b4/a1/5e/b4a15e7587480ed724231de51cb281a0a67afdd2.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/bf/f5/b5bff5fb4a40949de48d588c743f5c091ea7aa22.jpg?rule=ad-large"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "in’li Aura",
+    "published_at": "2026-12-18 20:14:36",
+    "rent_cc": 820.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3331844996",
+    "surface_m2": 58.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 58 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3331844996"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331845365": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-18T19:34:47+00:00",
+   "last_seen": "2026-12-18T19:34:47+00:00",
+   "listing": {
+    "charges": 50.0,
+    "city": "lyon",
+    "description": "Appartement 1 pièce 40 m²\n\nT1 40m² avec terrasse 69007 LYON - FLEUR DE MAY, 28 rue Camille Roy, T1 de 40.00m² comprenant une entrée avec placard, une grande pièce à vivre ouvrant sur une terrasse, un espace cuisine, une salle de bains (baignoire et meuble sur vasque), un wc séparé. Chauffage individuel gaz. Libre mi janvier.\nMerci de déposer votre dossier de candidature sur Oralia, nous vous contacterons pour une visite. \n Loyer de 637,00 euros par mois charges comprises dont 50,00 euros par moi",
+    "district": "Lyon 69007",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/8b/a0/01/8ba00190db185bf3b625ce57387cedd83f642b9a.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/77/f1/5d/77f15d6471b61ba225d09bc256339a92b536d0d6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/72/5f/b0/725fb0811b35fbda58d170a4170eb3eafde02a72.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1d/39/f0/1d39f04b5ab37b0ed1f8eee941be94fdc3b87ca4.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/7a/d4/07/7ad40746f7a3a81459ba36164ba479a9c32df476.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/0d/d4/e0/0dd4e02372fd29e47829039317bade76fbf67c28.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SOGELEM",
+    "published_at": "2026-12-18 20:15:26",
+    "rent_cc": 637.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3331845365",
+    "surface_m2": 40.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement 1 pièce 40 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3331845365"
    },
    "notified": false,
    "status": "active"
