@@ -19,6 +19,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)  # launched from a registered logement-leboncoin:// link: the working directory is whatever Windows started it in
 sys.path.insert(0, ROOT)
 
 from logement import store  # noqa: E402
@@ -146,6 +147,27 @@ def main():
     print({k: out.get(k) for k in ("ok", "stored", "fresh", "sent")})
 
 
+class _Tee:
+    """Everything printed also lands in leboncoin_pc.log, so a run is verifiable afterward, not just trusted by eye."""
+
+    def __init__(self, *streams):
+        self.streams = streams
+
+    def write(self, s):
+        for stream in self.streams:
+            stream.write(s)
+
+    def flush(self):
+        for stream in self.streams:
+            stream.flush()
+
+
 if __name__ == "__main__":
-    main()  # run() already reports a blocked fetch as {"status": "blocked"} without raising; an occasional
-             # challenge just shows up in the printed report above, nothing further to catch here
+    os.system("title Logement: Leboncoin (this PC)")
+    log = open(os.path.join(ROOT, "leboncoin_pc.log"), "w", encoding="utf-8")
+    sys.stdout = sys.stderr = _Tee(sys.stdout, log)
+    try:
+        main()  # run() already reports a blocked fetch as {"status": "blocked"} without raising; an occasional
+                # challenge just shows up in the printed report above, nothing further to catch here
+    finally:
+        input("\n---- done, press enter to close ----")  # launched as a visible window: keep it open to read the result
