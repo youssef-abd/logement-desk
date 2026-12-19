@@ -1,5 +1,6 @@
-"""Leboncoin AND SeLoger from this PC's own IP, in one run (SeLoger joined 2026-12-19: same DataDome cookie flow, so one
-button refreshes both). Run by hand, or via the "Refresh Leboncoin + SeLoger" button on the desk, which opens
+"""Leboncoin, SeLoger AND Logic-Immo from this PC's own IP, in one run (SeLoger joined 2026-12-19: same DataDome
+cookie flow; Logic-Immo joined the same day once its own plain request stopped working and needed the same fix).
+Run by hand, or via the "Refresh Leboncoin + SeLoger" button on the desk, which opens
 this (a logement-leboncoin:// link registered once, pointing straight at pythonw.exe running this script: no
 console window, runs quietly). Progress and the result are reported to the desk's /api/leboncoin-status instead
 of a window, so there's something to look at there rather than nothing at all.
@@ -34,7 +35,7 @@ from logement import store  # noqa: E402
 from logement.config import load_profile  # noqa: E402
 from logement.export import build_payload  # noqa: E402
 from logement.run import run  # noqa: E402
-from logement.sources import leboncoin, seloger  # noqa: E402
+from logement.sources import leboncoin, logicimmo, seloger  # noqa: E402
 
 DESK_URL = os.environ.get("DESK_URL", "https://logement-3168d2.pages.dev")
 GITHUB_REPO = "youssef-abd/logement-desk"
@@ -45,7 +46,10 @@ COOKIE_PATH = os.path.join(ROOT, "leboncoin_cookie.json")  # gitignored: a devic
 SELOGER_PORT = 9223  # its own port and profile, same as scripts/seloger_pc.py: the two sites never share a Chrome
 SELOGER_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeSelogerPC"), "ChromeSelogerPC2")  # new folder 2026-12-19: the first one carried flagged sessions from testing
 SELOGER_COOKIE_PATH = os.path.join(ROOT, "seloger_cookie.json")  # gitignored too
-PC_SOURCES = ("leboncoin", "seloger")  # what this run collects; every other source is left to the cloud run
+LOGICIMMO_PORT = 9224  # its own port and profile: no automated navigation needed here (unlike SeLoger), so it shares leboncoin's simple pattern
+LOGICIMMO_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLogicImmoPC"), "ChromeLogicImmoPC")
+LOGICIMMO_COOKIE_PATH = os.path.join(ROOT, "logicimmo_cookie.json")  # gitignored too
+PC_SOURCES = ("leboncoin", "seloger", "logicimmo")  # what this run collects; every other source is left to the cloud run
 LOCK_PATH = os.path.join(ROOT, "leboncoin_pc.lock")
 CHROME_PATHS = (
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -166,7 +170,7 @@ def push_cookie_secret(secret="LBC_COOKIE", path=None):
 
 def summarize(report, new):
     """One desk status for the two sites: ok when at least one got through; the message says how each did."""
-    names = {"leboncoin": "Leboncoin", "seloger": "SeLoger"}
+    names = {"leboncoin": "Leboncoin", "seloger": "SeLoger", "logicimmo": "Logic-Immo"}
     rows = {n: report.get(n, {}) for n in names}
     parts = [f"{names[n]}: {r['status']} {r['kept']}/{r['fetched']}" if r.get("status") == "ok" else f"{names[n]}: {r.get('status', 'error')}"
              for n, r in rows.items()]
@@ -190,7 +194,7 @@ def main():
     # under a second. `launched` records what (if anything) got started, so it's torn down correctly below.
     launched = {}
     mtime = lambda p: os.path.getmtime(p) if os.path.exists(p) else None  # noqa: E731
-    before = {"leboncoin": mtime(COOKIE_PATH), "seloger": mtime(SELOGER_COOKIE_PATH)}
+    before = {"leboncoin": mtime(COOKIE_PATH), "seloger": mtime(SELOGER_COOKIE_PATH), "logicimmo": mtime(LOGICIMMO_COOKIE_PATH)}
 
     def lazy_launcher(key, port, profile_dir, start_url="about:blank", settle=0):
         def launch():
@@ -209,7 +213,8 @@ def main():
     try:
         lbc = lambda prof: leboncoin.fetch_fast(prof, lazy_launcher("leboncoin", DEBUG_PORT, PROFILE_DIR), COOKIE_PATH)  # noqa: E731
         sl = lambda prof: seloger.fetch_fast(prof, lazy_launcher("seloger", SELOGER_PORT, SELOGER_PROFILE_DIR, seloger_start_url, settle=15), SELOGER_COOKIE_PATH)  # noqa: E731
-        res = run(profile, state, now, fetchers={"leboncoin": lbc, "seloger": sl}, deep=deep)
+        li = lambda prof: logicimmo.fetch_fast(prof, lazy_launcher("logicimmo", LOGICIMMO_PORT, LOGICIMMO_PROFILE_DIR), LOGICIMMO_COOKIE_PATH)  # noqa: E731
+        res = run(profile, state, now, fetchers={"leboncoin": lbc, "seloger": sl, "logicimmo": li}, deep=deep)
     finally:
         for g in launched.values():
             try:
@@ -224,6 +229,8 @@ def main():
     # secret is brought in line with it, not only when Chrome minted a new one: a cached cookie can be newer than the secret.
     if res["report"].get("seloger", {}).get("status") == "ok":
         push_cookie_secret("SELOGER_COOKIE", SELOGER_COOKIE_PATH)
+    if mtime(LOGICIMMO_COOKIE_PATH) is not None and mtime(LOGICIMMO_COOKIE_PATH) != before["logicimmo"]:
+        push_cookie_secret("LOGICIMMO_COOKIE", LOGICIMMO_COOKIE_PATH)
 
     for name, r in res["report"].items():
         extra = f" fetched={r['fetched']} kept={r['kept']}" if r["status"] == "ok" else ""

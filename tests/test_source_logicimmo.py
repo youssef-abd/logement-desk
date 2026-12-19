@@ -52,8 +52,9 @@ def profile(deep):
 
 
 def test_light_run_reads_the_first_searches_only_and_deep_reads_all_without_duplicates(monkeypatch):
+    monkeypatch.delenv("LOGICIMMO_COOKIE", raising=False)  # no cookie shared: exercise the plain fallback
     calls = []
-    monkeypatch.setattr(logicimmo, "_get", lambda u: calls.append(u) or page({"A1": card("A1")}))
+    monkeypatch.setattr(logicimmo, "_get_plain", lambda u: calls.append(u) or page({"A1": card("A1")}))
     monkeypatch.setattr(logicimmo, "SLEEP", lambda s: None)
     assert len(logicimmo.fetch(profile(False))) == 1 and calls == [logicimmo.BASE + "a"]
     calls.clear()
@@ -61,9 +62,11 @@ def test_light_run_reads_the_first_searches_only_and_deep_reads_all_without_dupl
 
 
 def test_blocked_first_page_raises_but_a_later_block_keeps_what_was_read(monkeypatch):
+    monkeypatch.delenv("LOGICIMMO_COOKIE", raising=False)
+
     def always(u):
         raise Blocked("403")
-    monkeypatch.setattr(logicimmo, "_get", always)
+    monkeypatch.setattr(logicimmo, "_get_plain", always)
     with pytest.raises(Blocked):
         logicimmo.fetch(profile(True))
 
@@ -71,6 +74,63 @@ def test_blocked_first_page_raises_but_a_later_block_keeps_what_was_read(monkeyp
         if u.endswith("b"):
             raise Blocked("403")
         return page({"A1": card("A1")})
-    monkeypatch.setattr(logicimmo, "_get", later)
+    monkeypatch.setattr(logicimmo, "_get_plain", later)
     monkeypatch.setattr(logicimmo, "SLEEP", lambda s: None)
     assert len(logicimmo.fetch(profile(True))) == 1
+
+
+def test_fetch_uses_the_shared_cookie_when_present_and_never_touches_the_plain_client(monkeypatch):
+    monkeypatch.setenv("LOGICIMMO_COOKIE", "datadome=shared")
+    seen = []
+    monkeypatch.setattr(logicimmo, "fetch_with_cached_cookie", lambda cookie, prof: seen.append(cookie) or ["x"])
+    monkeypatch.setattr(logicimmo, "_fetch_plain", lambda prof: pytest.fail("the plain client must not run while the shared cookie works"))
+    assert logicimmo.fetch(profile(True)) == ["x"] and seen == ["datadome=shared"]
+
+
+def test_fetch_falls_back_to_the_plain_client_when_the_shared_cookie_is_stale_or_absent(monkeypatch):
+    monkeypatch.setenv("LOGICIMMO_COOKIE", "datadome=stale")
+    monkeypatch.setattr(logicimmo, "fetch_with_cached_cookie", lambda cookie, prof: (_ for _ in ()).throw(Blocked("datadome")))
+    monkeypatch.setattr(logicimmo, "_fetch_plain", lambda prof: ["fallback"])
+    assert logicimmo.fetch(profile(True)) == ["fallback"]
+
+    monkeypatch.delenv("LOGICIMMO_COOKIE", raising=False)
+    monkeypatch.setattr(logicimmo, "fetch_with_cached_cookie", lambda cookie, prof: pytest.fail("no cookie to try"))
+    assert logicimmo.fetch(profile(True)) == ["fallback"]
+
+
+def test_fetch_via_browser_earns_a_cookie_once_then_replays_it_plain_for_the_rest(monkeypatch):
+    saved = []
+
+    class FakeResp:
+        status = 200
+
+    class FakePage:
+        url = "about:blank"
+
+        def goto(self, url, **kw):
+            return FakeResp()
+
+        def content(self):
+            return page({"A1": card("A1")})
+
+    class FakeContext:
+        pages = [FakePage()]
+
+        def cookies(self, domain):
+            return [{"name": "datadome", "value": "abc"}]
+
+    class FakeBrowser:
+        contexts = [FakeContext()]
+
+    monkeypatch.setattr(logicimmo, "_get_with_cookie", lambda u, cookie: page({"B1": card("B1")}))
+    out = logicimmo.fetch_via_browser(profile(True), lambda: FakeBrowser(), save_cookie=saved.append)
+    assert saved == ["datadome=abc"]
+    assert {l.source_id for l in out} == {"A1", "B1"}  # the browser's own first page, plus the rest via plain replay
+
+
+def test_fetch_fast_tries_the_cached_cookie_before_opening_a_browser(tmp_path, monkeypatch):
+    cookie_path = tmp_path / "cookie.json"
+    cookie_path.write_text('{"cookie": "datadome=cached"}', encoding="utf-8")
+    monkeypatch.setattr(logicimmo, "fetch_with_cached_cookie", lambda cookie, prof: ["cached-hit"] if cookie == "datadome=cached" else pytest.fail("wrong cookie"))
+    out = logicimmo.fetch_fast(profile(True), lambda: pytest.fail("must not launch a browser while the cache works"), str(cookie_path))
+    assert out == ["cached-hit"]

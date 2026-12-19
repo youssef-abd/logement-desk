@@ -53,20 +53,22 @@ def test_push_cookie_secret_is_best_effort_and_never_raises(tmp_path, monkeypatc
 
 
 def test_summarize_is_ok_when_one_site_got_through_and_names_each():
-    rep = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "ok", "fetched": 30, "kept": 17}}
+    rep = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "ok", "fetched": 30, "kept": 17}, "logicimmo": {"status": "blocked"}}
     state, f = leboncoin_pc.summarize(rep, 4)
     assert state == "ok" and (f["fetched"], f["kept"], f["new"]) == (30, 17, 4)
-    assert f["message"] == "Leboncoin: blocked · SeLoger: ok 17/30"
+    assert f["message"] == "Leboncoin: blocked · SeLoger: ok 17/30 · Logic-Immo: blocked"
 
 
 def test_summarize_blocked_only_when_both_blocked_otherwise_error():
-    assert leboncoin_pc.summarize({"leboncoin": {"status": "blocked"}, "seloger": {"status": "blocked"}}, 0)[0] == "blocked"
-    assert leboncoin_pc.summarize({"leboncoin": {"status": "blocked"}, "seloger": {"status": "error"}}, 0)[0] == "error"
+    rep = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "blocked"}, "logicimmo": {"status": "blocked"}}
+    assert leboncoin_pc.summarize(rep, 0)[0] == "blocked"
+    rep2 = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "error"}, "logicimmo": {"status": "blocked"}}
+    assert leboncoin_pc.summarize(rep2, 0)[0] == "error"
     assert leboncoin_pc.summarize({}, 0)[0] == "error"
 
 
-def test_narrowed_profile_enables_only_leboncoin_and_seloger():
-    prof = {"sources": {n: {"enabled": True} for n in ("bienici", "leboncoin", "seloger", "pap")}}
+def test_narrowed_profile_enables_only_the_pc_sources():
+    prof = {"sources": {n: {"enabled": True} for n in ("bienici", "leboncoin", "seloger", "logicimmo", "pap")}}
     out = leboncoin_pc.narrowed_profile(prof)
-    assert {n for n, o in out["sources"].items() if o["enabled"]} == {"leboncoin", "seloger"}
+    assert {n for n, o in out["sources"].items() if o["enabled"]} == {"leboncoin", "seloger", "logicimmo"}
     assert prof["sources"]["bienici"]["enabled"] is True  # the original is untouched
