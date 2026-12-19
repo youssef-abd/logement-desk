@@ -173,3 +173,12 @@ def test_only_listings_that_meet_the_owners_criteria_raise_alerts_but_all_are_ke
     assert seen["max"] == 1200  # the source is asked with the wide net
     assert [a.key for a in res["alerts"]] == ["bienici:cheap"]
     assert set(state["listings"]) == {"bienici:cheap", "bienici:dear"} and state["listings"]["bienici:dear"]["listing"]["match"] is False
+
+
+def test_alert_text_names_the_cookie_fix_for_seloger_and_skips_leboncoin():
+    from logement.run import alert_text
+    assert "Refresh Leboncoin + SeLoger" in alert_text(["seloger"])
+    assert alert_text(["leboncoin"]) is None  # blocked in the cloud by design: not worth a ping
+    both = alert_text(["leboncoin", "seloger", "paruvendu"]).split("\n")
+    assert len(both) == 2 and both[1].startswith("paruvendu")
+    assert alert_text([]) is None

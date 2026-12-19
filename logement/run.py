@@ -151,8 +151,26 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
             "run_failed": bool(attempted) and not ok}
 
 
-def notify(topic, text):
-    req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=text.encode("utf-8"), method="POST")
+# What the phone alert says per source (the generic line is just the name). SeLoger runs in the cloud on a cookie that
+# only a real Chrome on the PC can earn, so a block there means "click the PC button", and the alert says so.
+HINTS = {"seloger": "SeLoger is blocked (its cookie expired). On your PC: desk > Settings > Refresh Leboncoin + SeLoger."}
+# The cloud run is blocked by Leboncoin almost every time by design (the PC button is its real route): an alert would be noise.
+SILENT = {"leboncoin"}
+
+
+def alert_text(names):
+    """The ntfy text for sources that just started failing, or None when nothing is worth a ping."""
+    names = [n for n in names if n not in SILENT]
+    if not names:
+        return None
+    return "\n".join(HINTS.get(n, f"{n} is failing (3 runs in a row).") for n in names)
+
+
+def notify(topic, text, click=None):
+    headers = {"Title": "logement-desk", "Tags": "warning"}
+    if click:
+        headers["Click"] = click  # tapping the notification opens the desk
+    req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=text.encode("utf-8"), method="POST", headers=headers)
     try:
         urllib.request.urlopen(req, timeout=10).read()
     except Exception:
@@ -194,8 +212,9 @@ def main(argv=None):
         with open("out/desk.json", "w", encoding="utf-8", newline="\n") as f:
             json.dump(build_payload(state, res["report"], now, profile, res["cities"]), f, ensure_ascii=False)
         topic = os.environ.get("NTFY_TOPIC", "")
-        if topic and res["newly_failing"]:
-            notify(topic, "logement-desk: source failing: " + ", ".join(res["newly_failing"]))
+        text = alert_text(res["newly_failing"])
+        if topic and text:
+            notify(topic, text, click=os.environ.get("DESK_URL") or None)
     if res["run_failed"]:
         return 1
     if a.strict and any(r["status"] != "ok" for r in res["report"].values()):
