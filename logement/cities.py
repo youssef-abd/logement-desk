@@ -23,7 +23,7 @@ def slug(s):
     return "-".join("".join(c if c.isalnum() else " " for c in s).split())
 
 
-def options_for(c, zones=(), pap_id=None, place_id=None):
+def options_for(c, zones=(), pap_id=None, place_id=None, commune=None):
     """The per-source options for a city record {name, dept, postal_codes, lat, lng, region}, built from each site's address pattern."""
     name, dept, sl = c["name"], c["dept"], slug(c["name"])
     main_postcode = next((p for p in c.get("postal_codes", []) if p.startswith(dept)), None)
@@ -44,6 +44,9 @@ def options_for(c, zones=(), pap_id=None, place_id=None):
         pc = main_postcode or next(iter(c.get("postal_codes", [])), "")
         out["seloger"] = {"urls": [f"https://www.seloger.com/classified-search?distributionTypes=Rent&estateTypes=Apartment&locations={place_id}"]}
         out["logicimmo"] = {"paths": [f"piece-{n}/{sl}-{pc}/{place_id.lower()}" for n in (1, 2)]}
+    out["easylogement"] = {"urls": [f"https://easylogement.fr/location/{sl}"]}  # a city it does not know answers with the national page: the adapter notices
+    if commune:  # AVendreALouer: the official commune code decides; the department and city words in the path are corrected by the site itself
+        out["avendrealouer"] = {"urls": [f"https://www.avendrealouer.fr/location/{slug(commune.get('dept_name') or '') or dept}/{sl}/loc-4-{commune['code']}"]}
     if pap_id:  # PAP's address carries its own place code: .../location-appartement-grenoble-38-g43606
         base = f"https://www.pap.fr/annonce/location-appartement-%s{sl}-{dept}-g{pap_id}"
         out["pap"] = {"urls": [base % "meuble-", base % ""]}
@@ -79,6 +82,22 @@ def seloger_place(c):
                  and want & set(x.get("postal_codes") or [])), None)
 
 
+def commune_info(c):
+    """The official commune code (INSEE) and department name, from the government's geo API; None when the city cannot be matched.
+    The commune is the one whose name matches and that carries one of the city's postal codes."""
+    for pc in (c.get("postal_codes") or [])[:3]:
+        try:
+            url = "https://geo.api.gouv.fr/communes?" + urllib.parse.urlencode({"nom": c["name"], "codePostal": pc, "fields": "code,nom,departement", "limit": 5})
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "logement-run"}), timeout=15) as r:
+                found = json.load(r)
+        except Exception:
+            continue
+        for x in found if isinstance(found, list) else []:
+            if isinstance(x, dict) and isinstance(x.get("code"), str) and slug(str(x.get("nom", ""))) == slug(c["name"]):
+                return {"code": x["code"], "dept_name": str((x.get("departement") or {}).get("nom") or "")}
+    return None
+
+
 def bienici_zones(c):
     """Bien'ici's zone ids for the city (its own search suggestion service); empty when it cannot be found."""
     try:
@@ -98,13 +117,14 @@ def _valid(c):
             and isinstance(c.get("postal_codes"), list) and c["postal_codes"] and isinstance(c.get("lat"), (int, float)) and isinstance(c.get("lng"), (int, float)))
 
 
-def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place, place_for=seloger_place):
+def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place, place_for=seloger_place, commune_for=commune_info):
     """[(key, name, postal_codes, per-source overrides or None for the profile's own settings)] for the wanted cities.
     An entry is a key (Lyon, or a city whose options were verified in the registry) or a full city record, whose options are then built
     from the address patterns. Unusable entries are ignored; with nothing usable the run falls back to the home city."""
     pap_on = bool(profile.get("sources", {}).get("pap", {}).get("enabled"))  # the lookup is one request: only when PAP is on
     srcs = profile.get("sources", {})
     place_on = bool(srcs.get("seloger", {}).get("enabled") or srcs.get("logicimmo", {}).get("enabled"))  # one request: only when one of the two is on
+    commune_on = bool(srcs.get("avendrealouer", {}).get("enabled"))  # one request: only when AVendreALouer is on
     out, seen = [], set()
     for item in wanted or [HOME]:
         key = item if isinstance(item, str) else (item.get("key") if isinstance(item, dict) else None)
@@ -119,13 +139,15 @@ def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place, 
             pid = pap_for(c) if pap_on and "pap" not in known and c.get("dept") else None  # PAP was not part of the verified list
             if pid:
                 known["pap"] = options_for(c, (), pid)["pap"]
-            place = place_for(c) if place_on and c.get("dept") and not ({"seloger", "logicimmo"} <= set(known)) else None
-            if place:
-                built = options_for(c, (), None, place)
-                known = {**{k: built[k] for k in ("seloger", "logicimmo")}, **known}  # only these two are added; the verified options win
+            usable = bool(c.get("dept"))
+            place = place_for(c) if place_on and usable and not ({"seloger", "logicimmo"} <= set(known)) else None
+            commune = commune_for(c) if commune_on and usable and "avendrealouer" not in known else None
+            if usable and (place or commune or "easylogement" not in known):
+                built = options_for(c, (), None, place, commune)
+                known = {**{k: built[k] for k in ("seloger", "logicimmo", "avendrealouer", "easylogement") if k in built}, **known}  # only these are added; the verified options win
             out.append((key, c["name"], list(c["postal_codes"]), known))
         elif _valid(item):
-            out.append((key, item["name"], list(item["postal_codes"]), options_for(item, zones_for(item), pap_for(item) if pap_on else None, place_for(item) if place_on else None)))
+            out.append((key, item["name"], list(item["postal_codes"]), options_for(item, zones_for(item), pap_for(item) if pap_on else None, place_for(item) if place_on else None, commune_for(item) if commune_on else None)))
     return out or [(HOME, "Lyon", list(profile["areas"].get("allowed_postal_codes") or []), None)]
 
 

@@ -10,8 +10,9 @@ source as a small, roughly-fixed top-up, not a deep one. No furnished/descriptio
 the search card itself, so `furnished` is always unknown from this source.
 """
 import re
+from urllib.parse import urlparse
 
-from ..errors import Blocked, DriftError
+from ..errors import Blocked, DriftError, EmptyResult
 from ..listing import Listing
 
 CARD = re.compile(r'class="property-item')
@@ -70,6 +71,8 @@ def _get(url):
     if r.status_code in (403, 429, 503):
         raise Blocked(f"HTTP {r.status_code}")
     r.raise_for_status()
+    if urlparse(str(r.url)).path.rstrip("/") != urlparse(url).path.rstrip("/"):  # a city it does not know is answered with the national page
+        raise EmptyResult("no page for this city")
     return r.text
 
 

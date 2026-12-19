@@ -72,3 +72,21 @@ def test_fetch_raises_when_the_first_url_is_blocked_but_tolerates_a_later_block(
         return page([card("1")])
     monkeypatch.setattr(easylogement, "_get", later)
     assert len(easylogement.fetch(profile())) == 1
+
+
+def test_a_city_the_site_does_not_know_is_not_mistaken_for_the_national_page(monkeypatch):
+    import sys
+    import types
+
+    import pytest
+
+    from logement.errors import EmptyResult
+    from logement.sources import easylogement as el
+
+    def fake_get(url, **kw):
+        return types.SimpleNamespace(status_code=200, url="https://easylogement.fr/location", text="<html></html>", raise_for_status=lambda: None)
+    monkeypatch.setitem(sys.modules, "curl_cffi", types.SimpleNamespace(requests=types.SimpleNamespace(get=fake_get)))
+    monkeypatch.setitem(sys.modules, "curl_cffi.requests", types.SimpleNamespace(get=fake_get))
+    with pytest.raises(EmptyResult):
+        el._get("https://easylogement.fr/location/atlantis")
+    assert el._get("https://easylogement.fr/location") == "<html></html>"  # same address back: fine

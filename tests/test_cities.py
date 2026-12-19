@@ -173,7 +173,7 @@ def _suggest(monkeypatch, answer):
     seen = []
 
     def fake(req, timeout=0):
-        seen.append(_json.loads(req.data))
+        seen.append(_json.loads(req.data) if req.data else req.full_url)
         if isinstance(answer, Exception):
             raise answer
         return R(_json.dumps(answer).encode())
@@ -209,3 +209,34 @@ def test_the_place_lookup_runs_only_when_seloger_or_logicimmo_is_on(profile):
     p = base()
     assert looked == ["Angers", "Grenoble"] and p["angers-49"]["seloger"]["urls"][0].endswith("locations=AD08FR1")
     assert p["grenoble"]["logicimmo"]["paths"][0] == "piece-1/grenoble-" + reg["grenoble"]["postal_codes"][0] + "/ad08fr1" and "foncia" in p["grenoble"]  # verified options kept
+
+
+def test_easylogement_and_avendrealouer_addresses_from_the_city_name_and_commune_code():
+    nanterre = {**ANGERS, "name": "Nanterre", "dept": "92", "postal_codes": ["92000"]}
+    o = cities.options_for(nanterre, (), None, None, {"code": "92050", "dept_name": "Hauts-de-Seine"})
+    assert o["easylogement"]["urls"] == ["https://easylogement.fr/location/nanterre"]
+    assert o["avendrealouer"]["urls"] == ["https://www.avendrealouer.fr/location/hauts-de-seine/nanterre/loc-4-92050"]
+    assert "avendrealouer" not in cities.options_for(nanterre) and "easylogement" in cities.options_for(nanterre)  # no commune code, no guess
+
+
+def test_commune_info_matches_name_and_postal_code(monkeypatch):
+    seen = _suggest(monkeypatch, [{"code": "93066", "nom": "Saint-Denis", "departement": {"code": "93", "nom": "Seine-Saint-Denis"}}])
+    assert cities.commune_info({"name": "Saint-Denis", "postal_codes": ["93200"]}) == {"code": "93066", "dept_name": "Seine-Saint-Denis"}
+    _suggest(monkeypatch, [{"code": "93001", "nom": "Aubervilliers", "departement": {"nom": "Seine-Saint-Denis"}}])
+    assert cities.commune_info({"name": "Saint-Denis", "postal_codes": ["93200"]}) is None  # a different commune: no guess
+    _suggest(monkeypatch, OSError("down"))
+    assert cities.commune_info({"name": "Saint-Denis", "postal_codes": ["93200"]}) is None
+    assert cities.commune_info({"name": "X", "postal_codes": []}) is None
+
+
+def test_the_commune_lookup_runs_only_when_avendrealouer_is_on(profile):
+    looked = []
+
+    def lookup(c):
+        looked.append(c["name"])
+        return {"code": "49007", "dept_name": "Maine-et-Loire"}
+    run_plan = lambda: cities.plan(profile, {}, [ANGERS], commune_for=lookup, place_for=lambda c: None, pap_for=lambda c: None, zones_for=lambda c: [])[0][3]
+    profile["sources"]["avendrealouer"] = {"enabled": False}
+    assert "avendrealouer" not in run_plan() and looked == []
+    profile["sources"]["avendrealouer"] = {"enabled": True}
+    assert run_plan()["avendrealouer"]["urls"] == ["https://www.avendrealouer.fr/location/maine-et-loire/angers/loc-4-49007"] and looked == ["Angers"]
