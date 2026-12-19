@@ -72,6 +72,7 @@ def _fetch_cities(fetch, name, fetch_profile, passes, sleep, city_report=None):
             got = _fetch_with_retry(fetch, p, sleep)
         except Exception as e:
             errors.append(e)
+            print(f"  {name}/{key}: {type(e).__name__}: {str(e)[:200]}")  # the status line alone hides why
             _note(city_report, key, name, "blocked" if isinstance(e, Blocked) else "error")
             continue
         for l in got:
