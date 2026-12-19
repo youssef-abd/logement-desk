@@ -1,0 +1,241 @@
+"""Automatic solver for SeLoger's DataDome slider puzzle (PC only: needs a real, visible Chrome and Pillow + numpy;
+the cloud run never opens a browser for SeLoger).
+
+The puzzle is the "jigsaw" kind: a background picture with a darkened piece-shaped gap, a piece canvas (class
+"block") sitting at the left, and a slider handle that drags the piece sideways. The solver
+  1. finds the challenge frame (geo.captcha-delivery.com) and, if the puzzle expired ("RÉESSAYER"), reloads it;
+  2. photographs the puzzle twice (piece hidden / piece shown): the difference is the piece's exact shape;
+  3. finds the gap: the x where a piece-shaped patch of the background is darkest compared with a thin ring around
+     it (the gap is drawn as a dark silhouette);
+  4. drags the handle like a hand would (eased, tremor, small corrections) and STEERS by watching how far the piece
+     actually moved, so it does not need to know the slider-to-piece ratio;
+  5. reads DataDome's own result flag (#analyticsCaptchaPassed) or the frame disappearing; retries with a fresh puzzle.
+
+Verified only against a replica puzzle page (tests/test_seloger_slider.py) until a real one shows up: when a solve
+fails it writes what it saw (screenshots, frame HTML) to slider_dump/ (gitignored: it contains the owner's IP) so
+the selectors and the gap score can be tuned against the real thing instead of guessed again.
+"""
+import io
+import pathlib
+import random
+import time
+
+DUMP = pathlib.Path(__file__).resolve().parents[2] / "slider_dump"
+FRAME_MARK = "captcha-delivery.com"
+RETRY_SELECTORS = ("#captcha__reload__button", "text=/r[ée]essayer/i")
+REGIONS = ("#captcha__puzzle", "#captcha__frame__bottom", "#captcha__element")
+
+
+def challenge_frame(page):
+    return next((f for f in page.frames if FRAME_MARK in f.url), None)
+
+
+def _passed(page, frame):
+    try:
+        if challenge_frame(page) is None:
+            return True
+        flag = frame.locator("#analyticsCaptchaPassed").first
+        return flag.count() > 0 and flag.get_attribute("data-analytics-captcha-passed") == "true"
+    except Exception:
+        return True  # the frame went away mid-check: the page moved on
+
+
+def _find_region(frame):
+    for sel in REGIONS:
+        loc = frame.locator(sel).first
+        try:
+            if loc.count() and loc.is_visible() and loc.locator("canvas").count() >= 2:
+                return loc
+        except Exception:
+            continue
+    return None
+
+
+def _mark(frame, js, attr):
+    """Tags the element picked by `js` (run in the frame) so it can be reached as a locator; False if none."""
+    return frame.evaluate(
+        "([js, attr]) => { document.querySelectorAll('[' + attr + ']').forEach(e => e.removeAttribute(attr));"
+        " const el = (new Function(js))(); if (!el) return false; el.setAttribute(attr, '1'); return true; }", [js, attr])
+
+
+PIECE_JS = "const c=[...document.querySelectorAll('canvas')].filter(e=>e.offsetParent!==null); return c.find(e=>e.classList.contains('block'))||c[c.length-1]||null;"
+HANDLE_JS = (
+    "const c=[...document.querySelectorAll('[class*=slider i]')].filter(e=>e.offsetParent!==null&&e.getBoundingClientRect().width>8"
+    "&&!/container|mask/i.test(e.className));"
+    "c.sort((a,b)=>a.getBoundingClientRect().width*a.getBoundingClientRect().height-b.getBoundingClientRect().width*b.getBoundingClientRect().height);"
+    "return c[0]||null;")
+
+
+def _png_array(png):
+    import numpy as np
+    from PIL import Image
+
+    return np.asarray(Image.open(io.BytesIO(png)).convert("RGB"), dtype=float)
+
+
+def _dilate(mask, r):
+    import numpy as np
+
+    out = mask.copy()
+    for dy in range(-r, r + 1):
+        for dx in range(-r, r + 1):
+            out |= np.roll(np.roll(mask, dy, 0), dx, 1)
+    return out
+
+
+def measure(region, piece):
+    """(background luminance array, piece mask bbox (x0, y0, x1, y1) and mask) from two photos of the puzzle."""
+    import numpy as np
+
+    piece.evaluate("e => { e.dataset.vis = e.style.visibility; e.style.visibility = 'hidden'; }")
+    bg_png = region.screenshot(scale="css", animations="disabled")
+    piece.evaluate("e => { e.style.visibility = e.dataset.vis || ''; }")
+    time.sleep(0.15)
+    with_png = region.screenshot(scale="css", animations="disabled")
+    bg, with_piece = _png_array(bg_png), _png_array(with_png)
+    if bg.shape != with_piece.shape:
+        raise ValueError("photos differ in size")
+    mask = np.abs(bg - with_piece).sum(axis=2) > 40
+    ys, xs = np.where(mask)
+    if xs.size < 80:
+        raise ValueError("could not see the piece (difference too small)")
+    box = (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max()))
+    return bg, with_png, bg_png, box, mask[box[1]:box[3] + 1, box[0]:box[2] + 1]
+
+
+def find_gap(bg, box, mask):
+    """x (left edge of the piece-shaped gap) that is darkest compared with a thin ring just outside the shape."""
+    import numpy as np
+
+    lum = bg @ np.array([0.299, 0.587, 0.114])
+    x0, y0, x1, y1 = box
+    h, w = mask.shape
+    pad = 3
+    padded = np.pad(lum, pad, mode="edge")
+    big = np.zeros((h + 2 * pad, w + 2 * pad), dtype=bool)
+    big[pad:pad + h, pad:pad + w] = mask
+    ring = _dilate(big, pad) & ~big
+    inner = big
+    best, best_x = -1e9, None
+    for x in range(x1 + 2, lum.shape[1] - w + 1):
+        patch = padded[y0:y0 + h + 2 * pad, x:x + w + 2 * pad]  # padded coords: shifted by `pad` on both axes, so this is the shape plus its ring
+        if patch.shape != big.shape:
+            continue
+        score = patch[ring].mean() - patch[inner].mean()
+        if score > best:
+            best, best_x = score, x
+    if best_x is None:
+        raise ValueError("no room to the right of the piece")
+    return best_x, best
+
+
+def _human_drag(page, frame, handle_sel, piece, need, rng, sleep):
+    """Press the handle and pull until the piece has moved `need` px, steering by the piece's real movement."""
+    box = frame.locator(handle_sel).first.bounding_box()
+    if not box:
+        raise ValueError("handle has no box")
+    sx, sy = box["x"] + box["width"] / 2 + rng.uniform(-3, 3), box["y"] + box["height"] / 2 + rng.uniform(-3, 3)
+    left0 = piece.evaluate("e => e.getBoundingClientRect().x")
+
+    def shift():
+        return piece.evaluate("e => e.getBoundingClientRect().x") - left0
+
+    page.mouse.move(sx + rng.uniform(-60, -20), sy + rng.uniform(-40, 40), steps=rng.randint(6, 12))
+    sleep(rng.uniform(0.25, 0.6))
+    page.mouse.move(sx, sy, steps=rng.randint(5, 9))
+    sleep(rng.uniform(0.12, 0.3))
+    page.mouse.down()
+    sleep(rng.uniform(0.08, 0.2))
+    ratio = 1.0
+    first = need * 0.85 * ratio
+    n = rng.randint(22, 34)
+    for i in range(1, n + 1):
+        t = i / n
+        e = t * t * (3 - 2 * t)
+        page.mouse.move(sx + first * e + rng.uniform(-0.6, 0.6), sy + rng.uniform(-1.6, 1.6) * (1 - abs(2 * t - 1)))
+        sleep(rng.uniform(0.008, 0.028))
+    mx = sx + first
+    s = shift()
+    if s < 3:
+        page.mouse.up()
+        raise ValueError("the piece did not follow the handle")
+    ratio = (mx - sx) / s  # mouse px per piece px, measured
+    for _ in range(40):  # small corrections, like a person lining it up
+        remaining = need - shift()
+        if abs(remaining) <= 1.0:
+            break
+        mx += remaining * ratio * rng.uniform(0.7, 1.0)
+        page.mouse.move(mx, sy + rng.uniform(-0.8, 0.8), steps=rng.randint(1, 3))
+        sleep(rng.uniform(0.05, 0.14))
+    sleep(rng.uniform(0.18, 0.4))
+    page.mouse.up()
+    return shift()
+
+
+def _record(page, frame, region, why, extra=None):
+    try:
+        DUMP.mkdir(exist_ok=True)
+        stamp = time.strftime("%H%M%S")
+        (DUMP / f"frame_{stamp}.html").write_text(frame.content(), encoding="utf-8")
+        if region is not None:
+            (DUMP / f"puzzle_{stamp}.png").write_bytes(region.screenshot(scale="css", timeout=8000))
+        (DUMP / f"why_{stamp}.txt").write_text(f"{why}\n{extra or ''}", encoding="utf-8")
+    except Exception:
+        pass
+
+
+def _reload_puzzle(frame, sleep):
+    for sel in RETRY_SELECTORS:
+        try:
+            loc = frame.locator(sel).first
+            if loc.count() and loc.is_visible():
+                loc.click(timeout=4000)
+                sleep(2.5)
+                return True
+        except Exception:
+            continue
+    return False
+
+
+def solve(page, frame=None, attempts=3, rng=None, sleep=time.sleep, log=print):
+    """True when the challenge is gone afterwards. Never raises: a failure is recorded and returns False."""
+    rng = rng or random.Random()
+    try:
+        frame = frame or challenge_frame(page)
+        if frame is None:
+            return True
+        for attempt in range(1, attempts + 1):
+            region = _find_region(frame)
+            if region is None:  # no puzzle on screen: probably expired ("RÉESSAYER")
+                _reload_puzzle(frame, sleep)
+                region = _find_region(frame)
+            if region is None:
+                _record(page, frame, None, "no puzzle region found")
+                log("slider: no puzzle on screen")
+                return _passed(page, frame)
+            try:
+                if not (_mark(frame, PIECE_JS, "data-solver-piece") and _mark(frame, HANDLE_JS, "data-solver-handle")):
+                    raise ValueError("piece or handle not found")
+                piece = frame.locator("[data-solver-piece]").first
+                bg, _, _, box, mask = measure(region, piece)
+                gap_x, score = find_gap(bg, box, mask)
+                need = gap_x - box[0]
+                log(f"slider: attempt {attempt}: piece at x={box[0]}, gap at x={gap_x} (contrast {score:.1f}), moving {need}px")
+                moved = _human_drag(page, frame, "[data-solver-handle]", piece, need, rng, sleep)
+                sleep(3)
+                if _passed(page, frame):
+                    log(f"slider: solved (piece moved {moved:.1f}px)")
+                    return True
+                _record(page, frame, region, f"attempt {attempt}: dragged {moved:.1f}px of {need}, still challenged", f"gap={gap_x} score={score}")
+            except Exception as e:
+                _record(page, frame, region, f"attempt {attempt}: {type(e).__name__}: {e}")
+                log(f"slider: attempt {attempt} failed: {type(e).__name__}: {e}")
+            if not _reload_puzzle(frame, sleep):
+                sleep(1.5)
+            if challenge_frame(page) is None:
+                return True
+            frame = challenge_frame(page) or frame
+        return _passed(page, frame)
+    except Exception as e:  # never let the solver take the run down
+        log(f"slider: gave up: {type(e).__name__}: {e}")
+        return False

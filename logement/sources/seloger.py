@@ -167,10 +167,17 @@ def _challenged(page):
     return any(s in html for s in CHALLENGE)
 
 
-def fetch_via_browser(profile, launch_chrome, save_cookie=None, wait_s=90, sleep=time.sleep, humanize_fn=None):
+def _default_solver(page):
+    from . import seloger_slider  # PC only: needs Pillow + numpy, never imported by the cloud run
+
+    return seloger_slider.solve(page)
+
+
+def fetch_via_browser(profile, launch_chrome, save_cookie=None, wait_s=90, sleep=time.sleep, humanize_fn=None, solve_fn=None):
     """Opens SeLoger in a real Chrome ONCE, humanizes (see humanize), and only then lifts the cookie. If the
-    challenge page is still showing, only watches it for up to wait_s seconds (no input of ours, so the owner
-    can finish the slider by hand) and still never reloads. Raises Blocked if it never clears.
+    challenge page is still showing, the slider solver (seloger_slider) gets two goes at it; if that fails the
+    page is only watched for up to wait_s seconds (so the owner can still finish the slider by hand) and never
+    reloaded. Raises Blocked if it never clears.
     launch_chrome() returns a connected Playwright browser; its caller owns closing it."""
     humanize_fn = humanize_fn or humanize
     browser = launch_chrome()
@@ -188,11 +195,19 @@ def fetch_via_browser(profile, launch_chrome, save_cookie=None, wait_s=90, sleep
                 pass
     sleep(2)  # let DataDome's own device check run before any input
     humanize_fn(page)
-    waited = 0
+    waited, solves = 0, 0
+    solve_fn = solve_fn or _default_solver
     while _challenged(page):
         if waited >= wait_s:
-            raise Blocked("DataDome challenge still showing after humanizing and waiting")
-        sleep(3)  # no synthetic input here: the owner may be dragging the slider, and ours would fight their cursor
+            raise Blocked("DataDome challenge still showing after humanizing, solving and waiting")
+        if solves < 2:  # a solver that fails records what it saw and returns False; it never raises
+            solves += 1
+            try:
+                solve_fn(page)
+            except Exception:
+                pass
+            continue
+        sleep(3)  # solver gave up: no synthetic input from here, the owner may be dragging the slider and ours would fight their cursor
         waited += 3
     cookie = "; ".join(f"{c['name']}={c['value']}" for c in ctx.cookies("https://www.seloger.com"))
     if not cookie:
