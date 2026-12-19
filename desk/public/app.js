@@ -284,7 +284,7 @@ const rerender = () => { S.shown = 60; render(); };
 const CITY = { chosen: [{ key: "lyon", name: "Lyon" }], max: 1 };
 const nameOf = (c) => (typeof c === "string" ? ((S.data && (S.data.cities || []).find((x) => x.key === c)) || {}).name || c : c.name);
 const keyOf = (c) => (typeof c === "string" ? c : c.key);
-const SRC_NAMES = { bienici: "Bien'ici", leboncoin: "Leboncoin", paruvendu: "ParuVendu", foncia: "Foncia", immojeune: "ImmoJeune", studapart: "Studapart", lacartedescolocs: "La Carte des Colocs", pap: "PAP", logicimmo: "Logic-Immo" };
+const SRC_NAMES = { bienici: "Bien'ici", leboncoin: "Leboncoin", paruvendu: "ParuVendu", foncia: "Foncia", immojeune: "ImmoJeune", studapart: "Studapart", lacartedescolocs: "La Carte des Colocs", pap: "PAP", logicimmo: "Logic-Immo", seloger: "SeLoger" };
 function srcLine(name, r) {
   const label = SRC_NAMES[name] || name, row = el("div", r.status === "ok" ? "" : "warn");
   row.textContent = r.status === "ok" ? `${label}: ${r.fetched} found, ${r.kept} kept`

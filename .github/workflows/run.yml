@@ -32,6 +32,7 @@ jobs:
       DESK_URL: ${{ secrets.DESK_URL }}
       PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
       LBC_COOKIE: ${{ secrets.LBC_COOKIE }}  # shared only when the owner's own PC-button click mints a fresh one; unset is fine, Leboncoin falls back to its usual (mostly-blocked) plain call
+      SELOGER_COOKIE: ${{ secrets.SELOGER_COOKIE }}  # shared by scripts/seloger_pc.py after a humanized real-Chrome visit; unset means SeLoger reports blocked
       PYTHONUTF8: "1"
     steps:
       - uses: actions/checkout@v4
