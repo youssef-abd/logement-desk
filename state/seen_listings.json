@@ -29,18 +29,18 @@
    "last_success": "2026-12-19T13:40:41+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 3,
-   "consecutive_failures": 4,
-   "cooldown_until": "2026-12-19T14:21:08+00:00",
-   "last_error": "blocked",
-   "last_success": "2026-12-19T11:47:06+00:00"
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
+   "cooldown_until": null,
+   "last_error": null,
+   "last_success": "2026-12-19T15:00:22+00:00"
   },
   "logicimmo": {
-   "blocked_runs": 1,
-   "consecutive_failures": 1,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
-   "last_success": null
+   "last_error": null,
+   "last_success": "2026-12-19T15:00:22+00:00"
   },
   "pap": {
    "blocked_runs": 0,
@@ -58,9 +58,9 @@
   },
   "seloger": {
    "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "Error",
    "last_success": "2026-12-19T12:01:50+00:00"
   },
   "studapart": {
@@ -143633,7 +143633,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-24T11:50:21+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 100.0,
     "city": "lyon",
@@ -143900,7 +143900,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:47:06+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 70.0,
     "city": "lyon",
@@ -144170,7 +144170,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-23T14:30:19+00:00",
-   "last_seen": "2026-11-23T14:30:19+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 30.0,
     "city": "lyon",
@@ -144206,7 +144206,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3287465555"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3287736117": {
    "also": [],
@@ -145965,7 +145965,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-23T11:40:32+00:00",
-   "last_seen": "2026-11-23T11:40:32+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 30.0,
     "city": "lyon",
@@ -146001,7 +146001,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3297830605"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3297842764": {
    "also": [
@@ -146732,7 +146732,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:47:06+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 100.0,
     "city": "lyon",
@@ -147410,6 +147410,50 @@
    "notified": false,
    "status": "stale"
   },
+  "leboncoin:3302680654": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 45.0,
+    "city": "lyon",
+    "description": "Studio meublé résidence étudiante\n\nGARANT(S) PHYSIQUES OU GARANTIE VISALE OBLIGATOIRE\nDisponible immédiatement.\nDans un quartier calme, proche de l'université Jean Moulin, studio meublé. Lyon 8ème.\nCe studio de 18.38m2 est situé au 3ème étage d'une résidence étudiante.\nLe bien comprend une entrée avec placard aménagé, une kitchenette meublée et équipée (réfrigérateur, 2 plaques de cuisson, micro-onde), une salle de bain avec WC et une pièce de vie.00€ TCC\nDépôt de garantie : 958.00 €\nZone soumis",
+    "district": "Lyon 69008",
+    "flags": [
+     "agency_fees",
+     "available_now",
+     "garant",
+     "visale"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/28/4c/32/284c320f260e7e33b65b03c7d9575c4e6d214957.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/49/3e/a9/493ea97055d4aa7b21527460492389895b6165bf.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/8f/0b/d7/8f0bd7bc364a0158e52b15f97ed7a4c4f9e29e9e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3f/bd/0e/3fbd0e7ba67affb7a303007910dc1e269591a2dd.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/28/05/2e/28052e1ce13e7aa9e2d319eb3db1b8d841851c07.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/92/69/f0/9269f09a20b3191bef1bff33e77b29a57d273221.jpg?rule=ad-large"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "PROPRIZEN",
+    "published_at": "2026-11-05 12:15:17",
+    "rent_cc": 92.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3302680654",
+    "surface_m2": 18.0,
+    "tags": [],
+    "title": "Appartement 1 pièce 18 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3302680654"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3302680692": {
    "also": [
     "bienici:seiitra-elyade_bi-21066"
@@ -147694,7 +147738,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61715833",
    "first_seen": "2026-11-24T12:30:21+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -147751,7 +147795,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-24T15:00:40+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 138.0,
     "city": "lyon",
@@ -149420,6 +149464,48 @@
    "notified": true,
    "status": "active"
   },
+  "leboncoin:3308449154": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 24.0,
+    "city": "lyon",
+    "description": "Appartement À Louer\n\nRue Étienne Jayet : appartement type T2 meublé à louer de 38m2  situé au 2ème étage sans ascenseur.\n\nLogement lumineux, il se compose d'un salon avec sa cuisine aménagée et équipée ouverte sur le séjour, d'une salle d'eau et d'une chambre.\nRefait a neuf en 2026, aménagement de qualité.\n\nProche de toute commodité (transports, commerces...)\n\nChauffage individuel électrique\nÉnergie électrique\nSoumis à l'encadrement des loyers :\n\nLoyer de référence 16.00 €/m²   -  Loyer majoré 1",
+    "district": "Lyon 69007",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c2/2f/a0/c22fa0c9660d13b22733939f80dedd46ec8c7941.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/10/28/f7/1028f73d112c852d5225f670a381083d9bbb69ac.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b8/75/c9/b875c9efa6e479e2580a4ae319f69717f34e5c06.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/10/69/70/1069709028c3dfb61cee9a0760210ede6eda88f5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/22/3d/c0/223dc0654a361f4c175684b26fe3c82d5af18b2e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/d9/7f/b0/d97fb0a10ccf964336cf83a61bc65f28c7e9fc2a.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "ORPI Saxe Gambetta",
+    "published_at": "2026-11-13 13:03:49",
+    "rent_cc": 854.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3308449154",
+    "surface_m2": 38.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 38 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3308449154"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3308497156": {
    "also": [],
    "dup_of": null,
@@ -151034,11 +151120,52 @@
    "notified": true,
    "status": "active"
   },
+  "leboncoin:3312195662": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 35.0,
+    "city": "lyon",
+    "description": "STUDIO GERLAND LOT 9\n\nLYON 7ème rue de Gerland à proximité des grandes écoles, fac et métro, dans bâtiment entièrement réhabilité sur cour au calme , A LOUER STUDIO Meublé d'une surface de 19.48  m² , comprenant pièce de vie avec velux électrique, cuisine entièrement meublée équipée, couchage en mezzanine, salle d'eau avec cabine de douche, sèche serviette, meuble vasque, wc. séparé\nappartement neuf disponible d suite\nchauffage ind électrique (abonnement à souscrire)\neau chaude cumulus\neau froid",
+    "district": "Lyon 69007",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/39/3d/28/393d28c16ff7c8d0e6023eab9d212e544cfe1d6c.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/51/a8/ef/51a8efb1e6cd265cff1be028f1cdcf3ada41f229.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/a7/00/65/a70065b478e583fd939230a3a28abd2830632fdf.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/7c/ca/e9/7ccae92dd30004190f1517a0bff0cb02b4acb74e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/94/9e/59949ea210479e346311fb03a3345a1975769420.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/a7/8d/d4/a78dd477a6013629f13a6df86ad2731a8a9f9f33.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "PATRIMMO GESTION",
+    "published_at": "2026-10-27 18:06:56",
+    "rent_cc": 730.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3312195662",
+    "surface_m2": 19.0,
+    "tags": [],
+    "title": "Studio 1 pièce 19 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3312195662"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3312412515": {
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-23T10:40:24+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 55.0,
     "city": "lyon",
@@ -151722,7 +151849,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-23T11:40:32+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151996,6 +152123,48 @@
    "last_seen": "2026-11-21T15:10:20+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "leboncoin:3313841895": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 45.0,
+    "city": "lyon",
+    "description": "Location d'appartement meublé\n\nÀ côté du tramway Saint-André (ligne T1), nous vous proposons ce studio de 15 m² à louer au 34 Rue Montesquieu (Lyon).\n\n🏠L'APPARTEMENT\nCet appartement inclut une pièce principale : un salon avec un canapé, un fauteuil, une table à manger ainsi qu'une télévision avec un coin cuisine équipée d'un four, d'un lave-vaisselle, d'une machine à café, d'un meuble de rangement, d'un micro-ondes ainsi que d'une plaque de cuisson à laquelle s'ajoute une salle de bains équipée ",
+    "district": "Lyon 69007",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/68/74/05/68740506d545250a71d9a48b96d1e71621a1df10.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/74/33/25/7433253485de2efcab75fbdbff2b9b87757067f6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/9b/e7/18/9be718764734482d4118afee8593f4cb880171f7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/8a/ad/7f/8aad7f79e850c5bacf600089a11228e76eecdb1d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/73/aa/e573aa162ce000d6a5a0792da3acd6b3e219cc9f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/bb/60/4a/bb604a3000c0ca4c68efa0e3c869eff100ec80f1.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "OQORO",
+    "published_at": "2026-11-20 21:26:25",
+    "rent_cc": 780.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3313841895",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Studio 2 pièces 15 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3313841895"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3313896369": {
@@ -155282,7 +155451,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61616785",
    "first_seen": "2026-11-23T11:40:32+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -163520,7 +163689,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:57:13+00:00",
-   "last_seen": "2026-12-19T11:57:13+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 10.0,
     "city": "lyon",
@@ -163933,6 +164102,45 @@
    "notified": false,
    "status": "active"
   },
+  "leboncoin:3321174851": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 60.0,
+    "city": "lyon",
+    "description": "STUDIO - NON MEUBLE - LYON 6\n\nCentury 21 le 7 de Cœur vous propose ce studio non meublé de 17m² situé au 2ème étage sans ascenseur d'une petite copropriété de 3 étages à proximité du parc de la tête d'or, ainsi que des transports :\n- Métro A à 5 minutes à pieds, arrêt Massena\n\nVenez découvrir ce studio lumineux au sein d'une copropriété sécurisé. Il se compose d'une entrée avec rangement, une salle d'eau avec commodité. Une pièce de vie avec kitchenette.\n\nDisponible le 20 décembre ! Montant esti",
+    "district": "Lyon 69006",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "studio",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/39/a2/3d/39a23d50d6ae37ce5caec31a7731283507152b44.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e9/6f/e6/e96fe625972eb20e8da117039f2cb1df45e7b9aa.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/03/42/f2/0342f20d8686478499ca7bec10f7db35aa009069.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "Century 21 Géralyon",
+    "published_at": "2026-12-01 05:20:03",
+    "rent_cc": 520.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3321174851",
+    "surface_m2": 17.0,
+    "tags": [],
+    "title": "Studio 1 pièce 17 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3321174851"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3321174853": {
    "also": [],
    "dup_of": null,
@@ -164020,7 +164228,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:57:13+00:00",
-   "last_seen": "2026-12-19T11:57:13+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 150.0,
     "city": "lyon",
@@ -164227,7 +164435,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:47:06+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 50.0,
     "city": "lyon",
@@ -164264,11 +164472,52 @@
    "notified": false,
    "status": "active"
   },
+  "leboncoin:3322426647": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 60.0,
+    "city": "lyon",
+    "description": "Appartement 1 pièce 17 m²\n\nLyon 6ème - Rue Vauban\n Venez découvrir dans le 6ème arrondissement de Lyon, Rue Vauban, un appartement une pièce de 16,95 m2 en loi Carrez et 24,40 m2 habitables, au 6ème étage sur 6 avec ascenseur.\n Il se compose d'un hall, une pièce de vie avec coin nuit, kitchenette aménagée et équipée et salle d'eau avec WC.\n En proximité directe de toutes les commodités. Loué meublé.\n - Loyer de référence : 335.61EUR/mois, loyer de référence majoré : 403.41EUR/mois, complément de",
+    "district": "Lyon 69006",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/83/aa/39/83aa39f74abbd0c4e23bf35837f516b5cadf57d7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e4/44/44/e444442d403e867092c9ab454f6131b5aaaf07be.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/82/8b/70828b6c802a3c9c414dc7a2dfcb7f26700fefe5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3e/4f/5e/3e4f5efd06a117982e835d490e9e1a47840cdec5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/dc/5d/23/dc5d23f9abdeef41f9222030183b8986fc188c60.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/82/cb/25/82cb251b1bafa23c2341da90105950f4c8785916.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "SOLYGEST",
+    "published_at": "2026-12-03 08:13:10",
+    "rent_cc": 720.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3322426647",
+    "surface_m2": 17.0,
+    "tags": [],
+    "title": "Appartement 1 pièce 17 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3322426647"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3322426652": {
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:47:06+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 50.0,
     "city": "lyon",
@@ -164301,6 +164550,47 @@
     "tags": [],
     "title": "Appartement 2 pièces 50 m²",
     "url": "https://www.leboncoin.fr/ad/locations/3322426652"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3322644526": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 30.0,
+    "city": "lyon",
+    "description": "T1 bis meublé, mezzanine\n\nMERCI DE PRENDRE RDV EN LIGNE VIA LE FORMULAIRE DE CONTACT AGENCE - Vous recevrez un lien par mail pour la prise de rendez-vous en ligne et le dépôt de dossier.\n\n20 Rue Antoine Lumière - 69008. Proximité métro Monplaisir-Lumière.\nAppartement T1 bis meublé de 29.6m², composé d'une pièce à vivre avec cuisine ouverte équipée et aménagée, une chambre en mezzanine avec grande hauteur sous plafond, une salle d'eau. Refait à neuf.\nDisponible rapidement.\n\nZone soumise à l'encad",
+    "district": "Lyon 69008",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/10/07/30/100730a78b5425a552352d037d93d6fe97fba2a7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f2/8d/92/f28d92200156dc6b35748a31d18856fa4c0469ea.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/aa/a3/a4/aaa3a4dd0f040461e98b547fb8926c04d0200be1.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/eb/01/40/eb0140c49dd8d6548f4fbf87e66313a6a7c7d8cf.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/62/ab/b6/62abb6f4648bb969585330efdbee9b5656fd998d.jpg?rule=ad-large"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "ORPI 4F Gestion Immoparc",
+    "published_at": "2026-12-03 14:44:59",
+    "rent_cc": 840.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3322644526",
+    "surface_m2": 29.0,
+    "tags": [],
+    "title": "Appartement 1 pièce 29 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3322644526"
    },
    "notified": false,
    "status": "active"
@@ -164348,6 +164638,50 @@
    "notified": false,
    "status": "stale"
   },
+  "leboncoin:3323145786": {
+   "also": [
+    "logicimmo:26FP7NS5AQRI"
+   ],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 40.0,
+    "city": "lyon",
+    "description": "Appartement  2 pièce(s) 48.01 m2\n\nExclusivité ORPI - LYON 3ème, Rue Viala à proximité du métro Grange Blanche, bel appartement 3 pièces de 48,01 m² entièrement meublé. Situé au 3eme étage avec ascenseur il se compose d'une entrée, d'un séjour , d'une cuisine indépendante, d'une chambre, d'une salle d'eau et d'un WC séparé. Idéal pour colocation. Très bonne situation à proximité des commerces, des transports de Grange Blanche (métro D, tram T2, T5 et bus) et de l'Hôpital Edouard Herriot.\ndisponib",
+    "district": "Lyon 69003",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/62/90/66/6290669e97fbf038a4ad90ef99455597a96b3e32.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/8e/66/f2/8e66f26a91556e91e28b7a7fefc1b6446a569b2e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/33/20/f533202eb692f172152523178b3f3ceaa4e2f66e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/17/3a/f4/173af4b8297097f443d2e1d904650a0fa84763cb.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b3/4b/84/b34b842773131abe237368111cf36fd6a3522c5e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/5a/55/be/5a55be7bff008894dcbdbf031e03d2030e4e455d.jpg?rule=ad-large"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "ORPI Montchat Immobilier",
+    "published_at": "2026-12-04 11:57:17",
+    "rent_cc": 890.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3323145786",
+    "surface_m2": 48.0,
+    "tags": [],
+    "title": "Appartement 1 pièce 48 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3323145786"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3323147367": {
    "also": [],
    "dup_of": null,
@@ -164387,6 +164721,82 @@
     "tags": [],
     "title": "Appartement 2 pièces 46 m²",
     "url": "https://www.leboncoin.fr/ad/locations/3323147367"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3324474146": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 0.0,
+    "city": "lyon",
+    "description": "Gare Part-Dieu Lyon.\nBonjour,\nJe loue mon appartement T1 27m² en rez de chaussée entièrement meublé pour courte durée (max 3 mois).\nQuartier part dieu à 1 mn de la gare.\n-1 entrée vestibule\n-1 pièce à vivre avec canapé lit neuf (max 2 personnes), TV, penderie. \n-1 cuisine indépendante équipée\n- 1 salle d’eau avec douche.\n- Chauffage électrique\n\n650€ / mois meublé ou 550€ non meublé, électricité en sus.\n800€ caution récupérable.\nNon éligible aux APL.",
+    "district": "Lyon 69003",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/41/75/3a/41753ac0e4c5464fa556d04ab4e5e51d97cbc940.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e4/9b/b8/e49bb8c2b2e6d3daf8bf1525124e41075ffb709d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/14/9e/72/149e7266bd9c5ef29da89ccef24a0915ad50f241.jpg?rule=ad-large"
+    ],
+    "postal_code": "69003",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-06 13:53:35",
+    "rent_cc": 650.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3324474146",
+    "surface_m2": 27.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "T1 meublé, 1 mn Gare Part-Dieu Lyon",
+    "url": "https://www.leboncoin.fr/ad/locations/3324474146"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3325039904": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "A LOUER - Appartement MEUBLE T1BIS de 24m² - Rue de Seze Lyon 6\n\nUn appartement de type T1 bis meublé, au 1er étage, à deux pas du métro Masséna, se composant d'un hall d'entrée, d'une cuisine, d'un séjour, d'une mezzanine pour l'espace nuit, d'une salle d'eau et WC.\n\nChauffage : Individuel électrique\nEau chaude : Individuelle électrique\nEau froide : Individuelle\n\nLOYER : 705 €\nCharges : 30 €\n\nDISPONIBLE IMMEDIATEMENT\n\nLoyer de référence : 20.3 € /m²\nLoyer majorée 24.4 € /m²\n\nLes informations su",
+    "district": "Lyon 69006",
+    "flags": [
+     "available_now"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/8b/c2/f1/8bc2f1c7cc9507e235defd53db253af08c631946.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/31/94/05/319405c3792a8b0dc1ff85d3d21656a0e48f54d7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/84/2b/d1/842bd1690e6b69b8b7601b80dcd9a55b71878229.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "ADB GESTION",
+    "published_at": "2026-12-07 09:26:24",
+    "rent_cc": 735.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3325039904",
+    "surface_m2": 24.0,
+    "tags": [],
+    "title": "Appartement 1 pièce 24 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3325039904"
    },
    "notified": false,
    "status": "active"
@@ -164593,6 +165003,47 @@
    "notified": false,
    "status": "active"
   },
+  "leboncoin:3325711734": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 16.0,
+    "city": "lyon",
+    "description": "Appartement T2 BIS meublé - LYON 4 - Quai du Rhône\n\nMontée Bonafous - A 15 minutes à pieds du parc de la tête d'or, 11 minutes du métro Croix-Rousse et 9 minutes du métro Croix-Paquet.\nAppartement T2 bis au 2ème étage sans ascenseur, loué meublé, composé d'une entrée, d'une pièce de vie ouverte sur cuisine aménagée et équipée, d'une chambre, d'une mezzanine et d'une salle d'eau avec WC.\n\nCet appartement vous séduira par son charme de l'ancien, avec plafonds à la française et murs en pierres, et ",
+    "district": "Lyon 69004",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/df/38/d5/df38d5ae13226a5793f17d372173c6ff515387b5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/73/8b/89/738b89c9959710130c1bc9c3b7a9e0771a379903.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/15/c1/70/15c170b57aa3007d0aca948e80c012a35d077e99.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/21/7a/2c/217a2c8db760ed36addb405909682b0613433e20.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/d2/30/5e/d2305eaf496ac676ae4b2984bce1a15ef21f13bf.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/9d/0f/90/9d0f9082f0fdb4f37f18ad1f3935816fc05d30a0.jpg?rule=ad-large"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "ORPI VERNAY IMMOBILIER",
+    "published_at": "2026-12-08 11:40:27",
+    "rent_cc": 940.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3325711734",
+    "surface_m2": 51.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 51 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3325711734"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3325881565": {
    "also": [],
    "dup_of": "bienici:immo-facile-37159300",
@@ -164649,6 +165100,48 @@
    "last_seen": "2026-12-11T17:10:25+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "leboncoin:3327222762": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 102.0,
+    "city": "lyon",
+    "description": "Appartement 2 pièces 47 m²\n\nSitué au 5eme étage avec ascenseur cet agréable appartement T2 de 46,87m² offre un cadre de vie confortable et [URL masquée pour votre sécurité] se compose d'un hall d'entrée, d'une cuisine indépendante, d'un séjour avec alcôve apportant un espace supplémentaire particulièrement appréciable, d'une chambre, d'une salle d'eau entièrement rénovée et d'un WC séparé.\nVous serez séduit par son agencement fonctionnel, sa luminosité et son emplacement en étage élevé offrant u",
+    "district": "Lyon 69003",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/95/1a/ae/951aae2060a4082e8f9d6049d11d4025abf86a9f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/99/ad/fe/99adfecb1e6659f0d56d8a75003fe0d6e611c9a1.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1c/29/1a/1c291a016b9d2547f08e0c5ecac6c50c14a2d1f3.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/0f/1e/3e/0f1e3e9bee525141b57381c953581af247a70e15.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/9a/94/cb/9a94cb0f222f0b46ca7dd5ab6e2de10d8d070938.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c2/75/62/c275625033d490a6c1993082471f7dac7993d1c8.jpg?rule=ad-large"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "REGIE DE L'OPERA",
+    "published_at": "2026-12-10 21:15:22",
+    "rent_cc": 750.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3327222762",
+    "surface_m2": 47.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 47 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3327222762"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3327364375": {
@@ -165880,7 +166373,9 @@
    "status": "active"
   },
   "leboncoin:3331960877": {
-   "also": [],
+   "also": [
+    "logicimmo:26FFGF3VHTS8"
+   ],
    "dup_of": null,
    "first_seen": "2026-12-19T11:47:06+00:00",
    "last_seen": "2026-12-19T11:47:06+00:00",
@@ -166095,7 +166590,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:47:06+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 47.0,
     "city": "lyon",
@@ -166134,7 +166629,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:47:06+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 58.0,
     "city": "lyon",
@@ -166173,7 +166668,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:47:06+00:00",
-   "last_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 15.0,
     "city": "lyon",
@@ -166209,7 +166704,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T11:57:13+00:00",
-   "last_seen": "2026-12-19T11:57:13+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
    "listing": {
     "charges": 50.0,
     "city": "lyon",
@@ -166239,6 +166734,1932 @@
     "tags": [],
     "title": "Location studio meublé",
     "url": "https://www.leboncoin.fr/ad/locations/3332139853"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332175166": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 80.0,
+    "city": "lyon",
+    "description": "Appartement à louer 20m2,très bien situé , dans le quartier Sans Soucis, proche de toutes commodités, de la manufacture des tabacs.\n\nDisponible à partir du 2 Janvier. \nLoyer: 600€ charges comprises\nPlace de parking disponible pour 50€.",
+    "district": "Lyon 69008",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1d/d3/fd/1dd3fde94c5b16c3aa6779157f7f795b29bb660f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/76/99/f5/7699f5d14e2322133478245a09ad8c16e410f7f4.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fa/74/e8/fa74e8f73a994c5d984ffb2943a8984f7d30a209.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/14/e0/7914e0f362790e3414c79ac07195e94b7f08de12.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f7/b1/64/f7b16486eaa8a00989d1da8a5ef82f984eb9c500.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f2/ac/e5/f2ace52681e67ee32a51ec2d88f56e29ba12e121.jpg?rule=ad-large"
+    ],
+    "postal_code": "69008",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 13:48:36",
+    "rent_cc": 600.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3332175166",
+    "surface_m2": 20.0,
+    "tags": [],
+    "title": "Appartement Studio meublé à louer",
+    "url": "https://www.leboncoin.fr/ad/locations/3332175166"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332226588": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 45.0,
+    "city": "lyon",
+    "description": "Au 6e et dernier étage avec ascenseur, studio meublé de 27,5 m² habitables (34 m² au sol), lumineux et au calme sur cour, entièrement refait : isolation, électricité, peintures.\n\n• Pièce de vie avec parquet ancien et coin nuit (lit double)\n• Grande baie 4 vantaux plein Est : soleil le matin, vue dégagée sur les toits\n• Cuisine séparée équipée : four, plaques, hotte, réfrigérateur, table et chaises\n• Salle de bain avec baignoire, WC séparé\n• Dressing et cellier avec emplacement lave-linge\n• Doubl",
+    "district": "Lyon 69007",
+    "flags": [
+     "charges_cc",
+     "visale"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/4e/71/93/4e719355347704d172cb5ffbc85e7c142bffa5f3.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3e/81/61/3e8161bd76110f0cd8b02fd3534a16cbaa754e38.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/43/b2/e9/43b2e999aaf6ccaaf82b243bab95721733ccfb59.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3c/93/74/3c93748ba079aafa3e94dfb3e82d598143fedb06.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e6/e1/62/e6e1623c86d3e29d3ec20171087b95bfaeab144b.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/76/7b/42/767b424382f823dcff9e3b56b026dffa3e6fad21.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 14:57:53",
+    "rent_cc": 710.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3332226588",
+    "surface_m2": 27.5,
+    "tags": [],
+    "title": "T1 bis meublé rénové, dernier étage avec ascenseur, au pied du métro Saxe-Gambetta",
+    "url": "https://www.leboncoin.fr/ad/locations/3332226588"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332227550": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 80.0,
+    "city": "lyon",
+    "description": "Bonjour,\n\nStudio étudiant rénové quartier Garibaldi/Béguin/Madeleine Lyon 7 emplacement agréable sans vis-à-vis, de 21m² au 2 étage sur 5 étages avec ascenseur . Laverie (payante) et parking vélo sécurisé (inclus).\nTransports divers à proximité à pied : métro Garibaldi 500m, bus C7 50m, bus C25,C27 à 500m.\nCommodités à proximité : Super U 300m et Monoprix Garibaldi 250m (boulangerie, pharmacie, Fac manufacture des tabacs 900m....).\nVidéo surveillance sas d'entrée (interphone et digicode).\n\nEquip",
+    "district": "Lyon 69007",
+    "flags": [
+     "garant"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/62/34/2f/62342f513874cbe27f28985b3294b984bbb7b0da.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/09/c6/be/09c6becd1c9de7db130a8ca02f7989227ad4d922.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e7/bc/b5/e7bcb5801b7318f732457728ee2a6e3ff6f89b0a.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 14:58:42",
+    "rent_cc": 690.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3332227550",
+    "surface_m2": 21.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Studio étudiant rénové Lyon 7 quartier Béguin",
+    "url": "https://www.leboncoin.fr/ad/locations/3332227550"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332232559": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 48.0,
+    "city": "lyon",
+    "description": "A louer  très proche université, métro, tramway et toutes commodités\nSitué  en face de la place Bellecour/presqu'ile. \nRésidence calme et sécurisée. 3 e étage avec ascenseur. \nPièce principale, avec cuisine équipée et salle de douche/WC indépendante, dressing.\nEntièrement meublé (  lit, bureau, table,... ).\nLumineux, orienté sud sur jardinet cour intérieure,  Chauffage électrique.\nLave-linge et sèche-linge au RDC réservés à la copropriété\nLoyer 695 euros + 48 euros de charges. \nIdéal Etudiant(e)",
+    "district": "Lyon 69007",
+    "flags": [
+     "garant"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/58/10/36/581036f201403358a32a5195d731acfd7d25c702.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/49/09/f5/4909f5a075a180b2737fbb9e1b709c3a477b21a0.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/a3/5d/df/a35ddf8ffa9aaf9a8b57f861cd534fd022c3de1e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fc/96/b2/fc96b2661c24153ea8b63646f19c26154380a4d6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/cb/f5/a6/cbf5a62d01cf45743f73ee663451fa20c26cfbce.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 15:05:11",
+    "rent_cc": 743.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3332232559",
+    "surface_m2": 35.0,
+    "tags": [],
+    "title": "Grand t1 35m2 meuble",
+    "url": "https://www.leboncoin.fr/ad/locations/3332232559"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332264331": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": 30.0,
+    "city": "lyon",
+    "description": "Bel appartement en plein coeur de la croix rousse.\nT2 de 45m2, refait à neuf, traversant est/ouest au 2eme et dernier étage.\n\nL'appartement est composé d'une entrée, d'une grande pièce de vie avec un espace cuisine et un espace salon, une chambre avec dressing intégré, une salle de bain et des wc séparés.\n\nL'appartement est entièrement meublé et équipé, il est calme, lumineux et à proximité de nombreux commerces et des transports (métro C et bus)\nChauffage électrique individuel.\nLoyer : 920e cha",
+    "district": "Lyon 69004",
+    "flags": [
+     "charges_cc",
+     "garant"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/4c/b1/1d/4cb11d398f6446b59265d00f1dce913357b04d4e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/0a/5b/c0/0a5bc0d52510abed680bf30d74993b2e90504ce2.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/67/0a/9b/670a9b315e728d97da92f52eaa37cd96f60b3fe6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/de/cf/c4/decfc4214319e2c7a9357c432985110b97efb700.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f3/bd/7f/f3bd7f3a5d18ab92cd3e72e199e465bcbb657219.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e9/48/a9/e948a9d1c8a36f0b56d3aa7d6f4065d907ee01cb.jpg?rule=ad-large"
+    ],
+    "postal_code": "69004",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 15:44:53",
+    "rent_cc": 920.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3332264331",
+    "surface_m2": 46.0,
+    "tags": [],
+    "title": "Bel appartement en plein coeur de la croix rousse",
+    "url": "https://www.leboncoin.fr/ad/locations/3332264331"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26223D6N2UY9": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Centre-ville, à côté de la place Sathonay dans le 1er, dans bel immeuble ancien situé dans une petite rue calme, très bel appartement T1 bis de 30 m² entièrement meublé et équipé, avec petite terrasse privative. Le charme de l'ancien, mais entièrement refait à neuf, avec des poutres et des pierres apparentes qui viennent parfaire l élégance de cet appartement. Il se compose d une spacieuse pièce de vie cuisine-séjour, avec coin nuit attenant. Salle d eau et wc. Cave et terrasse viennent parfair.",
+    "district": "Lyon 1er",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/5/e/1/65e1a0fb-1017-41db-afca-04b1b9b7c14c.jpg?ci_seal=79a9187596e1130cc8c9b946bfd133acdeac99ee",
+     "https://cdnihddipa.cloudimg.io/e/9/f/2/e9f2740b-712d-4ed9-b2b0-09abab40c354.jpg?ci_seal=f279c792a5f34bb15698756cfac0b3007a9c19e6",
+     "https://cdnihddipa.cloudimg.io/2/f/9/c/2f9cb9fa-5542-4d1d-a434-775eb4d326f6.jpg?ci_seal=1799f7eae3959031ffd4585b59c88e0cd1dd39af",
+     "https://cdnihddipa.cloudimg.io/b/a/5/8/ba588bb4-eb9d-4ab6-bb90-3e78d16f0a0a.jpg?ci_seal=0c75c122fc47e2f05d39c9bfd3e55c353e30cfd9",
+     "https://cdnihddipa.cloudimg.io/0/3/2/9/0329ff10-3a21-4c69-bc67-5f2f6ded877e.jpg?ci_seal=9ea2c1f48ed5536f1f5f33e5902a8b53e5c27a00",
+     "https://cdnihddipa.cloudimg.io/c/c/0/6/cc069cb4-5df9-40a1-9821-3874b9f8b0e9.jpg?ci_seal=5ba0b0616bfb639fe90bef9ebff7e2ff19900882"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "REGIE BOUSCASSE",
+    "published_at": "2026-10-29T20:23:00Z",
+    "rent_cc": 935.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26223D6N2UY9",
+    "surface_m2": 30.0,
+    "tags": [],
+    "title": "Superbe T1 Bis entièrement meublé et équipé avec soins Lyon 1er",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26223D6N2UY9"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:262CR4WKIC6V": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement T2 - 131 Rue André Bollier Lyon 7 - APPARTEMENT T2 Non MEUBLE - 69007 Anjalys vous propose à la location un appartement de type 2 de 35,02m2 situé au 4ème étage. Chauffage et eau chaude collectif. Eau froide individuelle également. Disponible immédiatement. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques Pour visiter ce bien, veuillez directement déposer un dossier de candidature sur notre site internet groupe anjalys, pour cela, .",
+    "district": "Lyon 7e",
+    "flags": [
+     "available_now"
+    ],
+    "found_by": "logicimmo",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/f/5/2/a/f52a5124-be4b-4989-b42d-0f1b716840a7.jpg?ci_seal=b489d9ca3d2754d719a1b4159f17cb9efabcd669",
+     "https://cdnihddipa.cloudimg.io/5/e/d/3/5ed3a80f-cd6c-4076-a0c3-bfcbf665795b.jpg?ci_seal=e1aefb5a08fa66bbc21551c5995c5a4a9834e9df",
+     "https://cdnihddipa.cloudimg.io/a/3/a/3/a3a344eb-fda9-4456-af87-2793f632a558.jpg?ci_seal=3279893468c3f790fa81c889f9f6e72553bff857",
+     "https://cdnihddipa.cloudimg.io/e/b/5/7/eb57f966-67c8-463e-9d65-ca9471849273.jpg?ci_seal=1a8ede1d0f9d2758e9e49008a443c3538e7357f1"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "ANJALYS GESTION IMMOBILIERE",
+    "published_at": "2026-12-19T02:36:00Z",
+    "rent_cc": 675.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "262CR4WKIC6V",
+    "surface_m2": 35.02,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/262CR4WKIC6V"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:262SBXK5CWNY": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "F1 avec mezzanine au RDC sur cour, en bon état, se composant d'une pièce principale avec un coin cuisine équipée (plaques, hotte et four), une mezzanine de 15m2, hauteur 1m65 pour le coin nuit et une salle d'eau avec un wc. Le chauffage est individuel électrique par radiateurs. L'eau froide est comprise dans les charges. A proximité de commerces, métro, bus et la PART-DIEU. Charges du locataire : 45€ Honoraires à la charge du locataire : 490€ Dépôt de garantie : 490€ L'état des lieux est compri.",
+    "district": "Lyon 6e",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/f/5/d/9/f5d90083-4456-482d-8b4e-ecc269531b38.jpg?ci_seal=f082fe38b3a7bd0829ac497b0cb9d8e25711a25a",
+     "https://cdnihddipa.cloudimg.io/6/5/f/6/65f6c99e-8334-4ec0-978d-1bfde7bccb46.jpg?ci_seal=f98eefd5776940be79a85c261d1af70fccfe8444",
+     "https://cdnihddipa.cloudimg.io/d/b/9/3/db93eb3e-3ae2-4e1f-9584-93e8f94fade7.jpg?ci_seal=3ae448c84013223e3d589bd2471a468519399ef3",
+     "https://cdnihddipa.cloudimg.io/0/f/1/8/0f180801-9a09-43c7-a91c-22ffb8aaf966.jpg?ci_seal=4a300151c277e7f73e824094735cf6daaa22c40b",
+     "https://cdnihddipa.cloudimg.io/a/8/8/7/a8871144-b4f8-432e-92e7-a83c73e86aef.jpg?ci_seal=a9b59fe4ce1716878b7b38bdbba8751754878d1e",
+     "https://cdnihddipa.cloudimg.io/8/5/9/0/859006f7-d54c-4f5e-b248-f27f82bf6410.jpg?ci_seal=1ae2bc540134b301d748194e48ccee73912d5ac1"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "REGIE JANIN",
+    "published_at": "2026-12-03T09:48:00Z",
+    "rent_cc": 1044.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "262SBXK5CWNY",
+    "surface_m2": 37.0,
+    "tags": [],
+    "title": "F1 AVEC MEZZANINE  SUR COUR - 116 RUE BUGEAUD - LYON 6",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/262SBXK5CWNY"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:263IGXXNMRGW": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Studio refait en totalité, douche italienne, kitchenette plaque vitrocéramique, cafetière, micro-ondes,frigidaire et lave -linge, canapé lit 180/200cm , TV , table 2 personnes, bureau avec caisson, dressing et placard à balai, volets électriques, cave et local à vélo Updated on 19/12/2026 Le propriétaire de ce bien utilise Studapart pour louer son logement en toute sécurité. Comment ça marche ? Vous recevez un email Studapart et cliquez sur le lien de l'annonce. Vous créez votre compte Studapar.",
+    "district": "Lyon 7e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/b/2/0/7/b2074766-d285-4927-8e54-2889da0ddf05.jpg?ci_seal=c94977d545480f74bf113226f11455a373d89488",
+     "https://cdnihddipa.cloudimg.io/2/4/3/6/24364124-8651-429e-b457-fee85c7bbe4b.jpg?ci_seal=7a621b8dd3b583d89c7091efd3a645e1f6dd4aa1",
+     "https://cdnihddipa.cloudimg.io/8/c/c/1/8cc19a29-7e7b-48eb-a420-bc37d1fe8581.jpg?ci_seal=d53e7494d6be4a33e18f9839ac3205d6de41d3f2",
+     "https://cdnihddipa.cloudimg.io/e/2/b/b/e2bbd899-85ac-4231-8a02-fa9a17605219.jpg?ci_seal=45a0c9a4801504c7a08e38ae2fe28b3df2aea737",
+     "https://cdnihddipa.cloudimg.io/6/a/7/1/6a719d36-4e85-4487-9542-182d3b4ee238.jpg?ci_seal=00d2390ae6510a2e31f1b9f3b8cb1265b3b47b86"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-12-19T07:18:00Z",
+    "rent_cc": 950.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "263IGXXNMRGW",
+    "surface_m2": 17.0,
+    "tags": [],
+    "title": "Appartement de 17m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/263IGXXNMRGW"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:2646BLU8ASRZ": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 262237_ba588b72 Numéro de référence : 262237_ba588b72 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental.",
+    "district": "Lyon 3e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/e/8/2/7/e827e98d-41ee-4181-9372-1b6e9de3bfcd.jpg?ci_seal=4eb2a58789e7d945742bf147cc818b515fdf64be",
+     "https://cdnihddipa.cloudimg.io/f/7/2/4/f724a964-7241-4ad5-8da8-88e5c9fa75e2.jpg?ci_seal=26ac3cb19e58a92c7de58ad6b3d7261cce1edea4",
+     "https://cdnihddipa.cloudimg.io/3/5/f/1/35f16720-2c13-46f1-a044-24c9bcdd7435.jpg?ci_seal=d4904e902c625c3170ba5539af6027b20df73a52",
+     "https://cdnihddipa.cloudimg.io/d/9/4/6/d9463143-b835-42ea-b411-d5bc956ef527.jpg?ci_seal=6c3e495f96ccc5963741c79f012089f538f3b560",
+     "https://cdnihddipa.cloudimg.io/3/f/d/1/3fd129db-6e0f-42af-a0cf-8d79f5d2d855.jpg?ci_seal=96cc8418746c9c0d8ae845cb4509724e51bd830d",
+     "https://cdnihddipa.cloudimg.io/1/3/7/e/137e4b40-a24d-4b4f-af84-0445ce1f6917.jpg?ci_seal=e8117ce50a619d6395bb90ee2c59d474166636ac"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-27T07:19:00Z",
+    "rent_cc": 595.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "2646BLU8ASRZ",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le rue etienne richerand - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/2646BLU8ASRZ"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:264A1D3Z4DSR": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Oqoro est heureux de vous présenter ce T1 de 34m2 situé au 10 rue du Major Martin dans le 1er arrondissement de Lyon. L'APPARTEMENT Cet appartement typiquement lyonnais s'ouvre sur une spacieuse pièce de vie avec cuisine ouverte. Celle-ci dispose d'un canapé, d'une table basse, d'un bureau et d'une table avec 4 chaises. La cuisine est récente et équipée d'un four, de plaques de cuisson, d'un évier, d'un micro-ondes, d'un réfrigérateur avec congélateur et de tous les ustensiles et le petit-élect.",
+    "district": "Lyon 1er",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/b/7/e/d/b7edede0-ae4c-4aa4-aa7b-b8372e9d6ff7.jpg?ci_seal=4d72b8b15a2be21a71c9029e3cf6ea403480c6a3",
+     "https://cdnihddipa.cloudimg.io/3/1/e/f/31ef4d64-67b2-4d56-adaf-153a668559fb.jpg?ci_seal=5b9029adcebade1b9152f963962f056847a29e30",
+     "https://cdnihddipa.cloudimg.io/9/3/7/c/937c4b24-f8b5-46b0-b0c0-2d550c375072.jpg?ci_seal=38ddbfe6495723aa2c58e87996435311e1478326",
+     "https://cdnihddipa.cloudimg.io/d/9/2/1/d921d2bd-b4bd-41c9-b25b-ed0430b85328.jpg?ci_seal=bf2a607f8be90224a708ffb00c6c5b41dd3fc900",
+     "https://cdnihddipa.cloudimg.io/f/a/9/9/fa990fc9-1330-4c4d-a411-79cd7156dcd5.jpg?ci_seal=94c08396077d00090bcad399568e88836c42070c",
+     "https://cdnihddipa.cloudimg.io/1/8/9/b/189ba33e-bfa1-4b47-8606-c06288d1d0d4.jpg?ci_seal=7c01fd47762849af6fac0e0dc82821fca41ec807"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "OQORO",
+    "published_at": "2026-12-18T15:49:00Z",
+    "rent_cc": 911.0600000000001,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "264A1D3Z4DSR",
+    "surface_m2": 34.0,
+    "tags": [],
+    "title": "Location d'appartement meublé",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/264A1D3Z4DSR"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:264FI7JDP4PV": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Idéal étudiant - Situé Rue Servient 69003 LYON, à quelques pas de la gare Part-Dieu et des transports en commun, ce studio d'environ 34 m² offre un espace fonctionnel. Il comprend un hall d'entrée, une cuisine équipée, une pièce principale lumineuse, une salle de bains et des toilettes.Disponible mi-janvier, cet appartement est soumis à la garantie loyer impayé, ce qui offre une tranquillité d'esprit pour la location. Le chauffage est individuel et fonctionne au gaz, assurant un confort optimal.",
+    "district": "Lyon 3e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/3/9/7/d397387a-1b9d-4539-9118-dca8addbcd3c.jpg?ci_seal=7233433804e811d5a8d52674a951cfb7d87b7141",
+     "https://cdnihddipa.cloudimg.io/2/7/0/1/2701c1ab-00c4-44de-aa65-47fbbf03d285.jpg?ci_seal=0ad8f8cd0c99eb6579f83faac1c95cb88adcf37c",
+     "https://cdnihddipa.cloudimg.io/f/0/4/f/f04fc1f3-6059-442e-b7c5-7ec6481928da.jpg?ci_seal=6190bec4bae1c20a5a8a9dabb334941e66437728",
+     "https://cdnihddipa.cloudimg.io/3/e/0/d/3e0db73d-1af8-462b-99e8-205d7a38ba48.jpg?ci_seal=5a94a8c47e105b9003534d5b9d39adbc7617568c",
+     "https://cdnihddipa.cloudimg.io/d/3/9/5/d395a05c-73e3-453d-a405-9912c9901bf7.jpg?ci_seal=fbfb813e6f554038db1d22b2a2286226135cbb94"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "ORALIA Location",
+    "published_at": "2026-12-19T01:55:00Z",
+    "rent_cc": 567.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "264FI7JDP4PV",
+    "surface_m2": 34.63,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Appartement",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/264FI7JDP4PV"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:264YE3F7JJT4": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "2 chambre(s) libre(s) dans une colocation de 2 chambres dans un appartment de 75m2 COLOCATION \"GENERAL FRERE\" - LYON 8 / QUARTIER MERMOZ Bel appartement de presque 76 m² entièrement rénové en février 2021, situé au 1er étage d'une copropriété fermée et arborée au calme. Cette colocation est composée de 4 chambres avec leur salle d'eau privative, d'un séjour donnant sur un balcon. D'une cuisine ouverte totalement équipée et d'une buanderie (lave linge/sèche linge). Chaque chambre est pourvue d'u.",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/2/5/f/0/25f0d6ac-0c0a-4dad-b9c9-e68497f660dd.jpg?ci_seal=a3815139d585ec023a2e43548d2f149817d1c976",
+     "https://cdnihddipa.cloudimg.io/e/7/d/8/e7d879c5-d2d8-412d-9777-7cf8b375ba00.jpg?ci_seal=91b87aff49e3c2ad9453c1f5865ed12e7bbb4356",
+     "https://cdnihddipa.cloudimg.io/1/9/0/1/190153b7-b1fd-4e69-8052-6569394df8dc.jpg?ci_seal=1ae508412050916cf447be2669c32ff24ff02c16",
+     "https://cdnihddipa.cloudimg.io/4/6/4/2/4642dd37-0a9c-4dff-a797-08058b05c063.jpg?ci_seal=88829c0eb6fa374484a5e4832e46c437f525b794",
+     "https://cdnihddipa.cloudimg.io/6/9/e/4/69e43d6d-dcaa-43d5-bd48-753a0a22880c.jpg?ci_seal=1ccef46824632ea3ddf55395c4885656d2a048fd",
+     "https://cdnihddipa.cloudimg.io/2/7/0/6/270622c5-78e3-4c8a-90b5-da52b0b8f660.jpg?ci_seal=cce0e7607e04e91d736ec954e1bc7c9a6929e640"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-12-19T07:18:00Z",
+    "rent_cc": 570.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "264YE3F7JJT4",
+    "surface_m2": 10.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans une colocation de 10m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/264YE3F7JJT4"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:2651ERGY7R57": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Bienvenue dans ce T2 de 32 m² plein de charme, niché sous les toits en plein cœur de Lyon 3, à deux pas de la gare Part-Dieu. Les poutres apparentes, les murs blancs et le parquet clair créent une ambiance chaleureuse. Le velux et les fenêtres le baignent de lumière naturelle. L'appartement se compose d'une pièce de vie spacieuse, d'une vraie chambre séparée pour dormir au calme, d'une cuisine moderne et d'une salle d'eau refaite. Il est entièrement meublé et équipé : vous posez vos valises et .",
+    "district": "Lyon 3e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/5/b/e/3/5be33e2b-fbb6-44ea-8b4d-0505552a9254.jpg?ci_seal=7911af3120c25bfa0870e21eace9e4277d4ca44f",
+     "https://cdnihddipa.cloudimg.io/9/9/3/f/993f9747-1c38-4613-9061-bc9f1bc462d4.jpg?ci_seal=2ad9fc442dce7493fc0e5c9209916f76f5632934",
+     "https://cdnihddipa.cloudimg.io/9/f/a/f/9faf9346-50fd-4eff-8e33-278e7aa6548e.jpg?ci_seal=95eeb673f646ae649feb28f7525789ac427e38b5",
+     "https://cdnihddipa.cloudimg.io/3/1/b/9/31b9ac91-80fd-45d2-9c8b-e03d32628a1d.jpg?ci_seal=e625fcd061e187687df1ec82d1d436b630cadd2b",
+     "https://cdnihddipa.cloudimg.io/9/b/2/2/9b22b0ec-0ef6-4e24-a45d-cf145b7316af.jpg?ci_seal=e22936cffc7bd42e1444f2bcc50d626ceb4b1d00",
+     "https://cdnihddipa.cloudimg.io/3/a/8/c/3a8c4f47-e5a7-4c86-a1d7-223189a276ae.jpg?ci_seal=40302a5a83cc8509f6749d431050f39c1f857b2e"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-12-19T07:18:00Z",
+    "rent_cc": 848.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "2651ERGY7R57",
+    "surface_m2": 32.0,
+    "tags": [],
+    "title": "Appartement de 32m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/2651ERGY7R57"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:265X8212GP8U": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 207607_ba588b72 Numéro de référence : 207607_ba588b72 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental.",
+    "district": "Lyon 1er",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/e/d/6/ded69329-c44d-4de2-962f-3f7ebb10c5f4.jpg?ci_seal=317599e52f4b385b9948a0502847c2bc9d799b60",
+     "https://cdnihddipa.cloudimg.io/6/9/b/5/69b50d9e-5928-4517-865d-23faac804663.jpg?ci_seal=6aab1e243672f322673d5389a6646c8d17bb30a5",
+     "https://cdnihddipa.cloudimg.io/3/b/c/8/3bc8d712-e313-43fb-9eeb-79156de49de6.jpg?ci_seal=5d64641206fa44c813dc5e25cbe6620f8d6bdeeb",
+     "https://cdnihddipa.cloudimg.io/2/e/6/3/2e63513a-4471-43ab-a023-ea3b890a7390.jpg?ci_seal=6975d657e87a7d8189664c72061759689592a35b",
+     "https://cdnihddipa.cloudimg.io/7/9/3/c/793c59e5-a57f-4c9c-836b-6b1ff5e40079.jpg?ci_seal=e767e96d94d71f93e4bbec75887cc8f1b57de983",
+     "https://cdnihddipa.cloudimg.io/2/b/5/4/2b54f122-aa9d-4cde-806a-d854c4f8a1d1.jpg?ci_seal=4e47351d2f39413e12db7a9da0f9b01c3c72bfea"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-10-02T10:50:00Z",
+    "rent_cc": 770.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "265X8212GP8U",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue Lanterne - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/265X8212GP8U"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:2663K1RY5AEV": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 228939_7bbd4664 Numéro de référence : 228939_7bbd4664 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental.",
+    "district": "Lyon 2e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/1/7/7/2/17728e04-dd45-4e9d-aa0c-efbaef4b829a.jpg?ci_seal=7499df4fb97ad232efebf57332eff6f2c8905561",
+     "https://cdnihddipa.cloudimg.io/a/3/b/e/a3bea37d-4253-4b8b-a1b7-08bb919e1f7e.jpg?ci_seal=67b5eaa9c67f9a167bb47e46f843d2a757a4bb9e",
+     "https://cdnihddipa.cloudimg.io/7/6/0/1/7601aaba-5fa9-430a-a6b9-83622c8fdaa5.jpg?ci_seal=31bd30ab4e874fd031a568fd4061065c06372b16",
+     "https://cdnihddipa.cloudimg.io/1/e/d/1/1ed14c62-2e03-4ae7-83b5-c316919ce3ad.jpg?ci_seal=4139541fbcf3be0124629d18cd03993b3b2fedf7",
+     "https://cdnihddipa.cloudimg.io/3/c/a/1/3ca16aed-ee6a-4423-aac6-f2ddd6cdd3d2.jpg?ci_seal=e63ba5610c0ab41a48f070281e7e88b2a1bc58be",
+     "https://cdnihddipa.cloudimg.io/b/8/1/2/b812bc7b-d161-4b6b-b8e1-5dead4b9a7a7.jpg?ci_seal=1f08b5dcd50dab17bc2a02868e9868b802b41f6a"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-10-02T10:50:00Z",
+    "rent_cc": 735.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "2663K1RY5AEV",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue de la Poulaillerie - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/2663K1RY5AEV"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:266FH4R8QJRA": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "..Résidence quartier Vieux Lyon - Charme de l'ancien - 5 minutes à pied de la gare Saint Paul - In'li Aura vous propose un 2 PIECES en location de 58 M², Montée Saint Barthélémy Lyon 05, au 2 ème étage avec ascenseur, stationnement sur la voie publique, une cave , il se compose de : - Une cuisine ouverte, meublée et équipée d'une plaque de cuisson et d'une hotte - Une pièce de vie - Une chambre avec un placard de rangement - Une salle de bain avec une douche et un toilette Chauffage individuel .",
+    "district": "Lyon 5e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/3/5/9/3/3593f52e-a285-4b09-b395-40de302d2e85.jpg?ci_seal=69aa5470fc093c0e818fa6478dd52c76013b7200",
+     "https://cdnihddipa.cloudimg.io/3/6/5/7/3657c9be-a3a7-41fd-bf36-1c4f6f192835.jpg?ci_seal=b71aed55d6fb744b377f4002d71d44d689f97c6f",
+     "https://cdnihddipa.cloudimg.io/8/e/9/5/8e95cd1e-6cdb-47db-b324-a6e3a194ad15.jpg?ci_seal=242a70fd965dfca725ed4e12fac65769fc9e6886",
+     "https://cdnihddipa.cloudimg.io/7/5/5/3/75535da6-f49f-488a-a4e4-ab291d702bff.jpg?ci_seal=497dab86700a2be6bc405a89f89a1dae743603b0",
+     "https://cdnihddipa.cloudimg.io/0/1/2/0/01202add-424a-4317-b3bb-25b5964ae870.jpg?ci_seal=caf908bd0ed44d431a888bc8d03850a30e9a139b",
+     "https://cdnihddipa.cloudimg.io/4/c/3/3/4c33ee16-6f4e-47bb-b503-830e92cdf673.jpg?ci_seal=990fbe09f8a36619f245e2f287d4eef3ca67de6c"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "IN'LI AURA",
+    "published_at": "2026-12-18T19:06:00Z",
+    "rent_cc": 820.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "266FH4R8QJRA",
+    "surface_m2": 58.22,
+    "tags": [],
+    "title": "Appartement / 2 pièces / 58.22 m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/266FH4R8QJRA"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:268LR82BA16W": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Rue Franklin, dans un immeuble ancien, studio au rez-de-chaussée de 14.03m² comprenant une entrée avec une pièce de vie, un coin cuisine équipée, un espace nuit en mezzanine, une salle d'eau avec des toilettes. Parfait état, proche transports, écoles et commerces. Honoraires 141.42€ + 42.37€ Frais d'état des lieux / Zone soumise à encadrement des loyers / Loyer de référence médian : 252€HC / Loyer majoré : 303HC/ Complément de loyer: 377€ La prise de rendez-vous s'effectue en ligne, merci de vo.",
+    "district": "Lyon 2e",
+    "flags": [
+     "agency_fees",
+     "charges_hc"
+    ],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/e/2/3/4/e234bc21-10f6-423a-bf68-00e76c1080d8.jpg?ci_seal=6552964e3ac06e939676078bbb263f3a9b3ce512",
+     "https://cdnihddipa.cloudimg.io/4/1/d/a/41daaf11-e72e-4cbb-964b-d9d02e26d39c.jpg?ci_seal=db781221f7144a5efbe133fc985db39c933fcf84",
+     "https://cdnihddipa.cloudimg.io/5/f/c/b/5fcb06b1-14f5-49fa-b4e4-0cd5fe7440fa.jpg?ci_seal=b6a5c13c4d1be175031670ef7929ea74d7415f45",
+     "https://cdnihddipa.cloudimg.io/2/d/1/c/2d1c7060-bed1-4f6b-a659-14a3f9f5c3f6.jpg?ci_seal=03b0c72a2975d03f409efca2a5e629671bac1e67",
+     "https://cdnihddipa.cloudimg.io/6/8/7/d/687d4062-1e82-4fc9-84a0-237218f84c26.jpg?ci_seal=4f8af3a612c03f2d363f16be7a8734d43750aed7"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "IBT GESTION",
+    "published_at": "2026-12-18T15:32:00Z",
+    "rent_cc": 700.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "268LR82BA16W",
+    "surface_m2": 14.03,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "69002 - 14.03 m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/268LR82BA16W"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:269TLNS5Z12K": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "SAINT GEORGES - Grand T1 Bis MEUBLE de 47,58 m2 carrez mais 63,23 m2 au sol. Au calme donnant sur cour intérieure, appartement en bon état comprenant une entrée avec placards, une grande pièce de vie avec cuisine ouverte aménagée et équipée, une pièce pouvant faire office de bureau, une salle d'eau avec WC et machine à laver. En mezzanine, une grande chambre avec placards. Très lumineux avec beaucoup de cachet. Libre à partir du 18 Janvier 2027. Indice de performance énergétique : D Loyer charg.",
+    "district": "Lyon 5e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/1/9/3/4/1934df7c-0432-4fbc-910e-117fa9bf995b.jpg?ci_seal=494796ead99b13d59a98a1663b22206e8d8d9540",
+     "https://cdnihddipa.cloudimg.io/6/d/1/e/6d1e4c9a-fe69-4247-9174-e4a148ac529c.jpg?ci_seal=0713ea76e08d618c2f17eeeacf2d5859bc1d3177",
+     "https://cdnihddipa.cloudimg.io/1/e/0/6/1e06341a-972f-4c0e-ae4d-6c91584660f1.jpg?ci_seal=a3809a7ab091fd93f353e4a6a475765d5258974a",
+     "https://cdnihddipa.cloudimg.io/a/7/c/e/a7ceee5b-bc73-4ece-999c-191087bc8167.jpg?ci_seal=a9ea6b9ad682fea25922117a84079564bec0bfc8",
+     "https://cdnihddipa.cloudimg.io/8/2/b/d/82bd8ae4-89ed-4ca9-b064-f364a3f5a31f.jpg?ci_seal=f6c9943cc00743dd52188d4529d7135d2f7bcdef",
+     "https://cdnihddipa.cloudimg.io/d/5/5/5/d555dc2a-43ee-4bd6-b26f-d286ec485125.jpg?ci_seal=f551ce916f960be3f172e56d32af72b907011c89"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "Immo Du Quai Gestion",
+    "published_at": "2026-12-18T15:56:00Z",
+    "rent_cc": 1000.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "269TLNS5Z12K",
+    "surface_m2": 47.58,
+    "tags": [],
+    "title": "Appartement Lyon 1 pièce Bis 47,58 m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/269TLNS5Z12K"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26BJ28E5LKVR": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "À louer sur Lyon 03 studio meublé. Ce logement d'une superficie de 21 m² est disponible immédiatement entre particuliers pour un loyer de 580 €Ce logement est réservé aux étudiants. Avantages du logement : - Toilettes indépendantes - Sans vis-à-vis - Cuisine équipée - Proximité transport - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche,.",
+    "district": "Lyon 3e",
+    "flags": [
+     "available_now"
+    ],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/f/f/1/a/ff1a06b4-1adc-49aa-84f3-ddc19c19e2de.jpg?ci_seal=24dc6d01b20b08b7571d235ab10c24b302ae3d1b",
+     "https://cdnihddipa.cloudimg.io/4/b/a/f/4baf9f46-4594-461b-afcd-e9b65d68ff5c.jpg?ci_seal=612dd1d78bca75d3431b6791c1139c9796811408",
+     "https://cdnihddipa.cloudimg.io/4/7/1/6/4716411d-9f91-4b59-97ef-bb5345cd2570.jpg?ci_seal=8273dc1e3079918350812dfb76680e4d11b03105",
+     "https://cdnihddipa.cloudimg.io/5/7/a/7/57a7bee8-773c-492c-9014-531b2eb6165e.jpg?ci_seal=e1401d0d503a47bf6be96171eb51219200686635",
+     "https://cdnihddipa.cloudimg.io/1/9/4/3/1943a79d-e39a-44e9-a0be-1f467b551bc4.jpg?ci_seal=7453bed49102f934f705866fef169cb405cea5a3",
+     "https://cdnihddipa.cloudimg.io/e/7/c/4/e7c476d5-8f89-4863-a471-0e38c0847116.jpg?ci_seal=367ddfc17250dcac38fd006adfba166d560752ad"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "LocService fr",
+    "published_at": "2026-12-02T09:27:00Z",
+    "rent_cc": 580.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26BJ28E5LKVR",
+    "surface_m2": 21.0,
+    "tags": [],
+    "title": "Studio de 21m2 à louer sur Lyon 03",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26BJ28E5LKVR"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26CXX22AKXA4": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 203547_1618c1a3 Numéro de référence : 203547_1618c1a3 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/c/9/e/8/c9e88440-c4a4-467d-a75c-271a6fc50e44.jpg?ci_seal=6140ff7cea122b1317b50755f118d99dc8c9aa33",
+     "https://cdnihddipa.cloudimg.io/0/2/a/1/02a131bb-9abf-46c8-a2e3-a5df6fe4d008.jpg?ci_seal=ed429d8bea33a292adc54a4d8edb74894d13c998",
+     "https://cdnihddipa.cloudimg.io/5/2/1/2/5212776a-4be4-4da4-8c15-17c13c06b92d.jpg?ci_seal=662bd9aa2a94834b9c220396852b04075fde4365",
+     "https://cdnihddipa.cloudimg.io/8/1/e/c/81ecc761-af9c-4924-b679-b395d36ee9bc.jpg?ci_seal=c6713b20737ce7b589f123e22878ec39e6148299",
+     "https://cdnihddipa.cloudimg.io/a/3/9/0/a3905baa-6e17-4105-95fd-047814737ac4.jpg?ci_seal=821ed5b641491155ce01ca5634dc50a246736524",
+     "https://cdnihddipa.cloudimg.io/a/1/4/b/a14b4e0d-f977-424a-83fc-b492c5df67e5.jpg?ci_seal=07b1dc50968b5d113432815f588e5abbb66f3b7d"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-12-19T06:42:00Z",
+    "rent_cc": 675.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26CXX22AKXA4",
+    "surface_m2": 15.0,
+    "tags": [
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Chambre dans le rue des Trois Pierres - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26CXX22AKXA4"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26D2J9BPH9NP": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Située dans le dynamique quartier LECLERC - Gerland, cette chambre lumineuse constitue un pied-à-terre pratique proche des services et des transports. La chambre, de 11 m², fait partie d'un appartement partagé, de chauffage collectif. L'appartement totalise salles de bain sur 69 m².Disposition idéale pour une vie partagée entre étudiants et jeunes actifs : 3 pièces et 3 lits, situé au 4éme étage. Idéal pour étudiants ou jeunes professionnels recherchant un logement équipé à Lyon.",
+    "district": "Lyon 7e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/3/8/3/f/383f4a87-cc62-4046-8d49-d0a4a7339be9.jpg?ci_seal=179da5a4e2142f81fbec2040af920681a3db5606",
+     "https://cdnihddipa.cloudimg.io/b/1/4/e/b14ee8b1-6651-44b5-b19c-e344d296b5ce.jpg?ci_seal=aaa99dac4ffab4945d1760fc1abfa6a5a1c6b111",
+     "https://cdnihddipa.cloudimg.io/2/7/5/7/27570f0d-5a7c-45d8-b387-55891a3547d2.jpg?ci_seal=9ecea5b9da5b860b117e9641d8c099a955fa132b",
+     "https://cdnihddipa.cloudimg.io/9/8/2/7/982781d9-84de-42bc-84bd-894ab19c39eb.jpg?ci_seal=14429981922d221754084f0813b274a4011df743",
+     "https://cdnihddipa.cloudimg.io/4/c/1/2/4c1245ea-bc06-4791-9b20-56d9041c6960.jpg?ci_seal=dacb255834267032820dbf3b1b2220eb7d939742",
+     "https://cdnihddipa.cloudimg.io/3/c/6/7/3c67ea08-8ba8-499e-8cd1-a38b2d8e49e3.jpg?ci_seal=df584a98e6f46fc1a4fa21ace10ab85d11a59bc1"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "IMMOZON",
+    "published_at": "2026-05-26T11:42:00Z",
+    "rent_cc": 600.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26D2J9BPH9NP",
+    "surface_m2": 11.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre en colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26D2J9BPH9NP"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26DZ5Y32BKR3": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 209642_1ad21bd2 Numéro de référence : 209642_1ad21bd2 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental.",
+    "district": "Lyon 1er",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/8/d/5/d8d59768-2b03-47a0-b0ff-178e4793d559.jpg?ci_seal=6073c7e5bbf2070d5ee242650dc1e79f6aecb68b",
+     "https://cdnihddipa.cloudimg.io/9/3/f/7/93f7196d-76aa-4379-ae63-46c9b78a7426.jpg?ci_seal=9145fc91a6998cc8bb46cee9aa925b9f0663bfe6",
+     "https://cdnihddipa.cloudimg.io/0/8/b/3/08b35a80-5383-428e-99d8-6d60f9b891b7.jpg?ci_seal=2279b161e29266720bed70760f26999089ca093d",
+     "https://cdnihddipa.cloudimg.io/d/6/0/f/d60f393c-a007-4a3b-8f11-dfdc506137ae.jpg?ci_seal=8c6f2fcde70e7f60652a650a4ad3b36d58371ef5",
+     "https://cdnihddipa.cloudimg.io/e/f/4/a/ef4a29d7-a892-43af-9a08-1379643cc0e2.jpg?ci_seal=6e6c70cb84867a79ffdb2655e0f2f05e02d5ffa7",
+     "https://cdnihddipa.cloudimg.io/2/f/f/9/2ff94efe-a6ea-47af-90c5-8991027e6bfb.jpg?ci_seal=df2f2ccfb8bb996037c4e98cad003fdca19b9cd9"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-10-02T10:50:00Z",
+    "rent_cc": 740.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26DZ5Y32BKR3",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue Lanterne - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26DZ5Y32BKR3"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26E8Q8XDT8LV": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "LYON 7 / GUILLOTIERE - Gde Rue de la Guillotière. T2 de 41.03m² au 3° étage sans ascenseur, comprenant: Entrée, séjour avec coin cuisine, chambre, salle de bains et WC. Chauffage et eau chaude individuels gaz. Eau froide, entretien de la chaudière comprises dans les charges. Libre de suite. Zone soumise à l'encadrement des loyers. Loyer de base : 14,20€ par m² Loyer majoré : 17,00€ par m² Complément de loyer : NON -Loyer mensuel charges comprises : 750,00 € par mois Dont provisions pour charges.",
+    "district": "Lyon 7e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/7/5/d/d/75dd711b-202c-4ed4-8cbf-f7ab73c71eaf.jpg?ci_seal=9e72d3d5f8fa9e359904107c2f4b9bbfafe3b233",
+     "https://cdnihddipa.cloudimg.io/0/3/0/8/0308da1b-f931-49cf-b77b-4a4b2a182715.jpg?ci_seal=dd1d97c39fcbedad8bc97aca0ed6b0edd42c2548",
+     "https://cdnihddipa.cloudimg.io/2/1/4/a/214a6d04-d83c-4d60-8825-e2bf1af6829b.jpg?ci_seal=bb0318639a232374eb60e95951f8fbc91651d513",
+     "https://cdnihddipa.cloudimg.io/b/1/9/0/b190cb01-2186-478d-b2bb-28f86ac308c5.jpg?ci_seal=cf2d40f4224178e775120085c68a7bf480fec2c3"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "REGIE CARRON",
+    "published_at": "2026-12-18T15:38:00Z",
+    "rent_cc": 750.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26E8Q8XDT8LV",
+    "surface_m2": 41.0,
+    "tags": [],
+    "title": "LYON 7 - T2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26E8Q8XDT8LV"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26EK2C13B9DA": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement lumineux orienté plein sud sur cours intérieure. 7 min à pied de l'Arrêt de métro Guillotière (Ligne D) et Saxe Gambetta (Lignes B et D) 5 min à pied de l'arrêt de tram \"Rue de l'université\" (Ligne T1 reliant les gares de Part-Dieu et Perrache) 5 min à pied des universités lumières Lyon 2 et Lyon 3, site des quais 15 min à pied de la place Bellecour Owner speaks fluent englisch, french, german, spanish! Updated on 19/12/2026 Le propriétaire de ce bien utilise Studapart pour louer so.",
+    "district": "Lyon 7e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/8/1/6/0/816015ca-47b2-41af-ade0-66d2da874f78.jpg?ci_seal=d21c852d7fdebe32d714467c63d0c1484c93c4a7",
+     "https://cdnihddipa.cloudimg.io/b/a/8/7/ba87e3d9-fdd3-4abf-9fe6-1c10e302696e.jpg?ci_seal=afc757710cc792ec4157684499d796a9d702644d",
+     "https://cdnihddipa.cloudimg.io/3/b/d/b/3bdb6c93-04ff-4302-803b-109b88695821.jpg?ci_seal=f256368dde54da5547eaa684a7e343948f1cde75",
+     "https://cdnihddipa.cloudimg.io/2/e/6/8/2e68c0c0-44cd-48d1-a15e-206ab649b95c.jpg?ci_seal=837d13518bda41cfdff0b65363c0f49e88fda56b",
+     "https://cdnihddipa.cloudimg.io/c/a/8/0/ca80de05-243c-4228-b1fa-af0960ce8c83.jpg?ci_seal=d3d348936ad6079f9259496d176b3ba5ea621f18"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-12-05T07:17:00Z",
+    "rent_cc": 595.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26EK2C13B9DA",
+    "surface_m2": 17.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Appartement de 17m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26EK2C13B9DA"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26FFGF3VHTS8": {
+   "also": [],
+   "dup_of": "leboncoin:3331960877",
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "logicimmo:26FP7NS5AQRI": {
+   "also": [],
+   "dup_of": "leboncoin:3323145786",
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "logicimmo:26GX4SQBSRQR": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "APPARTEMENT T2 DANS UNE RÉSIDENCE SÉCURISÉE AU 4EME ÉTAGES AVEC ASCENSEUR. L'appartement est composé d'une entrée, d'une cuisine meublée séparée, d'un grand séjour donnant sur un balcon abrité de 14m², le coin nuit est composé d'un WC, d'une salle de bain et d'une chambre avec placard. L'appartement est proche du métro D et de toute commodité. Honoraires de 1 005,75 euros TTC à la charge du locataire comprenant 772,89 euros TTC pour l'état des lieux. Zone soumise à encadrement des loyers. Loyer.",
+    "district": "Lyon 9e",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/8/2/3/b/823ba365-7595-4a8b-b97d-27784b724dbb.jpg?ci_seal=31b12ccc1d5445f7c55f05fd6635c9f30e83e248",
+     "https://cdnihddipa.cloudimg.io/a/d/1/f/ad1fa1c5-f0c2-45db-9c7e-80dfcb9a0999.jpg?ci_seal=2d8d897816690e143d943162942fc877e293b231",
+     "https://cdnihddipa.cloudimg.io/6/6/7/2/66722ae2-0d74-45db-a4df-357d6c603a37.jpg?ci_seal=e142751c53c15c165e9e9019899ad69cd3a5351d",
+     "https://cdnihddipa.cloudimg.io/4/c/d/7/4cd7dafa-0261-459a-82a1-871c9a712065.jpg?ci_seal=b7269065ed3ac5500e0397aa41a17482f243dc25",
+     "https://cdnihddipa.cloudimg.io/2/f/c/0/2fc0afaa-372a-4429-b640-8e96063d6121.jpg?ci_seal=eb028fd4ab6cda98cce64dc5353cb209320da33b"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "REGIE DE VENDIN",
+    "published_at": "2026-11-20T12:36:00Z",
+    "rent_cc": 1165.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26GX4SQBSRQR",
+    "surface_m2": 76.6,
+    "tags": [],
+    "title": "2 pièces",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26GX4SQBSRQR"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26KQ5P36VZFN": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "T2 Non Meublé - LYON 9 - Appartement de type 2 de 39,52m2 situé au 28 Quai Paul Sédaillan à Lyon 9. Il comprend une entrée avec séjour et cuisine meublée ( Plaques, hotte et frigo ) ouverte, une chambre, salle de bains, wc, terrasse de 9m2. L'appartement comprends une place de parking. Disponible dès le 10/01/2026 Loyer de 677€ par mois Logement situé en zone soumise à l'encadrement des loyers. Loyer de référence : 588,58 € / mois hors charges. Loyer de référence majoré : 707,41 € / mois hors c.",
+    "district": "Lyon 9e",
+    "flags": [
+     "charges_hc"
+    ],
+    "found_by": "logicimmo",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/9/d/9/8/9d982c99-b0de-4fc7-b62f-296464ec62ed.jpg?ci_seal=82d1446af8f23df5fe949f01271f3024213719a4",
+     "https://cdnihddipa.cloudimg.io/3/b/e/5/3be51e00-0b43-4a5e-812a-14bf63b8fe31.jpg?ci_seal=41e556beea8a9909d4d6a8c668174efa364b46de",
+     "https://cdnihddipa.cloudimg.io/9/1/b/7/91b7d04b-1a13-4591-92b4-3f6d8784dcb0.jpg?ci_seal=a1f62b5264c4e03bdcd1d82ae14e507b5406cbfd",
+     "https://cdnihddipa.cloudimg.io/6/5/1/a/651adc8e-eed3-42a7-9955-81cbbf75db65.jpg?ci_seal=4ffa0e10bdf103b0db8949a63b0aa2ad8164caa1"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "ANJALYS GESTION IMMOBILIERE",
+    "published_at": "2026-12-19T02:36:00Z",
+    "rent_cc": 677.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26KQ5P36VZFN",
+    "surface_m2": 39.52,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement neuf",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26KQ5P36VZFN"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26LHJHEH3M3C": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "2 chambre(s) libre(s) dans une colocation de 2 chambres dans un appartment de 60m2 COLOCATION ALBERT THOMAS G / LYON 3 Emplacement Quartier idéal, Au pied des Facultés Lyon 3 Jean Moulin et Sciences U, donnant sur le cours Albert Thomas A proximité de bars et restaurants, ligne métro D au pied de l'immeuble Description du bien Surface : 60.59 m² Aménagement : 2025, appartement meublé Composition : Séjour / cuisine aménagée et équipée 3 chambres avec salle d'eau privative ; chacune dispose d'un .",
+    "district": "Lyon 3e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/c/5/f/7/c5f773e3-5166-44c1-8431-405b5ee89a64.jpg?ci_seal=95c96dfe7965f581ce4b1bf44357b241e1395ff3",
+     "https://cdnihddipa.cloudimg.io/a/e/1/9/ae19d1d3-1274-4aaf-9da6-e213297ae5c0.jpg?ci_seal=c28bceede38530c775e863fdd4971162dc82418e",
+     "https://cdnihddipa.cloudimg.io/0/6/4/b/064b5aba-4292-40bc-9f68-02625b25e794.jpg?ci_seal=71e10568a4c16755539fb22c1bcc1ad4342a7fb3",
+     "https://cdnihddipa.cloudimg.io/3/d/a/b/3dab9ff6-9c56-4df4-8c59-dcf2575dbdfc.jpg?ci_seal=48fdac6e56db2d9a6251cc85bd9cafb0b6e9e1cf",
+     "https://cdnihddipa.cloudimg.io/c/d/a/3/cda3d2a4-1ca0-4a96-86c3-e80fcb7ecabd.jpg?ci_seal=c9af9db395396c2dccf0cf89a0c8b9506cf46961",
+     "https://cdnihddipa.cloudimg.io/3/9/3/f/393ffee0-48d9-4440-ad6f-7e0b08b99ac3.jpg?ci_seal=8a518446851ddb4949d37a93919d946a33969c99"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-11-19T06:55:00Z",
+    "rent_cc": 630.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26LHJHEH3M3C",
+    "surface_m2": 10.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Chambre dans une colocation de 10m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26LHJHEH3M3C"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26MSQ4HQX97M": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Au 29 quai Augagneur, un appartement T2 au 4è étage. Logement très lumineux dans un immeuble avec ascenseur. Un Séjour, une chambre, une salle de bains + wc séparé. Quartier commerçant. Piste cyclable proximité. A 5 mn de la place Bellecour. Disponible de suite ! Zone soumise l'encadrement des loyers IMPORTANT ! Pour vous permettre de visiter le bien ; il convient de déposer votre dossier au préalable sur ; lien directement sur l'annonce. Loyer de 868,47 euros par mois charges comprises dont 50.",
+    "district": "Lyon 3e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/0/c/1/5/0c15f2bb-92d6-4e18-a49a-617b8b2032d0.jpg?ci_seal=714df83dcbc15cb94b5cb0384ac148302d84a737",
+     "https://cdnihddipa.cloudimg.io/8/7/b/1/87b1b39a-ec53-4d66-a423-e76a1763ef21.jpg?ci_seal=85b0f837a5d2ad5047a14180bcae5f84670d074b",
+     "https://cdnihddipa.cloudimg.io/2/d/3/4/2d348e95-d93d-4b92-bdee-ad0aa26ffefa.jpg?ci_seal=e824d2e731ee22010d461b605ff21f4e6b1e60d3",
+     "https://cdnihddipa.cloudimg.io/d/d/3/8/dd386051-ea04-4e29-8709-fcd13cc1c381.jpg?ci_seal=80510b567302a8d56deb594c3b75373cd0c37317",
+     "https://cdnihddipa.cloudimg.io/c/9/9/3/c993ec80-8de6-4a82-82c6-a054ab73993a.jpg?ci_seal=ac94a4bd7d9b3d490141fe1fed2a2540cd3160ff"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "ORALIA PITANCE",
+    "published_at": "2026-12-18T22:16:00Z",
+    "rent_cc": 868.47,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26MSQ4HQX97M",
+    "surface_m2": 44.42,
+    "tags": [],
+    "title": "Appartement",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26MSQ4HQX97M"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26MW4VC1FI4L": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "1 chambre(s) libre(s) dans une colocation de 1 chambres dans un appartment de 90m2 Chambre individuelle dans un appartement partagé, composé de 4 chambres et 1 salle de bain. D'une superficie d'environ 14 avec un lit double et un poste de travail.. Avec wifi, lave-vaisselle, machine à laver. Classe d'énergie : D, IPE 0,00 Kwh/Sqm année. Updated on 19/12/2026 Le propriétaire de ce bien utilise Studapart pour louer son logement en toute sécurité. Comment ça marche ? Vous recevez un email Studapar.",
+    "district": "Lyon 2e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/8/7/7/3/87737159-bf83-41c1-b745-e83317cc01c1.jpg?ci_seal=c24e11864bb9a9e3aa953ce3b94febdb5ad993f0",
+     "https://cdnihddipa.cloudimg.io/e/c/2/0/ec204add-d54e-4a64-b0db-46879dc1bd5b.jpg?ci_seal=858f1a6ab5d271580ea094302819770b46bed529",
+     "https://cdnihddipa.cloudimg.io/5/5/7/3/55737dd2-6459-486f-8b4c-e6c56bb918f6.jpg?ci_seal=e0c838c754d961badd6616ef96243edbd87e1fcb",
+     "https://cdnihddipa.cloudimg.io/5/a/a/e/5aae29a1-71d3-44f4-8f62-572bd374300a.jpg?ci_seal=6934ef1e17ebde886b745fb6975fa84475b619b4",
+     "https://cdnihddipa.cloudimg.io/e/c/4/2/ec42f437-ea8a-4b89-8932-2589d1ec67b5.jpg?ci_seal=b057b3f39c9f2b24919dc9866ab2dbb7ca4c9b91",
+     "https://cdnihddipa.cloudimg.io/f/b/9/c/fb9cc94d-d856-491f-b9bc-42ab52c84503.jpg?ci_seal=32e0b8efb174435d8ddfa9f49b74fa04dd65a683"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-12-05T07:18:00Z",
+    "rent_cc": 625.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26MW4VC1FI4L",
+    "surface_m2": 11.0,
+    "tags": [
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Chambre dans une colocation de 11m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26MW4VC1FI4L"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26P2WXX2B8CY": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 218546_dd5ac0b0 Numéro de référence : 218546_dd5ac0b0 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental.",
+    "district": "Lyon 2e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/a/1/c/a/a1ca5596-13b5-4fba-900a-b26522740724.jpg?ci_seal=e831cc26517ffa506cbc25540c7d01c8cf4c2109",
+     "https://cdnihddipa.cloudimg.io/1/3/e/a/13ea3844-6b8b-4e6b-aa80-6fa9495b7302.jpg?ci_seal=23a2425c6044ac2830587978bb1747cba48f7c81",
+     "https://cdnihddipa.cloudimg.io/c/c/4/6/cc469c06-29d1-46cb-b98e-8fc4ea492886.jpg?ci_seal=79f775166410ba12f410bbc6309de7bf7b923d09",
+     "https://cdnihddipa.cloudimg.io/8/8/b/7/88b7ba1d-bbd2-4a01-af41-8995f43cf2f0.jpg?ci_seal=174d6f5feb4f3cc80a612852a4dcf391ac966685",
+     "https://cdnihddipa.cloudimg.io/2/a/3/8/2a388ab9-fd9e-4ccb-9085-0c2e878700c4.jpg?ci_seal=4bfc6c907693be2ea4b7a7f190e8333252a3b83c",
+     "https://cdnihddipa.cloudimg.io/e/0/9/4/e094bceb-8a42-4343-92fc-d788dc0f066c.jpg?ci_seal=bc3c6a8c6606f8318f6625d08c44e985b30a0f53"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-10-02T10:50:00Z",
+    "rent_cc": 905.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26P2WXX2B8CY",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue de la République - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26P2WXX2B8CY"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26PXXIPXHDY8": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Situé au coeur du très recherché quartier Foch, à proximité immédiate du métro, découvrez ce bel appartement T2 rénové, situé au 6 € étage avec ascenseur. Le bien se compose d'un vaste séjour baigné de lumière, agrémenté d'une élégante cheminée décorative. Vous profiterez également d'une cuisine américaine aménagée et équipée d'une plaque de cuisson et d'une hotte, ouverte sur la pièce de vie. L'espace nuit comprend une chambre confortable avec placards intégrés, ainsi qu'une salle de bains ave.",
+    "district": "Lyon 6e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/0/d/c/6/0dc60c16-1a8d-4ce9-b37d-40f7752316ff.jpg?ci_seal=94d7a345419ff22b82d61b88556fbfa0ec4f4d8b",
+     "https://cdnihddipa.cloudimg.io/a/a/a/9/aaa9113b-f987-4348-9b23-f43f3cdfdb6d.jpg?ci_seal=5e83ab10c7ad546aa48972d95f5617cac1c2c089",
+     "https://cdnihddipa.cloudimg.io/1/d/3/a/1d3a5e05-88a8-4f85-bc65-addab3cc9703.jpg?ci_seal=085d179ef744570213420d053b57b8a4cb51fa3a",
+     "https://cdnihddipa.cloudimg.io/5/9/7/7/597704c0-a38d-481c-961f-a1288ca29c7e.jpg?ci_seal=4235f6de2a78d85dd428e6dec5aea8d8f9d45d72",
+     "https://cdnihddipa.cloudimg.io/f/7/e/1/f7e16f15-40b4-4276-bf42-c8b1bcfd467f.jpg?ci_seal=4090e3e663e07606090612a8e8610f0d518584ed",
+     "https://cdnihddipa.cloudimg.io/c/6/1/4/c614592e-da78-4348-afc7-863b83491624.jpg?ci_seal=5f8a00868c3dd322c66c0d4c6f57b37b8515ebb7"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "REGIE MOUTON",
+    "published_at": "2026-12-18T13:10:00Z",
+    "rent_cc": 1021.85,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26PXXIPXHDY8",
+    "surface_m2": 64.27,
+    "tags": [],
+    "title": "32 FRANKLIN ROOSEVELT",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26PXXIPXHDY8"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26Q41UJ8K8IM": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "APPARTEMENT CALME T2 ENTIEREMENT RENOVE AVEC FENETRES SUR COUR SITUE RUE DES CAPUCINS - COMPRENANT SEJOUR DE 17 M² AVEC SOL PARQUET - CUISINE AMENAGEE ET EQUIPEE AVEC PLAQUE VITROCERAMIQUE / HOTTE / REFRIGERATEUR SALLE DE DOUCHE - CHAMBRE SOL PARQUET - EQUIPEMENT AUTRE : DOUBLE VITRAGE CHAUFFAGE ELECTRIQUE PAR CALOPORTEURS - EAU CHAUDE PAR CUMULUS IMMEUBLE AVEC INTERPHONE SUR PORTE ALLEE + DIGICODE SUR PORTE IMMEUBLE LOYER DE REFERENCE : 596.30€ LOYER DE REFERENCE MAJORE : 716.39€ COMPLEMENT DE.",
+    "district": "Lyon 1er",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/f/2/b/7/f2b76e02-bb99-4814-9eb5-3d4319ecf36b.jpg?ci_seal=5004d2b0551cb8b4f7f37acb18c51c645d5dd8d7",
+     "https://cdnihddipa.cloudimg.io/0/4/0/1/04018510-720e-4f62-a1ba-116d8f18e590.jpg?ci_seal=d122e4c7d30c93df94e790a65faf6343ede1e78c",
+     "https://cdnihddipa.cloudimg.io/7/1/c/2/71c2f5f3-8b4d-4367-9af5-17276e8f6a9a.jpg?ci_seal=c95f223b2ba72e95883c8b4930998c05a3539e32",
+     "https://cdnihddipa.cloudimg.io/f/6/c/a/f6ca2438-183d-43b5-a8b6-138ac534bb55.jpg?ci_seal=416e6033570d4978996dcd479f23a81a251d3e7f",
+     "https://cdnihddipa.cloudimg.io/b/1/6/f/b16fa7aa-2668-4983-af3b-cfe943851262.jpg?ci_seal=b19ff0b53e1263dbc229dd9bd630f2ad94978d10",
+     "https://cdnihddipa.cloudimg.io/4/5/e/2/45e2f98f-d6fb-4951-9d81-0dd0b7b87786.jpg?ci_seal=71d2290e9bacb0e0f0c16f452a9dcc16044442e1"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "ORALIA RÉGIE DE L'OPÉRA",
+    "published_at": "2026-11-30T22:46:00Z",
+    "rent_cc": 767.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26Q41UJ8K8IM",
+    "surface_m2": 41.41,
+    "tags": [],
+    "title": "Appartement",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26Q41UJ8K8IM"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26QBGV2PBTHK": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "4 - 6 RUE BLANCHE ET GEORGES CATON 69007 LYONÀ proximité de la gare Jean Macé et des quais du Rhône, situé dans une impasse, au rez-de-chaussée surélevé, nous vous proposons cet appartement T2 composé d'une entrée avec rangement mural intégré, d'une salle de bains, d'un séjour ouvert sur une cuisine aménagée et équipée (plaque de cuisson et hotte), donnant accès à une loggia exposée sud-ouest, ainsi que d'une chambre avec rangement mural et de WC séparés. Le chauffage et la production d'eau cha.",
+    "district": "Lyon 7e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/1/f/f/e/1ffe33ee-0370-4055-acd2-554b2934f391.jpg?ci_seal=712692bdef842a5c84da58b79ec99ec838364d2a",
+     "https://cdnihddipa.cloudimg.io/e/f/7/7/ef77be09-f3b1-4a66-b822-34bb093b1c85.jpg?ci_seal=4631a7026bc662b6848903ce0018640c02de4bcf",
+     "https://cdnihddipa.cloudimg.io/a/7/4/f/a74f8884-ac78-4049-97cd-335a1042ee55.jpg?ci_seal=3266ed854e3092c4ee6e2f7230b530bc6e8ea400",
+     "https://cdnihddipa.cloudimg.io/a/a/d/9/aad93552-2264-4a9c-a63e-64786507015d.jpg?ci_seal=a511b2f6391418f6df465f323873516db6a34a97",
+     "https://cdnihddipa.cloudimg.io/c/6/a/4/c6a4e774-c93c-4f3d-831b-7c054a5ba45d.jpg?ci_seal=18aaa7ea274c9627e22b4f1e06ad60e40a6c751c",
+     "https://cdnihddipa.cloudimg.io/3/f/9/9/3f99dae8-8828-4dce-9a32-23a919930a73.jpg?ci_seal=fc9ac44105e27a8fa81543863cfce9c5ca80b287"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "Foncia Lyon   6ème Genève",
+    "published_at": "2026-12-18T14:30:00Z",
+    "rent_cc": 830.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26QBGV2PBTHK",
+    "surface_m2": 42.64,
+    "tags": [],
+    "title": "APARTMENT",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26QBGV2PBTHK"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26QQQIRAZVAN": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Charmant T2 meublé de 42 m² – Lyon 7ème – Jean Macé / Saxe-Gambetta Plusse vous propose un bel appartement meublé de 42 m² situé au 55 avenue Jean Jaurès, Lyon 69007, au sein d'un immeuble équipé d'un ascenseur. Idéalement situé entre les quartiers Jean Macé et Saxe-Gambetta, cet appartement bénéficie d'un emplacement privilégié au cœur d'un quartier dynamique et convivial du 7ème arrondissement de Lyon. Vous apprécierez la proximité immédiate des commerces, supermarchés, boulangeries, restaura.",
+    "district": "Lyon 7e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/b/3/2/5/b3258b97-17e4-4c9c-b064-187da8afb8e7.jpg?ci_seal=5843846d02dac8629d6836b031764e9fda978899",
+     "https://cdnihddipa.cloudimg.io/f/a/c/f/facf6d55-bea8-43c2-b415-e9edd77a48d0.jpg?ci_seal=7e9cd8de2c1fc7763bf2d8469624d258d347b96c",
+     "https://cdnihddipa.cloudimg.io/0/2/9/4/02944ad5-d731-4368-b764-732181f9c177.jpg?ci_seal=2b1436f6222ea97bf7e6595d46e4b6e4ac112fd5",
+     "https://cdnihddipa.cloudimg.io/c/3/f/0/c3f052a9-dc11-45fe-8f45-c47e27bd47db.jpg?ci_seal=29c09a136539e07a4031f0b366f228b503ff1ee5",
+     "https://cdnihddipa.cloudimg.io/1/4/0/e/140ea61f-092c-4481-848d-5d28aec48923.jpg?ci_seal=6174f416222dad08017a8f07cb59a9eaca20869e",
+     "https://cdnihddipa.cloudimg.io/8/d/9/4/8d94f3b7-499f-4090-9b0a-05aa4b3adfce.jpg?ci_seal=3f3098ef126078e2a6c6fcee93f80bafb4458743"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "PLUSSE",
+    "published_at": "2026-12-02T13:56:00Z",
+    "rent_cc": 840.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26QQQIRAZVAN",
+    "surface_m2": 42.0,
+    "tags": [],
+    "title": "55 avenue Jean Jaures Lyon 69007 - T2 Meublé - 840 €CC",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26QQQIRAZVAN"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26QZXG1PG2YY": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 203067_1618c1a3 Numéro de référence : 203067_1618c1a3 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental.",
+    "district": "Lyon 1er",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/c/6/7/1/c67166fd-b25f-4fcc-8101-8995241d0bcf.jpg?ci_seal=b8aa70492a0b34280803a803a2a0fac96247dc0a",
+     "https://cdnihddipa.cloudimg.io/0/b/0/d/0b0defd1-560b-4c66-9be8-a033e72e14f1.jpg?ci_seal=ea7fd77d5d3ffbb1f881534af4fe7101ab49579e",
+     "https://cdnihddipa.cloudimg.io/e/3/1/9/e31912ae-0483-4afe-a7f6-cfb9543091af.jpg?ci_seal=8daaaf2e0691f8470e02a83f19e566a4abb6c773",
+     "https://cdnihddipa.cloudimg.io/1/9/d/4/19d4508f-be77-4ad2-8a23-dd44dfa89193.jpg?ci_seal=f285a182ff029483c4a4c6e1701c0c510dd12c87",
+     "https://cdnihddipa.cloudimg.io/a/3/b/c/a3bc1bd1-2a7b-42c6-823d-66d7b21d38ca.jpg?ci_seal=80a80e289c8e8a4025e60f3fd936b5cfb01a5b0a",
+     "https://cdnihddipa.cloudimg.io/f/8/a/3/f8a34a59-f392-4647-92a0-475ef3c91984.jpg?ci_seal=adebce7b30bf453a32372e8a3a4d6cd917f16663"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-10-02T10:50:00Z",
+    "rent_cc": 740.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26QZXG1PG2YY",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue Lanterne - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26QZXG1PG2YY"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26R23MXEHLYS": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "À deux pas de la belle place des Jacobins, au 3 € étage d'un immeuble ancien, ce charmant T2 de 42 m² allie parfaitement le charme de l'ancien à une rénovation soignée. Il offre un séjour lumineux avec pierres apparentes, une cuisine entièrement équipée, une chambre calme donnant sur cour avec rangements intégrés, une salle d'eau fonctionnelle avec emplacement pour machine à laver, ainsi que des toilettes séparées avec lave-mains. Le chauffage individuel électrique à chaleur douce complète le c.",
+    "district": "Lyon 2e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/b/b/2/e/bb2e3a6c-5d4b-44d7-9609-4501db2df4d7.jpg?ci_seal=e412debdef0574854c2d308809fdda042bc865f0",
+     "https://cdnihddipa.cloudimg.io/b/5/b/5/b5b54b8f-27a2-40b6-aef8-3e921895758c.jpg?ci_seal=f570911a929e80fccea747369511e40250bd288f",
+     "https://cdnihddipa.cloudimg.io/4/b/e/c/4bec32f3-b306-433d-9a82-be5ec2c878c2.jpg?ci_seal=a7e95fcb2ad3bbf09215dbeaa9d9c548b38583a4",
+     "https://cdnihddipa.cloudimg.io/c/f/5/3/cf53c3c8-7d74-4f04-93b5-75664189f7f2.jpg?ci_seal=7c420d1c6eea466b7071f18ba8f43705fa998be3",
+     "https://cdnihddipa.cloudimg.io/4/6/8/2/4682045d-9f18-4ca8-8100-e430faecf55c.jpg?ci_seal=85802614b7b5da216ff84c4d535ae777c4b37fbc",
+     "https://cdnihddipa.cloudimg.io/f/e/3/a/fe3a11f8-0f0e-4a0e-b450-45c38f266021.jpg?ci_seal=28546647a26cc6cafc8baec860f685fccf0eb842"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "Foncia Lyon   6ème Genève",
+    "published_at": "2026-12-03T15:13:00Z",
+    "rent_cc": 1096.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26R23MXEHLYS",
+    "surface_m2": 42.57,
+    "tags": [],
+    "title": "APARTMENT",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26R23MXEHLYS"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26RWB7HG9ITJ": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Réf. AN006608 - Imodirect vous propose à la location au 22 rue Louis Jasseron, secteur Villette Gare, ce charmant T2 meublé climatisé de 50m2 avec balcon, cave et garage en box fermé. Situé au troisième étage avec ascenseur d'une résidence des années 70 dont la façade vient d'être ravalée avec isolation par l'extérieur, cet appartement se compose d'une entrée avec rangements, d'un séjour donnant accès à un balcon exposé sud, d'une cuisine entièrement équipée (réfrigérateur-congélateur, lave-vai.",
+    "district": "Lyon 3e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/b/5/c/5/b5c50c35-49d7-4b10-a31f-46f44add664f.jpg?ci_seal=ec2c0c3dec311d91c603a7245a1cee71f7e65db8",
+     "https://cdnihddipa.cloudimg.io/e/4/3/a/e43ae228-6d56-4959-8506-bed3d601a08f.jpg?ci_seal=172506cc98b3cd0a792413fa96fddbf48961b581",
+     "https://cdnihddipa.cloudimg.io/3/1/c/b/31cbe97b-2f5e-4c92-b724-06200aaa9d1f.jpg?ci_seal=255a8c1b7c44cb631db071b3d81cb3710f107c2f",
+     "https://cdnihddipa.cloudimg.io/a/9/8/b/a98bf948-d298-406b-be3d-3600d47d176c.jpg?ci_seal=9ec3df5e5a4560409e81a21f560c609d5e3fa916",
+     "https://cdnihddipa.cloudimg.io/a/c/8/1/ac81359a-d846-41cf-840e-82aaff9cedc5.jpg?ci_seal=a495dfa62c881112cce17b038b630e11e29aff49",
+     "https://cdnihddipa.cloudimg.io/2/4/d/7/24d7cd47-ab3b-43e7-9019-f444103af76f.jpg?ci_seal=efaf49458ade941927dd78f71593e8dcff455d8d"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "IMODIRECT",
+    "published_at": "2026-12-18T18:26:00Z",
+    "rent_cc": 1095.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26RWB7HG9ITJ",
+    "surface_m2": 50.0,
+    "tags": [],
+    "title": "Appartement - 3ème étage - 50,74 m2 - 2 pièces - Meublé",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26RWB7HG9ITJ"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26S7H1FX2HT2": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "CHARMANT STUDIO LUMINEUX AVEC TERRASSE COUVERTE ET CAVE / Situé au 4 rue Albéric Pont, à quelques minutes de l'ENSATT et de l'avenue du Point du Jour, dans un environnement calme et résidentiel, découvrez ce charmant studio lumineux offrant un cadre de vie agréable et un bel espace extérieur. Dès l'entrée, vous apprécierez les rangements grâce à une grande penderie aménagée, idéale pour optimiser l'espace. La pièce de vie, baignée de lumière naturelle, s'ouvre sur une agréable terrasse couverte.",
+    "district": "Lyon 5e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/d/9/3/dd932dcf-e741-4eef-acb0-d6761a86f131.jpg?ci_seal=243d88ac3cb2cdb8fc1ae9d47229175e230993ac",
+     "https://cdnihddipa.cloudimg.io/b/3/d/3/b3d3ca63-748f-4a3a-a350-7fec80bbb4a2.jpg?ci_seal=7277054058c3e904caa0db5b608548d31f406b67",
+     "https://cdnihddipa.cloudimg.io/b/b/2/6/bb26f465-93ca-4fb0-b664-acd3031b47ac.jpg?ci_seal=0005eb7bc27154e937e6782303161d193be107ad",
+     "https://cdnihddipa.cloudimg.io/0/8/c/e/08cea6f1-0254-40bb-9209-12ae0b22343d.jpg?ci_seal=7f59a9788681b465b568974ca0d7bfd098bdda29",
+     "https://cdnihddipa.cloudimg.io/e/3/6/a/e36aa9b1-fb76-45ce-9c93-1c346988a693.jpg?ci_seal=017299be781c1a557686a1f6375b1e31ad45dbc3",
+     "https://cdnihddipa.cloudimg.io/1/e/d/9/1ed90be5-eb66-4f0f-abae-54f55327aefc.jpg?ci_seal=14ce1fc8ef14241a222575b9c4c86b9cf1754382"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "Lamy Location",
+    "published_at": "2026-12-19T02:10:00Z",
+    "rent_cc": 655.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26S7H1FX2HT2",
+    "surface_m2": 29.72,
+    "tags": [
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26S7H1FX2HT2"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26STXETXRMQV": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Situé au 126 rue Bugeaud, dans le 6ème arrondissement de Lyon, cet appartement T1 bis se compose d'une entrée avec rangements, d'une cuisine équipée ouverte sur le séjour, d'une chambre avec placard et cheminée décorative, ainsi que d'une salle de bains. L'appartement bénéficie d'un emplacement pratique, à proximité des commerces, restaurants et services du quartier. Les transports en commun sont facilement accessibles, avec les stations de métro Masséna (ligne A) et Brotteaux (ligne B) à proxi.",
+    "district": "Lyon 6e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/a/a/6/a/aa6a0d64-701f-477a-86f1-e1976363e1ac.jpg?ci_seal=b48cda29337f61fccf807f0fde042febe0817cb4",
+     "https://cdnihddipa.cloudimg.io/1/b/1/1/1b110769-09f2-456f-8de8-0627f3c3b428.jpg?ci_seal=0b964bb4ab1c37d27f412438c990f5b58fe31960",
+     "https://cdnihddipa.cloudimg.io/f/2/5/a/f25a3245-0107-466d-9ff7-921053f0ea52.jpg?ci_seal=d828f1be32dbb5cc606279f377ae9ebf014e745e",
+     "https://cdnihddipa.cloudimg.io/e/6/d/7/e6d75a3e-b664-470d-904c-b49a1cdb295e.jpg?ci_seal=274c39011f837f5a3da6dfd01eef7c01c17ba37a",
+     "https://cdnihddipa.cloudimg.io/9/f/d/d/9fdd260f-3142-4fa0-acd0-b74aced0bd79.jpg?ci_seal=261decc3fd0f3b9f62435c4a42b75cc88203322d",
+     "https://cdnihddipa.cloudimg.io/2/a/8/5/2a850243-c5fd-4734-bced-24ae7da9bbd1.jpg?ci_seal=e390f711cc6b0aea2363667a6fbee4b6be48e134"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "AXORENT",
+    "published_at": "2026-12-19T02:05:00Z",
+    "rent_cc": 914.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26STXETXRMQV",
+    "surface_m2": 42.0,
+    "tags": [],
+    "title": "Appartement",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26STXETXRMQV"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26SVNYKQIZ8K": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "A LOUER LYON 2 : rue Delandine ne manquez pas ce ravissant appartement de Type T2 de 52.54m².esse privilégiée, un cadre de vie agréable et des prestations appréciables. Au coeur du 2 € arrondissement de Lyon, découvrez ce bel appartement T2 de 52,54 m², idéalement situé à proximité du quartier prisé de Confluence, de la gare de Perrache, du métro et des tramways T1 et T2. Niché au 5ème étage d'une résidence avec ascenseur, cet appartement bénéficie d'un emplacement recherché, permettant de prof.",
+    "district": "Lyon 2e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/9/6/2/c/962c4e84-b151-4780-8be6-6a1020504d28.jpg?ci_seal=7ed9715d398a2d954b805cb802be136a90aea4d7",
+     "https://cdnihddipa.cloudimg.io/8/0/b/2/80b24734-e798-4486-b442-8fcaf0ca5724.jpg?ci_seal=b040b70190782cbd501c314ac0f4fe4b5b08d03d",
+     "https://cdnihddipa.cloudimg.io/4/1/b/3/41b35b72-cf4b-4e37-849c-7c9f044d03e4.jpg?ci_seal=2fffa21ee5858796850954d2ed529d14226ffbe6",
+     "https://cdnihddipa.cloudimg.io/e/6/d/e/e6deb784-53c6-44ef-b69f-5ce06655e71d.jpg?ci_seal=e71331900bd3352e5178f9d9f9374ae5914aaf62",
+     "https://cdnihddipa.cloudimg.io/1/9/7/a/197a85a6-7089-4ea4-b3ff-43995078cf56.jpg?ci_seal=3edf1e51ac2f5000088d81b7731f895ec50ca5eb",
+     "https://cdnihddipa.cloudimg.io/9/3/6/1/93619036-69e7-4a2e-8ad1-232971c50152.jpg?ci_seal=b6fe0d3f7723a3d7a5dae4ca171f472aa5c34540"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "Régie LESCUYER & Associés",
+    "published_at": "2026-12-18T14:01:00Z",
+    "rent_cc": 1030.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26SVNYKQIZ8K",
+    "surface_m2": 52.54,
+    "tags": [],
+    "title": "F2 - RUE DELANDINE 69002 LYON",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26SVNYKQIZ8K"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26TJM65D665D": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "1 chambre(s) libre(s) dans une colocation de 1 chambres dans un appartment de 95m2 Colocation – Chambre avec accès balcon Bel appartement 6 pièces situé au 5ème étage, d'une surface de 95,2 m², idéal pour une colocation confortable. L'appartement se compose : - d'un salon avec cuisine ouverte équipée (four, micro-ondes, etc.) - de 5 chambres aménagées avec rangements - de 2 salles d'eau, dont 1 avec WC - d'1 WC séparé - d'un balcon Appartement bien agencé, avec des espaces communs agréables et .",
+    "district": "Lyon 9e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/e/f/5/6ef52515-6efe-4a24-9582-ccb98ecae78c.jpg?ci_seal=19eb8105dee0e02dbb2b111d93b2b629d7d06e12",
+     "https://cdnihddipa.cloudimg.io/c/b/d/f/cbdfdf11-cb88-47b4-b7fa-cb3270b59295.jpg?ci_seal=123b219f92ebf182bbdcecfdfa5600e3a1af4be2",
+     "https://cdnihddipa.cloudimg.io/d/6/c/c/d6cc9342-2729-4a36-aebd-39f5140cd4f1.jpg?ci_seal=522e3413d8226cc4cb2768e09e96591b523978c2",
+     "https://cdnihddipa.cloudimg.io/9/d/5/b/9d5b0854-800f-4f54-b3df-74ad2d609887.jpg?ci_seal=85da88394b30dc26ea7a257f360829a508b5e91b",
+     "https://cdnihddipa.cloudimg.io/3/5/b/6/35b602fd-b92d-4d7f-8e08-1007c506d475.jpg?ci_seal=d03f2a679616a6534de9ddc6e4b1557d2596dab1",
+     "https://cdnihddipa.cloudimg.io/4/7/b/e/47be2eaf-dc6b-4bd7-b9a8-2d17ccf3d0c9.jpg?ci_seal=68bc60c2eb0b27b5c18d3fc8ac52c6cea56d22b7"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-12-05T07:18:00Z",
+    "rent_cc": 530.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26TJM65D665D",
+    "surface_m2": 95.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans une colocation de 95m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26TJM65D665D"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26VEVX1TLMDX": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Lyon 03, à louer appartement T2 de 54 m² avec 2 pièces Location de particulier 1101 €. Disponible le 11/01/2027 Avantages du logement : - Cave ou local - Stationnement possible - Balcon ou terrasse - Baignoire - Sans vis-à-vis - Grand séjour - Cuisine équipée - Proximité transport - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suf.",
+    "district": "Lyon 3e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/0/e/7/7/0e778530-c082-4f1b-91e7-1ebdc3598296.jpg?ci_seal=fce31d5d97d9997d90a0fec836dd9d355f400348",
+     "https://cdnihddipa.cloudimg.io/6/9/f/4/69f456f9-558b-4670-9274-ae57ecc5ad7b.jpg?ci_seal=9e1f92db22e01e830c696ac23c9145810aa9ad44",
+     "https://cdnihddipa.cloudimg.io/8/9/4/2/89421cf3-c927-4958-a8a9-7580004862ba.jpg?ci_seal=a86b6dd4ad42c3e55b52ca40a6ba8f61d8d6cc90",
+     "https://cdnihddipa.cloudimg.io/4/a/f/8/4af8de2e-f88a-4397-b4c8-5223047bae56.jpg?ci_seal=e133e7cc1349fcc380f0585ece5d0fe1989bf3a1",
+     "https://cdnihddipa.cloudimg.io/f/1/b/e/f1be8c40-70d4-440b-80e6-8e720c985b76.jpg?ci_seal=096e950a114b3d0453b1969b4fa7c71166d55c44",
+     "https://cdnihddipa.cloudimg.io/f/e/b/1/feb153aa-7329-40bb-96b6-240a9c0b90e7.jpg?ci_seal=0a9c6720e6a1a8e6739f67543282b077d0abad2b"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "LocService fr",
+    "published_at": "2026-12-19T05:23:00Z",
+    "rent_cc": 1101.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26VEVX1TLMDX",
+    "surface_m2": 54.0,
+    "tags": [],
+    "title": "Appartement de 54m2 à louer sur Lyon 03",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26VEVX1TLMDX"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26VLIH6YEFVC": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Au pied du métro Valmy, beau T1 de 22,64m² entièrement meublé et équipé comprenant une entrée, un séjour avec une cuisine ouverte équipée, un coin nuit en alcôve, une salle de douche avec wc. Rénové, cet appartement est lumineux et au calme. Proche des transports , écoles et commerces. Honoraires 228.21€ + 68.37€ frais d'état des lieux / Zone soumise à encadrement des loyers / Loyer de référence médian : 427€HC / Loyer majoré : 513€HC / Complément de loyer : 121€ HC. La prise de rendez-vous s'e.",
+    "district": "Lyon 9e",
+    "flags": [
+     "agency_fees",
+     "charges_hc"
+    ],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/4/3/6/d/436d4f31-a14d-488c-8058-14039897d240.jpg?ci_seal=26cc99a820d22b9a7a4a42636e653233449dbd73",
+     "https://cdnihddipa.cloudimg.io/a/9/1/f/a91f87fd-20a3-4ce1-b55a-f4b42f73cefe.jpg?ci_seal=d3109866380ebe0438e8b2308dd43e7309b6ec80",
+     "https://cdnihddipa.cloudimg.io/d/e/2/1/de21c95b-f8ba-462b-9991-521254e6bc57.jpg?ci_seal=6b49215f775aec1997466ca045e16dae4fb9518d"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "IBT GESTION",
+    "published_at": "2026-12-02T10:46:00Z",
+    "rent_cc": 654.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26VLIH6YEFVC",
+    "surface_m2": 22.64,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "69009 - 22.64m²",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26VLIH6YEFVC"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26VQPKLLRW6U": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "1 chambre(s) libre(s) dans une colocation de 1 chambres dans un appartment de 12m2 Dans un appartement de 70m² entièrement refait à neuf, spécialement aménagé pour offrir un confort maximal et une autonomie totale à ses occupants. Situé au 62 rue du Professeur Roux, au pied d'un square verdoyant, vous n'avez plus qu'à poser vos valises : TOUT est fourni, aucun frais caché. Chambre (~12m²) : dispose d'un lit double confortable, de linge de lit complet (couette, draps, oreillers), de serviettes d.",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/0/3/d/1/03d1bb2b-cd8a-4f0e-b560-0d2a568dfd23.jpg?ci_seal=28ffc02c989c93915b712d9c272c40542a051740",
+     "https://cdnihddipa.cloudimg.io/8/7/a/8/87a8ff24-e4a5-4ba0-8226-1b814627ecfe.jpg?ci_seal=8d73320f8312162131b48efb6bf0cd2627c43602",
+     "https://cdnihddipa.cloudimg.io/0/4/3/e/043eee9d-9340-4eec-b45f-90fc9cd1d16d.jpg?ci_seal=797d92cca023e5eb59074b881732ab8b4ba9bf43",
+     "https://cdnihddipa.cloudimg.io/c/1/7/9/c17913a9-c70f-4c6e-8142-3544de9f56b5.jpg?ci_seal=718c406676f617b1b3079f91123338ebf99c07d2",
+     "https://cdnihddipa.cloudimg.io/4/7/1/3/4713efe9-8fb6-4e38-ba6b-f01ed3234c2e.jpg?ci_seal=5d3f4a57b7dfea86a572fb1c557da07039017a3d",
+     "https://cdnihddipa.cloudimg.io/2/a/4/f/2a4f2dcf-d2b8-4e83-86ba-0301686e2d7e.jpg?ci_seal=e47993814800f7415322ac572ebca2eafe138bf1"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-12-19T07:18:00Z",
+    "rent_cc": 600.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26VQPKLLRW6U",
+    "surface_m2": 10.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans une colocation de 10m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26VQPKLLRW6U"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26XCBLFFQQ3X": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 267975_33564776 Numéro de référence : 267975_33564776 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/5/6/9/d/569de253-5566-4981-b031-50867c0bb05a.jpg?ci_seal=0e3a34858f628ace2fb7a20a4b330c9361dca34d",
+     "https://cdnihddipa.cloudimg.io/3/8/1/8/3818d3c5-1779-4ce7-ac30-9867b2e9be97.jpg?ci_seal=045fb82926e579308da4c5e782f7865b5f4dc9f3",
+     "https://cdnihddipa.cloudimg.io/a/c/0/9/ac096084-a939-4a29-b17a-362c1e195972.jpg?ci_seal=4bb33ebe6a46f204548805a1f28fc78221b4a111",
+     "https://cdnihddipa.cloudimg.io/c/3/3/7/c3375884-1870-4a53-aecf-f24dd2e5dcb4.jpg?ci_seal=f31add93c2638377a261e3b44e5ca2868d605a04",
+     "https://cdnihddipa.cloudimg.io/9/2/0/b/920b99b5-584c-4a81-bd2c-9d9a1c146ff5.jpg?ci_seal=5186a5669ebcbfe17d5b08dc90a8528d7aa1a8cb",
+     "https://cdnihddipa.cloudimg.io/b/8/2/b/b82be8ee-2bef-49b9-a287-cfd24711dde5.jpg?ci_seal=2f76dd17f42249847c9abf3b26eb48555e2e1f27"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-12-19T06:44:00Z",
+    "rent_cc": 830.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26XCBLFFQQ3X",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le Rue Cavenne - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26XCBLFFQQ3X"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26Y3EM1I3YSP": {
+   "also": [],
+   "dup_of": "paruvendu:1298495473",
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "logicimmo:26ZAF8QIH8GG": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T15:00:22+00:00",
+   "last_seen": "2026-12-19T15:00:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Situé dans le 8ème arrondissement de Lyon avenue Paul Santy, cet appartement T2 de 48m² se trouve dans une résidence récente de 2009, au 4ème étage avec ascenseur. L'appartement est lumineux et traversant, avec une spacieuse pièce de vie comprenant un salon, une cuisine ouverte et une salle à manger. Vous profiterez de deux balcons qui apportent une belle lumière naturelle. Il dispose également d'une chambre, d'une salle de bain et de WC séparés. Un garage privé est également inclus. Disponible.",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/e/a/8/b/ea8bdd34-c781-440c-8da1-e34813bbf6be.jpg?ci_seal=6d42e44fce8293aca2b320def613ddc8c7037223",
+     "https://cdnihddipa.cloudimg.io/3/1/a/6/31a6fda5-9364-4ec0-bc3e-faace4e12945.jpg?ci_seal=656ed83ba273120927147cb5179fd3a31cbbc05f",
+     "https://cdnihddipa.cloudimg.io/c/0/2/c/c02cdc74-1d09-4ded-8474-0a54497e32ef.jpg?ci_seal=73a73a2c5bed849250c0e2a5c20000ab04a686b6",
+     "https://cdnihddipa.cloudimg.io/5/0/0/2/5002af93-4d51-4585-a507-59eed022fd3a.jpg?ci_seal=f74b58ba82e7501768653bfaf4a25ba8dec72cca",
+     "https://cdnihddipa.cloudimg.io/9/c/9/e/9c9e2a79-0cc5-4e3d-842f-6bbf3f077b64.jpg?ci_seal=927b0b1b23271ce04c2b7dd65446b7506b8866ec",
+     "https://cdnihddipa.cloudimg.io/f/4/e/5/f4e55077-0cb8-4096-840a-5b7d7c4b0d6d.jpg?ci_seal=710235ea45f1493d002e1f12153e10c8eb6e5426"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "Monplaisir Lumière Immobilier",
+    "published_at": "2026-12-18T17:46:00Z",
+    "rent_cc": 977.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26ZAF8QIH8GG",
+    "surface_m2": 48.49,
+    "tags": [],
+    "title": "Appartement meublé À Louer - Lyon 8",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26ZAF8QIH8GG"
    },
    "notified": false,
    "status": "active"
@@ -189394,7 +191815,9 @@
    "status": "stale"
   },
   "paruvendu:1298495473": {
-   "also": [],
+   "also": [
+    "logicimmo:26Y3EM1I3YSP"
+   ],
    "checked": "2026-12-19T11:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T15:20:25+00:00",
