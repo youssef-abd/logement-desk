@@ -1,4 +1,5 @@
-"""Leboncoin from this PC's own IP. Run by hand, or via the "Run Leboncoin now" button on the desk, which opens
+"""Leboncoin AND SeLoger from this PC's own IP, in one run (SeLoger joined 2026-12-19: same DataDome cookie flow, so one
+button refreshes both). Run by hand, or via the "Refresh Leboncoin + SeLoger" button on the desk, which opens
 this (a logement-leboncoin:// link registered once, pointing straight at pythonw.exe running this script: no
 console window, runs quietly). Progress and the result are reported to the desk's /api/leboncoin-status instead
 of a window, so there's something to look at there rather than nothing at all.
@@ -33,7 +34,7 @@ from logement import store  # noqa: E402
 from logement.config import load_profile  # noqa: E402
 from logement.export import build_payload  # noqa: E402
 from logement.run import run  # noqa: E402
-from logement.sources import leboncoin  # noqa: E402
+from logement.sources import leboncoin, seloger  # noqa: E402
 
 DESK_URL = os.environ.get("DESK_URL", "https://logement-3168d2.pages.dev")
 GITHUB_REPO = "youssef-abd/logement-desk"
@@ -41,6 +42,10 @@ DEBUG_PORT = 9222
 PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLeboncoinPC"), "ChromeLeboncoinPC")
 STATE_PATH = os.path.join(ROOT, "state", "seen_listings.json")
 COOKIE_PATH = os.path.join(ROOT, "leboncoin_cookie.json")  # gitignored: a device-tied session credential, not for the repo
+SELOGER_PORT = 9223  # its own port and profile, same as scripts/seloger_pc.py: the two sites never share a Chrome
+SELOGER_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeSelogerPC"), "ChromeSelogerPC")
+SELOGER_COOKIE_PATH = os.path.join(ROOT, "seloger_cookie.json")  # gitignored too
+PC_SOURCES = ("leboncoin", "seloger")  # what this run collects; every other source is left to the cloud run
 LOCK_PATH = os.path.join(ROOT, "leboncoin_pc.lock")
 CHROME_PATHS = (
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -66,22 +71,22 @@ def _wait_ready(port, timeout=15):
     raise SystemExit("Chrome's debug port never became ready")
 
 
-def launch_chrome(playwright):
+def launch_chrome(playwright, port=DEBUG_PORT, profile_dir=PROFILE_DIR):
     """A real, normally-launched Chrome with a stable profile (so its DataDome cookie carries over between
     runs instead of starting from a fresh, more suspicious-looking device each time). Returns a connected
     Playwright browser; the caller is responsible for closing it and ending the subprocess."""
     proc = subprocess.Popen(
-        [_chrome_exe(), f"--remote-debugging-port={DEBUG_PORT}", f"--user-data-dir={PROFILE_DIR}",
+        [_chrome_exe(), f"--remote-debugging-port={port}", f"--user-data-dir={profile_dir}",
          "--no-first-run", "--no-default-browser-check", "about:blank"],
         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
     )
-    _wait_ready(DEBUG_PORT)
-    browser = playwright.chromium.connect_over_cdp(f"http://127.0.0.1:{DEBUG_PORT}")
-    browser._leboncoin_pc_proc = proc  # closed by the caller alongside the browser
+    _wait_ready(port)
+    browser = playwright.chromium.connect_over_cdp(f"http://127.0.0.1:{port}")
+    browser._pc_proc = proc  # closed by the caller alongside the browser
     return browser
 
 
-LOCK_MAX_AGE = 180  # seconds; comfortably longer than even a slow (Chrome-fallback) run
+LOCK_MAX_AGE = 420  # seconds; longer than two Chrome fallbacks in a row (SeLoger may wait up to 90 s for a hand-dragged slider)
 
 
 def acquire_lock():
@@ -107,10 +112,10 @@ def release_lock():
 
 
 def narrowed_profile(profile):
-    """A deep copy with only Leboncoin enabled: the other 7 sources stay untouched by this run entirely."""
+    """A deep copy with only Leboncoin and SeLoger enabled: the other sources stay untouched by this run entirely."""
     p = copy.deepcopy(profile)
     for name, opts in p["sources"].items():
-        opts["enabled"] = name == "leboncoin"
+        opts["enabled"] = name in PC_SOURCES
     return p
 
 
@@ -145,17 +150,29 @@ def push_status(state, **fields):
         pass
 
 
-def push_cookie_secret():
+def push_cookie_secret(secret="LBC_COOKIE", path=None):
     """Shares the just-refreshed cookie with the cloud run, so its next 10-minute pass can also use it
     instead of the usual (mostly-blocked) plain call. Only called when this PC run actually made Chrome
     mint a fresh one (see main()): a human clicking the button is what puts a credential in the cloud,
     never a schedule. Best-effort, like push_status."""
     try:
-        cookie = json.load(open(COOKIE_PATH, encoding="utf-8"))["cookie"]
-        subprocess.run(["gh", "secret", "set", "LBC_COOKIE", "-R", GITHUB_REPO], input=cookie,
+        cookie = json.load(open(path or COOKIE_PATH, encoding="utf-8"))["cookie"]
+        subprocess.run(["gh", "secret", "set", secret, "-R", GITHUB_REPO], input=cookie,
                         capture_output=True, text=True, check=True)
     except Exception as e:
         print(f"could not share the cookie with the cloud run: {e}")
+
+
+def summarize(report, new):
+    """One desk status for the two sites: ok when at least one got through; the message says how each did."""
+    names = {"leboncoin": "Leboncoin", "seloger": "SeLoger"}
+    rows = {n: report.get(n, {}) for n in names}
+    parts = [f"{names[n]}: {r['status']} {r['kept']}/{r['fetched']}" if r.get("status") == "ok" else f"{names[n]}: {r.get('status', 'error')}"
+             for n, r in rows.items()]
+    ok = [r for r in rows.values() if r.get("status") == "ok"]
+    state = "ok" if ok else ("blocked" if all(r.get("status") == "blocked" for r in rows.values()) else "error")
+    return state, {"fetched": sum(r.get("fetched") or 0 for r in ok), "kept": sum(r.get("kept") or 0 for r in ok), "new": new,
+                   "message": " · ".join(parts)[:200]}
 
 
 def main():
@@ -171,31 +188,37 @@ def main():
     # longer accepts it): most runs instead reuse the cookie from the last real visit over plain HTTP, in
     # under a second. `launched` records what (if anything) got started, so it's torn down correctly below.
     launched = {}
-    cookie_mtime_before = os.path.getmtime(COOKIE_PATH) if os.path.exists(COOKIE_PATH) else None
+    mtime = lambda p: os.path.getmtime(p) if os.path.exists(p) else None  # noqa: E731
+    before = {"leboncoin": mtime(COOKIE_PATH), "seloger": mtime(SELOGER_COOKIE_PATH)}
 
-    def lazy_launch_chrome():
-        from playwright.sync_api import sync_playwright
+    def lazy_launcher(key, port, profile_dir):
+        def launch():
+            from playwright.sync_api import sync_playwright
 
-        pw_cm = sync_playwright()
-        pw = pw_cm.__enter__()
-        launched["pw_cm"] = pw_cm
-        launched["browser"] = launch_chrome(pw)
-        return launched["browser"]
+            pw_cm = sync_playwright()
+            pw = pw_cm.__enter__()
+            launched[key] = {"pw_cm": pw_cm, "browser": launch_chrome(pw, port, profile_dir)}
+            return launched[key]["browser"]
+        return launch
 
     try:
-        fetcher = lambda prof: leboncoin.fetch_fast(prof, lazy_launch_chrome, COOKIE_PATH)  # noqa: E731
-        res = run(profile, state, now, fetchers={"leboncoin": fetcher}, deep=deep)
+        lbc = lambda prof: leboncoin.fetch_fast(prof, lazy_launcher("leboncoin", DEBUG_PORT, PROFILE_DIR), COOKIE_PATH)  # noqa: E731
+        sl = lambda prof: seloger.fetch_fast(prof, lazy_launcher("seloger", SELOGER_PORT, SELOGER_PROFILE_DIR), SELOGER_COOKIE_PATH)  # noqa: E731
+        res = run(profile, state, now, fetchers={"leboncoin": lbc, "seloger": sl}, deep=deep)
     finally:
-        if "browser" in launched:
+        for g in launched.values():
             try:
-                launched["browser"].close()
+                g["browser"].close()
             finally:
-                launched["browser"]._leboncoin_pc_proc.terminate()
-                launched["pw_cm"].__exit__(None, None, None)
+                g["browser"]._pc_proc.terminate()
+                g["pw_cm"].__exit__(None, None, None)
 
-    cookie_mtime_after = os.path.getmtime(COOKIE_PATH) if os.path.exists(COOKIE_PATH) else None
-    if cookie_mtime_after is not None and cookie_mtime_after != cookie_mtime_before:
+    if mtime(COOKIE_PATH) is not None and mtime(COOKIE_PATH) != before["leboncoin"]:
         push_cookie_secret()
+    # SeLoger's cloud cookie is the one saved here, so whenever this PC run got through (cookie known good) the
+    # secret is brought in line with it, not only when Chrome minted a new one: a cached cookie can be newer than the secret.
+    if res["report"].get("seloger", {}).get("status") == "ok":
+        push_cookie_secret("SELOGER_COOKIE", SELOGER_COOKIE_PATH)
 
     for name, r in res["report"].items():
         extra = f" fetched={r['fetched']} kept={r['kept']}" if r["status"] == "ok" else ""
@@ -206,7 +229,7 @@ def main():
     git("add", "--", "state/seen_listings.json")
     diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode
     if diff != 0:  # something changed: commit and push, same retry-on-conflict shape as save_state.sh
-        git("commit", "-q", "-m", f"state: {now} (leboncoin, PC)")
+        git("commit", "-q", "-m", f"state: {now} (leboncoin + seloger, PC)")
         for attempt in range(3):
             try:
                 git("pull", "--rebase", "--autostash", "-q")
@@ -227,8 +250,8 @@ def main():
     out = publish(payload)
     print({k: out.get(k) for k in ("ok", "stored", "fresh", "sent")})
 
-    lbc = res["report"].get("leboncoin", {})
-    push_status(lbc.get("status", "error"), fetched=lbc.get("fetched"), kept=lbc.get("kept"), new=len(res["alerts"]))
+    state_, fields = summarize(res["report"], len(res["alerts"]))
+    push_status(state_, **fields)
 
 
 if __name__ == "__main__":

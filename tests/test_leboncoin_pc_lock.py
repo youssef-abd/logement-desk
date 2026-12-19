@@ -50,3 +50,23 @@ def test_push_cookie_secret_reads_the_cookie_and_shells_out_to_gh(tmp_path, monk
 def test_push_cookie_secret_is_best_effort_and_never_raises(tmp_path, monkeypatch):
     monkeypatch.setattr(leboncoin_pc, "COOKIE_PATH", str(tmp_path / "missing.json"))
     leboncoin_pc.push_cookie_secret()  # no cookie file at all: must not raise
+
+
+def test_summarize_is_ok_when_one_site_got_through_and_names_each():
+    rep = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "ok", "fetched": 30, "kept": 17}}
+    state, f = leboncoin_pc.summarize(rep, 4)
+    assert state == "ok" and (f["fetched"], f["kept"], f["new"]) == (30, 17, 4)
+    assert f["message"] == "Leboncoin: blocked · SeLoger: ok 17/30"
+
+
+def test_summarize_blocked_only_when_both_blocked_otherwise_error():
+    assert leboncoin_pc.summarize({"leboncoin": {"status": "blocked"}, "seloger": {"status": "blocked"}}, 0)[0] == "blocked"
+    assert leboncoin_pc.summarize({"leboncoin": {"status": "blocked"}, "seloger": {"status": "error"}}, 0)[0] == "error"
+    assert leboncoin_pc.summarize({}, 0)[0] == "error"
+
+
+def test_narrowed_profile_enables_only_leboncoin_and_seloger():
+    prof = {"sources": {n: {"enabled": True} for n in ("bienici", "leboncoin", "seloger", "pap")}}
+    out = leboncoin_pc.narrowed_profile(prof)
+    assert {n for n, o in out["sources"].items() if o["enabled"]} == {"leboncoin", "seloger"}
+    assert prof["sources"]["bienici"]["enabled"] is True  # the original is untouched

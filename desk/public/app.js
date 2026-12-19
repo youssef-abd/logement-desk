@@ -360,15 +360,15 @@ $("pushbtn").addEventListener("click", pushToggle);
 $("pushtest").addEventListener("click", async () => { try { const r = await api("/api/push/test", { method: "POST" }); $("pushmsg").textContent = `Test sent to ${r.sent} of ${r.devices} device(s).`; } catch (e) { $("pushmsg").textContent = e.message; } });
 $("runbtn").addEventListener("click", async () => { try { await api("/api/run", { method: "POST" }); $("runmsg").textContent = "Run started."; $("runbtn").disabled = true; } catch (e) { $("runmsg").textContent = e.message; } });
 
-// Leboncoin (this PC): the button hands off to the OS (logement-leboncoin://), which runs it with no window;
+// Leboncoin + SeLoger (this PC): the button hands off to the OS (logement-leboncoin://), which runs it with no window;
 // this polls the desk for what that run reports, so there is something to look at instead of nothing at all.
 function renderLbcStatus(s) {
   if (!s) { $("lbcstatus").textContent = ""; return; }
   const when = ago(s.at);
   $("lbcstatus").textContent =
     s.state === "running" ? "Running…" :
-    s.state === "ok" ? `Done: ${s.fetched} found, ${s.kept} kept, ${s.new} new · ${when}` :
-    s.state === "blocked" ? `Blocked this time, try again later · ${when}` :
+    s.state === "ok" ? `Done: ${s.fetched} found, ${s.kept} kept, ${s.new} new${s.message ? ` (${s.message})` : ""} · ${when}` :
+    s.state === "blocked" ? `Blocked this time, try again later${s.message ? ` (${s.message})` : ""} · ${when}` :
     `Error: ${s.message || "unknown"} · ${when}`;
 }
 async function lbcStatusRefresh(pollMs) {
