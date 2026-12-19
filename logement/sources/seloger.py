@@ -17,7 +17,7 @@ import random
 import re
 import time
 
-from ..errors import Blocked, DriftError
+from ..errors import Blocked, DriftError, HardBlocked
 from ..listing import Listing
 
 SLEEP = time.sleep
@@ -200,6 +200,18 @@ def humanize(page, rng=None, sleep=time.sleep, rounds=4):
             pos = _move(page, pos, (min(max(pos[0] + rng.uniform(-160, 160), 20), w - 20), min(max(pos[1] + rng.uniform(-120, 120), 20), h - 20)), rng, sleep)
 
 
+HARD_BLOCK = ("accès temporairement restreint", "acces temporairement restreint", "temporarily restricted")
+
+
+def _hard_blocked(page):
+    """SeLoger's 'Accès temporairement restreint' page (seen 2026-12-19 after a day of testing): no slider, nothing to solve."""
+    try:
+        texts = [page.content()] + [f.content() for f in getattr(page, "frames", []) if "captcha-delivery" in f.url]
+    except Exception:
+        return False
+    return any(m in t.lower() for t in texts for m in HARD_BLOCK)
+
+
 def _challenged(page):
     try:
         html = page.content().lower()
@@ -239,6 +251,8 @@ def fetch_via_browser(profile, launch_chrome, save_cookie=None, wait_s=90, sleep
     waited, solves = 0, 0
     solve_fn = solve_fn or _default_solver
     while _challenged(page):
+        if _hard_blocked(page):
+            raise HardBlocked("SeLoger says access is temporarily restricted from this connection")
         if waited >= wait_s:
             raise Blocked("DataDome challenge still showing after humanizing, solving and waiting")
         if solves < 2:  # a solver that fails records what it saw and returns False; it never raises

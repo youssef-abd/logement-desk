@@ -13,7 +13,7 @@ from . import cities as citymod
 from . import liveness
 from .config import load_profile
 from .dedupe import process
-from .errors import Blocked, DriftError, EmptyResult
+from .errors import Blocked, DriftError, EmptyResult, HardBlocked
 from .export import build_payload
 from .filters import hard_filter
 from .flags import apply_flags
@@ -38,6 +38,8 @@ def check_drift(listings, ratio, min_count=5):
 def _fetch_with_retry(fetch, profile, sleep):
     try:
         return fetch(profile)
+    except HardBlocked:
+        raise  # a retry would open another browser against a block that is already in place
     except Blocked:
         sleep(profile["poll"]["retry_wait_s"])
         return fetch(profile)

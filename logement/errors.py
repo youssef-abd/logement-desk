@@ -2,6 +2,10 @@ class Blocked(Exception):
     """A source answered 403/429 or a challenge page."""
 
 
+class HardBlocked(Blocked):
+    """The site says outright that this visitor is restricted for a while (no challenge to solve): retrying now only digs deeper."""
+
+
 class DriftError(Exception):
     """A source returned data but required fields are missing."""
 

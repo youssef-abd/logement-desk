@@ -168,3 +168,26 @@ def test_cloud_entry_reads_a_shared_bundle_and_still_accepts_a_bare_cookie(monke
     monkeypatch.setenv("SELOGER_COOKIE", "{not json")
     with pytest.raises(seloger.NoCookie):
         seloger.fetch({})
+
+
+def test_a_hard_block_page_stops_the_capture_at_once_and_is_not_retried():
+    from logement.errors import HardBlocked
+    page = FakePage(html="<html>geo.captcha-delivery.com Accès temporairement restreint</html>")
+    solved = []
+    with pytest.raises(HardBlocked):
+        seloger.fetch_via_browser(_profile(), lambda: FakeBrowser(page), sleep=lambda s: None, humanize_fn=lambda pg, **k: None,
+                                  solve_fn=lambda pg: solved.append(1), wait_s=60)
+    assert solved == []  # nothing to solve on that page
+
+
+def test_the_runner_does_not_retry_a_hard_block():
+    from logement.errors import HardBlocked
+    from logement.run import _fetch_with_retry
+    calls = []
+
+    def fetch(profile):
+        calls.append(1)
+        raise HardBlocked("restricted")
+    with pytest.raises(HardBlocked):
+        _fetch_with_retry(fetch, {"poll": {"retry_wait_s": 0}}, lambda s: None)
+    assert calls == [1]
