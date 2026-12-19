@@ -12,6 +12,7 @@ function applyTheme(v) { // "auto" lets the stylesheet follow the system; light 
 const S = {
   token: ls.get("ld-token") || "", data: null, marks: {}, yield: {}, sort: "newest", dense: ls.get("ld-density") === "compact", shown: 60,
   since: Number(ls.get("ld-lastvisit")) || Date.now(), f: { tab: "new", source: "all", poster: "all", kind: "all", near: true, cheap: false, q: "", area: "all", city: null, maxRent: null, furn: "known" },
+  view: "listings", // "listings" (the four tabs below) or "sources" (its own page, not a listing filter)
 };
 const TABS = [["new", "New", "New listings"], ["saved", "Saved", "Saved"], ["following", "Following", "Following up"], ["closed", "Closed", "Closed"]];
 const STAGES = [["none", "New"], ["saved", "Saved"], ["contacted", "Contacted"], ["visit", "Visit"], ["dossier", "Dossier sent"], ["refused", "Refused"]];
@@ -46,15 +47,26 @@ async function load() {
   if (S.f.city !== "all" && !keys.includes(S.f.city)) S.f.city = "all";
   $("city").value = S.f.city; $("city").hidden = keys.length < 2;
   if (cs.length) $("scope").textContent = cs.map((c) => c.name).join(", ") + ", furnished or not";
-  document.querySelector(".where").hidden = cs.length === 1 && cs[0].key !== "lyon"; // the map outlines Lyon's areas only
   setupBudget(S.data.criteria);
   render();
 }
 
 const rowsFor = (ignoreArea) => S.data.listings.filter((l) => matches(l, ignoreArea ? { ...S.f, area: "all" } : S.f, stage(l)));
 
+const LISTING_SECTIONS = ["kpis", "where", "filters", "msg", "list", "morewrap"];
 function render() {
   const d = S.data; if (!d) return;
+  nav($("nav")); nav($("tabbar"));
+  for (const id of LISTING_SECTIONS) $(id).hidden = S.view !== "listings";
+  $("sources-view").hidden = S.view !== "sources";
+  if (S.view === "sources") {
+    $("h1").textContent = "Sources"; $("mtitle").textContent = "Sources";
+    $("finding").textContent = "Each board's status and how much it's finding.";
+    $("updated").textContent = d.updated ? "Updated " + ago(d.updated) : "No data yet";
+    $("updated").classList.toggle("bad", false);
+    sourcesView();
+    return;
+  }
   const rows = sortRows(rowsFor(false), S.sort);
   const area = S.f.area !== "all" ? areaName(S.f.area) : "";
   const tab = TABS.find((t) => t[0] === S.f.tab);
@@ -66,9 +78,8 @@ function render() {
   const age = d.updated ? (Date.now() - Date.parse(d.updated)) / 60000 : Infinity;
   $("updated").textContent = d.updated ? "Updated " + ago(d.updated) : "No data yet";
   $("updated").classList.toggle("bad", age > 30);
-  nav($("nav")); nav($("tabbar"));
   mobileBar();
-  kpis(rows); drawMap(); areaList(); list(rows); health();
+  kpis(rows); drawMap(); areaList(); list(rows);
 }
 
 function nav(box) {
@@ -76,10 +87,15 @@ function nav(box) {
     const n = S.data.listings.filter((l) => tabOf(l, stage(l)) === key).length;
     const b = el("button", "navbtn"); b.type = "button";
     b.append(el("span", null, name)); if (key !== "closed") b.append(el("span", "n", String(n)));
-    if (S.f.tab === key) b.setAttribute("aria-current", "page");
-    b.addEventListener("click", () => { S.f.tab = key; S.shown = 60; render(); });
+    if (S.view === "listings" && S.f.tab === key) b.setAttribute("aria-current", "page");
+    b.addEventListener("click", () => { S.view = "listings"; S.f.tab = key; S.shown = 60; render(); });
     return b;
-  }));
+  }), (() => {
+    const b = el("button", "navbtn"); b.type = "button"; b.append(el("span", null, "Sources"));
+    if (S.view === "sources") b.setAttribute("aria-current", "page");
+    b.addEventListener("click", () => { S.view = "sources"; render(); });
+    return b;
+  })());
 }
 
 function kpis(rows) {
@@ -214,36 +230,40 @@ function showPhoto() { $("galimg").src = G.photos[G.i]; $("galn").textContent = 
 function gallery(l, i = 0) { G.photos = (l.photos || []).filter(isHttps); G.i = i; if (!G.photos.length) return; showPhoto(); $("gal").showModal(); }
 const step = (d) => { if (G.photos.length) { G.i = (G.i + d + G.photos.length) % G.photos.length; showPhoto(); } };
 
-function health() {
-  const box = $("health"); box.replaceChildren();
-  for (const [name, h] of Object.entries(S.data.health || {})) {
-    if (!h) continue;
-    const n = Object.keys(S.yield).sort().slice(-7).reduce((a, d) => a + ((S.yield[d] || {})[name] || 0), 0);
-    const bad = h.failures >= 3 || h.status === "error" || h.status === "blocked";
-    box.append(el("div", bad ? "bad" : "", `${name}: ${h.status || "?"}${h.error ? " (" + h.error + ")" : ""} · last ok ${ago(h.last_success) || "never"} · ${n} new in 7 days`));
-  }
+// A source's own report isn't always in this run's payload (a PC-triggered run only reports the 2-3 sites it touched),
+// so a missing status isn't "unknown" - it's read from what was last recorded for it.
+function srcState(h) {
+  if (h.status === "ok") return "ok";
+  if (h.status === "blocked" || h.status === "error") return "bad";
+  if (h.status === "cooldown") return "bad";
+  if (h.status) return "idle"; // skipped, n/a: not run by design, not a problem
+  return h.failures >= 3 || h.error ? "bad" : "ok"; // inferred from the last thing actually recorded
 }
-
-const SRC_PILL = { ok: ["ok", ""], blocked: ["blocked", "bad"], error: ["error", "bad"], skipped: ["skipped", "off"], cooldown: ["cooling down", "off"], "n/a": ["not needed", "off"] };
-// the Settings "Sources" box: one row per board, collapsed until opened, with the run's own numbers, not just a status word
-function sourcesHealth() {
-  const box = $("srchealth"); if (!box) return; box.replaceChildren();
+function yieldOf(name) { return Object.keys(S.yield).sort().slice(-7).reduce((a, d) => a + ((S.yield[d] || {})[name] || 0), 0); }
+function srcRow(name, h) {
+  const state = srcState(h);
+  const row = el("div", "srow");
+  row.append(el("span", "srdot " + state));
+  const body = el("div", "srbody");
+  body.append(el("div", "srname", name));
+  const note = el("p", "srnote");
+  note.append(`last ok ${ago(h.last_success) || "never"}`);
+  if (state === "bad") note.append(el("span", "neg", ` · ${h.failures >= 3 ? `${h.failures} failures in a row` : "blocked"}${h.error ? ` (${h.error})` : ""}`));
+  if (h.cooldown_until) note.append(` · cooling down until ${ago(h.cooldown_until)}`);
+  body.append(note);
+  const n = yieldOf(name);
+  const y = el("div", "sryield"); y.append(el("b", "", String(n)), el("span", "", "new this wk"));
+  row.append(body, y);
+  return row;
+}
+function sourcesView() {
   const names = Object.keys(S.data.health || {}).sort();
-  if (!names.length) { box.append(el("div", "sub", "No source data yet.")); return; }
-  for (const name of names) {
-    const h = S.data.health[name] || {};
-    const n = Object.keys(S.yield).sort().slice(-7).reduce((a, d) => a + ((S.yield[d] || {})[name] || 0), 0);
-    const [label, cls] = SRC_PILL[h.status] || [h.status || "unknown", "off"];
-    const row = el("div", "srcrow");
-    const head = el("div", "srchead");
-    head.append(el("strong", "", name), el("span", "pill " + cls, label));
-    const bits = [`last ok ${ago(h.last_success) || "never"}`, `${n} new this week`];
-    if (h.failures >= 3) bits.push(`${h.failures} failures in a row (${h.error || "unknown error"})`);
-    else if (h.error) bits.push(h.error);
-    if (h.cooldown_until) bits.push(`cooling down until ${ago(h.cooldown_until)}`);
-    row.append(head, el("div", "sub srcnote", bits.join(" · ")));
-    box.append(row);
-  }
+  const attn = names.filter((n) => srcState(S.data.health[n]) === "bad");
+  $("src-attn").hidden = !attn.length;
+  $("src-attn-list").replaceChildren(...attn.map((n) => srcRow(n, S.data.health[n])));
+  const all = $("src-all-list"); all.replaceChildren();
+  if (!names.length) { all.append(el("div", "src-empty", "No source data yet.")); return; }
+  all.append(...names.map((n) => srcRow(n, S.data.health[n])));
 }
 
 /* settings, alerts (Web Push) and run now */
@@ -382,7 +402,6 @@ $("more").addEventListener("click", () => { S.shown += 60; render(); });
 $("clear-area").addEventListener("click", () => { S.f.area = "all"; rerender(); });
 $("settings").addEventListener("click", openSettings);
 $("burger").addEventListener("click", openSettings);
-$("srcbox").addEventListener("toggle", () => { if ($("srcbox").open) sourcesHealth(); }, { once: false });
 $("galx").addEventListener("click", () => $("gal").close());
 let swipeX = null; // swipe left or right to move between photos
 $("gal").addEventListener("touchstart", (e) => { swipeX = e.touches[0].clientX; }, { passive: true });

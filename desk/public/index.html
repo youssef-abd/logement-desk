@@ -75,9 +75,18 @@
 
     <p class="msg" id="msg"></p>
     <div id="list"></div>
-    <div class="more"><button class="btn" id="more" type="button" hidden>Show more</button></div>
+    <div class="more" id="morewrap"><button class="btn" id="more" type="button" hidden>Show more</button></div>
 
-    <details class="health"><summary>Sources</summary><div id="health"></div></details>
+    <section class="sources-view" id="sources-view" hidden aria-label="Sources">
+      <div class="panel attn" id="src-attn" hidden>
+        <div class="panel-head"><h2>Needs attention</h2></div>
+        <div id="src-attn-list"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>All sources</h2><span class="sub">Status and recent performance</span></div>
+        <div id="src-all-list"></div>
+      </div>
+    </section>
   </main>
 </div>
 
@@ -105,7 +114,6 @@
     <div class="citychips" id="citynow"></div>
     <div class="citystat" id="citystat"></div>
     <button class="btn" id="citysave" type="button">Save city</button> <span class="sub" id="citymsg"></span></div>
-  <div class="box"><details id="srcbox"><summary><strong>Sources</strong><span class="sub">Each board's status and recent performance</span></summary><div id="srchealth"></div></details></div>
   <div class="box"><strong>Alerts on this device</strong><p class="sub" id="pushmsg"></p>
     <button class="btn" id="pushbtn" type="button">Turn on alerts</button> <button class="btn" id="pushtest" type="button">Send a test</button></div>
   <div class="box"><strong>Run now</strong><p class="sub" id="runmsg"></p><button class="btn" id="runbtn" type="button">Start a run</button></div>
