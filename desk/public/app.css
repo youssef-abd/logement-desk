@@ -152,6 +152,9 @@ input[type="search"] { flex: 1; min-width: 140px; }
 .health summary { cursor: pointer; }
 .health div > div { padding: 6px 0; }
 .health .bad { color: var(--negative); }
+.srcrow { display: flex; flex-direction: column; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.srcrow:last-child { border-bottom: none; }
+.srcrow.bad strong { color: var(--negative); }
 
 dialog { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); padding: 20px; max-width: 520px; width: calc(100% - 24px); }
 dialog::backdrop { background: var(--veil); }

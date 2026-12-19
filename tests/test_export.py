@@ -19,8 +19,8 @@ def test_payload_has_listings_newest_first_without_duplicates_and_health(profile
     assert p["listings"][1]["also"] == 1 and p["listings"][1]["photos"] == ["https://img.example.test/1.jpg"]
     assert "description" not in p["listings"][0]
     assert p["updated"] == NOW
-    assert p["health"]["bienici"] == {"last_success": NOW, "failures": 0, "error": None, "cooldown_until": None,
-                                      "run": {"status": "ok", "fetched": 24, "kept": 20}}
+    assert p["health"]["bienici"] == {"last_success": NOW, "failures": 0, "error": None, "cooldown_until": None, "blocked_runs": 0,
+                                      "run": {"status": "ok", "fetched": 24, "kept": 20}, "status": "ok"}
 
 
 def test_payload_is_capped(profile):

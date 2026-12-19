@@ -72,6 +72,7 @@ def build_payload(state, report, now, profile=None, cities=None):
     for r in rows:
         r["risk"], r["risk_reasons"] = risk(sig.get(r["id"], []), "too-cheap" in r["tags"])
     health = {name: {"last_success": h.get("last_success"), "failures": h.get("consecutive_failures", 0),
-                     "error": h.get("last_error"), "cooldown_until": h.get("cooldown_until"), "run": report.get(name)}
+                     "error": h.get("last_error"), "cooldown_until": h.get("cooldown_until"), "blocked_runs": h.get("blocked_runs", 0),
+                     "run": report.get(name), "status": (report.get(name) or {}).get("status")}
               for name, h in state.get("health", {}).items() if not report or name in report}  # only sources enabled in this run
     return {"updated": now, "listings": rows[:MAX_LISTINGS], "areas": areas, "health": health, "criteria": criteria(profile) if profile else None, "cities": cities or []}

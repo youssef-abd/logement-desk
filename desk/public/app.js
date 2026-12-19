@@ -217,6 +217,31 @@ function health() {
   }
 }
 
+// the Settings "Sources" box: one row per board, with the run's own numbers, not just a status word
+function sourcesHealth() {
+  const box = $("srchealth"); if (!box) return; box.replaceChildren();
+  const names = Object.keys(S.data.health || {}).sort();
+  if (!names.length) { box.append(el("div", "sub", "No source data yet.")); return; }
+  for (const name of names) {
+    const h = S.data.health[name] || {};
+    const run = h.run || {};
+    const n = Object.keys(S.yield).sort().slice(-7).reduce((a, d) => a + ((S.yield[d] || {})[name] || 0), 0);
+    const bad = h.failures >= 3 || h.status === "error" || h.status === "blocked";
+    const row = el("div", "srcrow" + (bad ? " bad" : ""));
+    row.append(el("strong", "", name));
+    const bits = [h.status || "?"];
+    if (h.error) bits.push(h.error);
+    if (run.fetched != null) bits.push(`${run.fetched} fetched, ${run.kept} kept`);
+    bits.push(`last ok ${ago(h.last_success) || "never"}`);
+    if (h.failures) bits.push(`${h.failures} failures in a row`);
+    if (h.blocked_runs) bits.push(`${h.blocked_runs} blocked runs`);
+    if (h.cooldown_until) bits.push(`cooling down until ${ago(h.cooldown_until)}`);
+    bits.push(`${n} new in 7 days`);
+    row.append(el("span", "sub", bits.join(" · ")));
+    box.append(row);
+  }
+}
+
 /* settings, alerts (Web Push) and run now */
 const idb = () => new Promise((res, rej) => { const r = indexedDB.open("desk", 1); r.onupgradeneeded = () => r.result.createObjectStore("kv"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
 async function idbToken(v) { try { const db = await idb(); db.transaction("kv", "readwrite").objectStore("kv").put(v, "token"); } catch (e) { /* alerts are optional */ } }
@@ -253,6 +278,7 @@ async function runRefresh() {
 }
 function openSettings() {
   $("code").value = S.token; const m = me(); $("me-name").value = m.name || ""; $("me-phone").value = m.phone || ""; $("me-visale").value = m.visale || "";
+  sourcesHealth();
   $("dlg").showModal(); pushRefresh(); if (S.token) { runRefresh(); cityRefresh(); lbcStatusRefresh(); }
 }
 
