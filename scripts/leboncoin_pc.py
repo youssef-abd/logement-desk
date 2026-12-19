@@ -155,13 +155,14 @@ def push_status(state, **fields):
         pass
 
 
-def push_cookie_secret(secret="LBC_COOKIE", path=None):
+def push_cookie_secret(secret="LBC_COOKIE", path=None, bundle=False):
     """Shares the just-refreshed cookie with the cloud run, so its next 10-minute pass can also use it
     instead of the usual (mostly-blocked) plain call. Only called when this PC run actually made Chrome
     mint a fresh one (see main()): a human clicking the button is what puts a credential in the cloud,
     never a schedule. Best-effort, like push_status."""
     try:
-        cookie = json.load(open(path or COOKIE_PATH, encoding="utf-8"))["cookie"]
+        saved = json.load(open(path or COOKIE_PATH, encoding="utf-8"))
+        cookie = json.dumps({"cookie": saved["cookie"], "identity": saved.get("identity")}) if bundle else saved["cookie"]  # SeLoger needs the browser's identity along with the cookie
         subprocess.run(["gh", "secret", "set", secret, "-R", GITHUB_REPO], input=cookie,
                         capture_output=True, text=True, check=True)
     except Exception as e:
@@ -228,7 +229,7 @@ def main():
     # SeLoger's cloud cookie is the one saved here, so whenever this PC run got through (cookie known good) the
     # secret is brought in line with it, not only when Chrome minted a new one: a cached cookie can be newer than the secret.
     if res["report"].get("seloger", {}).get("status") == "ok":
-        push_cookie_secret("SELOGER_COOKIE", SELOGER_COOKIE_PATH)
+        push_cookie_secret("SELOGER_COOKIE", SELOGER_COOKIE_PATH, bundle=True)
     if mtime(LOGICIMMO_COOKIE_PATH) is not None and mtime(LOGICIMMO_COOKIE_PATH) != before["logicimmo"]:
         push_cookie_secret("LOGICIMMO_COOKIE", LOGICIMMO_COOKIE_PATH)
 

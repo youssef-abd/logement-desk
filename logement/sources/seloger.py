@@ -70,10 +70,51 @@ def parse_html(page_html, max_photos):
     return out
 
 
-def _get(url, cookie):
+def read_identity(page):
+    """What the browser that earned the cookie looks like on the wire. DataDome ties the cookie to it: replayed with
+    a generic Chrome identity a fresh cookie died on its 2nd request, replayed with this one it lived 16+ min and
+    11 requests (measured 2026-12-19). None when the page cannot say (then the generic identity is used)."""
+    try:
+        raw = page.evaluate("() => ({ua: navigator.userAgent, langs: navigator.languages, brands: (navigator.userAgentData && navigator.userAgentData.brands) || []})")
+    except Exception:
+        return None
+    if not isinstance(raw, dict) or not raw.get("ua"):
+        return None
+    return {"user_agent": raw["ua"], "languages": list(raw.get("langs") or []),
+            "sec_ch_ua": ", ".join(f'"{b["brand"]}";v="{b["version"]}"' for b in raw.get("brands") or [])}
+
+
+def _impersonate_for(user_agent):
+    """The newest TLS fingerprint curl_cffi has that is not newer than the browser's own version (else its newest)."""
+    from curl_cffi.requests import BrowserType
+
+    have = sorted(int(b.value[6:]) for b in BrowserType if re.fullmatch(r"chrome\d+", b.value))
+    m = re.search(r"Chrome/(\d+)", user_agent or "")
+    major = int(m.group(1)) if m else None
+    pick = max([v for v in have if major is None or v <= major] or have[-1:])
+    return f"chrome{pick}"
+
+
+def _headers(cookie, identity):
+    if not identity:
+        return "chrome", {"Accept-Language": "fr-FR,fr;q=0.9", "cookie": cookie}
+    langs = identity.get("languages") or ["fr-FR", "fr"]
+    accept_language = ",".join(l if k == 0 else f"{l};q={max(0.1, 1 - 0.1 * k):.1f}" for k, l in enumerate(langs))
+    headers = {
+        "User-Agent": identity["user_agent"], "Upgrade-Insecure-Requests": "1", "Accept-Language": accept_language, "cookie": cookie,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "Sec-Fetch-Site": "none", "Sec-Fetch-Mode": "navigate", "Sec-Fetch-User": "?1", "Sec-Fetch-Dest": "document",
+    }
+    if identity.get("sec_ch_ua"):
+        headers.update({"sec-ch-ua": identity["sec_ch_ua"], "sec-ch-ua-mobile": "?0", "sec-ch-ua-platform": '"Windows"'})
+    return _impersonate_for(identity["user_agent"]), headers
+
+
+def _get(url, cookie, identity=None):
     from curl_cffi import requests
 
-    r = requests.get(url, impersonate="chrome", timeout=30, headers={"Accept-Language": "fr-FR,fr;q=0.9", "cookie": cookie})
+    impersonate, headers = _headers(cookie, identity)
+    r = requests.get(url, impersonate=impersonate, timeout=30, headers=headers)
     if r.status_code in (403, 429, 503):
         raise Blocked(f"HTTP {r.status_code}")
     r.raise_for_status()
@@ -93,7 +134,7 @@ def _describe(page_html):
     return f"{len(page_html)} bytes, title={(title.group(1).strip()[:80] if title else None)!r}, embedded cards={cards}"
 
 
-def fetch_with_cached_cookie(cookie, profile):
+def fetch_with_cached_cookie(cookie, profile, identity=None):
     """Plain HTTP only, no browser. Raises Blocked when the cookie is stale -- the caller then knows to
     fall back (cloud: give up for this run; PC: re-earn it by asking for a fresh human visit)."""
     opts = profile["sources"]["seloger"]
@@ -103,7 +144,7 @@ def fetch_with_cached_cookie(cookie, profile):
     for base in urls:
         for page_num in range(1, pages + 1):
             url = base if page_num == 1 else f"{base}?LISTING-LISTpg={page_num}"
-            html = _get(url, cookie)
+            html = _get(url, cookie, identity)
             items = parse_html(html, profile["max_photos"])
             if not items:
                 if page_num == 1:  # a first page with no listings is not "the end of the results": say what came back
@@ -212,19 +253,20 @@ def fetch_via_browser(profile, launch_chrome, save_cookie=None, wait_s=90, sleep
     cookie = "; ".join(f"{c['name']}={c['value']}" for c in ctx.cookies("https://www.seloger.com"))
     if not cookie:
         raise Blocked("no SeLoger cookie in this browser session")
+    identity = read_identity(page)
     if save_cookie:
-        save_cookie(cookie)
-    return fetch_with_cached_cookie(cookie, profile)
+        save_cookie(cookie, identity)
+    return fetch_with_cached_cookie(cookie, profile, identity)
 
 
 def fetch_fast(profile, launch_chrome, cookie_path):
     """PC entry point: try the cookie cached from the owner's last real visit first (near-instant); only
     ask for a fresh browser read when there is none yet or it stopped working."""
     try:
-        cached = json.load(open(cookie_path, encoding="utf-8"))["cookie"]
-        return fetch_with_cached_cookie(cached, profile)
+        saved = json.load(open(cookie_path, encoding="utf-8"))
+        return fetch_with_cached_cookie(saved["cookie"], profile, saved.get("identity"))
     except (FileNotFoundError, KeyError, Blocked):
-        return fetch_via_browser(profile, launch_chrome, save_cookie=lambda c: json.dump({"cookie": c}, open(cookie_path, "w", encoding="utf-8")))
+        return fetch_via_browser(profile, launch_chrome, save_cookie=lambda c, ident=None: json.dump({"cookie": c, "identity": ident}, open(cookie_path, "w", encoding="utf-8")))
 
 
 def fetch(profile):
@@ -232,7 +274,14 @@ def fetch(profile):
     shared from the PC, there is nothing this can do but report blocked."""
     import os
 
-    cookie = os.environ.get("SELOGER_COOKIE")
-    if not cookie:
+    raw = (os.environ.get("SELOGER_COOKIE") or "").strip()
+    if not raw:
         raise NoCookie("no cookie shared from the PC yet")
-    return fetch_with_cached_cookie(cookie, profile)
+    cookie, identity = raw, None
+    if raw.startswith("{"):  # the PC shares {"cookie": ..., "identity": ...}; a bare cookie string (older share) still works
+        try:
+            bundle = json.loads(raw)
+            cookie, identity = bundle["cookie"], bundle.get("identity")
+        except (ValueError, KeyError, TypeError):
+            raise NoCookie("the shared SeLoger secret is not readable")
+    return fetch_with_cached_cookie(cookie, profile, identity)

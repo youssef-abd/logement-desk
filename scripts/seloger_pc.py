@@ -89,9 +89,9 @@ def main():
         launched["browser"] = launch_chrome(pw_cm.__enter__())
         return launched["browser"]
 
-    def save(cookie):
-        captured["cookie"] = cookie
-        json.dump({"cookie": cookie}, open(COOKIE_PATH, "w", encoding="utf-8"))
+    def save(cookie, identity=None):
+        captured["cookie"], captured["identity"] = cookie, identity
+        json.dump({"cookie": cookie, "identity": identity}, open(COOKIE_PATH, "w", encoding="utf-8"))
 
     print("opening Chrome, loading SeLoger, moving the cursor and scrolling...")
     verified = None
@@ -119,7 +119,8 @@ def main():
     print(f"captured {len(names)} cookies ({'datadome present' if 'datadome' in names else 'NO datadome cookie'})")
     if verified is not None:
         print(f"plain-HTTP check OK: {verified} listings")
-    shared = share_cookie_with_cloud(captured["cookie"]) if "datadome" in names and "--no-share" not in sys.argv[1:] else False
+    bundle = json.dumps({"cookie": captured["cookie"], "identity": captured.get("identity")})  # the cloud replays with the browser's identity too
+    shared = share_cookie_with_cloud(bundle) if "datadome" in names and "--no-share" not in sys.argv[1:] else False
     print("shared with the cloud run" if shared else "not shared with the cloud run")
     return 0
 
