@@ -190,3 +190,21 @@ def test_a_404_after_a_full_last_page_is_the_end_of_the_results_not_an_error(mon
     monkeypatch.setattr(pv, "_get", first_404)
     with pytest.raises(urllib.error.HTTPError):
         pv.fetch(prof)  # a 404 on the first page is a wrong address: still an error
+
+
+def test_a_city_spelling_the_site_does_not_know_is_skipped_but_every_one_missing_is_an_error(monkeypatch):
+    import urllib.error
+    import pytest
+    from logement.sources import paruvendu as pv
+
+    def fake_get(url):
+        if "92000" not in url:
+            raise urllib.error.HTTPError(url, 404, "Not found", {}, None)
+        return "<html>" + CARD_1 + "</html>"
+    monkeypatch.setattr(pv, "_get", fake_get)
+    monkeypatch.setattr(pv, "SLEEP", lambda s: None)
+    prof = {"max_photos": 1, "deep": False, "sources": {"paruvendu": {"urls": ["https://x/nanterre/", "https://x/nanterre-92000/"]}}}
+    assert len(pv.fetch(prof)) >= 1  # the plain spelling is a 404, the postcode one answers
+    prof["sources"]["paruvendu"]["urls"] = ["https://x/nanterre/", "https://x/nanterre-b/"]
+    with pytest.raises(urllib.error.HTTPError):
+        pv.fetch(prof)

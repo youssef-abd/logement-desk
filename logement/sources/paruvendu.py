@@ -113,9 +113,15 @@ def fetch(profile):
     opts = profile["sources"]["paruvendu"]
     urls = opts.get("urls") or [opts["url"]]
     pages = opts.get("deep_pages", 8) if profile.get("deep", False) else 1
-    out, seen = [], set()
+    out, seen, missing = [], set(), []
     for url in urls:
-        got = collect(lambda n: _page(url, n, profile["max_photos"]), pages, PAGE_SIZE, lambda l: l.source_id, sleep=lambda s: SLEEP(s), pause=1.5)
+        try:
+            got = collect(lambda n: _page(url, n, profile["max_photos"]), pages, PAGE_SIZE, lambda l: l.source_id, sleep=lambda s: SLEEP(s), pause=1.5)
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+            missing.append(e)  # this spelling of the city has no page (the site wants the postcode): try the others
+            continue
         m = re.search(r"-(\d{5})/?$", url.split("?")[0])  # city pages end with the postal code
         for l in got:
             if m and l.postal_code is None:
@@ -123,4 +129,6 @@ def fetch(profile):
             if l.source_id not in seen:
                 seen.add(l.source_id)
                 out.append(l)
+    if missing and len(missing) == len(urls):
+        raise missing[-1]  # every address of the city is unknown to the site
     return out

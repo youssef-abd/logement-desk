@@ -67,6 +67,8 @@ def _get(url, impersonate=False):
         r = requests.get(url, impersonate="chrome", timeout=30, headers={"Accept-Language": "fr-FR,fr;q=0.9"})
         if r.status_code in (403, 429, 503):
             raise Blocked(f"HTTP {r.status_code}")
+        if r.status_code == 404:  # same error as the plain route, so fetch() can tell an unknown city address from a failure
+            raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
         r.raise_for_status()
         return r.text
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr-FR,fr;q=0.9"})
@@ -82,7 +84,7 @@ def _get(url, impersonate=False):
 def fetch(profile):
     opts = profile["sources"]["foncia"]
     pages = opts.get("deep_pages", 6) if profile.get("deep", False) else 1
-    out, seen = [], set()
+    out, seen, missing = [], set(), []
     for url in opts["urls"]:
         for n in range(1, pages + 1):
             try:
@@ -92,6 +94,12 @@ def fetch(profile):
                 if n == 1 and not out:
                     raise
                 break  # keep what was collected
+            except urllib.error.HTTPError as e:
+                if e.code != 404:
+                    raise
+                if n == 1:
+                    missing.append(e)  # this spelling of the city has no page (the site wants the postcode, or the department): try the others
+                break
             new = [l for l in items if l.source_id not in seen]
             if not new:  # past the last page the site repeats or empties the list
                 break
@@ -99,4 +107,6 @@ def fetch(profile):
             out += new
             if n < pages:
                 SLEEP(1.5)
+    if missing and not out and len(missing) == len(opts["urls"]):
+        raise missing[-1]  # every address of the city is unknown to the site
     return out

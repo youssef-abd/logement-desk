@@ -63,3 +63,21 @@ def test_blocked_after_the_first_page_keeps_the_pages_already_read(monkeypatch):
     monkeypatch.setattr(foncia, "_get", fake_get)
     monkeypatch.setattr(foncia, "SLEEP", lambda s: None)
     assert len(foncia.fetch(profile(True))) == 1
+
+
+def test_a_city_spelling_the_site_does_not_know_is_skipped_but_every_one_missing_is_an_error(monkeypatch):
+    import urllib.error
+    import pytest
+    pages = {"https://x/nanterre-92000": CARD}
+
+    def fake_get(url, impersonate=False):
+        if url not in pages:
+            raise urllib.error.HTTPError(url, 404, "Not found", {}, None)
+        return pages[url]
+    monkeypatch.setattr(foncia, "_get", fake_get)
+    monkeypatch.setattr(foncia, "SLEEP", lambda s: None)
+    prof = {"max_photos": 1, "deep": False, "sources": {"foncia": {"urls": ["https://x/nanterre-92", "https://x/nanterre-92000"]}}}
+    assert len(foncia.fetch(prof)) == 1  # the department spelling is a 404, the postcode one answers
+    prof["sources"]["foncia"]["urls"] = ["https://x/nanterre-92", "https://x/nanterre-92-b"]
+    with pytest.raises(urllib.error.HTTPError):
+        foncia.fetch(prof)
