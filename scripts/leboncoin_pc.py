@@ -197,15 +197,22 @@ def main():
     mtime = lambda p: os.path.getmtime(p) if os.path.exists(p) else None  # noqa: E731
     before = {"leboncoin": mtime(COOKIE_PATH), "seloger": mtime(SELOGER_COOKIE_PATH), "logicimmo": mtime(LOGICIMMO_COOKIE_PATH)}
 
-    def lazy_launcher(key, port, profile_dir, start_url="about:blank", settle=0):
-        def launch():
-            if key in launched:  # run() retries a blocked source: reuse the open Chrome, never start a second Playwright
-                return launched[key]["browser"]
+    shared = {}  # ONE Playwright session for the whole run: a second sync_playwright() while the first is open raises
+                 # "Sync API inside the asyncio loop", which hid SeLoger whenever another source also needed a Chrome
+
+    def playwright_session():
+        if "pw" not in shared:
             from playwright.sync_api import sync_playwright
 
-            pw_cm = sync_playwright()
-            pw = pw_cm.__enter__()
-            launched[key] = {"pw_cm": pw_cm, "browser": launch_chrome(pw, port, profile_dir, start_url, settle)}
+            shared["cm"] = sync_playwright()
+            shared["pw"] = shared["cm"].__enter__()
+        return shared["pw"]
+
+    def lazy_launcher(key, port, profile_dir, start_url="about:blank", settle=0):
+        def launch():
+            if key in launched:  # run() retries a blocked source: reuse the open Chrome, never start a second one
+                return launched[key]["browser"]
+            launched[key] = {"browser": launch_chrome(playwright_session(), port, profile_dir, start_url, settle)}
             return launched[key]["browser"]
         return launch
 
@@ -222,7 +229,8 @@ def main():
                 g["browser"].close()
             finally:
                 g["browser"]._pc_proc.terminate()
-                g["pw_cm"].__exit__(None, None, None)
+        if "cm" in shared:
+            shared["cm"].__exit__(None, None, None)
 
     if mtime(COOKIE_PATH) is not None and mtime(COOKIE_PATH) != before["leboncoin"]:
         push_cookie_secret()
