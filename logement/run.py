@@ -133,6 +133,7 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
         except Exception as e:  # one source must never stop the run; only the class name is kept (logs are public)
             h["consecutive_failures"] = min(h["consecutive_failures"] + 1, threshold + 1)
             h["last_error"] = type(e).__name__
+            print(f"  {name}: {type(e).__name__}: {str(e)[:200]}")
             report[name] = {"status": "error", "error": type(e).__name__}
         else:
             _record_success(h, now, profile)
