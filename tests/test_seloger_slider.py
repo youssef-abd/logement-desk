@@ -86,3 +86,32 @@ def test_solve_does_nothing_and_does_not_raise_when_there_is_no_challenge_page()
     class Fake:
         frames = []
     assert seloger_slider.solve(Fake(), log=lambda *_: None) is True  # no challenge frame: nothing to do
+
+
+BAR_PAGE = """<!doctype html><body style="margin:0;font:12px sans-serif">
+<div id="analyticsCaptchaPassed" data-analytics-captcha-passed="false"></div>
+<div class="sliderText">Faites glisser vers la droite pour sécuriser votre accès</div>
+<div class="sliderContainer" style="position:relative;width:280px;height:40px;margin:30px auto;background:#f7f9fa">
+  <div class="sliderbg" style="position:absolute;left:0;right:0;top:0;height:40px;background:#fff;border:1px solid #dfdfdf"></div>
+  <div class="sliderMask" style="position:absolute;left:1px;top:1px;height:40px;width:0;background:#d1e9fe"></div>
+  <div class="sliderTarget" style="position:absolute;top:0;left:222px;width:63px;height:40px;border:1.5px solid #888"><i class="sliderTargetIcon" style="display:inline-block;width:12px;height:12px;background:#999"></i></div>
+  <div class="slider" style="position:absolute;top:0;left:0;width:63px;height:40px;background:#f7f7f7;border:1.5px solid #45494c"><i class="sliderIcon" style="display:inline-block;width:12px;height:12px;background:#333"></i></div>
+</div>
+<script>
+const sl = document.querySelector('.slider'), mask = document.querySelector('.sliderMask'); let down = null;
+sl.addEventListener('mousedown', e => { down = e.clientX - sl.offsetLeft; });
+addEventListener('mousemove', e => { if (down === null) return; const d = Math.max(0, Math.min(222, e.clientX - down)); sl.style.left = d + 'px'; mask.style.width = d + 'px'; });
+addEventListener('mouseup', () => { if (down === null) return; down = null;
+  if (parseFloat(sl.style.left) >= 218) document.getElementById('analyticsCaptchaPassed').dataset.analyticsCaptchaPassed = 'true'; else { sl.style.left = '0px'; mask.style.width = '0px'; } });
+</script></body>"""
+
+
+def test_solver_drags_the_plain_bar_onto_its_target_like_the_live_page(browser):
+    """The structure of the challenge SeLoger really showed on 2026-12-19 (class names taken from its page)."""
+    page = browser.new_page(viewport={"width": 420, "height": 200})
+    page.set_content(BAR_PAGE)
+    logs = []
+    seloger_slider.solve(page, frame=page.main_frame, attempts=1, sleep=lambda s: page.wait_for_timeout(min(s, 0.5) * 1000), log=logs.append)
+    assert page.get_attribute("#analyticsCaptchaPassed", "data-analytics-captcha-passed") == "true", logs
+    assert float(page.evaluate("parseFloat(document.querySelector('.slider').style.left)")) >= 218, logs
+    page.close()

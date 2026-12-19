@@ -1,7 +1,9 @@
 """Automatic solver for SeLoger's DataDome slider puzzle (PC only: needs a real, visible Chrome and Pillow + numpy;
 the cloud run never opens a browser for SeLoger).
 
-The puzzle is the "jigsaw" kind: a background picture with a darkened piece-shaped gap, a piece canvas (class
+Two variants exist. SEEN LIVE 2026-12-19: a plain bar ("Faites glisser vers la droite pour sécuriser votre accès":
+.sliderContainer > .slider handle + .sliderTarget box at the right end): drag the handle onto the target.
+NOT yet seen live, built from the markup of the page: the "jigsaw" kind: a background picture with a darkened piece-shaped gap, a piece canvas (class
 "block") sitting at the left, and a slider handle that drags the piece sideways. The solver
   1. finds the challenge frame (geo.captcha-delivery.com) and, if the puzzle expired ("RÉESSAYER"), reloads it;
   2. photographs the puzzle twice (piece hidden / piece shown): the difference is the piece's exact shape;
@@ -59,6 +61,8 @@ def _mark(frame, js, attr):
 
 
 PIECE_JS = "const c=[...document.querySelectorAll('canvas')].filter(e=>e.offsetParent!==null); return c.find(e=>e.classList.contains('block'))||c[c.length-1]||null;"
+BAR_HANDLE_JS = "const e=document.querySelector('.sliderContainer .slider'); return e&&e.offsetParent!==null?e:null;"
+BAR_TARGET_JS = "const e=document.querySelector('.sliderContainer .sliderTarget'); return e&&e.offsetParent!==null?e:null;"
 HANDLE_JS = (
     "const c=[...document.querySelectorAll('[class*=slider i]')].filter(e=>e.offsetParent!==null&&e.getBoundingClientRect().width>8"
     "&&!/container|mask/i.test(e.className));"
@@ -172,6 +176,18 @@ def _human_drag(page, frame, handle_sel, piece, need, rng, sleep):
     return shift()
 
 
+def _solve_bar(page, frame, rng, sleep):
+    """The plain bar: pull .slider onto .sliderTarget. Returns how far the handle moved."""
+    if not (_mark(frame, BAR_HANDLE_JS, "data-solver-handle") and _mark(frame, BAR_TARGET_JS, "data-solver-target")):
+        return None
+    handle = frame.locator("[data-solver-handle]").first
+    hb, tb = handle.bounding_box(), frame.locator("[data-solver-target]").first.bounding_box()
+    if not hb or not tb:
+        raise ValueError("bar handle or target has no box")
+    need = tb["x"] - hb["x"]  # line the handle's left edge up with the target's
+    return _human_drag(page, frame, "[data-solver-handle]", handle, need, rng, sleep), need
+
+
 def _record(page, frame, region, why, extra=None):
     try:
         DUMP.mkdir(exist_ok=True)
@@ -205,6 +221,28 @@ def solve(page, frame=None, attempts=3, rng=None, sleep=time.sleep, log=print):
         if frame is None:
             return True
         for attempt in range(1, attempts + 1):
+            if not _mark(frame, BAR_HANDLE_JS, "data-solver-handle") and _find_region(frame) is None:
+                _reload_puzzle(frame, sleep)  # nothing to drag: the widget is in its "RÉESSAYER" state
+            try:
+                bar = _solve_bar(page, frame, rng, sleep)
+            except Exception as e:
+                _record(page, frame, None, f"attempt {attempt}: bar: {type(e).__name__}: {e}")
+                log(f"slider: bar attempt {attempt} failed: {type(e).__name__}: {e}")
+                bar = False
+            if bar:
+                moved, need = bar
+                sleep(3)
+                if _passed(page, frame):
+                    log(f"slider: solved the bar (handle moved {moved:.1f} of {need:.1f}px)")
+                    return True
+                _record(page, frame, None, f"attempt {attempt}: bar dragged {moved:.1f} of {need:.1f}px, still challenged")
+            if bar is not None:  # a bar was on screen (solved, or failed): reload for the next try
+                if not _reload_puzzle(frame, sleep):
+                    sleep(1.5)
+                if challenge_frame(page) is None:
+                    return True
+                frame = challenge_frame(page) or frame
+                continue
             region = _find_region(frame)
             if region is None:  # no puzzle on screen: probably expired ("RÉESSAYER")
                 _reload_puzzle(frame, sleep)
