@@ -19,6 +19,7 @@ Needs: Chrome installed, this checkout's profile.json and .vapid.json (both priv
        git configured to push to main (same as the cloud run; see HANDOFF.md).
 """
 import copy
+import shutil
 import json
 import os
 import subprocess
@@ -44,7 +45,10 @@ PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLeboncoinPC
 STATE_PATH = os.path.join(ROOT, "state", "seen_listings.json")
 COOKIE_PATH = os.path.join(ROOT, "leboncoin_cookie.json")  # gitignored: a device-tied session credential, not for the repo
 SELOGER_PORT = 9223  # its own port and profile, same as scripts/seloger_pc.py: the two sites never share a Chrome
-SELOGER_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeSelogerPC"), "ChromeSelogerPC2")  # new folder 2026-12-19: the first one carried flagged sessions from testing
+SELOGER_RUNS_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeSelogerPC"), "ChromeSelogerRuns")
+# A NEW Chrome profile for every SeLoger run, deleted afterwards. Measured 2026-12-19: every clean profile loaded SeLoger
+# with no challenge (and an IP that a reused profile was hard-blocked on still loaded fine in a clean one), while the
+# reused profile got a slider, then "Accès temporairement restreint", on every run. DataDome remembers a profile.
 SELOGER_COOKIE_PATH = os.path.join(ROOT, "seloger_cookie.json")  # gitignored too
 LOGICIMMO_PORT = 9224  # its own port and profile: no automated navigation needed here (unlike SeLoger), so it shares leboncoin's simple pattern
 LOGICIMMO_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLogicImmoPC"), "ChromeLogicImmoPC")
@@ -194,6 +198,8 @@ def main():
     # longer accepts it): most runs instead reuse the cookie from the last real visit over plain HTTP, in
     # under a second. `launched` records what (if anything) got started, so it's torn down correctly below.
     launched = {}
+    shutil.rmtree(SELOGER_RUNS_DIR, ignore_errors=True)  # leftovers of a crashed run
+    seloger_profile_dir = os.path.join(SELOGER_RUNS_DIR, str(int(time.time())))
     mtime = lambda p: os.path.getmtime(p) if os.path.exists(p) else None  # noqa: E731
     before = {"leboncoin": mtime(COOKIE_PATH), "seloger": mtime(SELOGER_COOKIE_PATH), "logicimmo": mtime(LOGICIMMO_COOKIE_PATH)}
 
@@ -220,7 +226,7 @@ def main():
     seloger_start_url = sl_urls[0] if sl_urls else "https://www.seloger.com/"  # opened by Chrome itself, like a typed address: SeLoger blocks a page our script navigates to
     try:
         lbc = lambda prof: leboncoin.fetch_fast(prof, lazy_launcher("leboncoin", DEBUG_PORT, PROFILE_DIR), COOKIE_PATH)  # noqa: E731
-        sl = lambda prof: seloger.fetch_fast(prof, lazy_launcher("seloger", SELOGER_PORT, SELOGER_PROFILE_DIR, seloger_start_url, settle=15), SELOGER_COOKIE_PATH)  # noqa: E731
+        sl = lambda prof: seloger.fetch_fast(prof, lazy_launcher("seloger", SELOGER_PORT, seloger_profile_dir, seloger_start_url, settle=15), SELOGER_COOKIE_PATH)  # noqa: E731
         li = lambda prof: logicimmo.fetch_fast(prof, lazy_launcher("logicimmo", LOGICIMMO_PORT, LOGICIMMO_PROFILE_DIR), LOGICIMMO_COOKIE_PATH)  # noqa: E731
         res = run(profile, state, now, fetchers={"leboncoin": lbc, "seloger": sl, "logicimmo": li}, deep=deep)
     finally:
@@ -231,6 +237,8 @@ def main():
                 g["browser"]._pc_proc.terminate()
         if "cm" in shared:
             shared["cm"].__exit__(None, None, None)
+        time.sleep(2)  # let Chrome let go of its files
+        shutil.rmtree(SELOGER_RUNS_DIR, ignore_errors=True)
 
     if mtime(COOKIE_PATH) is not None and mtime(COOKIE_PATH) != before["leboncoin"]:
         push_cookie_secret()
