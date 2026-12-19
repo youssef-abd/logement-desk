@@ -179,7 +179,14 @@ def fetch_via_browser(profile, launch_chrome, save_cookie=None, wait_s=90, sleep
     urls = profile["sources"]["seloger"].get("urls") or []
     if "seloger.com" not in (page.url or ""):
         page.goto(urls[0] if urls else "https://www.seloger.com/", wait_until="domcontentloaded", timeout=40000)
-        sleep(2)  # let DataDome's own device check run before any input
+    else:  # the launcher opened it like a person typing the address: never navigate a second time
+        wait = getattr(page, "wait_for_load_state", None)
+        if wait:
+            try:
+                wait("domcontentloaded", timeout=40000)
+            except Exception:
+                pass
+    sleep(2)  # let DataDome's own device check run before any input
     humanize_fn(page)
     waited = 0
     while _challenged(page):

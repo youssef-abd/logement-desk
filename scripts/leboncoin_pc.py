@@ -43,7 +43,7 @@ PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLeboncoinPC
 STATE_PATH = os.path.join(ROOT, "state", "seen_listings.json")
 COOKIE_PATH = os.path.join(ROOT, "leboncoin_cookie.json")  # gitignored: a device-tied session credential, not for the repo
 SELOGER_PORT = 9223  # its own port and profile, same as scripts/seloger_pc.py: the two sites never share a Chrome
-SELOGER_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeSelogerPC"), "ChromeSelogerPC")
+SELOGER_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeSelogerPC"), "ChromeSelogerPC2")  # new folder 2026-12-19: the first one carried flagged sessions from testing
 SELOGER_COOKIE_PATH = os.path.join(ROOT, "seloger_cookie.json")  # gitignored too
 PC_SOURCES = ("leboncoin", "seloger")  # what this run collects; every other source is left to the cloud run
 LOCK_PATH = os.path.join(ROOT, "leboncoin_pc.lock")
@@ -71,16 +71,17 @@ def _wait_ready(port, timeout=15):
     raise SystemExit("Chrome's debug port never became ready")
 
 
-def launch_chrome(playwright, port=DEBUG_PORT, profile_dir=PROFILE_DIR):
+def launch_chrome(playwright, port=DEBUG_PORT, profile_dir=PROFILE_DIR, start_url="about:blank", settle=0):
     """A real, normally-launched Chrome with a stable profile (so its DataDome cookie carries over between
     runs instead of starting from a fresh, more suspicious-looking device each time). Returns a connected
     Playwright browser; the caller is responsible for closing it and ending the subprocess."""
     proc = subprocess.Popen(
         [_chrome_exe(), f"--remote-debugging-port={port}", f"--user-data-dir={profile_dir}",
-         "--no-first-run", "--no-default-browser-check", "about:blank"],
+         "--no-first-run", "--no-default-browser-check", start_url],
         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
     )
     _wait_ready(port)
+    time.sleep(settle)  # SeLoger: let Chrome load and pass its own device check BEFORE any automation attaches (a connection made mid-load got the "bloqué(e)" page; attaching ~15 s later did not)
     browser = playwright.chromium.connect_over_cdp(f"http://127.0.0.1:{port}")
     browser._pc_proc = proc  # closed by the caller alongside the browser
     return browser
@@ -191,19 +192,23 @@ def main():
     mtime = lambda p: os.path.getmtime(p) if os.path.exists(p) else None  # noqa: E731
     before = {"leboncoin": mtime(COOKIE_PATH), "seloger": mtime(SELOGER_COOKIE_PATH)}
 
-    def lazy_launcher(key, port, profile_dir):
+    def lazy_launcher(key, port, profile_dir, start_url="about:blank", settle=0):
         def launch():
+            if key in launched:  # run() retries a blocked source: reuse the open Chrome, never start a second Playwright
+                return launched[key]["browser"]
             from playwright.sync_api import sync_playwright
 
             pw_cm = sync_playwright()
             pw = pw_cm.__enter__()
-            launched[key] = {"pw_cm": pw_cm, "browser": launch_chrome(pw, port, profile_dir)}
+            launched[key] = {"pw_cm": pw_cm, "browser": launch_chrome(pw, port, profile_dir, start_url, settle)}
             return launched[key]["browser"]
         return launch
 
+    sl_urls = profile["sources"].get("seloger", {}).get("urls") or []
+    seloger_start_url = sl_urls[0] if sl_urls else "https://www.seloger.com/"  # opened by Chrome itself, like a typed address: SeLoger blocks a page our script navigates to
     try:
         lbc = lambda prof: leboncoin.fetch_fast(prof, lazy_launcher("leboncoin", DEBUG_PORT, PROFILE_DIR), COOKIE_PATH)  # noqa: E731
-        sl = lambda prof: seloger.fetch_fast(prof, lazy_launcher("seloger", SELOGER_PORT, SELOGER_PROFILE_DIR), SELOGER_COOKIE_PATH)  # noqa: E731
+        sl = lambda prof: seloger.fetch_fast(prof, lazy_launcher("seloger", SELOGER_PORT, SELOGER_PROFILE_DIR, seloger_start_url, settle=15), SELOGER_COOKIE_PATH)  # noqa: E731
         res = run(profile, state, now, fetchers={"leboncoin": lbc, "seloger": sl}, deep=deep)
     finally:
         for g in launched.values():
