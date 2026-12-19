@@ -26,11 +26,13 @@ def slug(s):
 def options_for(c, zones=(), pap_id=None):
     """The per-source options for a city record {name, dept, postal_codes, lat, lng, region}, built from each site's address pattern."""
     name, dept, sl = c["name"], c["dept"], slug(c["name"])
+    main_postcode = next((p for p in c.get("postal_codes", []) if p.startswith(dept)), None)
     pv = "https://www.paruvendu.fr/immobilier/recherche/location/appartement/"
     out = {
         "leboncoin": {"city": name, "lat": c["lat"], "lng": c["lng"], "radius_m": 9000},
-        "paruvendu": {"urls": [f"{pv}{sl}/"]},
-        "foncia": {"urls": [f"https://fr.foncia.com/location/{sl}-{dept}/appartement-meuble", f"https://fr.foncia.com/location/{sl}-{dept}/appartement"]},
+        "paruvendu": {"urls": [f"{pv}{sl}/"] + ([f"{pv}{sl}-{main_postcode}/"] if main_postcode else [])},
+        "foncia": {"urls": [f"https://fr.foncia.com/location/{sl}-{dept}/appartement-meuble", f"https://fr.foncia.com/location/{sl}-{dept}/appartement"]
+                   + ([f"https://fr.foncia.com/location/{sl}-{main_postcode}/appartement-meuble", f"https://fr.foncia.com/location/{sl}-{main_postcode}/appartement"] if main_postcode else [])},
         "immojeune": {"urls": [f"https://www.immojeune.com/logement-etudiant/{sl}-{dept}.html", f"https://www.immojeune.com/location-etudiant/{sl}-{dept}.html"]},
         "studapart": {"urls": [f"https://www.studapart.com/fr/location-studio-{sl}", f"https://www.studapart.com/fr/location-appartement-{sl}"]},
     }

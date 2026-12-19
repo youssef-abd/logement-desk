@@ -82,7 +82,8 @@ ANGERS = {"key": "angers-49", "name": "Angers", "dept": "49", "postal_codes": ["
 def test_a_city_record_gets_every_sources_address_built_from_its_name_and_codes():
     o = cities.options_for(ANGERS, ["-1234"])
     assert o["foncia"]["urls"][0] == "https://fr.foncia.com/location/angers-49/appartement-meuble"
-    assert o["paruvendu"]["urls"] == ["https://www.paruvendu.fr/immobilier/recherche/location/appartement/angers/"]
+    assert o["paruvendu"]["urls"] == ["https://www.paruvendu.fr/immobilier/recherche/location/appartement/angers/",
+                                      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/angers-49000/"]
     assert o["immojeune"]["urls"][0].endswith("/logement-etudiant/angers-49.html") and o["studapart"]["urls"][0].endswith("/fr/location-studio-angers")
     assert o["lacartedescolocs"]["url"].endswith("/colocations/fr/pays-de-la-loire/angers") and o["bienici"] == {"zone_ids": ["-1234"]}
     assert o["leboncoin"] == {"city": "Angers", "lat": 47.47, "lng": -0.55, "radius_m": 9000}
