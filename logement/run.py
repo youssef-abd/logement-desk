@@ -59,7 +59,7 @@ def _note(city_report, key, source, status, fetched=0):
 
 def _fetch_cities(fetch, name, fetch_profile, passes, sleep, city_report=None):
     """One fetch per wanted city, each with that city's verified options for this source; a city that fails does not lose the others."""
-    items, errors = [], []
+    items, errors, tried = [], [], 0
     for key, _name, _codes, overrides in passes:
         if overrides is None:
             p = fetch_profile  # the home city: the profile's own settings
@@ -68,6 +68,7 @@ def _fetch_cities(fetch, name, fetch_profile, passes, sleep, city_report=None):
         else:
             _note(city_report, key, name, "n/a")  # no address pattern for this source in that city
             continue
+        tried += 1
         try:
             got = _fetch_with_retry(fetch, p, sleep)
         except Exception as e:
@@ -83,7 +84,7 @@ def _fetch_cities(fetch, name, fetch_profile, passes, sleep, city_report=None):
         items += got
     if not items and errors:
         raise errors[0]
-    return items
+    return items if tried else None  # None: this source has no address in ANY wanted city, which is not a failure
 
 
 def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities=None, registry=None):
@@ -111,6 +112,9 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
         fetch = fetchers.get(name) or load_fetch(name)
         try:
             items = _fetch_cities(fetch, name, fetch_profile, passes, sleep, city_report)
+            if items is None:  # nothing to ask this source in the wanted cities (e.g. SeLoger when the desk only wants Nanterre)
+                report[name] = {"status": "n/a"}
+                continue
             check_drift(items, profile["health"]["drift_ratio"])
             if not items:
                 raise EmptyResult("no listings")

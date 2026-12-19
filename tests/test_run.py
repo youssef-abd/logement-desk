@@ -182,3 +182,21 @@ def test_alert_text_names_the_cookie_fix_for_seloger_and_skips_leboncoin():
     both = alert_text(["leboncoin", "seloger", "paruvendu"]).split("\n")
     assert len(both) == 2 and both[1].startswith("paruvendu")
     assert alert_text([]) is None
+
+
+def test_a_source_with_no_address_in_any_wanted_city_is_skipped_not_failing(profile):
+    """SeLoger has only the home city's address: when the desk wants only another city it has nothing to ask,
+    which must not count as a failure (it sent a false "cookie expired" phone alert before)."""
+    p = profile_with(profile, "bienici", "leboncoin")
+    p["health"]["fail_threshold"] = 1
+    registry = {"nanterre-92": {"key": "nanterre-92", "name": "Nanterre", "dept": "92", "postal_codes": ["92000"], "lat": 48.89, "lng": 2.2,
+                                "sources": {"bienici": {"zone_ids": ["x"]}}}}
+    called = []
+    state = store.empty()
+    for _ in range(3):
+        res = run(p, state, NOW, fetchers={"bienici": ok_fetcher(make_listing()), "leboncoin": lambda _: called.append(1) or []},
+                  cities=["nanterre-92"], registry=registry)
+    assert called == []  # never even asked
+    assert res["report"]["leboncoin"] == {"status": "n/a"}
+    assert res["newly_failing"] == [] and res["failing"] == [] and res["run_failed"] is False
+    assert state["health"].get("leboncoin", {}).get("consecutive_failures", 0) == 0
