@@ -280,7 +280,7 @@ def main():
     # letting the cloud pipeline's next run be the only thing that keeps their rows from vanishing.
     full_report = {name: {} for name in state.get("health", {})}
     full_report.update(res["report"])
-    payload = build_payload(state, full_report, now, profile)
+    payload = build_payload(state, full_report, now, profile, res["cities"])
     out = publish(payload)
     print({k: out.get(k) for k in ("ok", "stored", "fresh", "sent")})
 
