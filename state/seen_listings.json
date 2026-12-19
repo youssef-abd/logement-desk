@@ -29,10 +29,10 @@
    "last_success": "2026-12-19T10:30:29+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
-   "consecutive_failures": 1,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
+   "last_error": null,
    "last_success": "2026-12-19T11:47:06+00:00"
   },
   "logicimmo": {
@@ -57,10 +57,10 @@
    "last_success": "2026-12-13T15:20:20+00:00"
   },
   "seloger": {
-   "blocked_runs": 0,
-   "consecutive_failures": 3,
+   "blocked_runs": 1,
+   "consecutive_failures": 4,
    "cooldown_until": null,
-   "last_error": "EmptyResult",
+   "last_error": "blocked",
    "last_success": null
   },
   "studapart": {
@@ -163516,6 +163516,48 @@
    "notified": true,
    "status": "active"
   },
+  "leboncoin:3317957114": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:57:13+00:00",
+   "last_seen": "2026-12-19T11:57:13+00:00",
+   "listing": {
+    "charges": 10.0,
+    "city": "lyon",
+    "description": "Studio 1 pièce 22 m²\n\nRue Ney, dans un immeuble ancien, studio meublé et rénové de 22.19m2 situé au 2ème étage, comprenant une entrée, un cuisine ouverte, une pièce de vie avec un coin nuit, une salle d'eau avec toilettes. Proche transports, écoles et commerces.\n Honoraires: 223.67EUR + 67.01EUR Frais d'état des lieux / Zone soumise à encadrement des loyers. / Loyer de référence Médian : 446EURHC / Loyer majoré : 534EURHC / Complément de loyer : 116EUR\n La prise de rendez-vous s'effectue en lign",
+    "district": "Lyon 69006",
+    "flags": [
+     "agency_fees",
+     "garant"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f3/e2/1f/f3e21ff205e20fb8721a0d93a0faebcfd817b339.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3f/6e/12/3f6e12f0d77ca842c989483fb4534651a6c0614d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/00/b3/e4/00b3e4f7b11e0bec1496a20f5e3eb535c7638cf2.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ca/3e/09/ca3e098dbe05db9f4929c920780d918f179772f6.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "IBT ASSOCIÉS",
+    "published_at": "2026-11-26 08:11:37",
+    "rent_cc": 660.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3317957114",
+    "surface_m2": 22.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Studio 1 pièce 22 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3317957114"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3318070055": {
    "also": [],
    "dup_of": null,
@@ -163973,6 +164015,45 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "leboncoin:3321376286": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:57:13+00:00",
+   "last_seen": "2026-12-19T11:57:13+00:00",
+   "listing": {
+    "charges": 150.0,
+    "city": "lyon",
+    "description": "Studio 1 pièce 20 m²\n\nAdorable studio de 19,75m² entièrement rénové en 2025 avec des matériaux de qualité dans une résidence de standing avec gardiens et parc.\nLes charges comprennent le chauffage, l'eau chaude et l'eau froide.\n\nVotre conseiller SIMMONE : Laurence PROHASZKA\nAgent commercial (Entreprise individuelle)\n\nSurface : 20 m²\nModalité de récupération des charges locatives : Forfaitaires mensuelles\nDate de réalisation du diagnostic énergétique : 28/09/2026\n\nConsommation énergie primaire : ",
+    "district": "Lyon 69004",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/01/a0/b501a03fdf68472bca9743d3918d0caea39b8749.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/52/29/54/5229543fe30be93a57e9b189d23cbed2459df14e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b6/0e/ca/b60ecac02679d82833a91d0bb1cf07c995b9e4f4.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ce/44/a8/ce44a88fbbda9bb73b08aa66d40e85e804032f6b.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/98/29/e5/9829e57aa0c54cdc27dd8c2aef7cc5572bb69e20.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/86/54/70/865470558320d8a7a0f79f8dfece57bc1607e381.jpg?rule=ad-large"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "SIMMONE",
+    "published_at": "2026-12-01 13:28:21",
+    "rent_cc": 750.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3321376286",
+    "surface_m2": 20.0,
+    "tags": [],
+    "title": "Studio 1 pièce 20 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3321376286"
+   },
+   "notified": false,
+   "status": "active"
   },
   "leboncoin:3321491946": {
    "also": [],
@@ -166120,6 +166201,44 @@
     ],
     "title": "Studio à louer hypercentre",
     "url": "https://www.leboncoin.fr/ad/locations/3332132104"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332139853": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:57:13+00:00",
+   "last_seen": "2026-12-19T11:57:13+00:00",
+   "listing": {
+    "charges": 50.0,
+    "city": "lyon",
+    "description": "A louer , charmant studio meublé de 15m2, idéalement situé dans le 5e arrondissement de lYON, rue très calme, à proximité du célèbre quartier de Fourviére.\nSitué au deuxième étage , ce studio bénéficie d'un emplacement agréable et recherché.\n\nLoyer: 650€ toutes charges comprises",
+    "district": "Lyon 69005",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1d/56/8b/1d568bc8ab072e20f3880d25c4444ad4cdb11777.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/67/2e/c8/672ec89837420cb2a24c98f633d65f2975ae2c98.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/7a/4b/2b/7a4b2b2936233d20e2d85b5548defde98d0cb683.jpg?rule=ad-large"
+    ],
+    "postal_code": "69005",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 12:55:00",
+    "rent_cc": 600.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3332139853",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Location studio meublé",
+    "url": "https://www.leboncoin.fr/ad/locations/3332139853"
    },
    "notified": false,
    "status": "active"
