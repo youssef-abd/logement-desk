@@ -29,11 +29,11 @@
    "last_success": "2026-12-19T10:30:29+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 7,
-   "consecutive_failures": 4,
-   "cooldown_until": "2026-12-19T10:40:27+00:00",
-   "last_error": "blocked",
-   "last_success": "2026-12-18T18:37:10+00:00"
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
+   "cooldown_until": null,
+   "last_error": null,
+   "last_success": "2026-12-19T11:47:06+00:00"
   },
   "logicimmo": {
    "blocked_runs": 1,
@@ -58,9 +58,9 @@
   },
   "seloger": {
    "blocked_runs": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "cooldown_until": null,
-   "last_error": "EmptyResult",
+   "last_error": "Error",
    "last_success": null
   },
   "studapart": {
@@ -141842,7 +141842,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/2915295735"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3123750094": {
    "also": [],
@@ -141881,7 +141881,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3123750094"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3198376215": {
    "also": [],
@@ -142436,7 +142436,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3261606962"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3262086449": {
    "also": [],
@@ -143200,7 +143200,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3277846958"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3278135457": {
    "also": [],
@@ -143633,7 +143633,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-24T11:50:21+00:00",
-   "last_seen": "2026-11-24T11:50:21+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": {
     "charges": 100.0,
     "city": "lyon",
@@ -143668,7 +143668,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3283258464"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3283389269": {
    "also": [
@@ -143895,6 +143895,47 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "leboncoin:3284997633": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 70.0,
+    "city": "lyon",
+    "description": "T2 meublé avec balcon et parking - Lyon\n\nLogement Manda !\n\n Manda vous propose cet appartement meublé de 53 m², composé de deux pièces dont une chambre, situé au 3e étage d'un immeuble de 1970, rue Pierre Valdo dans le 5e arrondissement de Lyon dans une résidence calme située dans un jardin arboré et fleuri, idéal pour les beaux jours.\nLe logement lumineux grâce à la baie vitrée donnant sur un balcon se distingue par sa cuisine entièrement équipée, complétée d'un lave-vaisselle, d'une literie ne",
+    "district": "Lyon 69005",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/52/5a/8c/525a8cd5879ae190a5ea8eba5be6adb54adafd3e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/6c/3e/86/6c3e8674af77d7d7c4f4687bbd823d5cc3cd7d79.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/61/5b/4b/615b4b959f50651734cf11470a97bf732e880b0e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/b6/22/53b6228a53ca59be060f03d1f1e56a98690b9a37.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/86/4a/74/864a747f42168b1f9d063bb5c645cf10e44da03a.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c3/9c/e4/c39ce416d29c036ff334679ceb79bec01fa5ce00.jpg?rule=ad-large"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "Manda",
+    "published_at": "2026-12-04 09:47:18",
+    "rent_cc": 895.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3284997633",
+    "surface_m2": 52.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 52 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3284997633"
+   },
+   "notified": false,
+   "status": "active"
   },
   "leboncoin:3285020858": {
    "also": [],
@@ -144495,6 +144536,47 @@
    "notified": true,
    "status": "active"
   },
+  "leboncoin:3289248351": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 95.0,
+    "city": "lyon",
+    "description": "T2 meublé  avec balcon et garage - 69008\n\nIdéalement situé dans le secteur recherché de Grange Blanche (métro D, tramways T2/T5), au 21 passage des Alouettes, découvrez ce charmant appartement T2 meublé de 47,63 m², entièrement rafraîchi et prêt à vivre. Niché au 4ème étage, il bénéficie d'une belle luminosité et d'une vue dégagée.\nCet appartement est composé d'un séjour agréable et carrelé, aménagé avec un coin salon et un espace repas convivial, un balcon arrondi offrant une vue dégagée sur le",
+    "district": "Lyon 69008",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/92/5c/94925c0d44b331136cbe8eaa9f10a2e315b37c03.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/2c/c4/b4/2cc4b4d5056d8c619a5123f9261c645d100105a7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b8/6b/0f/b86b0f9206dd3a2ae2fd19d5630537f16be0398e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/50/ef/22/50ef22a7db09398920a088c5d27f0b68423f7ae5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f3/f8/df/f3f8dfd76f68e39255a820eb5863433d5c7d662e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/be/0b/fe/be0bfebd2303e509b494e175e5f502c690dd1606.jpg?rule=ad-large"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "IMMO DE FRANCE AGENCE LYON CENTRE",
+    "published_at": "2026-12-11 09:07:48",
+    "rent_cc": 945.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3289248351",
+    "surface_m2": 47.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 47 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3289248351"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3289435712": {
    "also": [],
    "dup_of": "paruvendu:1297685801",
@@ -144714,7 +144796,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3291524819"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3291674685": {
    "also": [],
@@ -145297,7 +145379,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3294143522"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3294404951": {
    "also": [],
@@ -145594,7 +145676,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3297258927"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3297260354": {
    "also": [],
@@ -146252,7 +146334,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3298097870"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3298098270": {
    "also": [
@@ -146548,7 +146630,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3300978373"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3300989393": {
    "also": [],
@@ -146646,6 +146728,48 @@
    "notified": true,
    "status": "active"
   },
+  "leboncoin:3301051900": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 100.0,
+    "city": "lyon",
+    "description": "Appartement T2 + cave à louer\n\nMERCI DE PRENDRE RDV EN LIGNE VIA LE FORMULAIRE DE CONTACT AGENCE - Vous recevrez un lien par mail pour la prise de rendez-vous en ligne et le dépôt de dossier.\n\n18 Rue Crillon - 69006. Proximité métro Foch\nAu premier étage d'un immeuble bien entretenu, appartement T2 de 46.5m² composé d'un hall d'entrée avec grands placards, une pièce à vivre lumineuse avec cuisine aménagée (bloc évier, plaques de cuisson, placards), une chambre, une salle d'eau. Une cave complète",
+    "district": "Lyon 69006",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ed/40/e6/ed40e69340fe97cb444443bf48ffc80074ab5714.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/6e/ad/96/6ead9675b30c81267324db964e713505fdc1f8a8.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ee/6b/01/ee6b01a8bff4c24b93f0ca5074e6d974623b1201.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3b/8c/59/3b8c593a0e640290532048a177bd8765a50a7f32.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/79/8e/02/798e02b25a930217f8bf52ad34666a61a66aff44.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/bc/15/35/bc1535c9c72418813102965445347a4114a4312d.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "ORPI 4F Gestion Immoparc",
+    "published_at": "2026-11-02 16:59:20",
+    "rent_cc": 890.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3301051900",
+    "surface_m2": 46.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 46 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3301051900"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3301069925": {
    "also": [],
    "dup_of": "bienici:ag754025-557437889",
@@ -146741,7 +146865,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3301381500"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3301381516": {
    "also": [],
@@ -147030,7 +147154,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3302108330"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3302113162": {
    "also": [],
@@ -147385,7 +147509,7 @@
    "also": [],
    "dup_of": "paruvendu:1296923082",
    "first_seen": "2026-11-23T02:40:20+00:00",
-   "last_seen": "2026-11-23T02:40:20+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -147570,7 +147694,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61715833",
    "first_seen": "2026-11-24T12:30:21+00:00",
-   "last_seen": "2026-11-24T12:30:21+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -147627,7 +147751,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-24T15:00:40+00:00",
-   "last_seen": "2026-11-24T15:00:40+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": {
     "charges": 138.0,
     "city": "lyon",
@@ -147662,7 +147786,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3303614971"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3303634868": {
    "also": [],
@@ -147885,6 +148009,45 @@
    "last_seen": "2026-11-23T02:40:20+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "leboncoin:3305497212": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 180.0,
+    "city": "lyon",
+    "description": "Dans le 9ème arrondissement, 13 rue de la Fraternelle, proche du métro ligne D (arrêt Gorge de Loup / Valmy) et des commerces, dans une résidence récente avec ascenseur, nous vous proposons un appartement 2 pièces au 3ème étage entièrement repeint. Ce logement comprend une pièce de vie avec un espace cuisine non meublée, un balcon, un dégagement amenant à la chambre avec un placard mural et à la salle de bain avec wc. Ce bien bénéficie d'un garage en sous-sol. Le chauffage et l'eau froide sont i",
+    "district": "Lyon 69009",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/6c/b0/b4/6cb0b47e1ab714facf8588ab06ba903a433664e5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/43/c9/98/43c9985b334b5526890e7f412f503d5aeeb61dbe.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/de/11/22/de112239493473c4c4c27152ec5ac6c1e0243de9.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/0b/60/33/0b6033ac7b22b35920bd1d144a44b6d28dcd8ceb.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/5f/70/0d/5f700ddbebd3a3c1d691b5a7a45f3be40252bed3.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1a/3d/d9/1a3dd99e99dc5330957fea7e2673b1378f7b2c6e.jpg?rule=ad-large"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "Foncia Lyon - Craponne",
+    "published_at": "2026-11-09 10:45:17",
+    "rent_cc": 855.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3305497212",
+    "surface_m2": 41.0,
+    "tags": [],
+    "title": "Apartment",
+    "url": "https://www.leboncoin.fr/ad/locations/3305497212"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3305624182": {
@@ -148517,7 +148680,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3307624905"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3307699289": {
    "also": [],
@@ -150009,7 +150172,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3310555162"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3310597996": {
    "also": [],
@@ -150259,7 +150422,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-25T09:50:21+00:00",
-   "last_seen": "2026-11-25T09:50:21+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": {
     "charges": 90.0,
     "city": "lyon",
@@ -150293,7 +150456,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3310759474"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3310951079": {
    "also": [],
@@ -150875,7 +151038,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-23T10:40:24+00:00",
-   "last_seen": "2026-11-23T10:40:24+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": {
     "charges": 55.0,
     "city": "lyon",
@@ -150911,7 +151074,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3312412515"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3312498599": {
    "also": [],
@@ -151559,7 +151722,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-23T11:40:32+00:00",
-   "last_seen": "2026-11-25T11:50:22+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151592,7 +151755,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3313264220"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3313264221": {
    "also": [],
@@ -151768,7 +151931,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3313595120"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3313643650": {
    "also": [],
@@ -155119,7 +155282,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61616785",
    "first_seen": "2026-11-23T11:40:32+00:00",
-   "last_seen": "2026-11-23T11:40:32+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -156968,7 +157131,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3316708518"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3316711436": {
    "also": [],
@@ -159019,7 +159182,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-24T19:50:20+00:00",
-   "last_seen": "2026-11-24T19:50:20+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": {
     "charges": 28.0,
     "city": "lyon",
@@ -159053,7 +159216,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3317198433"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3317198435": {
    "also": [],
@@ -161678,7 +161841,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3317592391"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3317592400": {
    "also": [],
@@ -163389,7 +163552,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3318070055"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3318086101": {
    "also": [],
@@ -163431,7 +163594,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3318086101"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3318088085": {
    "also": [],
@@ -163483,7 +163646,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3318779756"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3319023493": {
    "also": [],
@@ -163519,7 +163682,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3319023493"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3320725098": {
    "also": [],
@@ -163603,7 +163766,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3320726096"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3320782716": {
    "also": [],
@@ -163684,13 +163847,55 @@
     "url": "https://www.leboncoin.fr/ad/locations/3320805659"
    },
    "notified": false,
+   "status": "stale"
+  },
+  "leboncoin:3320940830": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 45.0,
+    "city": "lyon",
+    "description": "Location d'appartement nu\n\nOQORO vous présente ce T2 non meublé de 28m3 idéalement situé dans le 3ème arrondissement de Lyon au 115 rue du Dauphiné.\n\nCet appartement est idéalement situé :\nÀ moins de 5 minutes à pied de l'arrêt de Tram Dauphiné-Lacassagne desservi par la ligne T3. Cette ligne de Tram permet de rejoindre en moins de 5 minutes la gare de la Part Dieu, desservie par la ligne de métro B.\nÀ proximité de nombreuses lignes de bus dont les lignes au service renforcé C9, 11, 13 et 16 cir",
+    "district": "Lyon 69003",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/47/a1/01/47a101ccabd647bded455dbb040383a1ed10bc82.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/65/44/91/654491527e0852c31fd2c29a6f883bed27e18360.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b9/06/a8/b906a8ac69d1a6a67727f8c5148d5a77cea3cd09.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/44/a7/05/44a705721851610db9de21275afcb9982e8c28df.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/cd/aa/7b/cdaa7bdbde163e9fa765fc4f1998233cecbb6531.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/44/dd/6e/44dd6ee7efb6ca7652f365e419a65807f4001b2a.jpg?rule=ad-large"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "OQORO",
+    "published_at": "2026-11-30 17:32:55",
+    "rent_cc": 768.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3320940830",
+    "surface_m2": 38.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 38 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3320940830"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3321174853": {
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-11T17:10:25+00:00",
-   "last_seen": "2026-12-11T17:10:25+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": {
     "charges": 41.0,
     "city": "lyon",
@@ -163725,7 +163930,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3321174853"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3321272472": {
    "also": [],
@@ -163767,13 +163972,54 @@
     "url": "https://www.leboncoin.fr/ad/locations/3321272472"
    },
    "notified": false,
+   "status": "stale"
+  },
+  "leboncoin:3321491946": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 42.0,
+    "city": "lyon",
+    "description": "12 rue du Vieil Renversé au coeur du Vieux Lyon - quartier ST GEORGES, dans un immeuble ancien sans ascenseur, STUDIO de 26m2 au 3ème étage composé d'un coin cuisine ouvert sur la pièce à vivre, une salle de bains avec les wc.DISPONIBLE IMMEDIATEMENT.\n La location pourra être déléguée à Foncia Développement et Location.\n\nMontant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1 080 € et 1 500 € sur les années 2021, 2022 et 2023 (abonnements compris).\nLogement à consommatio",
+    "district": "Lyon 69005",
+    "flags": [
+     "available_now"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/67/e1/f1/67e1f18798f51e999d7552c1a917b875132d70ed.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/2e/6b/43/2e6b43dcf4ea82b52c18811ff50fa44ae7cd044f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f0/07/17/f00717d7131b1c8db51ac57c31a7a560cc102803.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1c/52/af/1c52af8e877f9f07b76b601845dc4b0c5e77e5dc.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/5f/65/d5/5f65d54534a7895a80a300dc3c7286ae22e486fa.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/66/38/21/663821a03965ac2ef17d33b9d84b997d30803dff.jpg?rule=ad-large"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "Foncia Lyon - Craponne",
+    "published_at": "2026-12-01 16:15:38",
+    "rent_cc": 540.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3321491946",
+    "surface_m2": 26.0,
+    "tags": [],
+    "title": "Apartment",
+    "url": "https://www.leboncoin.fr/ad/locations/3321491946"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3321890138": {
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-11T17:10:25+00:00",
-   "last_seen": "2026-12-11T17:10:25+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
    "listing": {
     "charges": 52.0,
     "city": "lyon",
@@ -163808,7 +164054,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3321890138"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:3321906340": {
    "also": [],
@@ -163894,6 +164140,88 @@
     "url": "https://www.leboncoin.fr/ad/locations/3322045264"
    },
    "notified": false,
+   "status": "stale"
+  },
+  "leboncoin:3322379931": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 50.0,
+    "city": "lyon",
+    "description": "LYON 4ème Rue Denfert-Rochereau -Christine lin vous présente au 4ème étage sans ascenseur dans une résidence de bon standing, ce T2 traversant de 54m² composé d'un séjour de 36m² ouvert sur cuisine aménagée et équipée (four, plaque, hotte, réfrigérateur-congélateur, lave-vaisselle et lave-linge), 1 chambre avec placard. Salle de douche et WC séparés. Chauffage électrique. Cave. Loyer + Charges : 990 € Caution : 1 900 € Honoraires : 541 € TTC  et 162 € pour l'état des lieux. Disponibilité : IMMED",
+    "district": "Lyon 69004",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/25/16/bd/2516bd2401725903698ec1e81760dab3de9c3a56.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ea/82/44/ea82444149535d28193b97702a5212de52e75c8f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/5f/61/7c/5f617c4e352b1692fa74e9f5422e43aadc846d6b.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/70/4b/df/704bdf1c95e939e3e0aa2e2170fe7e4b474dddbf.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/24/0b/be/240bbeb8e9ec18ab79cb4eabb4a504cff1638a91.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/30/de/f6/30def6e3be3dca4f29c645608a912bf23ad042cb.jpg?rule=ad-large"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "efficity - Christine Lin",
+    "published_at": "2026-12-03 00:38:43",
+    "rent_cc": 990.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3322379931",
+    "surface_m2": 54.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 54 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3322379931"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3322426652": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 50.0,
+    "city": "lyon",
+    "description": "Appartement 2 pièces 50 m²\n\n Location d'une appartement meublé de 49.64 situé 33 rue de la Claire à coté du métro Vaise (69009).\n Il comprend une entrée, un salon séjour avec alcôve, une cuisine meublée et équipée, une chambre, un WC, une salle de bains, un grenier.\n Loyer de base : 749,56 EUR/mois, loyer de référence majoré à ne pas dépasser : 898,48 EUR/mois, complément de loyer : 0 EUR/mois.\n  \n Loyer : 806,86,82 EUR/mois\n Charges : 50 EUR/mois\n Loyer charges comprises : 856,86 EUR/mois\n Dépô",
+    "district": "Lyon 69009",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f3/11/52/f31152182c9530f6e896fb879f006813df998564.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1b/56/c1/1b56c17d94bfc6d085d40e7e18eacb6ae37b7c58.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/bb/81/f5bb818a0894ec685d1bac52a58a686ef0f523b6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/83/06/61/830661f1773c19aeb730f9b714a7792ff2ea63f6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/e4/56/94e456b8150d95d96e6743f95d77d48eef18cc28.jpg?rule=ad-large"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "SOLYGEST",
+    "published_at": "2026-12-03 08:13:10",
+    "rent_cc": 856.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3322426652",
+    "surface_m2": 50.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 50 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3322426652"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3322784261": {
@@ -163937,6 +164265,49 @@
     "url": "https://www.leboncoin.fr/ad/locations/3322784261"
    },
    "notified": false,
+   "status": "stale"
+  },
+  "leboncoin:3323147367": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 45.0,
+    "city": "lyon",
+    "description": "Appartement\n\nRUE LOUIS LOUCHEUR - Découvrez ce T2 de 46,38 m² situé au 6ème étage avec ascenseur, bénéficiant d'une belle luminosité et d'un balcon accessible depuis le séjour. Il dispose également d'un garage privatif, un véritable atout au quotidien.\n\nL'appartement se compose d'une entrée avec placards, d'un spacieux séjour, d'une cuisine indépendante aménagée et équipée, d'une chambre avec rangements intégrés, d'une salle de bains ainsi que d'un WC indépendant.\n\nIdéalement situé, vous rejoind",
+    "district": "Lyon 69009",
+    "flags": [
+     "agency_fees",
+     "available_now",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/95/2f/ab/952fab4a470b1792b21faf34cd3d016fba7e50ba.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b9/99/a7/b999a7a4d5d651b78b6ce8c86f7286d06b34d84e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/12/d7/0b/12d70b3a8152257c15b97b3319ad4ca6048abe6d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/7d/a1/89/7da1899713fc374257ec1ac6168258d86525e86d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/37/c0/9c/37c09c4315a9d58479e56893ff896e9af3402d58.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/d5/4b/7e/d54b7e63be654bad1643e5c4c51bda830bbb3d31.jpg?rule=ad-large"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "REGIE DES GONES",
+    "published_at": "2026-12-04 11:59:48",
+    "rent_cc": 860.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3323147367",
+    "surface_m2": 46.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 46 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3323147367"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3325216748": {
@@ -163976,7 +164347,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3325216748"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3325581768": {
    "also": [],
@@ -164018,7 +164389,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3325581768"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3325584611": {
    "also": [],
@@ -164053,6 +164424,90 @@
     "tags": [],
     "title": "Appartement 3 pièces 53 m²",
     "url": "https://www.leboncoin.fr/ad/locations/3325584611"
+   },
+   "notified": false,
+   "status": "stale"
+  },
+  "leboncoin:3325678953": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 50.0,
+    "city": "lyon",
+    "description": "Appartement 2 pièces 45 m²\n\nLYON 4ème - Rue du Chariot d'Or en rez-de-jardin, T2 de 44.82m² comprenant un hall d'entrée avec placard, une cuisine aménagée et équipée (meubles, hotte, plaque, four) ouverte sur le séjour, une chambre avec placard, une salle d'eau, un WC une belle terrasse de 14.50m² et un garage dans l'immeuble.\n\nLoyer de l'appartement : 802€ charges incluses de 45€ (provisions mensuelles soumises à régularisation annuelle). Dépôt de garantie appartement : 757€.\n\nLoyer du garage :",
+    "district": "Lyon 69004",
+    "flags": [
+     "agency_fees",
+     "charges_hc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/a7/60/bc/a760bc370ee102859bafa96146b67994870e178b.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/6e/40/4d/6e404d8b6fd09319418e4e7d6a6d7f4d8eef15d1.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/3e/19/67/3e1967351132d4a358e64860962929e495ec451f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/bc/7e/a1/bc7ea1d4bdc3fcbd504b71311c4717056d805b66.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/58/73/03/58730383f161624de0ca46891af0b01b072281d5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/49/2f/1c/492f1ce2c008a81e50bc94a7c11c96d0bce6aff3.jpg?rule=ad-large"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "Régie Générale de Lyon",
+    "published_at": "2026-12-08 10:48:51",
+    "rent_cc": 946.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3325678953",
+    "surface_m2": 45.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 45 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3325678953"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3325684025": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "105 rue du Bourbonnais Lyon 69009 - T2 Meublé - 995 €CC\n\nPlusse vous propose un agréable appartement meublé de 45 m², situé au 105 rue du Bourbonnais, dans le 9e arrondissement de Lyon.\n\nSitué dans le quartier de Vaise, au cœur du 9ᵉ arrondissement de Lyon, vous profiterez d'un environnement résidentiel agréable, apprécié pour son dynamisme, son ambiance conviviale et son esprit de quartier.\n\nLe quartier offre un cadre de vie pratique au quotidien, avec de nombreux commerces de proximité, superm",
+    "district": "Lyon 69009",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/74/be/35/74be3564633f202ba99e96578560d13fd324fb7d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/7e/b2/7f/7eb27fa1db780a0e7939a0d82d3939dd3f3dec30.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/49/ea/09/49ea0999064e227b0eaa355d0feeeab27f6af610.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b4/54/53/b45453ee4e94cc5ac0dda84d512fed8356218928.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/00/98/e8/0098e881fd08a9b1737f42b615aaae9154b3bd4c.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ff/5b/4e/ff5b4e975b8c50d017537ff788fd0df4024fa299.jpg?rule=ad-large"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "Plusse",
+    "published_at": "2026-12-08 10:57:01",
+    "rent_cc": 945.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3325684025",
+    "surface_m2": 45.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 45 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3325684025"
    },
    "notified": false,
    "status": "active"
@@ -164104,7 +164559,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3326894059"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3327068258": {
    "also": [],
@@ -164113,6 +164568,44 @@
    "last_seen": "2026-12-11T17:10:25+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "leboncoin:3327364375": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 35.0,
+    "city": "lyon",
+    "description": "Appartement 1 pièce 32 m²\n\nA LOUER - LYON 7,  Rue de Marseille, appartement de type F1 de 31.93m².\nA quelques pas du Métro Guillotière, proximité Universités Lyon II et Lyon III, transports et commerces, ce F1 au 3ème étage. comprend une pièce principale avec un coin cuisine aménagée et équipée (hotte et plaques, hotte, four, et frigo), une salle de douche à l'italienne, sèche serviette et un WC suspendu. \nChauffage individuel électrique (eaux individuelles).\nZone soumise à l'encadrement des loy",
+    "district": "Lyon 69007",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/26/f5/2b/26f52b8346eced29e2e8f2eeeee32553277009d6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fa/59/50/fa5950042284595e723e13ea581daf0ecfabe560.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/75/c1/2e/75c12ed8c77738bde034ab52eecc130970dc30f5.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "RÉGIE LESCUYER & ASSOCIÉS",
+    "published_at": "2026-12-11 09:47:13",
+    "rent_cc": 645.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3327364375",
+    "surface_m2": 32.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement 1 pièce 32 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3327364375"
+   },
+   "notified": false,
    "status": "active"
   },
   "leboncoin:3327596570": {
@@ -164422,6 +164915,45 @@
    "notified": false,
    "status": "stale"
   },
+  "leboncoin:3328185841": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "25 RUE SERGENT MICHEL BERTHETStudio meublé Lyon 9 métro Valmy, à 2 pas des grandes écoles du pôle René Cassin. Dans un immeuble ancien sans ascenseur entièrement réhabilité en logements, nous vous proposons un studio neuf meublé et équipé de 15m2, idéalement situé à proximité du métro. Ce studio, très bien agencé, comprend un canapé, un lit escamotable électrique, une table, étagères murales et placard de rangements, une kitchenette équipée avec plaques et réfrigérateur, une salle d'eau avec dou",
+    "district": "Lyon 69009",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/d4/9a/4a/d49a4a338c112204acdd3c7f3f57f1735aecd129.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/0f/4d/5c/0f4d5cc764648c0bb308f167115e85b35e0de60b.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/29/3e/18/293e18166a88398ba211c26bc0ddf23f0c36e63a.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/22/8c/34/228c34067d8d3a3572c4510cd377e46ec1cd9222.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b4/17/fa/b417fa35f13e08041f92424a864dd2103b42c176.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e7/12/4d/e7124d5d1a0899e6b5e6052883b0a59cb4f04143.jpg?rule=ad-large"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "Foncia Lyon - Craponne",
+    "published_at": "2026-12-12 15:25:17",
+    "rent_cc": 590.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3328185841",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Studio",
+    "url": "https://www.leboncoin.fr/ad/locations/3328185841"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "leboncoin:3328514730": {
    "also": [],
    "dup_of": null,
@@ -164463,7 +164995,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3328514730"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331703522": {
    "also": [],
@@ -164503,7 +165035,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331703522"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331740478": {
    "also": [],
@@ -164540,7 +165072,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331740478"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331746609": {
    "also": [],
@@ -164581,7 +165113,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331746609"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331755081": {
    "also": [],
@@ -164622,7 +165154,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331755081"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331755888": {
    "also": [],
@@ -164671,7 +165203,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331759699"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331766521": {
    "also": [],
@@ -164709,7 +165241,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331766521"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331781944": {
    "also": [],
@@ -164749,7 +165281,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331781944"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331785168": {
    "also": [],
@@ -164788,7 +165320,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331785168"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331799356": {
    "also": [],
@@ -164828,7 +165360,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331799356"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331801202": {
    "also": [],
@@ -164869,7 +165401,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331801202"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331824042": {
    "also": [],
@@ -164910,7 +165442,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331824042"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331828859": {
    "also": [],
@@ -164944,7 +165476,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331828859"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331829243": {
    "also": [],
@@ -164986,7 +165518,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331829243"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331831095": {
    "also": [],
@@ -165022,7 +165554,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331831095"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331833608": {
    "also": [],
@@ -165058,7 +165590,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331833608"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331844996": {
    "also": [],
@@ -165101,7 +165633,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331844996"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331845365": {
    "also": [],
@@ -165145,7 +165677,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331845365"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331859835": {
    "also": [],
@@ -165183,7 +165715,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/3331859835"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "leboncoin:3331878226": {
    "also": [],
@@ -165223,6 +165755,371 @@
     "tags": [],
     "title": "Appartement 2 pièces 34 m²",
     "url": "https://www.leboncoin.fr/ad/locations/3331878226"
+   },
+   "notified": false,
+   "status": "stale"
+  },
+  "leboncoin:3331950752": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 20.0,
+    "city": "lyon",
+    "description": "studio de 23 m² situé au 4ème étage d'un immeuble de 5 étages à Lyon 7. Construit en 2019, ce bien offre un espace de vie moderne et fonctionnel.\nCe studio comprend une pièce principale avec canapé-lit, 1 salle de bain et une cuisine équipée ouverte. L'appartement bénéficie d'une belle luminosité naturelle et d'une terrasse.\n\nChauffage électrique individuel. Classe énergie B - Classe climat B.\nStudio disponible immédiatement N'hésitez pas à me contacter pour plus d'informations ou pour organiser",
+    "district": "Lyon 69007",
+    "flags": [
+     "available_now"
+    ],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "studio",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/8b/07/d6/8b07d6018f71af853be2711df53fb3ecc85cb3d6.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/bd/02/64/bd0264148a439683dc232e13fa4f7265a4d2fb46.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/7a/18/64/7a18640d52e590178894eb72bd36c5044a7c409e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/83/fb/57/83fb57a94418775d211a85433ae598ebf7bd9700.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 10:50:15",
+    "rent_cc": 540.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3331950752",
+    "surface_m2": 23.0,
+    "tags": [],
+    "title": "Studio terrasse Lyon 7",
+    "url": "https://www.leboncoin.fr/ad/locations/3331950752"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331960877": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 96.0,
+    "city": "lyon",
+    "description": "Appartement\n\nPRODUIT D EXCEPTION - EXCLUSIVITE - Au cœur du Point du Jour, proche des transports, des commerces et à seulement dix minutes du centre de Lyon, ne manquez surtout ce magnifique et très lumineux 2 pièces, situé dans une belle résidence sans vis à vis et au calme. Il se compose d'une entrée, d'une superbe cuisine intégralement équipée ouvert sur le séjour en parquet, d'une chambre avec un placard également en parquet et d'une salle d'eau moderne et aux belles finitions. Le logement d",
+    "district": "Lyon 69005",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/f3/22/81/f32281ded7b8fda8f1ff9c33b3753c505a74b5be.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/58/36/e2/5836e289398822f37d8cc7987a4b671d79611886.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/9c/48/19/9c481914b5fb226b849874559b96cf9441293443.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/68/ee/cf/68eecfce9e421cf0d02b8c21221dd7744fcd38b0.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/9c/2e/e59c2e7ffa020b10265492ba885c1ce2621d724b.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/19/85/ae/1985ae1ae6a523a8aedf90470a4fe0d5bbf5f892.jpg?rule=ad-large"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "Lamy Lyon Part-Dieu",
+    "published_at": "2026-12-19 08:20:03",
+    "rent_cc": 924.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3331960877",
+    "surface_m2": 43.0,
+    "tags": [],
+    "title": "Appartement 2 pièces 43 m²",
+    "url": "https://www.leboncoin.fr/ad/locations/3331960877"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331983080": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 70.0,
+    "city": "lyon",
+    "description": "A louer studio meublé 18 m2 dans le quartier étudiants de Lyon 07, à proximité des facultés Lyon 3, INSEEC, école d'infirmière, des transport en communs (tramway, TCL) ainsi que des commodités, supermarché, restauration, salle de sport.\nLe studio comprend une cuisine équipée, une salle de bain séparée, une pièce de vie au calme donnant sur le jardin de l'immeuble qui est sécurisé et équipée d'une laverie au rez-de-chaussée.",
+    "district": "Lyon 69007",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b8/3c/ce/b83cce4cf94d26be63e9ad1a2f2c86be9a9fd303.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/9d/ba/01/9dba019a498c36ae43b8dda5e89865075e6aff25.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c2/65/90/c26590a3849816951d17f39a9a24896586c1c326.jpg?rule=ad-large"
+    ],
+    "postal_code": "69007",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 09:16:25",
+    "rent_cc": 550.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3331983080",
+    "surface_m2": 18.0,
+    "tags": [],
+    "title": "STUDIO MEUBLé",
+    "url": "https://www.leboncoin.fr/ad/locations/3331983080"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331989945": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 40.0,
+    "city": "lyon",
+    "description": "Idéal étudiant (avec garant)\nTrès bon quartier.\nMétro Foch.",
+    "district": "Lyon 69006",
+    "flags": [
+     "garant"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/24/2e/c4/242ec495e0e5b55c022f955cb6592abb060f602d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/a1/a1/41/a1a141e66903977406735ea67be8d1209753acc7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/66/25/32/66253278b665668dd2e3b4dccc66ff1248de37db.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 09:30:00",
+    "rent_cc": 480.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3331989945",
+    "surface_m2": 12.0,
+    "tags": [],
+    "title": "Studio",
+    "url": "https://www.leboncoin.fr/ad/locations/3331989945"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3331994349": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 50.0,
+    "city": "lyon",
+    "description": "Un appartement de caractère au cœur des Pentes de la Croix-Rousse !\nSitué place Colbert, dans le très recherché 1er arrondissement de Lyon, cet appartement atypique de type Canut séduit par ses beaux volumes, sa luminosité et le charme de l'ancien.\nAu 3e étage avec ascenseur, il bénéficie d'une belle pièce de vie particulièrement lumineuse, grâce à ses trois grandes fenêtres donnant sur la rue Lemot.\nVous apprécierez notamment :\n• Une belle hauteur sous plafond.\n• Les poutres et pierres apparent",
+    "district": "Lyon 69001",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/95/47/a4/9547a4a499c1a75dba24c0ed31b8016e65e20efc.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e6/07/df/e607dfd48e9c483fcd996d710741f5f56a52d968.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/6e/a1/d7/6ea1d7a7d3d1265b17c4e14efae3e6fb21fa57f3.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/99/9b/2b/999b2b7f62e18a362a88c4739db34e244b137ba9.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/85/e3/e8/85e3e814b1bbc106f46cb8bcacf5b2ca27878896.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/92/4e/c4/924ec40a97155a77b817e9d9500ad3da90739162.jpg?rule=ad-large"
+    ],
+    "postal_code": "69001",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 09:39:23",
+    "rent_cc": 990.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3331994349",
+    "surface_m2": 51.0,
+    "tags": [],
+    "title": "Lyon 1er – Superbe Canut lumineux de 51 m² avec mezzanine et ascenseur",
+    "url": "https://www.leboncoin.fr/ad/locations/3331994349"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332001972": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 15.0,
+    "city": "lyon",
+    "description": "Lyon Vaise. Métro Valmy, particulier loue un studio meublé au 1° étage, Rue de l'Oiselière Lyon 9. \n\nIdéalement situé à 200m du métro ligne D (Bellecour à 3 arrêts) et de l'hypercentre place Valmy, à proximité immédiate de nombreux commerces (notamment Monoprix, Carrefour city, etc...), à proximité des quais de Saône.\n\nWC, salle de bain. 1 pièce principale avec Mezzanine, kitchenette équipée. Fenêtre PVC double vitrage + volet roulant.\nL'appartement est meublé (canapé, table pliante, chaises, so",
+    "district": "Lyon 69009",
+    "flags": [
+     "agency_fees_no"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c0/21/a9/c021a92e8d9d84d7173e2bf1d415bf957d2ce20f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/01/5d/11/015d11699bdfc743fcc77115ecda131120d59911.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c0/e7/e0/c0e7e035c03595791f3e4d7a242314d96ff79bc5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/d8/ec/53/d8ec532705a2c7d4b6abf87623510e2ccbfed7be.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b8/f6/b7/b8f6b767d4dae25c20427aec08c869dc6b3eae45.jpg?rule=ad-large"
+    ],
+    "postal_code": "69009",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 09:50:33",
+    "rent_cc": 420.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3332001972",
+    "surface_m2": 22.0,
+    "tags": [],
+    "title": "Particulier loue un studio meublé Vaise Valmy",
+    "url": "https://www.leboncoin.fr/ad/locations/3332001972"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332015623": {
+   "also": [],
+   "dup_of": "paruvendu:1298403535",
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "leboncoin:3332015815": {
+   "also": [],
+   "dup_of": "paruvendu:1298518314",
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "leboncoin:3332096008": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 47.0,
+    "city": "lyon",
+    "description": "CROIX-ROUSSE, rue Roussy à proximité des transports et commerces, dans un environnement calme - T3 de 51 m2 au 7ème étage avec ascenseur composé d'un séjour avec parquet, une cuisine séparée, deux chambres avec rangements, salle d'eau et wc. Chauffage individuel gaz, stationnement collectif dans la résidence. Disponible fin novembre.\n La location pourra être déléguée à Foncia Développement et Location.\n\nMontant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1 350 € et 1 8",
+    "district": "Lyon 69004",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/01/89/b0/0189b0ce219c25e406fdcc15b509758d5b208818.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/71/28/a3/7128a3aeed697a1082ecef69589f81d3c20cff61.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/67/c2/e2/67c2e2488e286ab9ba4a9ffd9735cb1d6ec56adf.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/50/79/c4/5079c4def18082cc2b515f3d1000c8d62d9742d5.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/2f/78/1c/2f781c80418c673ba84e1f78a5e57cdc50ae7cd3.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/2f/cb/1f/2fcb1f0c48b871ef3e90ccc131eecfa61d6b7f6b.jpg?rule=ad-large"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "Foncia Lyon Tête d'Or - Lumière",
+    "published_at": "2026-12-19 11:55:12",
+    "rent_cc": 776.0,
+    "rooms": 3,
+    "source": "leboncoin",
+    "source_id": "3332096008",
+    "surface_m2": 51.0,
+    "tags": [],
+    "title": "Apartment",
+    "url": "https://www.leboncoin.fr/ad/locations/3332096008"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332119980": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 58.0,
+    "city": "lyon",
+    "description": "1 PLACE BIR HAKEIM - 69003À deux minutes du métro GARIBALDI, dans une résidence récente de bon standing, T2 non meublé composé d'une entrée avec placard, une cuisine ouverte sur séjour, une chambre, une salle de bains et wc, la chauffage est individuel, garage fermé en sous sol. APPARTEMENT ENTIEREMENT REPEINT DISPONIBLE DEBUT JANVIER 2027.n'hésitez pas à déposer votre dossier sur [URL masquée pour votre sécurité]\n La location pourra être déléguée à Foncia Développement et Location.\n\nMontant est",
+    "district": "Lyon 69003",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": false,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/85/3c/8b/853c8b2f37c2779ce639dc0060721f4ddc0e94bb.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/0e/d1/71/0ed171a7875447ce87e333a40e897ca622ae37f7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/50/28/fd/5028fd7faab900766b194717e6d498e5d51d334f.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/bc/c7/6e/bcc76ec6c91c00d081a6d03266b9a9622c79c93a.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/20/cc/9420ccdd51be913a00a201a617eb691dcf058348.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/74/72/f8/7472f84d8201b64ef6c52a69c8c29814801fa2b1.jpg?rule=ad-large"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "Foncia Lyon Tête d'Or - Lumière",
+    "published_at": "2026-12-19 12:25:20",
+    "rent_cc": 878.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3332119980",
+    "surface_m2": 52.0,
+    "tags": [],
+    "title": "Apartment",
+    "url": "https://www.leboncoin.fr/ad/locations/3332119980"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3332132104": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-19T11:47:06+00:00",
+   "last_seen": "2026-12-19T11:47:06+00:00",
+   "listing": {
+    "charges": 15.0,
+    "city": "lyon",
+    "description": "À louer – Studio à Lyon – Appartement fonctionnel et agréable\n\nÀ louer, charmant studio situé à Lyon, idéal pour une personne seule, étudiant ou jeune actif.\n\nCe logement offre un espace de vie fonctionnel et agréable, permettant de profiter d'un cadre de vie pratique au quotidien.\n\nBien situé, il permet de profiter des commerces, des transports et des commodités à proximité.\n\nInformations complémentaires :\n\nSurface : 19m2\nLoyer : 650€\nCharges : 15€\nDisponibilité : de suite\nLocalisation : Lyon, ",
+    "district": "Lyon 69001",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/b5/0a/4b/b50a4ba5318710b4e26a4dace54414800cff3b5f.jpg?rule=ad-large"
+    ],
+    "postal_code": "69001",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19 12:43:13",
+    "rent_cc": 665.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3332132104",
+    "surface_m2": 19.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Studio à louer hypercentre",
+    "url": "https://www.leboncoin.fr/ad/locations/3332132104"
    },
    "notified": false,
    "status": "active"
@@ -186042,7 +186939,9 @@
    "status": "active"
   },
   "paruvendu:1298403535": {
-   "also": [],
+   "also": [
+    "leboncoin:3332015623"
+   ],
    "checked": "2026-12-19T11:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T09:50:22+00:00",
@@ -188651,7 +189550,9 @@
    "status": "active"
   },
   "paruvendu:1298518314": {
-   "also": [],
+   "also": [
+    "leboncoin:3332015815"
+   ],
    "checked": "2026-12-19T11:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T10:30:27+00:00",
