@@ -173,7 +173,8 @@ def main(argv=None):
     state = store.load(a.state)
     working = copy.deepcopy(state) if a.check else state
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    wanted = citymod.desk_cities() or profile.get("cities")
+    forced = [c.strip() for c in os.environ.get("CITIES", "").split(",") if c.strip()]  # a manual run can pin the cities (tests)
+    wanted = forced or citymod.desk_cities() or profile.get("cities")
     res = run(profile, working, now, deep=a.deep, cities=wanted)
 
     if a.deep:  # open a few listing pages to catch taken-down ads sooner than the 12-hour "not seen" rule
