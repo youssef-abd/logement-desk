@@ -32,6 +32,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)  # launched from a registered logement-leboncoin:// link: the working directory is whatever Windows started it in
 sys.path.insert(0, ROOT)
 
+from logement import cities as citymod  # noqa: E402
 from logement import store  # noqa: E402
 from logement.config import load_profile  # noqa: E402
 from logement.export import build_payload  # noqa: E402
@@ -228,7 +229,11 @@ def main():
         lbc = lambda prof: leboncoin.fetch_fast(prof, lazy_launcher("leboncoin", DEBUG_PORT, PROFILE_DIR), COOKIE_PATH)  # noqa: E731
         sl = lambda prof: seloger.fetch_fast(prof, lazy_launcher("seloger", SELOGER_PORT, seloger_profile_dir, seloger_start_url, settle=15), SELOGER_COOKIE_PATH)  # noqa: E731
         li = lambda prof: logicimmo.fetch_fast(prof, lazy_launcher("logicimmo", LOGICIMMO_PORT, LOGICIMMO_PROFILE_DIR), LOGICIMMO_COOKIE_PATH)  # noqa: E731
-        res = run(profile, state, now, fetchers={"leboncoin": lbc, "seloger": sl, "logicimmo": li}, deep=deep)
+        try:
+            wanted = citymod.desk_cities({"DESK_URL": DESK_URL, "PUSH_TOKEN": _push_token()}) or profile.get("cities")  # the cities picked on the desk, like the cloud run
+        except Exception:
+            wanted = profile.get("cities")
+        res = run(profile, state, now, fetchers={"leboncoin": lbc, "seloger": sl, "logicimmo": li}, deep=deep, cities=wanted)
     finally:
         for g in launched.values():
             try:

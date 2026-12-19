@@ -151,3 +151,61 @@ def test_pap_gets_its_address_from_the_place_code_but_only_when_pap_is_on(profil
     assert p["angers-49"]["pap"]["urls"][0].endswith("-angers-49-g7") and p["grenoble"]["pap"]["urls"][1].endswith("-grenoble-38-g7")
     assert "foncia" in p["grenoble"] and p["grenoble"]["bienici"] == reg["grenoble"]["sources"]["bienici"]  # the verified options are kept
     assert cities.plan(profile, REG, [ANGERS], pap_for=lambda c: None, zones_for=lambda c: [])[0][3].get("pap") is None
+
+
+def test_seloger_and_logicimmo_share_one_place_id_in_two_address_shapes():
+    o = cities.options_for({**ANGERS, "name": "Nanterre", "dept": "92", "postal_codes": ["92000"]}, (), None, "AD08FR36622")
+    assert o["seloger"]["urls"] == ["https://www.seloger.com/classified-search?distributionTypes=Rent&estateTypes=Apartment&locations=AD08FR36622"]
+    assert o["logicimmo"]["paths"] == ["piece-1/nanterre-92000/ad08fr36622", "piece-2/nanterre-92000/ad08fr36622"]
+    assert "seloger" not in cities.options_for(ANGERS) and "logicimmo" not in cities.options_for(ANGERS, (), None, None)
+
+
+def _suggest(monkeypatch, answer):
+    import io
+    import json as _json
+
+    class R(io.BytesIO):
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+    seen = []
+
+    def fake(req, timeout=0):
+        seen.append(_json.loads(req.data))
+        if isinstance(answer, Exception):
+            raise answer
+        return R(_json.dumps(answer).encode())
+    monkeypatch.setattr(cities.urllib.request, "urlopen", fake)
+    return seen
+
+
+def test_seloger_place_picks_the_city_that_shares_a_postal_code(monkeypatch):
+    found = [{"id": "AD08RE11", "type_key": "AD08", "postal_codes": ["97400"]}, {"id": "AD08FR36650", "type_key": "AD08", "postal_codes": ["93450"]},
+             {"id": "AD08FR37125", "type_key": "AD08", "postal_codes": ["93200", "93210"]}]
+    seen = _suggest(monkeypatch, found)
+    assert cities.seloger_place({"name": "Saint-Denis", "postal_codes": ["93200"]}) == "AD08FR37125"  # not the Reunion one, not the neighbour
+    assert seen[0]["text"] == "Saint-Denis" and seen[0]["placeTypes"] == ["AD08"]
+    assert cities.seloger_place({"name": "Saint-Denis", "postal_codes": ["12345"]}) is None  # nothing shares a postcode: no guess
+    assert cities.seloger_place({"name": "X", "postal_codes": []}) is None
+    _suggest(monkeypatch, OSError("down"))
+    assert cities.seloger_place({"name": "Saint-Denis", "postal_codes": ["93200"]}) is None  # the lookup failing never breaks the run
+
+
+def test_the_place_lookup_runs_only_when_seloger_or_logicimmo_is_on(profile):
+    looked = []
+
+    def lookup(c):
+        looked.append(c["name"])
+        return "AD08FR1"
+    reg = {"grenoble": {**REG["grenoble"], "dept": "38", "lat": 45.18, "lng": 5.72}}
+    base = lambda: {x[0]: x[3] for x in cities.plan(profile, reg, [ANGERS, "grenoble"], place_for=lookup, pap_for=lambda c: None, zones_for=lambda c: [])}
+    profile["sources"]["seloger"] = {"enabled": False}
+    profile["sources"]["logicimmo"] = {"enabled": False}
+    p = base()
+    assert looked == [] and "seloger" not in p["angers-49"] and "seloger" not in p["grenoble"]
+    profile["sources"]["logicimmo"] = {"enabled": True}
+    p = base()
+    assert looked == ["Angers", "Grenoble"] and p["angers-49"]["seloger"]["urls"][0].endswith("locations=AD08FR1")
+    assert p["grenoble"]["logicimmo"]["paths"][0] == "piece-1/grenoble-" + reg["grenoble"]["postal_codes"][0] + "/ad08fr1" and "foncia" in p["grenoble"]  # verified options kept

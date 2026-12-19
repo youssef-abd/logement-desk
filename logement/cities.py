@@ -23,7 +23,7 @@ def slug(s):
     return "-".join("".join(c if c.isalnum() else " " for c in s).split())
 
 
-def options_for(c, zones=(), pap_id=None):
+def options_for(c, zones=(), pap_id=None, place_id=None):
     """The per-source options for a city record {name, dept, postal_codes, lat, lng, region}, built from each site's address pattern."""
     name, dept, sl = c["name"], c["dept"], slug(c["name"])
     main_postcode = next((p for p in c.get("postal_codes", []) if p.startswith(dept)), None)
@@ -40,6 +40,10 @@ def options_for(c, zones=(), pap_id=None):
         out["lacartedescolocs"] = {"url": f"https://www.lacartedescolocs.fr/colocations/fr/{c['region']}/{sl}"}
     if zones:
         out["bienici"] = {"zone_ids": list(zones)}
+    if place_id:  # SeLoger and Logic-Immo are one group: the same place id, in a search string and in a path
+        pc = main_postcode or next(iter(c.get("postal_codes", [])), "")
+        out["seloger"] = {"urls": [f"https://www.seloger.com/classified-search?distributionTypes=Rent&estateTypes=Apartment&locations={place_id}"]}
+        out["logicimmo"] = {"paths": [f"piece-{n}/{sl}-{pc}/{place_id.lower()}" for n in (1, 2)]}
     if pap_id:  # PAP's address carries its own place code: .../location-appartement-grenoble-38-g43606
         base = f"https://www.pap.fr/annonce/location-appartement-%s{sl}-{dept}-g{pap_id}"
         out["pap"] = {"urls": [base % "meuble-", base % ""]}
@@ -56,6 +60,23 @@ def pap_place(c):
         return None
     want = f"{slug(c['name'])} ({c['dept']})"
     return next((x["id"] for x in found if isinstance(x, dict) and slug(str(x.get("name", ""))).replace("-", " ") == slug(want).replace("-", " ") and isinstance(x.get("id"), int)), None)
+
+
+def seloger_place(c):
+    """SeLoger's (and Logic-Immo's) place id for the city, from SeLoger's own search suggestions, no cookie needed.
+    The city is the suggestion of type AD08 that shares a postal code with it (the name alone is ambiguous: Saint-Denis, Angers...)."""
+    try:
+        req = urllib.request.Request(
+            "https://www.seloger.com/search-mfe-bff/autocomplete",
+            data=json.dumps({"text": c["name"], "limit": 8, "placeTypes": ["AD08"], "parentTypes": ["AD08"], "locale": "fr"}).encode(),
+            headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0 logement-run", "Accept-Language": "fr-FR,fr;q=0.9"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            found = json.load(r)
+    except Exception:
+        return None
+    want = set(c.get("postal_codes") or [])
+    return next((x["id"] for x in found if isinstance(x, dict) and x.get("type_key") == "AD08" and isinstance(x.get("id"), str)
+                 and want & set(x.get("postal_codes") or [])), None)
 
 
 def bienici_zones(c):
@@ -77,11 +98,13 @@ def _valid(c):
             and isinstance(c.get("postal_codes"), list) and c["postal_codes"] and isinstance(c.get("lat"), (int, float)) and isinstance(c.get("lng"), (int, float)))
 
 
-def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place):
+def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place, place_for=seloger_place):
     """[(key, name, postal_codes, per-source overrides or None for the profile's own settings)] for the wanted cities.
     An entry is a key (Lyon, or a city whose options were verified in the registry) or a full city record, whose options are then built
     from the address patterns. Unusable entries are ignored; with nothing usable the run falls back to the home city."""
     pap_on = bool(profile.get("sources", {}).get("pap", {}).get("enabled"))  # the lookup is one request: only when PAP is on
+    srcs = profile.get("sources", {})
+    place_on = bool(srcs.get("seloger", {}).get("enabled") or srcs.get("logicimmo", {}).get("enabled"))  # one request: only when one of the two is on
     out, seen = [], set()
     for item in wanted or [HOME]:
         key = item if isinstance(item, str) else (item.get("key") if isinstance(item, dict) else None)
@@ -96,9 +119,13 @@ def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place):
             pid = pap_for(c) if pap_on and "pap" not in known and c.get("dept") else None  # PAP was not part of the verified list
             if pid:
                 known["pap"] = options_for(c, (), pid)["pap"]
+            place = place_for(c) if place_on and c.get("dept") and not ({"seloger", "logicimmo"} <= set(known)) else None
+            if place:
+                built = options_for(c, (), None, place)
+                known = {**{k: built[k] for k in ("seloger", "logicimmo")}, **known}  # only these two are added; the verified options win
             out.append((key, c["name"], list(c["postal_codes"]), known))
         elif _valid(item):
-            out.append((key, item["name"], list(item["postal_codes"]), options_for(item, zones_for(item), pap_for(item) if pap_on else None)))
+            out.append((key, item["name"], list(item["postal_codes"]), options_for(item, zones_for(item), pap_for(item) if pap_on else None, place_for(item) if place_on else None)))
     return out or [(HOME, "Lyon", list(profile["areas"].get("allowed_postal_codes") or []), None)]
 
 
