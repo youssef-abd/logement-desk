@@ -261,3 +261,10 @@ dialog input { width: 100%; }
   .gal-stage { grid-template-columns: minmax(0, 1fr); }
   .gal-stage .btn { display: none; }
 }
+
+.citychips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.citychip { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 6px 0 12px; border: 1px solid var(--control); border-radius: 16px; background: var(--surface); font-weight: 600; }
+.citychip button { width: 24px; height: 24px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 16px; line-height: 1; cursor: pointer; }
+.citychip button:hover { background: var(--raised); color: inherit; }
+.citychip:not(:has(button)) { padding-right: 12px; }
+@media (max-width: 640px) { .citychip { height: 40px; } .citychip button { width: 32px; height: 32px; } }

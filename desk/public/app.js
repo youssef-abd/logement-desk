@@ -42,7 +42,7 @@ async function load() {
   const label = (k) => (cs.find((c) => c.key === k) || {}).name || k.replace(/-\d+[ab]?$/, "").replace(/-/g, " ").replace(/\b\w/g, (m) => m.toUpperCase());
   const keys = [...new Set([...cs.map((c) => c.key), ...S.data.listings.map((l) => l.city || "lyon")])]; // the city being collected, and any earlier one still listed
   $("city").replaceChildren(new Option("All cities", "all"), ...keys.map((k) => new Option(label(k), k)));
-  if (S.f.city === null) S.f.city = cs.length && keys.length > 1 ? cs[0].key : "all"; // first look: the city being collected
+  if (S.f.city === null) S.f.city = cs.length === 1 && keys.length > 1 ? cs[0].key : "all"; // first look: the one city being collected, or all when several are
   if (S.f.city !== "all" && !keys.includes(S.f.city)) S.f.city = "all";
   $("city").value = S.f.city; $("city").hidden = keys.length < 2;
   if (cs.length) $("scope").textContent = cs.map((c) => c.name).join(", ") + ", furnished or not";
@@ -294,11 +294,18 @@ function srcLine(name, r) {
   return row;
 }
 function renderCity() {
-  $("citynow").textContent = CITY.chosen.map(nameOf).join(", ") || "none";
-  $("citysub").textContent = `The next run (within 10 minutes) starts collecting the city you pick. ${CITY.max === 1 ? "One city at a time." : `Up to ${CITY.max} cities.`}`;
-  const live = S.data && (S.data.cities || []).find((c) => c.key === keyOf(CITY.chosen[0] || ""));
-  const rows = live ? Object.entries(live.sources || {}) : [];
-  $("citystat").replaceChildren(...(rows.length ? [el("div", "", "Last run, per source:"), ...rows.map(([n, r]) => srcLine(n, r))] : []));
+  $("citynow").replaceChildren(...(CITY.chosen.length ? CITY.chosen.map((c) => {
+    const chip = el("span", "citychip", nameOf(c));
+    if (CITY.chosen.length > 1) { const x = el("button", "", "×"); x.setAttribute("aria-label", "Remove " + nameOf(c)); x.type = "button"; x.title = "Remove " + nameOf(c); x.addEventListener("click", () => { CITY.chosen = CITY.chosen.filter((y) => keyOf(y) !== keyOf(c)); $("citymsg").textContent = ""; renderCity(); }); chip.append(x); }
+    return chip;
+  }) : [el("span", "sub", "No city yet")]));
+  $("citycount").textContent = CITY.max > 1 ? `Collecting ${CITY.chosen.length} of ${CITY.max} cities` : "Collecting";
+  $("citysub").textContent = `The next run (within 10 minutes) starts collecting the cities you pick. ${CITY.max === 1 ? "One city at a time." : `Every city adds requests to each run.`}`;
+  const blocks = CITY.chosen.flatMap((c) => {
+    const live = S.data && (S.data.cities || []).find((x) => x.key === keyOf(c)), rows = live ? Object.entries(live.sources || {}) : [];
+    return rows.length ? [el("div", "", `${nameOf(c)}, last run per source:`), ...rows.map(([n, r]) => srcLine(n, r))] : [];
+  });
+  $("citystat").replaceChildren(...blocks);
 }
 async function cityRefresh() {
   try { const cur = await api("/api/search"); CITY.chosen = cur.cities; CITY.max = cur.max || 1; $("citymsg").textContent = ""; }
@@ -315,7 +322,9 @@ $("cityq").addEventListener("input", (e) => {
       const r = await api("/api/city-search?q=" + encodeURIComponent(q));
       $("cityres").replaceChildren(...(r.cities.length ? r.cities.map((c) => {
         const b = el("button", "btn", `${c.name} (${c.dept})`); b.type = "button";
-        b.addEventListener("click", () => { CITY.chosen = CITY.max === 1 ? [c] : [...CITY.chosen.filter((x) => keyOf(x) !== c.key), c].slice(-CITY.max); $("cityres").replaceChildren(); $("cityq").value = ""; $("citymsg").textContent = ""; renderCity(); });
+        b.addEventListener("click", () => {
+          if (CITY.max > 1 && CITY.chosen.length >= CITY.max && !CITY.chosen.some((x) => keyOf(x) === c.key)) { $("citymsg").textContent = `Already ${CITY.max} cities: remove one first.`; return; }
+          CITY.chosen = CITY.max === 1 ? [c] : [...CITY.chosen.filter((x) => keyOf(x) !== c.key), c]; $("cityres").replaceChildren(); $("cityq").value = ""; $("citymsg").textContent = ""; renderCity(); });
         return b;
       }) : [el("span", "sub", "No city found.")]));
     } catch (err) { $("cityres").replaceChildren(el("span", "sub", "Search failed: " + err.message)); }

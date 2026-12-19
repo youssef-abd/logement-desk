@@ -1,5 +1,5 @@
 // Which city the next runs collect: stored in KV by the desk, read by the Python run.
-export const MAX_CITIES = 1; // how many cities at once; every city multiplies the requests of a run. Raise it here, nowhere else.
+export const MAX_CITIES = 5; // how many cities at once; every city multiplies the requests of a run. Raise it here, nowhere else.
 const KEY = /^[a-z0-9-]{2,40}$/;
 
 export const slug = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
