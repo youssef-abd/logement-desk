@@ -80,6 +80,19 @@ def _get(url, cookie):
     return r.text
 
 
+def _describe(page_html):
+    """What an unexpectedly empty page looked like, with nothing sensitive in it (these logs are public)."""
+    title = re.search(r"<title[^>]*>(.*?)</title>", page_html, re.S | re.I)
+    m = FETCHER.search(page_html)
+    cards = None
+    if m:
+        try:
+            cards = len(json.loads(json.loads(m.group(1)))["data"]["classified-serp-data"]["classifieds"])
+        except (ValueError, KeyError, TypeError):
+            cards = "unreadable"
+    return f"{len(page_html)} bytes, title={(title.group(1).strip()[:80] if title else None)!r}, embedded cards={cards}"
+
+
 def fetch_with_cached_cookie(cookie, profile):
     """Plain HTTP only, no browser. Raises Blocked when the cookie is stale -- the caller then knows to
     fall back (cloud: give up for this run; PC: re-earn it by asking for a fresh human visit)."""
@@ -90,8 +103,11 @@ def fetch_with_cached_cookie(cookie, profile):
     for base in urls:
         for page_num in range(1, pages + 1):
             url = base if page_num == 1 else f"{base}?LISTING-LISTpg={page_num}"
-            items = parse_html(_get(url, cookie), profile["max_photos"])
+            html = _get(url, cookie)
+            items = parse_html(html, profile["max_photos"])
             if not items:
+                if page_num == 1:  # a first page with no listings is not "the end of the results": say what came back
+                    raise DriftError(f"empty first page: {_describe(html)}")
                 break
             out += [l for l in items if l.source_id not in seen and not seen.add(l.source_id)]
             if page_num < pages:
