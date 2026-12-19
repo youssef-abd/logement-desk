@@ -217,27 +217,24 @@ function health() {
   }
 }
 
-// the Settings "Sources" box: one row per board, with the run's own numbers, not just a status word
+const SRC_PILL = { ok: ["ok", ""], blocked: ["blocked", "bad"], error: ["error", "bad"], skipped: ["skipped", "off"], cooldown: ["cooling down", "off"], "n/a": ["not needed", "off"] };
+// the Settings "Sources" box: one row per board, collapsed until opened, with the run's own numbers, not just a status word
 function sourcesHealth() {
   const box = $("srchealth"); if (!box) return; box.replaceChildren();
   const names = Object.keys(S.data.health || {}).sort();
   if (!names.length) { box.append(el("div", "sub", "No source data yet.")); return; }
   for (const name of names) {
     const h = S.data.health[name] || {};
-    const run = h.run || {};
     const n = Object.keys(S.yield).sort().slice(-7).reduce((a, d) => a + ((S.yield[d] || {})[name] || 0), 0);
-    const bad = h.failures >= 3 || h.status === "error" || h.status === "blocked";
-    const row = el("div", "srcrow" + (bad ? " bad" : ""));
-    row.append(el("strong", "", name));
-    const bits = [h.status || "?"];
-    if (h.error) bits.push(h.error);
-    if (run.fetched != null) bits.push(`${run.fetched} fetched, ${run.kept} kept`);
-    bits.push(`last ok ${ago(h.last_success) || "never"}`);
-    if (h.failures) bits.push(`${h.failures} failures in a row`);
-    if (h.blocked_runs) bits.push(`${h.blocked_runs} blocked runs`);
+    const [label, cls] = SRC_PILL[h.status] || [h.status || "unknown", "off"];
+    const row = el("div", "srcrow");
+    const head = el("div", "srchead");
+    head.append(el("strong", "", name), el("span", "pill " + cls, label));
+    const bits = [`last ok ${ago(h.last_success) || "never"}`, `${n} new this week`];
+    if (h.failures >= 3) bits.push(`${h.failures} failures in a row (${h.error || "unknown error"})`);
+    else if (h.error) bits.push(h.error);
     if (h.cooldown_until) bits.push(`cooling down until ${ago(h.cooldown_until)}`);
-    bits.push(`${n} new in 7 days`);
-    row.append(el("span", "sub", bits.join(" · ")));
+    row.append(head, el("div", "sub srcnote", bits.join(" · ")));
     box.append(row);
   }
 }
@@ -278,7 +275,6 @@ async function runRefresh() {
 }
 function openSettings() {
   $("code").value = S.token; const m = me(); $("me-name").value = m.name || ""; $("me-phone").value = m.phone || ""; $("me-visale").value = m.visale || "";
-  sourcesHealth();
   $("dlg").showModal(); pushRefresh(); if (S.token) { runRefresh(); cityRefresh(); lbcStatusRefresh(); }
 }
 
@@ -379,6 +375,7 @@ $("more").addEventListener("click", () => { S.shown += 60; render(); });
 $("clear-area").addEventListener("click", () => { S.f.area = "all"; rerender(); });
 $("settings").addEventListener("click", openSettings);
 $("burger").addEventListener("click", openSettings);
+$("srcbox").addEventListener("toggle", () => { if ($("srcbox").open) sourcesHealth(); }, { once: false });
 $("galx").addEventListener("click", () => $("gal").close());
 let swipeX = null; // swipe left or right to move between photos
 $("gal").addEventListener("touchstart", (e) => { swipeX = e.touches[0].clientX; }, { passive: true });

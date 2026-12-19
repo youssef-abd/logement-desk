@@ -152,9 +152,17 @@ input[type="search"] { flex: 1; min-width: 140px; }
 .health summary { cursor: pointer; }
 .health div > div { padding: 6px 0; }
 .health .bad { color: var(--negative); }
-.srcrow { display: flex; flex-direction: column; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
-.srcrow:last-child { border-bottom: none; }
-.srcrow.bad strong { color: var(--negative); }
+#srcbox summary { cursor: pointer; list-style: none; display: flex; flex-direction: column; }
+#srcbox summary::-webkit-details-marker { display: none; }
+#srcbox[open] summary strong::after { content: " \2212"; }
+#srcbox summary strong::after { content: " +"; color: var(--muted); font-weight: 400; }
+#srchealth { margin-top: 10px; }
+.srcrow { display: flex; flex-direction: column; gap: 3px; padding: 9px 0; border-top: 1px solid var(--rule); }
+.srchead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.srcnote { font-size: 12px; margin: 0; }
+.pill { font-size: 11px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: var(--raised); color: var(--muted); }
+.pill.bad { background: color-mix(in srgb, var(--negative) 16%, var(--raised)); color: var(--negative); }
+.pill.off { opacity: .6; }
 
 dialog { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); padding: 20px; max-width: 520px; width: calc(100% - 24px); }
 dialog::backdrop { background: var(--veil); }
