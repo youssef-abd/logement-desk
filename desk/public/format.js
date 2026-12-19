@@ -1,3 +1,5 @@
+import { CITY_GEO } from "./geo.js";
+
 export const fmtRent = (n) => (n == null ? "? €" : `${Math.round(n)} €`);
 export const fmtSurface = (n) => (n == null ? "" : `${Math.round(n)} m²`);
 export const isHttps = (u) => typeof u === "string" && u.startsWith("https://");
@@ -11,10 +13,9 @@ export function ago(iso, nowMs = Date.now()) {
   return h < 48 ? `${h} h ago` : `${Math.round(h / 24)} d ago`;
 }
 
-export const AREA_NAMES = {
-  ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [String(69001 + i), i === 0 ? "Lyon 1er" : `Lyon ${i + 1}e`])),
-  69100: "Villeurbanne", 69300: "Caluire", 69500: "Bron", 69200: "Vénissieux", 69600: "Oullins", 69190: "Saint-Fons", 69130: "Écully",
-};
+// postal codes are unique across France, so a listing's area name comes from whichever city's map happens to define it,
+// regardless of which city is currently selected to search
+export const AREA_NAMES = Object.fromEntries(Object.values(CITY_GEO).flatMap((c) => Object.entries(c.areas).map(([code, a]) => [code, a.name])));
 export const areaName = (code) => AREA_NAMES[code] || code;
 
 const ms = (iso) => { const n = Date.parse(iso); return Number.isFinite(n) ? n : -Infinity; };

@@ -1,5 +1,5 @@
 import { fmtRent, fmtSurface, isHttps, ago, areaName, sortRows, paginate, isNew, buildMessage, tabOf, matches, needsNudge } from "./format.js";
-import { VIEWBOX, GEO } from "./geo.js";
+import { CITY_GEO } from "./geo.js";
 
 const $ = (id) => document.getElementById(id);
 const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) { /* private mode */ } } };
@@ -91,24 +91,31 @@ function kpis(rows) {
   }));
 }
 
-/* the map: real outlines of the 16 areas, shaded by how many listings match the other filters */
+/* the map: real outlines of the selected city's areas, shaded by how many listings match the other filters */
 const SVGNS = "http://www.w3.org/2000/svg";
 const mapEls = {};
-const short = (code, name) => (/^6900\d$/.test(code) ? String(Number(code.slice(4))) : name.length > 9 ? name.slice(0, 8) + "." : name);
-function buildMap() {
-  const svg = $("map"); svg.setAttribute("viewBox", VIEWBOX);
-  for (const [code, g] of Object.entries(GEO)) {
+let mapCity = null; // which city's outlines are currently drawn, so we only rebuild the SVG when that changes
+const short = (name) => { const m = name.match(/^(?:Lyon|Paris|Marseille) (\d+)(?:er|e)$/); return m ? m[1] : name.length > 9 ? name.slice(0, 8) + "." : name; };
+const mapCityFor = (city) => (city && city !== "all" && CITY_GEO[city] ? city : "lyon"); // a guessed city with no map data falls back to the home map
+function buildMap(city) {
+  const geo = CITY_GEO[city];
+  const svg = $("map"); svg.setAttribute("viewBox", geo.viewBox);
+  svg.replaceChildren(); for (const k of Object.keys(mapEls)) delete mapEls[k];
+  for (const [code, g] of Object.entries(geo.areas)) {
     const p = document.createElementNS(SVGNS, "path"); p.setAttribute("d", g.path); p.setAttribute("class", "area"); p.setAttribute("tabindex", "0"); p.setAttribute("role", "button");
     const t = document.createElementNS(SVGNS, "title"); p.append(t);
     const toggle = () => { S.f.area = S.f.area === code ? "all" : code; S.shown = 60; render(); };
     p.addEventListener("click", toggle); p.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
-    const lab = document.createElementNS(SVGNS, "text"); lab.setAttribute("x", g.cx); lab.setAttribute("y", g.cy); lab.setAttribute("class", "alabel"); lab.textContent = short(code, g.name);
+    const lab = document.createElementNS(SVGNS, "text"); lab.setAttribute("x", g.cx); lab.setAttribute("y", g.cy); lab.setAttribute("class", "alabel"); lab.textContent = short(g.name);
     svg.append(p); mapEls[code] = { p, t, lab };
   }
   for (const { lab } of Object.values(mapEls)) svg.append(lab); // labels above every outline
+  mapCity = city;
 }
 function drawMap() {
-  if (!Object.keys(mapEls).length) buildMap();
+  const city = mapCityFor(S.f.city);
+  if (mapCity !== city) buildMap(city);
+  const geo = CITY_GEO[city];
   const counts = {}; for (const l of rowsFor(true)) if (l.postal_code) counts[l.postal_code] = (counts[l.postal_code] || 0) + 1;
   const max = Math.max(1, ...Object.values(counts));
   for (const [code, { p, t, lab }] of Object.entries(mapEls)) {
@@ -116,7 +123,7 @@ function drawMap() {
     p.setAttribute("class", "area" + (n ? "" : " none") + (S.f.area === code ? " on" : ""));
     n ? p.setAttribute("fill-opacity", (0.14 + 0.82 * n / max).toFixed(2)) : p.removeAttribute("fill-opacity");
     p.setAttribute("aria-pressed", String(S.f.area === code));
-    const txt = `${GEO[code].name}: ${n} listing${n === 1 ? "" : "s"}${a ? `, median ${a.median_eur_m2} €/m²` : ""}`;
+    const txt = `${geo.areas[code].name}: ${n} listing${n === 1 ? "" : "s"}${a ? `, median ${a.median_eur_m2} €/m²` : ""}`;
     t.textContent = txt; p.setAttribute("aria-label", txt);
     lab.setAttribute("class", "alabel" + (n && 0.14 + 0.82 * n / max > 0.55 ? " light" : ""));
   }

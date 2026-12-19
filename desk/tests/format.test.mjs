@@ -52,7 +52,7 @@ test("areaName", () => {
   assert.equal(areaName("69100"), "Villeurbanne");
   assert.equal(areaName("69130"), "Écully");
   assert.equal(areaName("01000"), "01000");
-  assert.equal(Object.keys(AREA_NAMES).length, 16);
+  assert.equal(Object.keys(AREA_NAMES).length, 107); // every area across all 12 searchable cities
 });
 
 test("sortRows", () => {
