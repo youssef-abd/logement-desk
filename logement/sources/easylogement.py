@@ -12,6 +12,7 @@ the search card itself, so `furnished` is always unknown from this source.
 import re
 from urllib.parse import urlparse
 
+from .. import relay
 from ..errors import Blocked, DriftError, EmptyResult
 from ..listing import Listing
 
@@ -64,7 +65,12 @@ def parse_html(page_html, max_photos):
     return out
 
 
-def _get(url):
+def _get(url, use_relay=False):
+    if use_relay:  # GitHub's servers are refused by this site, Cloudflare's are not: ask the desk to fetch it
+        text, final = relay.get_final(url)
+        if urlparse(final).path.rstrip("/") != urlparse(url).path.rstrip("/"):
+            raise EmptyResult("no page for this city")
+        return text
     from curl_cffi import requests
 
     r = requests.get(url, impersonate="chrome", timeout=25, headers={"Accept-Language": "fr-FR,fr;q=0.9"})
@@ -81,7 +87,7 @@ def fetch(profile):
     out, seen = [], set()
     for n, url in enumerate(opts["urls"]):
         try:
-            items = parse_html(_get(url), profile["max_photos"])
+            items = parse_html(_get(url, opts.get("relay", False)), profile["max_photos"])
         except Blocked:
             if n == 0 and not out:
                 raise

@@ -56,17 +56,17 @@ def profile():
 
 def test_fetch_merges_urls_and_dedupes(monkeypatch):
     pages = {"https://x/a": page([card("1"), card("2")]), "https://x/b": page([card("2"), card("3")])}
-    monkeypatch.setattr(easylogement, "_get", lambda u: pages[u])
+    monkeypatch.setattr(easylogement, "_get", lambda u, r=False: pages[u])
     out = easylogement.fetch(profile())
     assert {l.source_id for l in out} == {"1", "2", "3"}
 
 
 def test_fetch_raises_when_the_first_url_is_blocked_but_tolerates_a_later_block(monkeypatch):
-    monkeypatch.setattr(easylogement, "_get", lambda u: (_ for _ in ()).throw(Blocked("403")))
+    monkeypatch.setattr(easylogement, "_get", lambda u, r=False: (_ for _ in ()).throw(Blocked("403")))
     with pytest.raises(Blocked):
         easylogement.fetch(profile())
 
-    def later(u):
+    def later(u, r=False):
         if u.endswith("b"):
             raise Blocked("403")
         return page([card("1")])
@@ -90,3 +90,15 @@ def test_a_city_the_site_does_not_know_is_not_mistaken_for_the_national_page(mon
     with pytest.raises(EmptyResult):
         el._get("https://easylogement.fr/location/atlantis")
     assert el._get("https://easylogement.fr/location") == "<html></html>"  # same address back: fine
+
+
+def test_the_relay_route_returns_the_page_and_still_catches_an_unknown_city(monkeypatch):
+    import pytest
+
+    from logement.errors import EmptyResult
+    from logement.sources import easylogement as el
+    monkeypatch.setattr(el.relay, "get_final", lambda u: ("<html>ok</html>", u))
+    assert el._get("https://easylogement.fr/location/nanterre", True) == "<html>ok</html>"
+    monkeypatch.setattr(el.relay, "get_final", lambda u: ("<html>national</html>", "https://easylogement.fr/location"))
+    with pytest.raises(EmptyResult):
+        el._get("https://easylogement.fr/location/atlantis", True)

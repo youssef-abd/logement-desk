@@ -11,9 +11,14 @@ test("only https urls on the allowed hosts pass", () => {
   }
 });
 
+test("easylogement.fr is a relay host, lookalikes are not", () => {
+  assert.equal(allowedUrl("https://easylogement.fr/location/nanterre"), "https://easylogement.fr/location/nanterre");
+  assert.equal(allowedUrl("https://easylogement.fr.evil.test/x"), null);
+});
+
 test("relay passes the status and body through and never throws", async () => {
   const ok = await relay("https://www.pap.fr/a", async () => new Response("<html>hi</html>", { status: 200 }));
-  assert.deepEqual(ok, { status: 200, body: "<html>hi</html>" });
+  assert.deepEqual(ok, { status: 200, body: "<html>hi</html>", finalUrl: "https://www.pap.fr/a" }); // finalUrl: where a redirect ended
   const blocked = await relay("https://www.pap.fr/a", async () => new Response("no", { status: 403 }));
   assert.equal(blocked.status, 403);
   assert.equal((await relay("https://evil.test/", async () => { throw new Error("must not be called"); })).status, 400);
