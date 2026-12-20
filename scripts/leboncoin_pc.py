@@ -54,7 +54,7 @@ SELOGER_COOKIE_PATH = os.path.join(ROOT, "seloger_cookie.json")  # gitignored to
 LOGICIMMO_PORT = 9224  # its own port and profile: no automated navigation needed here (unlike SeLoger), so it shares leboncoin's simple pattern
 LOGICIMMO_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLogicImmoPC"), "ChromeLogicImmoPC")
 LOGICIMMO_COOKIE_PATH = os.path.join(ROOT, "logicimmo_cookie.json")  # gitignored too
-PC_SOURCES = ("leboncoin", "seloger", "logicimmo")  # what this run collects; every other source is left to the cloud run
+PC_SOURCES = ("leboncoin", "seloger", "logicimmo", "easylogement")  # EasyLogement needs no browser, but GitHub's servers (and the relay) get a 403 from it: your PC does not  # what this run collects; every other source is left to the cloud run
 LOCK_PATH = os.path.join(ROOT, "leboncoin_pc.lock")
 CHROME_PATHS = (
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -176,7 +176,7 @@ def push_cookie_secret(secret="LBC_COOKIE", path=None, bundle=False):
 
 def summarize(report, new):
     """One desk status for the two sites: ok when at least one got through; the message says how each did."""
-    names = {"leboncoin": "Leboncoin", "seloger": "SeLoger", "logicimmo": "Logic-Immo"}
+    names = {"leboncoin": "Leboncoin", "seloger": "SeLoger", "logicimmo": "Logic-Immo", "easylogement": "EasyLogement"}
     rows = {n: report.get(n, {}) for n in names}
     parts = [f"{names[n]}: {r['status']} {r['kept']}/{r['fetched']}" if r.get("status") == "ok" else f"{names[n]}: {r.get('status', 'error')}"
              for n, r in rows.items()]

@@ -53,16 +53,16 @@ def test_push_cookie_secret_is_best_effort_and_never_raises(tmp_path, monkeypatc
 
 
 def test_summarize_is_ok_when_one_site_got_through_and_names_each():
-    rep = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "ok", "fetched": 30, "kept": 17}, "logicimmo": {"status": "blocked"}}
+    rep = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "ok", "fetched": 30, "kept": 17}, "logicimmo": {"status": "blocked"}, "easylogement": {"status": "blocked"}}
     state, f = leboncoin_pc.summarize(rep, 4)
     assert state == "ok" and (f["fetched"], f["kept"], f["new"]) == (30, 17, 4)
-    assert f["message"] == "Leboncoin: blocked · SeLoger: ok 17/30 · Logic-Immo: blocked"
+    assert f["message"] == "Leboncoin: blocked · SeLoger: ok 17/30 · Logic-Immo: blocked · EasyLogement: blocked"
 
 
 def test_summarize_blocked_only_when_both_blocked_otherwise_error():
-    rep = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "blocked"}, "logicimmo": {"status": "blocked"}}
+    rep = {n: {"status": "blocked"} for n in ("leboncoin", "seloger", "logicimmo", "easylogement")}
     assert leboncoin_pc.summarize(rep, 0)[0] == "blocked"
-    rep2 = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "error"}, "logicimmo": {"status": "blocked"}}
+    rep2 = {"leboncoin": {"status": "blocked"}, "seloger": {"status": "error"}, "logicimmo": {"status": "blocked"}, "easylogement": {"status": "blocked"}}
     assert leboncoin_pc.summarize(rep2, 0)[0] == "error"
     assert leboncoin_pc.summarize({}, 0)[0] == "error"
 
@@ -70,5 +70,5 @@ def test_summarize_blocked_only_when_both_blocked_otherwise_error():
 def test_narrowed_profile_enables_only_the_pc_sources():
     prof = {"sources": {n: {"enabled": True} for n in ("bienici", "leboncoin", "seloger", "logicimmo", "pap")}}
     out = leboncoin_pc.narrowed_profile(prof)
-    assert {n for n, o in out["sources"].items() if o["enabled"]} == {"leboncoin", "seloger", "logicimmo"}
+    assert {n for n, o in out["sources"].items() if o["enabled"]} == {"leboncoin", "seloger", "logicimmo"}  # the fixture has no easylogement
     assert prof["sources"]["bienici"]["enabled"] is True  # the original is untouched
