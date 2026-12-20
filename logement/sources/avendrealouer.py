@@ -20,6 +20,7 @@ import time
 from urllib.parse import unquote
 
 from ..errors import Blocked, DriftError
+from .. import districts
 from ..listing import Listing
 
 SLEEP = time.sleep
@@ -32,7 +33,7 @@ IMG = re.compile(r"url=(https%3A%2F%2F[^&\"]+)")
 CHALLENGE = ("geo.captcha-delivery.com",)
 ROOMS = re.compile(r"(\d+)\s*pi[eè]ces?", re.I)
 SURFACE = re.compile(r"(\d+)\s*m")
-DISTRICT = re.compile(r"lyon-(\d+)e-", re.I)
+DISTRICT = re.compile(rf"({districts.NAMES})-(\d+)e-", re.I)
 
 
 def _text(m):
@@ -63,7 +64,7 @@ def parse_html(page_html, max_photos):
         out.append(Listing(
             source="avendrealouer", source_id=source_id, url="https://www.avendrealouer.fr" + href.group(1),
             title=title, rent_cc=float(digits), surface_m2=float(surface.group(1)) if surface else None,
-            rooms=int(rooms.group(1)) if rooms else None, district=f"Lyon {d.group(1)}e" if d else None,
+            rooms=int(rooms.group(1)) if rooms else None, district=(districts.of(d.group(1), d.group(2)) or (None,))[0] if d else None,
             furnished=False if re.search(r"non[ -]meubl", text, re.I) else (True if re.search(r"meubl", text, re.I) else None),
             poster="agence", description=desc[:600],
             photos=[unquote(u) for u in IMG.findall(card)][:max_photos],

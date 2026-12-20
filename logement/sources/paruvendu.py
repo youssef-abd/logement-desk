@@ -5,12 +5,12 @@ import urllib.error
 import urllib.request
 
 from ..errors import Blocked
+from .. import districts
 from ..listing import Listing
 from ..paging import collect
 
 SLEEP = time.sleep
 PAGE_SIZE = 30
-AREA = re.compile(r"\bLyon\s+([1-9])(?:er|e|ème)?\b", re.I)
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 SPLIT = re.compile(r'(?=<div[^>]*class="blocAnnonce)')
@@ -59,9 +59,8 @@ def parse_html(html, max_photos):
         if parsed is None:
             continue
         did, href, title, price, rooms, surface, poster, date, text, furnished, photos, pname = parsed
-        area = AREA.search(text)
-        n = area.group(1) if area else None
-        district = (f"Lyon {n}er" if n == "1" else f"Lyon {n}e") if n else None
+        found = districts.parse(text)
+        district = found[0] if found else None
         tags = []
         rent = None
         if price:
@@ -72,7 +71,7 @@ def parse_html(html, max_photos):
             source="paruvendu", source_id=did, url="https://www.paruvendu.fr" + href, title=title,
             rent_cc=rent, surface_m2=float(surface.group(1).replace(",", ".")) if surface else None,
             rooms=int(rooms.group(1)) if rooms else None, furnished=furnished,
-            district=district, postal_code=f"6900{n}" if n else None,
+            district=district, postal_code=found[1] if found else None,
             poster=poster, poster_name=pname,
             published_at=f"{date.group(3)}-{date.group(2)}-{date.group(1)}" if date else None,
             description=text, photos=photos[:max_photos],

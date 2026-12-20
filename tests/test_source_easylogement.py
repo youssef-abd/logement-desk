@@ -30,7 +30,7 @@ def test_parse_reads_a_card():
 
 def test_district_from_href_slug_or_title_arrondissement_or_neither():
     [l1] = parse_html(page([card("1", title="1 pièces appartement dans Lyon 01")]), 3)
-    assert l1.district == "Lyon 1e"
+    assert l1.district == "Lyon 1er"  # the same label every other source and the desk map use
     [l2] = parse_html(page([card("2", title="Appartement T5 de 91 m² à Lyon 7e")]), 3)
     assert l2.district == "Lyon 7e"
     [l3] = parse_html(page([card("3", title="3 pièces appartement dans Villeurbanne")]), 3)

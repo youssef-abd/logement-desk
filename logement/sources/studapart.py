@@ -11,6 +11,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 from ..errors import Blocked, DriftError
+from .. import districts
 from ..listing import Listing
 
 BASE = "https://www.studapart.com"
@@ -56,7 +57,7 @@ def parse_item(it, max_photos):
     address = str(it.get("full_address") or it.get("address") or "")
     postal = str(it.get("zipcode") or "") or (re.search(r"\b(\d{5})\b", address) or [None, ""])[1] or None
     city = str(it.get("city") or "").strip()
-    district = f"Lyon {postal[4]}{'er' if postal[4] == '1' else 'e'}" if postal and postal.startswith("6900") and city.lower() == "lyon" else (city or None)
+    district = districts.from_postal(postal, city) or city or None
     agency = residence or it.get("lessorType") == "agency"
     created = it.get("createdAt")
     return Listing(

@@ -29,7 +29,7 @@ test("cleanCity accepts keys and complete records and rejects the rest", () => {
 
 test("toCity turns a commune into a record; Lyon is the home city", () => {
   assert.deepEqual(toCity(GEO), ANGERS);
-  assert.equal(toCity({ ...GEO, nom: "Lyon", code: "69123", departement: { code: "69" } }).key, "lyon");
+  assert.equal(toCity({ ...GEO, nom: "Lyon", code: "69123", departement: { code: "69" } }).key, "lyon-69");
   assert.equal(toCity({ ...GEO, nom: "Saint-Étienne", code: "42218", departement: { code: "42" } }).key, "saint-etienne-42");
   assert.equal(toCity({ nom: "x" }), null);
   assert.equal(slug("Aix-en-Provence"), "aix-en-provence");
@@ -37,7 +37,7 @@ test("toCity turns a commune into a record; Lyon is the home city", () => {
 
 test("the owner sets the city, the run and the owner read it, strangers do nothing", async () => {
   const kv = fakeKV();
-  assert.deepEqual(await (await onRequest({ ...req("GET", "owner"), env: env(kv) })).json(), { cities: ["lyon"], max: 5 }); // nothing saved yet
+  assert.deepEqual(await (await onRequest({ ...req("GET", "owner"), env: env(kv) })).json(), { cities: [], max: 5 }); // nothing saved yet
   const put = await onRequest({ ...req("PUT", "owner", { cities: [ANGERS, "lyon", "<script>"] }), env: env(kv) });
   assert.deepEqual(await put.json(), { ok: true, cities: [ANGERS, "lyon"], max: 5 }); // two valid cities kept, the script tag dropped
   assert.deepEqual((await (await onRequest({ ...req("GET", "pusher", undefined, "x-push-token"), env: env(kv) })).json()).cities, [ANGERS, "lyon"]);

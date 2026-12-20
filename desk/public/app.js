@@ -1,4 +1,4 @@
-import { fmtRent, fmtSurface, isHttps, ago, areaName, sortRows, paginate, isNew, buildMessage, tabOf, matches, needsNudge } from "./format.js";
+import { fmtRent, fmtSurface, isHttps, ago, areaName, AREA_NAMES, sortRows, paginate, isNew, buildMessage, tabOf, matches, needsNudge } from "./format.js";
 import { CITY_GEO } from "./geo.js";
 
 const $ = (id) => document.getElementById(id);
@@ -41,7 +41,7 @@ async function load() {
   $("source").value = S.f.source;
   const cs = S.data.cities || [];
   const label = (k) => (cs.find((c) => c.key === k) || {}).name || k.replace(/-\d+[ab]?$/, "").replace(/-/g, " ").replace(/\b\w/g, (m) => m.toUpperCase());
-  const keys = [...new Set([...cs.map((c) => c.key), ...S.data.listings.map((l) => l.city || "lyon")])]; // the city being collected, and any earlier one still listed
+  const keys = [...new Set([...cs.map((c) => c.key), ...S.data.listings.map((l) => l.city).filter(Boolean)])]; // the city being collected, and any earlier one still listed
   $("city").replaceChildren(new Option("All cities", "all"), ...keys.map((k) => new Option(label(k), k)));
   if (S.f.city === null) S.f.city = cs.length === 1 && keys.length > 1 ? cs[0].key : "all"; // first look: the one city being collected, or all when several are
   if (S.f.city !== "all" && !keys.includes(S.f.city)) S.f.city = "all";
@@ -111,10 +111,34 @@ function kpis(rows) {
 const SVGNS = "http://www.w3.org/2000/svg";
 const mapEls = {};
 let mapCity = null; // which city's outlines are currently drawn, so we only rebuild the SVG when that changes
-const short = (name) => { const m = name.match(/^(?:Lyon|Paris|Marseille) (\d+)(?:er|e)$/); return m ? m[1] : name.length > 9 ? name.slice(0, 8) + "." : name; };
-const mapCityFor = (city) => (city && city !== "all" && CITY_GEO[city] ? city : "lyon"); // a guessed city with no map data falls back to the home map
-function buildMap(city) {
-  const geo = CITY_GEO[city];
+const short = (name) => { const m = name.match(/^.+ (\d+)(?:er|e)$/); return m ? m[1] : name.length > 9 ? name.slice(0, 8) + "." : name; };
+const DYN = {}; // outlines fetched for a city with no stored map: key -> outlines, "loading" or "none"
+S.mapPick = null; // the city whose map shows while the list covers all cities
+const mapKey = () => {
+  const keys = (S.data.cities || []).map((c) => c.key);
+  if (S.f.city && S.f.city !== "all") return S.f.city;
+  return S.mapPick && keys.includes(S.mapPick) ? S.mapPick : keys[0] || null;
+};
+async function fetchGeo(key) {
+  const c = (S.data.cities || []).find((x) => x.key === key), code = c && (c.postal_codes || [])[0];
+  if (!code) { DYN[key] = "none"; return; }
+  try { const hit = JSON.parse(ls.get("ld-geo-" + key) || "null"); if (hit && hit.areas) { DYN[key] = hit; for (const [k, a] of Object.entries(hit.areas)) AREA_NAMES[k] = a.name; return; } } catch (e) { /* refetch */ }
+  DYN[key] = "loading";
+  try {
+    const g = await api(`/api/geo?name=${encodeURIComponent(c.name)}&postal=${code}`);
+    DYN[key] = g; ls.set("ld-geo-" + key, JSON.stringify(g));
+    for (const [k, a] of Object.entries(g.areas)) AREA_NAMES[k] = a.name;
+  } catch (e) { DYN[key] = "none"; }
+  render();
+}
+function geoFor(key) {
+  if (!key) return null;
+  if (CITY_GEO[key]) return CITY_GEO[key];
+  if (DYN[key] === undefined) fetchGeo(key);
+  const d = DYN[key];
+  return d && typeof d === "object" ? d : null;
+}
+function buildMap(city, geo) {
   const svg = $("map"); svg.setAttribute("viewBox", geo.viewBox);
   svg.replaceChildren(); for (const k of Object.keys(mapEls)) delete mapEls[k];
   for (const [code, g] of Object.entries(geo.areas)) {
@@ -128,10 +152,23 @@ function buildMap(city) {
   for (const { lab } of Object.values(mapEls)) svg.append(lab); // labels above every outline
   mapCity = city;
 }
+function mapChips() {
+  const cs = S.data.cities || [], box = $("mapcities");
+  box.hidden = !(S.f.city === "all" && cs.length > 1);
+  box.replaceChildren(...cs.map((c) => {
+    const b = el("button", "mapchip" + (mapKey() === c.key ? " on" : ""), c.name); b.type = "button"; b.setAttribute("aria-pressed", String(mapKey() === c.key));
+    b.addEventListener("click", () => { S.mapPick = c.key; drawMap(); }); return b;
+  }));
+}
 function drawMap() {
-  const city = mapCityFor(S.f.city);
-  if (mapCity !== city) buildMap(city);
-  const geo = CITY_GEO[city];
+  const city = mapKey(), geo = geoFor(city);
+  mapChips();
+  if (!geo) {
+    $("map").replaceChildren(); for (const k of Object.keys(mapEls)) delete mapEls[k]; mapCity = null;
+    $("maplabel").textContent = !city || DYN[city] === "none" ? "No map for this city." : "Loading the map...";
+    $("clear-area").hidden = true; return;
+  }
+  if (mapCity !== city) buildMap(city, geo);
   const counts = {}; for (const l of rowsFor(true)) if (l.postal_code) counts[l.postal_code] = (counts[l.postal_code] || 0) + 1;
   const max = Math.max(1, ...Object.values(counts));
   for (const [code, { p, t, lab }] of Object.entries(mapEls)) {
@@ -330,10 +367,10 @@ $("filtertoggle").addEventListener("click", () => { ui.filters = !ui.filters; mo
 $("maptoggle").addEventListener("click", () => { ui.map = !ui.map; mobileBar(); });
 const rerender = () => { S.shown = 60; render(); };
 // the city the next runs collect: any French commune, looked up by the desk; one at a time for now (the desk says how many are allowed)
-const CITY = { chosen: [{ key: "lyon", name: "Lyon" }], max: 1 };
+const CITY = { chosen: [], max: 1 };
 const nameOf = (c) => (typeof c === "string" ? ((S.data && (S.data.cities || []).find((x) => x.key === c)) || {}).name || c : c.name);
 const keyOf = (c) => (typeof c === "string" ? c : c.key);
-const SRC_NAMES = { bienici: "Bien'ici", leboncoin: "Leboncoin", paruvendu: "ParuVendu", foncia: "Foncia", immojeune: "ImmoJeune", studapart: "Studapart", lacartedescolocs: "La Carte des Colocs", pap: "PAP", logicimmo: "Logic-Immo", seloger: "SeLoger" };
+const SRC_NAMES = { bienici: "Bien'ici", leboncoin: "Leboncoin", paruvendu: "ParuVendu", foncia: "Foncia", immojeune: "ImmoJeune", studapart: "Studapart", lacartedescolocs: "La Carte des Colocs", pap: "PAP", logicimmo: "Logic-Immo", seloger: "SeLoger", avendrealouer: "AVendreALouer", easylogement: "EasyLogement" };
 function srcLine(name, r) {
   const label = SRC_NAMES[name] || name, row = el("div", r.status === "ok" ? "" : "warn");
   row.textContent = r.status === "ok" ? `${label}: ${r.fetched} found, ${r.kept} kept`
@@ -351,7 +388,7 @@ function renderCity() {
   $("citycount").textContent = CITY.max > 1 ? `Collecting ${CITY.chosen.length} of ${CITY.max} cities` : "Collecting";
   $("citysub").textContent = `The next run (within 10 minutes) starts collecting the cities you pick. ${CITY.max === 1 ? "One city at a time." : `Every city adds requests to each run.`}`;
   const blocks = CITY.chosen.flatMap((c) => {
-    const live = S.data && (S.data.cities || []).find((x) => x.key === keyOf(c)), rows = live ? Object.entries(live.sources || {}) : [];
+    const live = S.data && (S.data.cities || []).find((x) => x.key === keyOf(c) || x.name === nameOf(c)), rows = live ? Object.entries(live.sources || {}) : [];
     return rows.length ? [el("div", "", `${nameOf(c)}, last run per source:`), ...rows.map(([n, r]) => srcLine(n, r))] : [];
   });
   $("citystat").replaceChildren(...blocks);

@@ -1,5 +1,147 @@
 {
  "cities": {
+  "lyon": {
+   "name": "Lyon",
+   "dept": "69",
+   "postal_codes": [
+    "69001",
+    "69002",
+    "69003",
+    "69004",
+    "69005",
+    "69006",
+    "69007",
+    "69008",
+    "69009",
+    "69100",
+    "69300",
+    "69500",
+    "69200",
+    "69600",
+    "69190",
+    "69130"
+   ],
+   "lat": 45.764,
+   "lng": 4.8357,
+   "region": "auvergne-rhone-alpes",
+   "sources": {
+    "bienici": {
+     "zone_ids": [
+      "-120965",
+      "-120989",
+      "-90737",
+      "-164214",
+      "-164210",
+      "-186363",
+      "-166065",
+      "-252608"
+     ]
+    },
+    "leboncoin": {
+     "city": "Lyon",
+     "lat": 45.764,
+     "lng": 4.8357,
+     "radius_m": 9000
+    },
+    "lacartedescolocs": {
+     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon"
+    },
+    "paruvendu": {
+     "urls": [
+      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/lyon/",
+      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/villeurbanne-69100/",
+      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/caluire-et-cuire-69300/",
+      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/bron-69500/",
+      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/venissieux-69200/",
+      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/oullins-69600/",
+      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/saint-fons-69190/",
+      "https://www.paruvendu.fr/immobilier/recherche/location/appartement/ecully-69130/"
+     ]
+    },
+    "foncia": {
+     "urls": [
+      "https://fr.foncia.com/location/lyon-69/appartement-meuble",
+      "https://fr.foncia.com/location/villeurbanne-69100/appartement-meuble",
+      "https://fr.foncia.com/location/caluire-et-cuire-69300/appartement-meuble",
+      "https://fr.foncia.com/location/bron-69500/appartement-meuble",
+      "https://fr.foncia.com/location/venissieux-69200/appartement-meuble",
+      "https://fr.foncia.com/location/ecully-69130/appartement-meuble"
+     ]
+    },
+    "pap": {
+     "urls": [
+      "https://www.pap.fr/annonce/location-appartement-meuble-lyon-69-g43590",
+      "https://www.pap.fr/annonce/location-appartement-lyon-69-g43590"
+     ]
+    },
+    "immojeune": {
+     "urls": [
+      "https://www.immojeune.com/logement-etudiant/lyon-69.html",
+      "https://www.immojeune.com/location-etudiant/lyon-69.html",
+      "https://www.immojeune.com/location-etudiant/villeurbanne-69.html",
+      "https://www.immojeune.com/colocation/lyon-69.html"
+     ]
+    },
+    "studapart": {
+     "urls": [
+      "https://www.studapart.com/fr/location-studio-lyon",
+      "https://www.studapart.com/fr/location-appartement-lyon"
+     ]
+    },
+    "logicimmo": {
+     "paths": [
+      "piece-1/auvergne-rhone-alpes/lyon-69000/ad08fr28808",
+      "piece-2/auvergne-rhone-alpes/lyon-69000/ad08fr28808",
+      "piece-1/lyon-69000/lyon-1er-arrondissement-69001/ad09fr17",
+      "piece-1/lyon-69000/lyon-2eme-arrondissement-69002/ad09fr18",
+      "piece-1/lyon-69000/lyon-3eme-arrondissement-69003/ad09fr19",
+      "piece-1/lyon-69000/lyon-4eme-arrondissement-69004/ad09fr20",
+      "piece-1/lyon-69000/lyon-5eme-arrondissement-69005/ad09fr21",
+      "piece-1/lyon-69000/lyon-6eme-arrondissement-69006/ad09fr22",
+      "piece-1/lyon-69000/lyon-7eme-arrondissement-69007/ad09fr23",
+      "piece-1/lyon-69000/lyon-8eme-arrondissement-69008/ad09fr24",
+      "piece-1/lyon-69000/lyon-9eme-arrondissement-69009/ad09fr25",
+      "piece-1/auvergne-rhone-alpes/bron-69500/ad08fr28714",
+      "piece-1/auvergne-rhone-alpes/caluire-et-cuire-69300/ad08fr28719",
+      "piece-1/auvergne-rhone-alpes/ecully-69130/ad08fr28766",
+      "piece-1/auvergne-rhone-alpes/oullins-pierre-benite-69310/ad08fr37625",
+      "piece-1/auvergne-rhone-alpes/saint-fons-69190/ad08fr28884",
+      "piece-1/auvergne-rhone-alpes/venissieux-69200/ad08fr28944",
+      "piece-1/auvergne-rhone-alpes/villeurbanne-69100/ad08fr28950",
+      "piece-2/lyon-69000/lyon-1er-arrondissement-69001/ad09fr17",
+      "piece-2/lyon-69000/lyon-2eme-arrondissement-69002/ad09fr18",
+      "piece-2/lyon-69000/lyon-3eme-arrondissement-69003/ad09fr19",
+      "piece-2/lyon-69000/lyon-4eme-arrondissement-69004/ad09fr20",
+      "piece-2/lyon-69000/lyon-5eme-arrondissement-69005/ad09fr21",
+      "piece-2/lyon-69000/lyon-6eme-arrondissement-69006/ad09fr22",
+      "piece-2/lyon-69000/lyon-7eme-arrondissement-69007/ad09fr23",
+      "piece-2/lyon-69000/lyon-8eme-arrondissement-69008/ad09fr24",
+      "piece-2/lyon-69000/lyon-9eme-arrondissement-69009/ad09fr25",
+      "piece-2/auvergne-rhone-alpes/bron-69500/ad08fr28714",
+      "piece-2/auvergne-rhone-alpes/caluire-et-cuire-69300/ad08fr28719",
+      "piece-2/auvergne-rhone-alpes/ecully-69130/ad08fr28766",
+      "piece-2/auvergne-rhone-alpes/oullins-pierre-benite-69310/ad08fr37625",
+      "piece-2/auvergne-rhone-alpes/venissieux-69200/ad08fr28944",
+      "piece-2/auvergne-rhone-alpes/villeurbanne-69100/ad08fr28950"
+     ]
+    },
+    "seloger": {
+     "urls": [
+      "https://www.seloger.com/classified-search?distributionTypes=Rent&estateTypes=Apartment&locations=AD08FR28808"
+     ]
+    },
+    "avendrealouer": {
+     "urls": [
+      "https://www.avendrealouer.fr/location/rhone/lyon/loc-4-69123"
+     ]
+    },
+    "easylogement": {
+     "urls": [
+      "https://easylogement.fr/location/lyon"
+     ]
+    }
+   }
+  },
   "paris": {
    "name": "Paris",
    "dept": "75",

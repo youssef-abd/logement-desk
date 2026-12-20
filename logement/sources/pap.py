@@ -2,7 +2,7 @@ import html as htmllib
 import re
 import time
 
-from .. import relay
+from .. import districts, relay
 from ..errors import Blocked
 from ..listing import Listing
 
@@ -39,9 +39,9 @@ def parse_html(html, max_photos, furnished_search=None):
                 surface = float(m.group(1).replace(",", "."))
         postal = (re.search(r"\((\d{5})\)", place) or [None, None])[1]
         city = place.split("(")[0].strip()
-        lyon = re.match(r"Lyon\s+(\d)", city, re.I)
-        postal = postal or (f"6900{lyon.group(1)}" if lyon else None)
-        district = f"Lyon {lyon.group(1)}{'er' if lyon.group(1) == '1' else 'e'}" if lyon else (city.title() or None)
+        found = districts.parse(city)
+        postal = postal or (found[1] if found else None)
+        district = found[0] if found else (city.title() or None)
         desc = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", (DESC.search(chunk) or [None, ""])[1])).strip()
         text = f"{place} {' '.join(tags)} {desc}"
         furnished = False if re.search(r"non[ -]meubl", text, re.I) else (True if re.search(r"meubl", text, re.I) else furnished_search)

@@ -283,3 +283,8 @@ dialog input { width: 100%; }
 .citychip button:hover { background: var(--raised); color: inherit; }
 .citychip:not(:has(button)) { padding-right: 12px; }
 @media (max-width: 640px) { .citychip { height: 40px; } .citychip button { width: 32px; height: 32px; } }
+
+.mapcities { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.mapchip { border: 1px solid var(--muted); background: none; color: var(--text); border-radius: 999px; padding: 4px 12px; font-size: 13px; cursor: pointer; min-height: 32px; }
+.mapchip.on { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+@media (max-width: 720px) { .mapchip { min-height: 40px; } }

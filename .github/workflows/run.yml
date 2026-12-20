@@ -15,7 +15,7 @@ on:
         type: boolean
         default: false
       cities:
-        description: "optional, tests only: comma-separated city keys (e.g. lyon) instead of the desk's choice"
+        description: "optional, tests only: comma-separated city keys (e.g. grenoble) instead of the desk's choice"
         type: string
         default: ""
 

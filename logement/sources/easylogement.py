@@ -12,7 +12,7 @@ the search card itself, so `furnished` is always unknown from this source.
 import re
 from urllib.parse import urlparse
 
-from .. import relay
+from .. import districts, relay
 from ..errors import Blocked, DriftError, EmptyResult
 from ..listing import Listing
 
@@ -24,13 +24,13 @@ SURFACE = re.compile(r'<span class="icon-sm area-icon">.*?<dd[^>]*>\s*([\d.,]+)\
 ROOMS = re.compile(r'<span class="icon-sm bedroom-icon">.*?<dd[^>]*>\s*(\d+)\s*<', re.S)
 IMG = re.compile(r'<img[^>]+src="([^"]+)"')
 CHALLENGE = ("geo.captcha-delivery.com", "just a moment", "checking your browser")
-DISTRICT_HREF = re.compile(r"lyon-(\d{2})-", re.I)
-DISTRICT_TITLE = re.compile(r"lyon\s+0?(\d{1,2})(?:e|er|ème)?\b", re.I)
+DISTRICT_HREF = re.compile(rf"({districts.NAMES})-(\d{{2}})-", re.I)
 
 
 def _district(href, title):
-    m = DISTRICT_HREF.search(href) or DISTRICT_TITLE.search(title)
-    return f"Lyon {int(m.group(1))}e" if m else None
+    m = DISTRICT_HREF.search(href)
+    found = districts.of(m.group(1), m.group(2)) if m else districts.parse(title)
+    return found[0] if found else None
 
 
 def parse_html(page_html, max_photos):

@@ -111,9 +111,9 @@ test("matches applies the budget, furnished and room-type filters", () => {
   assert.equal(matches(L({ kind: "studio" }), { ...F, kind: "studio" }, "none"), true);
 });
 
-test("matches filters by city and treats listings without one as Lyon", () => {
+test("matches filters by city; a listing without one belongs to no city", () => {
   assert.equal(matches(L({ city: "grenoble" }), { ...F, city: "lyon" }, "none"), false);
   assert.equal(matches(L({ city: "grenoble" }), { ...F, city: "grenoble" }, "none"), true);
-  assert.equal(matches(L(), { ...F, city: "lyon" }, "none"), true);
+  assert.equal(matches(L({ city: null }), { ...F, city: "lyon" }, "none"), false);
   assert.equal(matches(L(), { ...F, city: "all" }, "none"), true);
 });

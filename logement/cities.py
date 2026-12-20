@@ -1,5 +1,5 @@
 """Which cities a run collects. The registry (data/cities.json, built by scripts/make_cities.py) lists, per city, the postcodes and the
-per-source options that were verified to return listings there. Lyon is the profile's own hand-tuned setup and needs no entry."""
+per-source options that were verified to return listings there. Every city is treated alike: no city is special-cased in code."""
 import json
 import os
 import re
@@ -8,7 +8,6 @@ import urllib.parse
 import urllib.request
 
 REGISTRY = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "cities.json")
-HOME = "lyon"
 
 
 def load_registry(path=None):
@@ -142,21 +141,23 @@ def _valid(c):
 
 def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place, place_for=seloger_place, commune_for=commune_info):
     """[(key, name, postal_codes, per-source overrides or None for the profile's own settings)] for the wanted cities.
-    An entry is a key (Lyon, or a city whose options were verified in the registry) or a full city record, whose options are then built
-    from the address patterns. Unusable entries are ignored; with nothing usable the run falls back to the home city."""
+    An entry is a key (a city whose options were verified in the registry) or a full city record, whose options are then built
+    from the address patterns. Unusable entries are ignored; with nothing usable the run uses the profile's own settings, unchanged."""
     pap_on = bool(profile.get("sources", {}).get("pap", {}).get("enabled"))  # the lookup is one request: only when PAP is on
     srcs = profile.get("sources", {})
     place_on = bool(srcs.get("seloger", {}).get("enabled") or srcs.get("logicimmo", {}).get("enabled"))  # one request: only when one of the two is on
     commune_on = bool(srcs.get("avendrealouer", {}).get("enabled"))  # one request: only when AVendreALouer is on
     out, seen = [], set()
-    for item in wanted or [HOME]:
+    for item in wanted or []:
         key = item if isinstance(item, str) else (item.get("key") if isinstance(item, dict) else None)
+        if isinstance(item, dict) and key not in registry:  # a search result for a city the registry already knows (same name, same department) uses its verified entry
+            known = slug(str(item.get("name", "")))
+            if known in registry and str(registry[known].get("dept")) == str(item.get("dept")):
+                key = known
         if key in seen or not isinstance(key, str):
             continue
         seen.add(key)
-        if key == HOME:
-            out.append((HOME, "Lyon", list(profile["areas"].get("allowed_postal_codes") or []), None))
-        elif key in registry:
+        if key in registry:
             c = registry[key]
             known = dict(c.get("sources", {}))
             pid = pap_for(c) if pap_on and "pap" not in known and c.get("dept") else None  # PAP was not part of the verified list
@@ -171,7 +172,7 @@ def plan(profile, registry, wanted, zones_for=bienici_zones, pap_for=pap_place, 
             out.append((key, c["name"], list(c["postal_codes"]), known))
         elif _valid(item):
             out.append((key, item["name"], list(item["postal_codes"]), options_for(item, zones_for(item), pap_for(item) if pap_on else None, place_for(item) if place_on else None, commune_for(item) if commune_on else None)))
-    return out or [(HOME, "Lyon", list(profile["areas"].get("allowed_postal_codes") or []), None)]
+    return out or [(profile.get("default_key", "default"), profile.get("default_name", "Default search"), list(profile["areas"].get("allowed_postal_codes") or []), None)]
 
 
 def desk_cities(env=None):

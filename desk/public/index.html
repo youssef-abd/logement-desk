@@ -21,7 +21,7 @@
   <aside class="side" id="side">
     <div class="brand">
       <svg class="mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#1d5fbf"/><path d="M14 6 5 13.5V22h6.2v-5.6h5.6V22H23v-8.5z" fill="#fff"/></svg>
-      <div><strong>Logement</strong><span id="scope">Lyon area, furnished</span></div>
+      <div><strong>Logement</strong><span id="scope">Furnished listings</span></div>
     </div>
     <nav class="nav" id="nav" aria-label="Views"></nav>
     <div class="side-foot"><button class="navbtn" id="settings" type="button">Settings</button></div>
@@ -46,7 +46,8 @@
     <section class="where" id="where">
       <div class="panel">
         <div class="panel-head"><h2>Where</h2><button class="link" id="clear-area" type="button" hidden>Clear area</button></div>
-        <svg id="map" role="group" aria-label="Areas of Lyon"></svg>
+        <div class="mapcities" id="mapcities" hidden></div>
+        <svg id="map" role="group" aria-label="Areas of the selected city"></svg>
         <p class="sub" id="maplabel">Click an area to filter the list.</p>
       </div>
       <details class="panel rank" id="rank" open>

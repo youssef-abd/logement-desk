@@ -6,6 +6,7 @@ import urllib.request
 
 from ..errors import Blocked
 from .. import relay
+from .. import districts
 from ..listing import Listing
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
@@ -44,7 +45,7 @@ def parse_html(html, max_photos):
         surface, desc, img = SURFACE.search(chunk), DESC.search(chunk), IMG.search(chunk)
         postal = (re.search(r"\((\d{5})\)", place) or [None, None])[1]
         city = place.split("(")[0].strip()
-        district = (f"Lyon {int(postal[4])}{'er' if postal[4] == '1' else 'e'}" if postal and postal.startswith("6900") else city) or None
+        district = districts.from_postal(postal, city) or city or None
         rm = ROOMS.search(title) or ROOMS.search(chunk)
         rooms = 1 if re.search(r"\bstudio\b", title, re.I) else (int(rm.group(1)) if rm else None)
         rent = int(re.sub(r"\D", "", price.group(1)) or 0) or None if price else None

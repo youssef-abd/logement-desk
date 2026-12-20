@@ -4,7 +4,7 @@ const KEY = /^[a-z0-9-]{2,40}$/;
 
 export const slug = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
-// A choice is a key ("lyon", or a city already verified on the server) or a full city record the run builds its requests from.
+// A choice is a key (a city already verified on the server) or a full city record the run builds its requests from.
 export function cleanCity(c) {
   if (typeof c === "string") return KEY.test(c) ? c : null;
   if (!c || typeof c !== "object" || !KEY.test(c.key || "")) return null;
@@ -23,12 +23,12 @@ export function cleanCities(list) {
   return out.slice(0, MAX_CITIES);
 }
 
-// One commune from geo.api.gouv.fr -> a city record. Lyon is the home city: its settings live in the private profile.
+// One commune from geo.api.gouv.fr -> a city record. The run maps a record to a verified entry of the same name and department when it has one.
 export function toCity(g) {
   if (!g || typeof g.nom !== "string" || !g.departement || !g.centre || !Array.isArray(g.codesPostaux)) return null;
   const [lng, lat] = g.centre.coordinates || [];
   return cleanCity({
-    key: g.code === "69123" ? "lyon" : `${slug(g.nom)}-${String(g.departement.code).toLowerCase()}`, name: g.nom, dept: String(g.departement.code),
+    key: `${slug(g.nom)}-${String(g.departement.code).toLowerCase()}`, name: g.nom, dept: String(g.departement.code),
     postal_codes: g.codesPostaux, lat, lng, region: g.region && g.region.nom ? slug(g.region.nom) : "",
   });
 }

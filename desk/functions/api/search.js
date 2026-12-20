@@ -8,7 +8,7 @@ export async function onRequest({ request, env }) {
   if (request.method === "GET") {
     const s = await env.DESK.get("search", "json");
     const cities = cleanCities(s && s.cities);
-    return json({ cities: cities.length ? cities : ["lyon"], max: MAX_CITIES });
+    return json({ cities, max: MAX_CITIES });
   }
   if (request.method !== "PUT") return json({ error: "method" }, 405);
   let b;

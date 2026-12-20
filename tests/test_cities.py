@@ -7,7 +7,8 @@ from logement.errors import Blocked
 from logement.run import run
 
 NOW = "2026-11-15T10:00:00+00:00"
-REG = {"grenoble": {"name": "Grenoble", "postal_codes": ["38000", "38100"], "sources": {"bienici": {"zone_ids": ["-80348"]}, "foncia": {"urls": ["https://x/gre"]}}}}
+REG = {"alpha": {"name": "Alpha", "postal_codes": ["69003"], "sources": {"bienici": {"zone_ids": ["-alpha"]}, "foncia": {"urls": ["https://x/alpha"]}, "leboncoin": {"city": "Alpha"}}},
+       "grenoble": {"name": "Grenoble", "postal_codes": ["38000", "38100"], "sources": {"bienici": {"zone_ids": ["-80348"]}, "foncia": {"urls": ["https://x/gre"]}}}}
 
 
 def only(profile, *names):
@@ -16,19 +17,18 @@ def only(profile, *names):
     return profile
 
 
-def test_plan_keeps_the_home_city_first_ignores_unknown_cities_and_falls_back(profile):
-    home = cities.plan(profile, REG, None)
-    assert [p[0] for p in home] == ["lyon"] and home[0][3] is None and home[0][2] == profile["areas"]["allowed_postal_codes"]
-    two = cities.plan(profile, REG, ["grenoble", "atlantis", "lyon", "grenoble"])
-    assert [p[0] for p in two] == ["grenoble", "lyon"] and two[0][3] == REG["grenoble"]["sources"]
-    assert [p[0] for p in cities.plan(profile, REG, ["atlantis"])] == ["lyon"]
+def test_plan_follows_the_wanted_order_ignores_unknown_cities_and_falls_back_to_the_profiles_own_settings(profile):
+    none = cities.plan(profile, REG, None)
+    assert [p[0] for p in none] == ["default"] and none[0][3] is None and none[0][2] == profile["areas"]["allowed_postal_codes"]
+    two = cities.plan(profile, REG, ["grenoble", "atlantis", "alpha", "grenoble"])
+    assert [p[0] for p in two] == ["grenoble", "alpha"] and two[0][3] == REG["grenoble"]["sources"]
+    assert [p[0] for p in cities.plan(profile, REG, ["atlantis"])] == ["default"]
+    named = {**profile, "default_key": "home", "default_name": "Home"}
+    assert cities.plan(named, REG, None)[0][:2] == ("home", "Home")
 
 
 def test_each_city_is_fetched_with_its_own_options_and_listings_know_their_city(profile):
     p = only(profile, "bienici", "foncia")
-    p["sources"]["bienici"]["zone_ids"] = ["-lyon"]
-    p["sources"]["foncia"]["urls"] = ["https://x/lyon"]
-    p["areas"]["allowed_postal_codes"] = ["69003"]
     seen = {"bienici": [], "foncia": []}
 
     def fetcher(name):
@@ -39,17 +39,17 @@ def test_each_city_is_fetched_with_its_own_options_and_listings_know_their_city(
             return [make_listing(source=name, source_id=("g" if gre else "l") + name, postal_code="38000" if gre else "69003", rent_cc=500.0 if name == "bienici" else 600.0)]
         return f
     state = store.empty()
-    res = run(p, state, NOW, fetchers={n: fetcher(n) for n in seen}, cities=["lyon", "grenoble"], registry=REG)
-    assert seen == {"bienici": [["-lyon"], ["-80348"]], "foncia": [["https://x/lyon"], ["https://x/gre"]]}
-    assert {l["city"] for e in state["listings"].values() for l in [e["listing"]]} == {"lyon", "grenoble"}
+    res = run(p, state, NOW, fetchers={n: fetcher(n) for n in seen}, cities=["alpha", "grenoble"], registry=REG)
+    assert seen == {"bienici": [["-alpha"], ["-80348"]], "foncia": [["https://x/alpha"], ["https://x/gre"]]}
+    assert {l["city"] for e in state["listings"].values() for l in [e["listing"]]} == {"alpha", "grenoble"}
     assert res["report"]["bienici"] == {"status": "ok", "fetched": 2, "kept": 2}  # both cities' postcodes are allowed
-    assert [c["key"] for c in res["cities"]] == ["lyon", "grenoble"] and res["cities"][1]["postal_codes"] == ["38000", "38100"]
+    assert [c["key"] for c in res["cities"]] == ["alpha", "grenoble"] and res["cities"][1]["postal_codes"] == ["38000", "38100"]
 
 
 def test_a_source_without_a_verified_option_for_a_city_is_skipped_there_and_one_failing_city_keeps_the_others(profile):
     p = only(profile, "leboncoin")  # the registry entry has no leboncoin option for Grenoble
     calls = []
-    res = run(p, store.empty(), NOW, fetchers={"leboncoin": lambda prof: calls.append(1) or [make_listing()]}, cities=["lyon", "grenoble"], registry=REG)
+    res = run(p, store.empty(), NOW, fetchers={"leboncoin": lambda prof: calls.append(1) or [make_listing()]}, cities=["alpha", "grenoble"], registry=REG)
     assert len(calls) == 1 and res["report"]["leboncoin"]["status"] == "ok"
 
     p = only(profile, "bienici")
@@ -57,9 +57,9 @@ def test_a_source_without_a_verified_option_for_a_city_is_skipped_there_and_one_
         if "-80348" in str(prof["sources"]["bienici"]):
             raise Blocked("403")
         return [make_listing()]
-    ok = run(p, store.empty(), NOW, fetchers={"bienici": flaky}, sleep=lambda s: None, cities=["lyon", "grenoble"], registry=REG)
+    ok = run(p, store.empty(), NOW, fetchers={"bienici": flaky}, sleep=lambda s: None, cities=["alpha", "grenoble"], registry=REG)
     assert ok["report"]["bienici"]["status"] == "ok"
-    both = run(p, store.empty(), NOW, fetchers={"bienici": lambda prof: (_ for _ in ()).throw(Blocked("403"))}, sleep=lambda s: None, cities=["lyon", "grenoble"], registry=REG)
+    both = run(p, store.empty(), NOW, fetchers={"bienici": lambda prof: (_ for _ in ()).throw(Blocked("403"))}, sleep=lambda s: None, cities=["alpha", "grenoble"], registry=REG)
     assert both["report"]["bienici"]["status"] == "blocked"
 
 
@@ -254,3 +254,13 @@ def test_pap_place_matches_the_department_or_a_postal_code_in_brackets(monkeypat
         raise OSError("blocked")
     monkeypatch.setattr(cities, "_pap_suggestions", boom)
     assert cities.pap_place({"name": "Nanterre", "dept": "92", "postal_codes": ["92000"]}) is None
+
+
+def test_a_search_result_for_a_city_in_the_registry_uses_its_verified_entry(profile):
+    reg = {"alpha": {"name": "Alpha", "dept": "69", "lat": 45.0, "lng": 4.0, "postal_codes": ["69003"], "sources": {"foncia": {"urls": ["https://x/alpha"]}}}}
+    rec = {"key": "alpha-69", "name": "Alpha", "dept": "69", "postal_codes": ["69003"], "lat": 45.0, "lng": 4.0}
+    out = cities.plan(profile, reg, [rec], zones_for=lambda c: [], pap_for=lambda c: None, place_for=lambda c: None, commune_for=lambda c: None)
+    assert [p[0] for p in out] == ["alpha"] and out[0][3]["foncia"] == {"urls": ["https://x/alpha"]}
+    other = {**rec, "dept": "13"}  # the same name in another department is a different place
+    out = cities.plan(profile, reg, [other], zones_for=lambda c: [], pap_for=lambda c: None, place_for=lambda c: None, commune_for=lambda c: None)
+    assert [p[0] for p in out] == ["alpha-69"]

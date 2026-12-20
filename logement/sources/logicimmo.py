@@ -13,18 +13,18 @@ import re
 import time
 
 from ..errors import Blocked, DriftError
+from .. import districts
 from ..listing import Listing
 
 SLEEP = time.sleep
 BASE = "https://www.logic-immo.com/recherche-immo/location/appartement/"
 FETCHER = re.compile(r'__UFRN_FETCHER__"\]\s*=\s*JSON\.parse\((".*?")\)\s*;?\s*</script>', re.S)
-DISTRICT = re.compile(r"Lyon\s+(\d+)", re.I)
 CHALLENGE = ("geo.captcha-delivery.com",)
 
 
 def _district(city):
-    m = DISTRICT.match(city or "")
-    return f"Lyon {m.group(1)}{'er' if m.group(1) == '1' else 'e'}" if m else (city or None)
+    found = districts.parse(city)
+    return found[0] if found else (city or None)
 
 
 def parse_html(page_html, max_photos):

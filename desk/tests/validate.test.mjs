@@ -6,6 +6,8 @@ test("safeUrl accepts only https on the source hosts", () => {
   assert.equal(safeUrl("https://www.leboncoin.fr/ad/locations/1"), "https://www.leboncoin.fr/ad/locations/1");
   assert.equal(safeUrl("https://www.seloger.com/annonces/locations/appartement/nanterre-92/1.htm"), "https://www.seloger.com/annonces/locations/appartement/nanterre-92/1.htm");
   assert.equal(safeUrl("https://seloger.com.evil.test/x"), "");
+  assert.equal(safeUrl("https://www.avendrealouer.fr/location/x/1.html"), "https://www.avendrealouer.fr/location/x/1.html");
+  assert.equal(safeUrl("https://easylogement.fr/location/nanterre/1"), "https://easylogement.fr/location/nanterre/1");
   assert.equal(safeUrl("http://www.leboncoin.fr/x"), "");
   assert.equal(safeUrl("https://evil.example/x"), "");
   assert.equal(safeUrl("https://leboncoin.fr.evil.example/x"), "");

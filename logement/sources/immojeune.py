@@ -5,6 +5,7 @@ import urllib.error
 import urllib.request
 
 from ..errors import Blocked
+from .. import districts
 from ..listing import Listing
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
@@ -25,10 +26,8 @@ ROOMS = {"studio": 1, "t1": 1, "t1 bis": 1, "t2": 2, "t3": 3, "t4": 4}
 
 def _district(postal, city):
     city = city.strip()
-    m = re.match(r"Lyon\s+0?(\d)\b", city, re.I)
-    if m:
-        return f"Lyon {m.group(1)}{'er' if m.group(1) == '1' else 'e'}"
-    return city.title() or None
+    found = districts.parse(city)
+    return found[0] if found else city.title() or None
 
 
 def _num(s):
@@ -76,9 +75,10 @@ def parse_residence(page_html, url, max_photos, photos=()):
     name = (H1.search(t) or [None, "Residence"])[1].strip()
     geo = re.search(r"(\d{5})\s+([A-Za-zÀ-ÿ' -]+?)(?:[,<\n]|$)", re.sub(r"<[^>]+>", "\n", t[t.find("<h1"):t.find("<h1") + 3000]))
     postal, city = (geo.group(1), geo.group(2)) if geo else (None, "")
-    lyon = re.search(r"lyon-0?(\d)-69", url)
-    district = f"Lyon {lyon.group(1)}{'er' if lyon.group(1) == '1' else 'e'}" if lyon else (city.strip().title() or None)
-    postal = postal or (f"6900{lyon.group(1)}" if lyon else None)
+    m = re.search(rf"({districts.NAMES})-0?(\d{{1,2}})-\d{{2}}", url)
+    found = districts.of(m.group(1), m.group(2)) if m else None
+    district = found[0] if found else (city.strip().title() or None)
+    postal = postal or (found[1] if found else None)
     text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", t, flags=re.S)))
     furnished = False if re.search(r"non[ -]meubl", text, re.I) else (True if re.search(r"meubl", text, re.I) else None)
     photos = list(photos)[:max_photos]
