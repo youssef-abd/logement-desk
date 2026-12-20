@@ -2,6 +2,7 @@
 per-source options that were verified to return listings there. Lyon is the profile's own hand-tuned setup and needs no entry."""
 import json
 import os
+import re
 import unicodedata
 import urllib.parse
 import urllib.request
@@ -53,16 +54,38 @@ def options_for(c, zones=(), pap_id=None, place_id=None, commune=None):
     return out
 
 
-def pap_place(c):
-    """PAP's place code for the city (its own search suggestion service); None when it cannot be found."""
+def _pap_suggestions(name):
+    """PAP's place suggestions for a name. PAP sits behind Cloudflare: a plain request is refused (403), so the stealth browser the PAP source already uses is the fallback."""
+    url = "https://www.pap.fr/json/ac-geo?q=" + urllib.parse.quote(name)
     try:
-        req = urllib.request.Request("https://www.pap.fr/json/ac-geo?q=" + urllib.parse.quote(c["name"]), headers={"User-Agent": "Mozilla/5.0 logement-run", "X-Requested-With": "XMLHttpRequest"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 logement-run", "X-Requested-With": "XMLHttpRequest"})
         with urllib.request.urlopen(req, timeout=15) as r:
-            found = json.load(r)
+            return json.load(r)
+    except Exception:
+        pass
+    from scrapling.fetchers import StealthySession
+
+    with StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=90000) as sess:
+        page = sess.fetch(url)
+        raw = getattr(page, "html_content", None)
+        text = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else str(raw if raw is not None else page.body)
+    m = re.search(r"\[.*\]", text, re.S)
+    return json.loads(m.group(0)) if m else []
+
+
+def pap_place(c):
+    """PAP's place code for the city (its own search suggestion service); None when it cannot be found.
+    A suggestion is the city when its name matches and its bracket holds the department ("Angers (49)") or one of the city's postal codes ("Nanterre (92000)")."""
+    try:
+        found = _pap_suggestions(c["name"])
     except Exception:
         return None
-    want = f"{slug(c['name'])} ({c['dept']})"
-    return next((x["id"] for x in found if isinstance(x, dict) and slug(str(x.get("name", ""))).replace("-", " ") == slug(want).replace("-", " ") and isinstance(x.get("id"), int)), None)
+    ok_brackets = {str(c.get("dept", ""))} | {str(p) for p in c.get("postal_codes") or []}
+    for x in found if isinstance(found, list) else []:
+        m = re.match(r"^(.*?)\s*\(([^)]+)\)\s*$", str(x.get("name", ""))) if isinstance(x, dict) else None
+        if m and isinstance(x.get("id"), int) and slug(m.group(1)) == slug(c["name"]) and m.group(2) in ok_brackets:
+            return x["id"]
+    return None
 
 
 def seloger_place(c):

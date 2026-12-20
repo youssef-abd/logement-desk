@@ -240,3 +240,17 @@ def test_the_commune_lookup_runs_only_when_avendrealouer_is_on(profile):
     assert "avendrealouer" not in run_plan() and looked == []
     profile["sources"]["avendrealouer"] = {"enabled": True}
     assert run_plan()["avendrealouer"]["urls"] == ["https://www.avendrealouer.fr/location/maine-et-loire/angers/loc-4-49007"] and looked == ["Angers"]
+
+
+def test_pap_place_matches_the_department_or_a_postal_code_in_brackets(monkeypatch):
+    monkeypatch.setattr(cities, "_pap_suggestions", lambda name: [{"id": 1, "name": "Nanterre (92000)"}, {"id": 2, "name": "Nanterre (99)"}])
+    assert cities.pap_place({"name": "Nanterre", "dept": "92", "postal_codes": ["92000"]}) == 1
+    monkeypatch.setattr(cities, "_pap_suggestions", lambda name: [{"id": 7, "name": "Angers (49)"}, {"id": 8, "name": "Angers (49100)"}])
+    assert cities.pap_place({"name": "Angers", "dept": "49", "postal_codes": ["49000", "49100"]}) == 7
+    monkeypatch.setattr(cities, "_pap_suggestions", lambda name: [{"id": 3, "name": "Nanterre (12000)"}, {"id": 4, "name": "Saint-Nanterre (92)"}])
+    assert cities.pap_place({"name": "Nanterre", "dept": "92", "postal_codes": ["92000"]}) is None  # wrong place, other city: no guess
+
+    def boom(name):
+        raise OSError("blocked")
+    monkeypatch.setattr(cities, "_pap_suggestions", boom)
+    assert cities.pap_place({"name": "Nanterre", "dept": "92", "postal_codes": ["92000"]}) is None
