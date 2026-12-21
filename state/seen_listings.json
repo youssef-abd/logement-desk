@@ -43,7 +43,7 @@
    "last_success": "2026-12-21T12:15:00+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-21T12:20:54+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-21T12:15:00+00:00"
   },
   "seloger": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-21T12:20:54+00:00",
    "last_error": "blocked",
@@ -64556,7 +64556,7 @@
    "checked": "2026-12-21T10:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T09:50:24+00:00",
-   "last_seen": "2026-12-21T09:50:24+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
    "listing": {
     "charges": 105,
     "city": "lyon",
@@ -99659,7 +99659,7 @@
    "checked": "2026-12-21T10:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T09:50:24+00:00",
-   "last_seen": "2026-12-21T09:50:24+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
    "listing": {
     "charges": 18,
     "city": "lyon",
@@ -99702,7 +99702,7 @@
    "checked": "2026-12-21T10:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T09:50:24+00:00",
-   "last_seen": "2026-12-21T09:50:24+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
    "listing": {
     "charges": 16,
     "city": "lyon",
@@ -127669,7 +127669,7 @@
    "checked": "2026-12-21T10:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T09:50:24+00:00",
-   "last_seen": "2026-12-21T09:50:24+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -129303,7 +129303,7 @@
    "checked": "2026-12-21T01:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T00:10:21+00:00",
-   "last_seen": "2026-12-21T09:50:24+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141247,7 +141247,7 @@
    "checked": "2026-12-21T05:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-14T03:30:19+00:00",
-   "last_seen": "2026-12-21T09:50:24+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -143475,6 +143475,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:jwi3lc": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T12:50:28+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 83 m². Disponible dès 2027-01-07",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-6bcf7e0dd84fed6369fa925fe06572c4/6689589/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 627,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "jwi3lc",
+    "surface_m2": 83,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 83 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/jwi3lc"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:jyh5h9": {
    "also": [],
@@ -157830,7 +157868,7 @@
    "checked": "2026-12-21T01:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T00:10:19+00:00",
-   "last_seen": "2026-12-21T09:50:24+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -203742,7 +203780,7 @@
    "also": [],
    "dup_of": "bienici:ag380516-561156659",
    "first_seen": "2026-12-01T11:00:42+00:00",
-   "last_seen": "2026-12-21T09:50:24+00:00",
+   "last_seen": "2026-12-21T12:50:28+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
