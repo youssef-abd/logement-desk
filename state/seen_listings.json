@@ -43,7 +43,7 @@
    "last_success": "2026-12-21T00:00:55+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 10,
+   "blocked_runs": 11,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-20T22:50:22+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-21T00:00:55+00:00"
   },
   "seloger": {
-   "blocked_runs": 10,
+   "blocked_runs": 11,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-20T22:50:22+00:00",
    "last_error": "blocked",
@@ -87854,7 +87854,9 @@
    "status": "active"
   },
   "bienici:immo-facile-59721996": {
-   "also": [],
+   "also": [
+    "paruvendu:1298836828"
+   ],
    "checked": "2026-12-20T14:01:07+00:00",
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
@@ -125224,7 +125226,7 @@
    "checked": "2026-12-07T19:01:36+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T00:10:19+00:00",
-   "last_seen": "2026-12-07T13:00:42+00:00",
+   "last_seen": "2026-12-21T00:40:24+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -125254,7 +125256,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/30wjab"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:31nm33": {
    "also": [],
@@ -152267,7 +152269,7 @@
    "checked": "2026-12-07T19:01:36+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T00:10:19+00:00",
-   "last_seen": "2026-12-07T13:00:42+00:00",
+   "last_seen": "2026-12-21T00:40:24+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -152298,7 +152300,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/waldty"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:wamrgy": {
    "also": [],
@@ -213351,6 +213353,47 @@
    "notified": true,
    "status": "active"
   },
+  "paruvendu:1298836625": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T00:40:24+00:00",
+   "last_seen": "2026-12-21T00:40:24+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 6 775 € CC* Appartement 43 m 2 Lyon 9 2 pièces DPE : E 250 kWh/m².an 70 kg CO 2 /m².an Lyon 9e, appartement atypique en duplex de 43 m2 à louer. Cuisine ouverte sur séjour, salle de bain, chambre mansardée. Petite terrasse, rénovation soignée, quartier calme avec stationnement gratuit. Box garage disponible en sus. 123loger.com 500 annonces 19/12/2026 Voir Contacter",
+    "district": "Lyon 9e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/a0/f9/L2MtNmIyNjFkYTc2ZDNlZmMyMDJkMGUzMzViLTVkZDIzNzQ3M2JlYWIzOGQzMzM0YzJlM2FhNjZjMzM3NjJlNTM5YmI0MzE2MmQzNWZiMmJiZjY1NDhkYWJlOGIuanBnPzIwMjYxMjE5MTEyMTQ0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/62/24/L2MtNmIyNjFkYTc2ZDNlZmMyMDJkMGUzMzViLTI4YWNkZWExYTQyYmY4MmFjNGMyNTY4ZjBhYTM0Y2NhYWU1Njk1ODJiNzBmNDY5MTgzZjc0MmE2OTUzOTRkMDUuanBnPzIwMjYxMjE5MTEyMTQ0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/90/ea/L2MtNmIyNjFkYTc2ZDNlZmMyMDJkMGUzMzViLTI1ZTQzYjY5Yjg4MzJkYjYzYTEyMTFlNWI3MjRiZDVjMjBkZGE5ZWY4MDNmYzVhMDBjYmIxMzMxM2NmZTMzZjkuanBnPzIwMjYxMjE5MTEyMTQ0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/ec/86/L2MtNmIyNjFkYTc2ZDNlZmMyMDJkMGUzMzViLTA0YWFjOWVlOWNhNzQzOTA1NGNkMjg4MWZhNDFiZGIwNzc0MGQ5YmFlODY0NThmMzI3YWIwMDY1MmFkMDI3NWIuanBnPzIwMjYxMjE5MTEyMTQ0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/72/ba/L2MtNmIyNjFkYTc2ZDNlZmMyMDJkMGUzMzViLTYwMjY0NTJlMWI2NTlhYzFmYmFkNzA0Y2EyNzVkZDU0MGQxOWEyNTE5NTk5NDhjZTE4YWJkNmEzNDg0NDhkYWIuanBnPzIwMjYxMjE5MTEyMTQ0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/ef/06/L2MtNmIyNjFkYTc2ZDNlZmMyMDJkMGUzMzViLTllZGVmZmEyNDI5OTNhOGUyYTNlNjNiYmQ3ZWJkY2E2MzViYjE2MzUwNGI3ZGM4YTY0NjBjMzgxOWI3ZTgxZDQuanBnPzIwMjYxMjE5MTEyMTQ0_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-19",
+    "rent_cc": 775,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298836625",
+    "surface_m2": 43.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 43 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298836625A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "paruvendu:1298836718": {
    "also": [],
    "checked": "2026-12-20T15:00:47+00:00",
@@ -213392,6 +213435,56 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298836718A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298836810": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T00:40:24+00:00",
+   "last_seen": "2026-12-21T00:40:24+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "3 690 € CC* Appartement 40 m 2 Lyon 8 2 pièces DPE : F 330 kWh/m².an 100 kg CO 2 /m².an Lyon 8e, appartement T2 de 40m2 à louer. Situé au 2ème étage, lumineux, il comprend un séjour, une cuisine indépendante, une chambre et une salle de bain. Proche des transports Tram T6, T2 et T4, colocations possibles. 123loger.com 500 annonces 19/12/2026 Voir Contacter",
+    "district": "Lyon 8e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/ef/11/L2MtNmIyNjFlYjYwOTE5OWVkMmQxMGM3OGYxLTA3N2M4NWU4OGI4NjdhZjE4ZjM5OGM4MjdhZWZjZGM0OTMxZDIzMjBhMGFlYmUxODZmYzFiY2NjYTkxNTI3YTguanBnPzIwMjYxMjE5MTEyMTQ5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/64/08/L2MtNmIyNjFlYjYwOTE5OWVkMmQxMGM3OGYxLTlmYjY1NTc2YWMyZGU1YjM4YzQ2N2IyMWU5OWNkODg2N2ZmYzljNjJhOTMyNjBhNDYyNWRmODM1NDMxNjczMGYuanBnPzIwMjYxMjE5MTEyMTQ5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/6d/5f/L2MtNmIyNjFlYjYwOTE5OWVkMmQxMGM3OGYxLWMzOWRiNThmNjNhNTIzNzE3MGE3ZWI0ZGVlZmVjZjhmYjBmODY5YjVjOTIwM2Y4NWJlMzMyNjBhNDc0ODgzMWYuanBnPzIwMjYxMjE5MTEyMTQ5_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-19",
+    "rent_cc": 690,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298836810",
+    "surface_m2": 40.0,
+    "tags": [
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement - 2 pièce(s) - 40 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298836810A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298836828": {
+   "also": [],
+   "dup_of": "bienici:immo-facile-59721996",
+   "first_seen": "2026-12-21T00:40:24+00:00",
+   "last_seen": "2026-12-21T00:40:24+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "paruvendu:1298842707": {
@@ -213682,6 +213775,40 @@
    "last_seen": "2026-12-21T00:00:55+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1298867544": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T00:40:24+00:00",
+   "last_seen": "2026-12-21T00:40:24+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "495 € CC* Appartement 32 m 2 Lyon 5 2 pièces grande baie vitrée plein sud : canapé, fauteuil design, table ronde avec 4 chaises, TV, éclairage par spots Accès direct à une terrasse en rez-de-jardin, sur un espace vert commun au calme Cuisine séparée, entièrement équipée : plaque induction, four, hotte inox, lave-vaisselle, grand réfrigérateur-congélateur, micro-ondes, vaisselle et ustensiles fournis Chambre parentale : lit de qualité hôtellerie de luxe, tête de lit capitonnée, chevets, grand mir",
+    "district": "Lyon 5e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": true,
+    "photos": [],
+    "postal_code": "69005",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-19",
+    "rent_cc": 495,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298867544",
+    "surface_m2": 32.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 32 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298867544A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "paruvendu:1298867942": {
