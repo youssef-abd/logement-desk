@@ -43,9 +43,9 @@
    "last_success": "2026-12-21T15:20:53+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-21T15:00:44+00:00",
+   "cooldown_until": "2026-12-21T18:10:28+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-19T20:51:57+00:00"
   },
@@ -71,9 +71,9 @@
    "last_success": "2026-12-21T15:20:53+00:00"
   },
   "seloger": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-21T15:00:44+00:00",
+   "cooldown_until": "2026-12-21T18:10:28+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-19T20:54:57+00:00"
   },
@@ -27324,6 +27324,43 @@
    "notified": false,
    "status": "active"
   },
+  "bienici:ag692498-568645772": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T17:50:28+00:00",
+   "last_seen": "2026-12-21T17:50:28+00:00",
+   "listing": {
+    "charges": 18,
+    "city": "lyon",
+    "description": "Secteur Grange Blanche, à proximité de l'école Rockefeller, métro D et Tram T2, résidence étudiante \"Les Studios d'Arsonval\", studio de 17.56m² à louer au rez de chaussée, séjour avec kitchenette équipée (frigidaire, plaques électriques), salle d'eau, placard, chauffage individuel électrique, disponible le 03/01/27. Zone soumise à encadrement des loyers : Loyer de base : 406.05 €. Loyer de référence majoré (loyer de base à ne pas dépasser) : 409,15 €.\nLes informations sur les risques auxquels ce",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "studio",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag692498-568645772_photos.ubiflow.net_692498_568645772_photos_1.jpg_INSOON_EB_5512801818_20261221164936",
+     "https://file.bienici.com/photo/ag692498-568645772_photos.ubiflow.net_692498_568645772_photos_2.jpg_INSOON_EB_5512801818_20261221164936",
+     "https://file.bienici.com/photo/ag692498-568645772_photos.ubiflow.net_692498_568645772_photos_3.jpg_INSOON_EB_5512801818_20261221164936",
+     "https://file.bienici.com/photo/ag692498-568645772_photos.ubiflow.net_692498_568645772_photos_4.jpg_INSOON_EB_5512801818_20261221164936"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "IMMO DE FRANCE - AGENCE LYON CENTRE",
+    "published_at": "2026-12-21T16:45:58.441Z",
+    "rent_cc": 424.05,
+    "rooms": 1,
+    "source": "bienici",
+    "source_id": "ag692498-568645772",
+    "surface_m2": 17,
+    "tags": [],
+    "title": "STUDIO LYON 8",
+    "url": "https://www.bienici.com/annonce/ag692498-568645772"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:ag692957-533443610": {
    "also": [],
    "dup_of": null,
@@ -41694,7 +41731,7 @@
    "checked": "2026-12-21T05:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-21T11:01:00+00:00",
+   "last_seen": "2026-12-21T17:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -127363,7 +127400,7 @@
    "checked": "2026-12-21T04:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-21T14:40:44+00:00",
+   "last_seen": "2026-12-21T17:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -135899,7 +135936,7 @@
    "checked": "2026-12-08T11:01:09+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T17:30:24+00:00",
-   "last_seen": "2026-12-08T00:00:40+00:00",
+   "last_seen": "2026-12-21T17:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -135930,7 +135967,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/afinnx"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:aj8dpw": {
    "also": [],
@@ -145396,7 +145433,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T14:50:25+00:00",
-   "last_seen": "2026-12-21T14:50:25+00:00",
+   "last_seen": "2026-12-21T17:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -147300,7 +147337,7 @@
    "checked": "2026-12-20T21:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-20T20:13:20+00:00",
-   "last_seen": "2026-12-21T14:40:44+00:00",
+   "last_seen": "2026-12-21T17:50:28+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -157376,6 +157413,42 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:xaa88e": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T17:50:28+00:00",
+   "last_seen": "2026-12-21T17:50:28+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 5 pièces de 75 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-f91ff2fd43d446d7317c806766b68849/5933051/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 726,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "xaa88e",
+    "surface_m2": 75,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 5 pièces de 75 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/xaa88e"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:xbuutp": {
    "also": [],
