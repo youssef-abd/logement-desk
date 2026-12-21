@@ -43,7 +43,7 @@
    "last_success": "2026-12-21T12:15:00+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-21T12:20:54+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-21T12:15:00+00:00"
   },
   "seloger": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-21T12:20:54+00:00",
    "last_error": "blocked",
@@ -126456,7 +126456,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/1qlqpz"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:1ro2om": {
    "also": [],
@@ -132560,7 +132560,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/88asqf"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:88rqh8": {
    "also": [],
@@ -134317,7 +134317,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/9wb2aa"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:9x6las": {
    "also": [],
@@ -136108,7 +136108,7 @@
    "checked": "2026-12-21T05:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-14T12:50:22+00:00",
-   "last_seen": "2026-12-21T09:40:23+00:00",
+   "last_seen": "2026-12-21T12:40:28+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -145147,7 +145147,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/lha3n8"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:liflxe": {
    "also": [],
@@ -216220,7 +216220,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298836625A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298836718": {
    "also": [],
@@ -216305,7 +216305,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298836810A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298836828": {
    "also": [],
@@ -216639,7 +216639,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298867544A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298867942": {
    "also": [],
@@ -217543,6 +217543,133 @@
     ],
     "title": "Appartement - 1 pièce(s) - 18 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298921444A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298924360": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T12:40:28+00:00",
+   "last_seen": "2026-12-21T12:40:28+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 3 601 € CC* Appartement 27 m 2 Villeurbanne (69) 1 pièce 1 chambre DPE : C 180 kWh/m².an 11 kg CO 2 /m².an Appartement de 27m2 à louer sur villeurbanne. appartement t1 de particulier à louer sur villeurbanne. disponible immédiatement pour cette location non meublé de 27 m² proposé à 601 € mensuel charges comprises. disponible immédiatement avantages... LOCService 800 annonces 21/12/2026 21/12/2026 Voir Contacter Recevez les nouvelles annonces dès leur publication",
+    "district": "Lyon",
+    "flags": [
+     "available_now",
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/42/bf/LzU2MjA4Ni81Njg1Mzk2MjYvcGhvdG9zLzEuanBnPzIwMjYxMjIxMTMzOTU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/1d/b5/LzU2MjA4Ni81Njg1Mzk2MjYvcGhvdG9zLzIuanBnPzIwMjYxMjIxMTMzOTU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/6c/ac/LzU2MjA4Ni81Njg1Mzk2MjYvcGhvdG9zLzMuanBnPzIwMjYxMjIxMTMzOTU2_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "LOCService",
+    "published_at": "2026-12-21",
+    "rent_cc": 601,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298924360",
+    "surface_m2": 27.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement - 1 pièce(s) - 27 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298924360A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298924367": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T12:40:28+00:00",
+   "last_seen": "2026-12-21T12:40:28+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 6 950 € CC* Appartement 65 m 2 Vénissieux (69) 4 pièces 3 chambres DPE : D 250 kWh/m².an 50 kg CO 2 /m².an À Vénissieux, appartement T4 meublé de 65 m², disponible immédiatement. Il dispose d'une cuisine équipée, d'un grand séjour, et d'un jardin. Toilettes indépendantes, cave, stationnement possible et proximité avec les transports et commerces. LOCService 800 annonces 21/12/2026 21/12/2026 Voir Contacter Recevez les nouvelles annonces dès leur publication",
+    "district": "Lyon",
+    "flags": [
+     "available_now",
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/d6/4e/LzU2MjA4Ni81Njg1NDM1NzcvcGhvdG9zLzEuanBnPzIwMjYxMjIxMTM0MDMz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/d5/4d/LzU2MjA4Ni81Njg1NDM1NzcvcGhvdG9zLzIuanBnPzIwMjYxMjIxMTM0MDMz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/2c/8d/LzU2MjA4Ni81Njg1NDM1NzcvcGhvdG9zLzMuanBnPzIwMjYxMjIxMTM0MDMz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/a8/e4/LzU2MjA4Ni81Njg1NDM1NzcvcGhvdG9zLzQuanBnPzIwMjYxMjIxMTM0MDMz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/eb/51/LzU2MjA4Ni81Njg1NDM1NzcvcGhvdG9zLzUuanBnPzIwMjYxMjIxMTM0MDMz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/0c/e8/LzU2MjA4Ni81Njg1NDM1NzcvcGhvdG9zLzYuanBnPzIwMjYxMjIxMTM0MDMz_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69200",
+    "poster": "agence",
+    "poster_name": "LOCService",
+    "published_at": "2026-12-21",
+    "rent_cc": 950,
+    "rooms": 4,
+    "source": "paruvendu",
+    "source_id": "1298924367",
+    "surface_m2": 65.0,
+    "tags": [],
+    "title": "Appartement - 4 pièce(s) - 65 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298924367A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298924389": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T12:40:28+00:00",
+   "last_seen": "2026-12-21T12:40:28+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 5 610 € CC* Appartement 30 m 2 Écully (69) 1 pièce 1 chambre DPE : C 180 kWh/m².an 11 kg CO 2 /m².an Studio de 30m2 à louer sur Écully. Écully, à louer studio de 30 m² avec 1 pièce location de particulier 610 €. disponible immédiatementce logement est réservé aux étudiants. avantages du logement : - stationnement possible - cuisine équipée... LOCService 800 annonces 21/12/2026 21/12/2026 Voir Contacter",
+    "district": "Lyon",
+    "flags": [
+     "available_now",
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/97/c9/LzU2MjA4Ni81Njg1Mzk1NjMvcGhvdG9zLzEuanBnPzIwMjYxMjIxMTMzOTU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/e5/69/LzU2MjA4Ni81Njg1Mzk1NjMvcGhvdG9zLzIuanBnPzIwMjYxMjIxMTMzOTU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/f5/20/LzU2MjA4Ni81Njg1Mzk1NjMvcGhvdG9zLzMuanBnPzIwMjYxMjIxMTMzOTU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/4d/39/LzU2MjA4Ni81Njg1Mzk1NjMvcGhvdG9zLzQuanBnPzIwMjYxMjIxMTMzOTU2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/32/af/LzU2MjA4Ni81Njg1Mzk1NjMvcGhvdG9zLzUuanBnPzIwMjYxMjIxMTMzOTU2_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69130",
+    "poster": "agence",
+    "poster_name": "LOCService",
+    "published_at": "2026-12-21",
+    "rent_cc": 610,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298924389",
+    "surface_m2": 30.0,
+    "tags": [
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement - 1 pièce(s) - 30 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298924389A1KILHAP000"
    },
    "notified": false,
    "status": "active"
