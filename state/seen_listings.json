@@ -43,7 +43,7 @@
    "last_success": "2026-12-21T03:01:44+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-21T03:21:44+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-21T03:01:44+00:00"
   },
   "seloger": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-21T03:21:44+00:00",
    "last_error": "blocked",
@@ -135720,6 +135720,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:dx45b5": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-21T04:20:22+00:00",
+   "last_seen": "2026-12-21T04:20:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 3 pièces de 80 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-cfc16ec790e8dbb86fe82af4144d2649/6679526/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 620,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "dx45b5",
+    "surface_m2": 80,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 3 pièces de 80 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/dx45b5"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:dzikko": {
    "also": [],
