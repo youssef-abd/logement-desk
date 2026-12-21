@@ -200,3 +200,11 @@ def test_a_source_with_no_address_in_any_wanted_city_is_skipped_not_failing(prof
     assert res["report"]["leboncoin"] == {"status": "n/a"}
     assert res["newly_failing"] == [] and res["failing"] == [] and res["run_failed"] is False
     assert state["health"].get("leboncoin", {}).get("consecutive_failures", 0) == 0
+
+
+def test_strict_counts_only_sources_a_cloud_runner_should_answer():
+    from logement.run import strict_failures
+    report = {"bienici": {"status": "ok"}, "pap": {"status": "skipped"}, "leboncoin": {"status": "blocked"}, "seloger": {"status": "blocked"},
+              "foncia": {"status": "blocked"}, "paruvendu": {"status": "error"}, "immojeune": {"status": "cooldown"}, "x": {"status": "n/a"}}
+    assert strict_failures(report) == ["foncia", "immojeune", "paruvendu"]
+    assert strict_failures({"bienici": {"status": "ok"}, "pap": {"status": "skipped"}}) == []

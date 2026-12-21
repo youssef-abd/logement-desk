@@ -164,6 +164,16 @@ HINTS = {"seloger": "SeLoger is blocked (its cookie expired). On your PC: desk >
 SILENT = {"leboncoin"}
 
 
+# Sources a cloud runner cannot reach without the owner's PC (their cookie is earned by a real Chrome there): the weekly check cannot judge them,
+# and the normal run already pings when SeLoger's cookie expires.
+PC_ONLY = SILENT | {"seloger", "logicimmo", "easylogement"}
+
+
+def strict_failures(report):
+    """The sources a --strict check counts as broken: asked and not answered. Skipped (deep-only), n/a and PC-only sources do not count."""
+    return sorted(n for n, r in report.items() if r["status"] in ("blocked", "error", "cooldown") and n not in PC_ONLY)
+
+
 def alert_text(names):
     """The ntfy text for sources that just started failing, or None when nothing is worth a ping."""
     names = [n for n in names if n not in SILENT]
@@ -186,7 +196,7 @@ def notify(topic, text, click=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="logement.run")
     ap.add_argument("--check", action="store_true", help="dry run: write nothing")
-    ap.add_argument("--strict", action="store_true", help="exit 1 if any enabled source did not answer ok")
+    ap.add_argument("--strict", action="store_true", help="exit 1 if a source that should answer from a cloud runner did not")
     ap.add_argument("--show", action="store_true", help="print the new listings (local use only: Actions logs are public)")
     ap.add_argument("--deep", action="store_true", help="deep sweep: all result pages")
     ap.add_argument("--profile")
@@ -223,7 +233,8 @@ def main(argv=None):
             notify(topic, text, click=os.environ.get("DESK_URL") or None)
     if res["run_failed"]:
         return 1
-    if a.strict and any(r["status"] != "ok" for r in res["report"].values()):
+    if a.strict and strict_failures(res["report"]):
+        print("strict check: broken source(s): " + ", ".join(strict_failures(res["report"])))
         return 1
     return 0
 

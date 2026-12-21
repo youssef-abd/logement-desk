@@ -16,6 +16,8 @@ jobs:
     env:
       PROFILE_JSON: ${{ secrets.PROFILE_JSON }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      DESK_URL: ${{ secrets.DESK_URL }}  # the same cities and the Foncia relay as the real run
+      PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
       PYTHONUTF8: "1"
     steps:
       - uses: actions/checkout@v4
