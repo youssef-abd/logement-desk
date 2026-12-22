@@ -43,7 +43,7 @@
    "last_success": "2026-12-22T03:40:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T03:10:26+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-22T03:40:23+00:00"
   },
   "seloger": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T03:10:26+00:00",
    "last_error": "blocked",
@@ -136410,7 +136410,7 @@
    "checked": "2026-12-21T01:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T04:50:18+00:00",
-   "last_seen": "2026-12-21T15:20:53+00:00",
+   "last_seen": "2026-12-22T05:20:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -136442,7 +136442,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/9wb2aa"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:9x6las": {
    "also": [],
@@ -157320,6 +157320,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:vs8bgc": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T05:20:53+00:00",
+   "last_seen": "2026-12-22T05:20:53+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 100 m². Disponible dès 2027-01-16",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-d8714a0741631aa534d2e4faeec1868e/6685462/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 590,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "vs8bgc",
+    "surface_m2": 100,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 100 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/vs8bgc"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:vt07nm": {
    "also": [],
