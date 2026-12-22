@@ -43,9 +43,9 @@
    "last_success": "2026-12-22T12:50:25+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-22T12:10:26+00:00",
+   "cooldown_until": "2026-12-22T15:10:25+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-19T20:51:57+00:00"
   },
@@ -71,9 +71,9 @@
    "last_success": "2026-12-22T12:50:25+00:00"
   },
   "seloger": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-22T12:10:26+00:00",
+   "cooldown_until": "2026-12-22T15:10:25+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-19T20:54:57+00:00"
   },
@@ -145408,6 +145408,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:ioo9kf": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T14:50:25+00:00",
+   "last_seen": "2026-12-22T14:50:25+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 65 m². Disponible dès 2027-01-14",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-cfca4f656075b5603b07b9666564aa3c/6683536/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 645,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "ioo9kf",
+    "surface_m2": 65,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 65 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/ioo9kf"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:ipcn3p": {
    "also": [],
