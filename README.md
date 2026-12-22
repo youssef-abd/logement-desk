@@ -4,16 +4,7 @@ Personal furnished-housing search for Lyon (and other French cities), built like
 a Cloudflare Worker cron dispatches a GitHub Actions scrape, which saves state to the repo and
 publishes to a small desk app.
 
-```
-cron-worker (Cloudflare Worker, every 10 min)
-      │  dispatches workflow_dispatch
-      ▼
-run.yml (GitHub Actions) ── python -m logement.run ── logement/sources/*.py
-      │  commits state/seen_listings.json
-      ▼
-scripts/save_state.sh  ── publishes payload + web push ──▶  desk (Cloudflare Pages)
-                                                              https://logement-3168d2.pages.dev
-```
+![Logement desk architecture](docs/diagrams/architecture.svg)
 
 ## Layout
 
