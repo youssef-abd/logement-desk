@@ -43,7 +43,7 @@
    "last_success": "2026-12-21T21:30:27+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T00:10:23+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-21T21:30:27+00:00"
   },
   "seloger": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T00:10:23+00:00",
    "last_error": "blocked",
@@ -27596,13 +27596,13 @@
     "url": "https://www.bienici.com/annonce/ag692498-568003367"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag692498-568645772": {
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T17:50:28+00:00",
-   "last_seen": "2026-12-21T21:20:47+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": 18,
     "city": "lyon",
@@ -42171,7 +42171,7 @@
    "checked": "2026-12-21T05:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-21T21:20:47+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -72342,7 +72342,7 @@
     "url": "https://www.bienici.com/annonce/hektor-lesadresses_01-4127"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:hektor-limmon-1936": {
    "also": [],
@@ -106562,7 +106562,7 @@
     "url": "https://www.bienici.com/annonce/netty-company56058ckb-appt-2250"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:netty-company56058ckb-appt-5344": {
    "also": [],
@@ -112719,7 +112719,7 @@
     "url": "https://www.immojeune.com/colocation/nanterre-92/chambre-dans-une-colocation-de-80m-a-nanterre_3140373.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:3140380": {
    "also": [
@@ -124858,6 +124858,129 @@
    "notified": false,
    "status": "stale"
   },
+  "immojeune:4090491": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T00:21:07+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293115eba8d555760d8d8c-0c1eb2f431a42a2fd98309daff83f92dd88f6d1eab656b53be5829b4b7301e7d.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293115eba8d555760d8d8c-4767c408d4b6b0d2c21095973420a22dc28989acc0c2fc502794c451fe872170.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293115eba8d555760d8d8c-42c89fa5acf4408ea5d16177b082e0f1a533166f700b18ff31f8822167fe57a0.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293115eba8d555760d8d8c-04d46a6d1dbac77900aaa9997a64636666b9ac48fbc1ede82d600c18a4420971.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293115eba8d555760d8d8c-7592bf96ddcb745eade07c9a73fbab8d46053cdb9ff5636b8ec91b15ee805f83.jpg"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 520.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "4090491",
+    "surface_m2": 79.0,
+    "tags": [
+     "colocation",
+     "furnished?"
+    ],
+    "title": "Chambre colocation rénovée - Secteur Pa...",
+    "url": "https://www.immojeune.com/colocation/lyon-08-69/chambre-colocation-renovee-secteur-paul-santy_4090491.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "immojeune:4090509": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T00:21:07+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 9e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293128eba8d555760d8d96-a0fec6c4309fd9c212e5bc96f3a081ef75772f83fdf9de9ebddb240b74f70abf.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293128eba8d555760d8d96-6712252796d1373a5a937805bfcc558f530b2e15f4ab400c87ffdc3fb5fe95cd.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293128eba8d555760d8d96-aba723d65898ce589fe2adebf92b4580c0a04800a5e471505efbc05f7d20cfff.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293128eba8d555760d8d96-14c012799b6f8c0eddee409c826fc9d89aafd86586aea7f624432adff42ab9b9.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b293128eba8d555760d8d96-ddfe32106ab4b6002503068ade8d10ffb9056f13285c0330d41e75064e1728a9.jpg"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 469.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "4090509",
+    "surface_m2": 86.0,
+    "tags": [
+     "colocation",
+     "furnished?"
+    ],
+    "title": "Colocation rénové à neuf - Proximité ga...",
+    "url": "https://www.immojeune.com/colocation/lyon-09-69/colocation-renove-a-neuf-proximite-gare-de-vaise_4090509.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "immojeune:4090510": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T00:21:07+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 6e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b29312a72aa5aef33051a53-5c7faada189bd5926bee2d7b1fdedbe664acbf118f00cb57665e8e89f998b276.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b29312a72aa5aef33051a53-93bb93c12df98688afc8949b7abc759022bf00c79a1d6af646b75ef46ceeb3f9.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b29312a72aa5aef33051a53-f1f0a88e42912594b6b7d774a2ef7ac88d59152300b5aaabc8d5e26bc6a0f2fd.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b29312a72aa5aef33051a53-35074b24b50f70c66a94b8282a838173e7cc56ac889bd0c9681f43181e649e25.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b29312a72aa5aef33051a53-1d1eb805f43efe5d092b9ca4b754076e097165be9b15d08265208b1368a4084f.jpg"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 580.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "4090510",
+    "surface_m2": 43.0,
+    "tags": [
+     "colocation",
+     "furnished?"
+    ],
+    "title": "Chambre en coloc Lyon 6",
+    "url": "https://www.immojeune.com/colocation/lyon-06-69/chambre-en-coloc-lyon-6_4090510.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "immojeune:u1470872": {
    "also": [],
    "dup_of": "bienici:ag752861-426261598",
@@ -128126,7 +128249,7 @@
    "checked": "2026-12-21T04:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-21T21:20:47+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -135703,7 +135826,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/9ldidf"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:9lkx5e": {
    "also": [],
@@ -136699,7 +136822,7 @@
    "checked": "2026-12-08T11:01:09+00:00",
    "dup_of": null,
    "first_seen": "2026-11-23T17:30:24+00:00",
-   "last_seen": "2026-12-21T21:20:47+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137339,7 +137462,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/b402a0"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:b424wz": {
    "also": [],
@@ -137954,7 +138077,7 @@
    "checked": "2026-12-08T21:02:20+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T00:10:19+00:00",
-   "last_seen": "2026-12-08T09:20:20+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -137985,7 +138108,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/bpx1s8"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:bq9306": {
    "also": [],
@@ -142664,7 +142787,7 @@
     "url": "https://www.lacartedescolocs.fr/locations/fr/auvergne-rhone-alpes/lyon/a/gh5u53"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:giul50": {
    "also": [],
@@ -142855,7 +142978,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/gpnk6w"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:gtgsk1": {
    "also": [],
@@ -144974,7 +145097,7 @@
     "url": "https://www.lacartedescolocs.fr/locations/fr/auvergne-rhone-alpes/lyon/a/j959fo"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:jbdke0": {
    "also": [],
@@ -147868,6 +147991,43 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:m1bwop": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T00:21:07+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 64 m². Disponible dès 2027-01-15",
+    "district": "Vénissieux",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-1e61c1807f1df8013f0014650553bd1d/6682010/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 475,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "m1bwop",
+    "surface_m2": 64,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 64 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/venissieux/a/m1bwop"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:m1j52y": {
    "also": [],
    "checked": "2026-12-13T19:00:55+00:00",
@@ -147947,7 +148107,7 @@
    "checked": "2026-12-20T21:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T21:20:23+00:00",
-   "last_seen": "2026-12-21T21:20:47+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -148174,7 +148334,7 @@
    "checked": "2026-12-20T21:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-20T20:13:20+00:00",
-   "last_seen": "2026-12-21T21:20:47+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -158029,7 +158189,7 @@
    "checked": "2026-12-08T21:02:20+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T11:00:39+00:00",
-   "last_seen": "2026-12-08T09:20:20+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -158059,7 +158219,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/wus4kb"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:wv0heg": {
    "also": [],
@@ -158292,7 +158452,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T17:50:28+00:00",
-   "last_seen": "2026-12-21T21:20:47+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -160646,7 +160806,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T21:20:47+00:00",
-   "last_seen": "2026-12-21T21:20:47+00:00",
+   "last_seen": "2026-12-22T00:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -212934,7 +213094,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298445442A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298445468": {
    "also": [],
@@ -218495,7 +218655,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298802389A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298802474": {
    "also": [
