@@ -43,7 +43,7 @@
    "last_success": "2026-12-22T19:20:53+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T21:10:26+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-22T19:20:53+00:00"
   },
   "seloger": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T21:10:26+00:00",
    "last_error": "blocked",
@@ -10019,7 +10019,7 @@
     "url": "https://www.bienici.com/annonce/ag383197-568789505"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag383253-565606412": {
    "also": [],
@@ -10738,6 +10738,48 @@
    "last_seen": "2026-12-13T17:00:56+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "bienici:ag421262-568924274": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-22T21:20:48+00:00",
+   "listing": {
+    "charges": 115,
+    "city": "lyon",
+    "description": "Le Cabinet Ginet vous propose ce joli T3 meublé de 60,50 m² situé aux Gratte-Ciel.\n\nCet appartement, situé dans une résidence calme et sécurisée au 10ème étage avec ascenseur, se compose d'une entrée, d'un séjour de 21,65 m² avec canapé et table basse, d'une cuisine entièrement équipée avec four, hotte, micro-ondes, réfrigérateur avec congélateur, plaque de cuisson à induction, rangements hauts et bas, bar et tabourets de bar, de deux chambres de 9,85 m² et 9,01 m² avec lits, bureaux, armoires, ",
+    "district": "Villeurbanne",
+    "flags": [
+     "charges_cc",
+     "charges_hc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag421262-568924274_photos.ubiflow.net_421262_568924274_photos_1.jpg_INSOON_EB_5512801818_20261222200937",
+     "https://file.bienici.com/photo/ag421262-568924274_photos.ubiflow.net_421262_568924274_photos_2.jpg_INSOON_EB_5512801818_20261222200937",
+     "https://file.bienici.com/photo/ag421262-568924274_photos.ubiflow.net_421262_568924274_photos_3.jpg_INSOON_EB_5512801818_20261222200937",
+     "https://file.bienici.com/photo/ag421262-568924274_photos.ubiflow.net_421262_568924274_photos_4.jpg_INSOON_EB_5512801818_20261222200937",
+     "https://file.bienici.com/photo/ag421262-568924274_photos.ubiflow.net_421262_568924274_photos_5.jpg_INSOON_EB_5512801818_20261222200937",
+     "https://file.bienici.com/photo/ag421262-568924274_photos.ubiflow.net_421262_568924274_photos_6.jpg_INSOON_EB_5512801818_20261222200937"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "GINET IMMOBILIER",
+    "published_at": "2026-12-22T20:06:59.449Z",
+    "rent_cc": 1012,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "ag421262-568924274",
+    "surface_m2": 60,
+    "tags": [],
+    "title": "CHARMANT T3 MEUBLE DE 60.50 M² AU 10EME ETAGE AVEC BALCON ET ASC - COURS EMILE ZOLA GRATTE CIEL",
+    "url": "https://www.bienici.com/annonce/ag421262-568924274"
+   },
+   "notified": false,
    "status": "active"
   },
   "bienici:ag440414-557669600": {
@@ -21922,6 +21964,48 @@
    "last_seen": "2026-12-13T17:00:56+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "bienici:ag691942-568924268": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-22T21:20:48+00:00",
+   "listing": {
+    "charges": 115,
+    "city": "lyon",
+    "description": "Le Cabinet Ginet vous propose ce joli T3 meublé de 60,50 m² situé aux Gratte-Ciel.\n\nCet appartement, situé dans une résidence calme et sécurisée au 10ème étage avec ascenseur, se compose d'une entrée, d'un séjour de 21,65 m² avec canapé et table basse, d'une cuisine entièrement équipée avec four, hotte, micro-ondes, réfrigérateur avec congélateur, plaque de cuisson à induction, rangements hauts et bas, bar et tabourets de bar, de deux chambres de 9,85 m² et 9,01 m² avec lits, bureaux, armoires, ",
+    "district": "Villeurbanne",
+    "flags": [
+     "charges_cc",
+     "charges_hc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag691942-568924268_photos.ubiflow.net_691942_568924268_photos_1.jpg_INSOON_EB_5512801818_20261222200928",
+     "https://file.bienici.com/photo/ag691942-568924268_photos.ubiflow.net_691942_568924268_photos_2.jpg_INSOON_EB_5512801818_20261222200928",
+     "https://file.bienici.com/photo/ag691942-568924268_photos.ubiflow.net_691942_568924268_photos_3.jpg_INSOON_EB_5512801818_20261222200928",
+     "https://file.bienici.com/photo/ag691942-568924268_photos.ubiflow.net_691942_568924268_photos_4.jpg_INSOON_EB_5512801818_20261222200928",
+     "https://file.bienici.com/photo/ag691942-568924268_photos.ubiflow.net_691942_568924268_photos_5.jpg_INSOON_EB_5512801818_20261222200928",
+     "https://file.bienici.com/photo/ag691942-568924268_photos.ubiflow.net_691942_568924268_photos_6.jpg_INSOON_EB_5512801818_20261222200928"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "CABINET GINET VILLEURBANNE",
+    "published_at": "2026-12-22T20:06:02.957Z",
+    "rent_cc": 1012,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "ag691942-568924268",
+    "surface_m2": 60,
+    "tags": [],
+    "title": "CHARMANT T3 MEUBLE DE 60.50 M² AU 10EME ETAGE AVEC BALCON ET ASC - COURS EMILE ZOLA GRATTE CIEL",
+    "url": "https://www.bienici.com/annonce/ag691942-568924268"
+   },
+   "notified": false,
    "status": "active"
   },
   "bienici:ag691943-564539624": {
@@ -41703,6 +41787,45 @@
    "notified": false,
    "status": "stale"
   },
+  "bienici:ag752345-568925909": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-22T21:20:48+00:00",
+   "listing": {
+    "charges": 100,
+    "city": "lyon",
+    "description": "Logement Manda ! Visitez et déposez votre dossier uniquement sur notre plateforme  ! Nous ne vous enverrons jamais le bail ou le RIB par mail - tout est sécurisé sur notre plateforme.\n\n Bron - 2e étage • 62.52 m² • T3 • Meublé • 2 chambres • 1190 €\n\nManda vous propose cet appartement de 63 m², situé au 2e et dernier étage d'un immeuble de deux étages desservi par un ascenseur, à Bron.\nLe logement se compose de trois pièces, dont deux chambres. La cuisine est entièrement équipée et comprend notam",
+    "district": "Bron",
+    "flags": [],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ag752345-568925909_photos.ubiflow.net_752345_568925909_photos_1.jpg_INSOON_EB_5512801818_20261222202333",
+     "https://file.bienici.com/photo/ag752345-568925909_photos.ubiflow.net_752345_568925909_photos_2.jpg_INSOON_EB_5512801818_20261222202333",
+     "https://file.bienici.com/photo/ag752345-568925909_photos.ubiflow.net_752345_568925909_photos_3.jpg_INSOON_EB_5512801818_20261222202333",
+     "https://file.bienici.com/photo/ag752345-568925909_photos.ubiflow.net_752345_568925909_photos_4.jpg_INSOON_EB_5512801818_20261222202333",
+     "https://file.bienici.com/photo/ag752345-568925909_photos.ubiflow.net_752345_568925909_photos_5.jpg_INSOON_EB_5512801818_20261222202333",
+     "https://file.bienici.com/photo/ag752345-568925909_photos.ubiflow.net_752345_568925909_photos_6.jpg_INSOON_EB_5512801818_20261222202333"
+    ],
+    "postal_code": "69500",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": "2026-12-22T20:05:07.072Z",
+    "rent_cc": 1190,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "ag752345-568925909",
+    "surface_m2": 62,
+    "tags": [],
+    "title": "Bron",
+    "url": "https://www.bienici.com/annonce/ag752345-568925909"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:ag752861-426261598": {
    "also": [
     "immojeune:u1470872",
@@ -58024,7 +58147,7 @@
     "url": "https://www.bienici.com/annonce/citya-immobilier-5040-GES44650007-171"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:citya-immobilier-5040-GES45480002-171": {
    "also": [],
@@ -60850,6 +60973,48 @@
    "last_seen": "2026-11-24T14:00:49+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "bienici:citya-immobilier-5041-GES54820092-184": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-22T21:20:48+00:00",
+   "listing": {
+    "charges": 123,
+    "city": "lyon",
+    "description": "À LOUER // APPARTEMENT T3 // 36-42 RUE MICHEL DUPEUBLE 69100 VILLEURBANNE \n\nCe bien immobilier offre une superficie de 56 m², idéal pour un couple ou une petite famille à la recherche d'un cadre de vie agréable et fonctionnel.\n\nL'appartement se compose de trois pièces, dont deux chambres spacieuses, permettant un aménagement optimal selon vos besoins. La cuisine est séparée et entièrement équipée, offrant un espace convivial pour préparer vos repas. Le salon, lumineux et accueillant, constitue u",
+    "district": "Villeurbanne",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/citya-immobilier-5041-GES54820092-184_box.ics.fr_cit_CITYA_VENDOMELUMIERE_tic_location_photo_filigrane-IMG_8943-9040202961566208108.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5041-GES54820092-184_box.ics.fr_cit_CITYA_VENDOMELUMIERE_tic_location_photo_filigrane-IMG_8941-9212053233742332450.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5041-GES54820092-184_box.ics.fr_cit_CITYA_VENDOMELUMIERE_tic_location_photo_filigrane-IMG_8942-4479350571744453456.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5041-GES54820092-184_box.ics.fr_cit_CITYA_VENDOMELUMIERE_tic_location_photo_filigrane-IMG_8918-15549935994045442977.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5041-GES54820092-184_box.ics.fr_cit_CITYA_VENDOMELUMIERE_tic_location_photo_filigrane-IMG_8938-15336990126332615927.jpg",
+     "https://file.bienici.com/photo/citya-immobilier-5041-GES54820092-184_box.ics.fr_cit_CITYA_VENDOMELUMIERE_tic_location_photo_filigrane-IMG_8939-413045145565885434.jpg"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "Citya Vendôme Lumière",
+    "published_at": "2026-12-22T20:09:47.646Z",
+    "rent_cc": 883,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "citya-immobilier-5041-GES54820092-184",
+    "surface_m2": 56.08,
+    "tags": [],
+    "title": "3 pièce(s) 56.08 m² Villeurbanne",
+    "url": "https://www.bienici.com/annonce/citya-immobilier-5041-GES54820092-184"
+   },
+   "notified": false,
    "status": "active"
   },
   "bienici:citya-immobilier-5041-GES55390009-184": {
@@ -134836,7 +135001,7 @@
    "checked": "2026-12-09T13:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T21:00:43+00:00",
-   "last_seen": "2026-12-09T03:10:21+00:00",
+   "last_seen": "2026-12-22T21:20:48+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -134867,7 +135032,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7ezv61"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:7hwrnp": {
    "also": [],
@@ -144482,7 +144647,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/giul50"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:gjytfb": {
    "also": [],
@@ -149868,14 +150033,14 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/m2h85p"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:m4qzky": {
    "also": [],
    "checked": "2026-12-20T21:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T21:20:23+00:00",
-   "last_seen": "2026-12-22T09:30:26+00:00",
+   "last_seen": "2026-12-22T21:20:48+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
