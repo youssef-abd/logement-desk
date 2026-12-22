@@ -43,7 +43,7 @@
    "last_success": "2026-12-22T16:20:50+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T15:10:25+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-22T16:20:50+00:00"
   },
   "seloger": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T15:10:25+00:00",
    "last_error": "blocked",
@@ -113222,6 +113222,42 @@
    "notified": false,
    "status": "stale"
   },
+  "foncia:331731180": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T17:20:52+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "VISITE VIRTUELLE EXCLUSIVEMENT Sans frais d'agence - Réservé aux étudiants, découvrez ce studio …",
+    "district": "Lyon 9e",
+    "flags": [
+     "agency_fees_no"
+    ],
+    "found_by": "foncia",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://d7b3sch6x3cpd.cloudfront.net/annonces/a4/ac/28/55/2f/50/51/47/08/54/d0/59/86/4d/ce/fe/lg.jpeg"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "Foncia",
+    "published_at": null,
+    "rent_cc": 545,
+    "rooms": 1,
+    "source": "foncia",
+    "source_id": "331731180",
+    "surface_m2": 18.79,
+    "tags": [],
+    "title": "Location Studio meublé 18.79 m² - Lyon 69009",
+    "url": "https://fr.foncia.com/location/lyon-69009/appartement-meuble/331731180.htm"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "foncia:331732328": {
    "also": [],
    "dup_of": "leboncoin:3317592391",
@@ -130876,7 +130912,7 @@
    "checked": "2026-12-21T04:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T18:10:47+00:00",
-   "last_seen": "2026-12-21T23:40:24+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -130907,7 +130943,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/3etjgu"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:3ip0fo": {
    "also": [],
@@ -131251,7 +131287,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/3zctml"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:40wqj8": {
    "also": [],
@@ -131857,6 +131893,44 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:4jp6e2": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T17:20:52+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 87 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-fa6d839cd0d430697c664392dd664dd0/5186207/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 635,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "4jp6e2",
+    "surface_m2": 87,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 87 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/4jp6e2"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:4kcstz": {
    "also": [],
@@ -137554,6 +137628,43 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:a2dqbd": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T17:20:52+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 65 m². Disponible dès 2027-01-23",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-ece1381c256b399c7a9b5aaa09c92f5c/6703556/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 594,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "a2dqbd",
+    "surface_m2": 65,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 65 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/a2dqbd"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:a2earx": {
    "also": [],
    "checked": "2026-12-13T19:00:55+00:00",
@@ -140713,7 +140824,7 @@
    "checked": "2026-12-21T04:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-22T09:50:24+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -141896,7 +142007,7 @@
    "checked": "2026-12-08T19:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T17:01:05+00:00",
-   "last_seen": "2026-12-08T23:20:24+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -141927,7 +142038,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/venissieux/a/ed54hy"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:edb944": {
    "also": [],
@@ -148606,7 +148717,7 @@
    "checked": "2026-12-21T04:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T17:20:20+00:00",
-   "last_seen": "2026-12-21T23:40:24+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -148637,7 +148748,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/lguc74"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:lha3n8": {
    "also": [],
@@ -156801,7 +156912,7 @@
    "checked": "2026-12-08T19:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T17:01:05+00:00",
-   "last_seen": "2026-12-08T23:20:24+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -156832,7 +156943,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/th5h6y"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:ti4fhe": {
    "also": [],
@@ -159256,7 +159367,7 @@
    "checked": "2026-12-08T17:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T16:50:20+00:00",
-   "last_seen": "2026-12-08T23:00:37+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -159286,7 +159397,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/wc9dz8"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:we02oq": {
    "also": [],
@@ -162854,7 +162965,7 @@
    "checked": "2026-12-08T19:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T17:01:05+00:00",
-   "last_seen": "2026-12-08T23:20:24+00:00",
+   "last_seen": "2026-12-22T17:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -162885,7 +162996,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/zzbrs6"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:zzopfr": {
    "also": [],
