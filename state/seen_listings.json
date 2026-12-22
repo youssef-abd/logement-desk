@@ -43,7 +43,7 @@
    "last_success": "2026-12-22T12:50:25+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T12:10:26+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-22T12:50:25+00:00"
   },
   "seloger": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T12:10:26+00:00",
    "last_error": "blocked",
@@ -132315,7 +132315,7 @@
    "checked": "2026-12-08T15:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T14:10:21+00:00",
-   "last_seen": "2026-12-08T17:20:19+00:00",
+   "last_seen": "2026-12-22T14:30:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -132346,7 +132346,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/5f1015"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:5gtezq": {
    "also": [],
@@ -156602,6 +156602,42 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:tl1rui": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T14:30:25+00:00",
+   "last_seen": "2026-12-22T14:30:25+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 1 pièce de 33 m². Disponible dès 2027-01-23",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-e6496928a8c54a4c822184670c456c66/6702804/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 839,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "tl1rui",
+    "surface_m2": 33,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 1 pièce de 33 m²",
+    "url": "https://www.lacartedescolocs.fr/locations/fr/auvergne-rhone-alpes/lyon/a/tl1rui"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:tmmwha": {
    "also": [],
