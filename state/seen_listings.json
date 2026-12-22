@@ -43,7 +43,7 @@
    "last_success": "2026-12-22T09:50:24+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T09:10:47+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-22T09:50:24+00:00"
   },
   "seloger": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T09:10:47+00:00",
    "last_error": "blocked",
@@ -110393,7 +110393,7 @@
     "url": "https://www.bienici.com/annonce/nockee-prop_ad_035IZGoE1gsbtbBw6DvFZP"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:realty-6muxgz6mczhgbmhbbbivvmod3y": {
    "also": [],
@@ -142190,7 +142190,7 @@
    "checked": "2026-12-13T14:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T16:10:44+00:00",
-   "last_seen": "2026-12-13T16:10:20+00:00",
+   "last_seen": "2026-12-22T10:20:50+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -142221,7 +142221,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/bron/a/fjh5pj"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:fjogx2": {
    "also": [],
@@ -148895,6 +148895,81 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:mk1ikr": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T10:20:50+00:00",
+   "last_seen": "2026-12-22T10:20:50+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 91 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-637ea796aa2b5e296d8495f048dc6936/498245/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 520,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "mk1ikr",
+    "surface_m2": 91,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 91 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/mk1ikr"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "lacartedescolocs:mk3zgt": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T10:20:50+00:00",
+   "last_seen": "2026-12-22T10:20:50+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 3 pièces de 60 m². Disponible dès 2027-02-09",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-5b373854ebf800f392528f1c1975e7bd/6702221/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 613,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "mk3zgt",
+    "surface_m2": 60,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 3 pièces de 60 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/mk3zgt"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:mkujv4": {
    "also": [],
@@ -207938,7 +208013,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES02740066-184",
    "first_seen": "2026-12-02T14:00:42+00:00",
-   "last_seen": "2026-12-22T06:40:27+00:00",
+   "last_seen": "2026-12-22T10:20:50+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -208988,7 +209063,7 @@
    "checked": "2026-12-21T05:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-22T06:40:27+00:00",
+   "last_seen": "2026-12-22T10:20:50+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -209493,7 +209568,7 @@
    "also": [],
    "dup_of": "bienici:ag691943-564815024",
    "first_seen": "2026-12-04T06:30:23+00:00",
-   "last_seen": "2026-12-22T06:40:27+00:00",
+   "last_seen": "2026-12-22T10:20:50+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -221380,6 +221455,90 @@
     "tags": [],
     "title": "Appartement - 3 pièce(s) - 65 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298955079A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298955163": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T10:20:50+00:00",
+   "last_seen": "2026-12-22T10:20:50+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 8 900 € CC* Appartement 47 m 2 Lyon 8 2 pièces 1 chambre DPE : D 205 kWh/m².an 6 kg CO 2 /m².an Lyon 8 spacieux f2. 900€cc a visiter rapidement sur lyon 08 spacieux t2 de 47m² composé d'une entrée, séjour, cuisine équipée, 1 chambre, salle de bain, wc, placards, double vitrage, balcon, dans résidence sécurisée avec interphone, digicode nous... LOC'A 43 annonces 22/12/2026 22/12/2026 Voir Contacter",
+    "district": "Lyon 8e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/39/18/L2JpZW5zLzM0MzkyMjM5LzZiMmE0MTE5MTQ1YWE_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/b2/c0/L2JpZW5zLzM0MzkyMjM5LzZiMmE0MTFhYWVmNWU_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/83/e4/L2JpZW5zLzM0MzkyMjM5LzZiMmE0MTFiYzc2YjI_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/c0/2c/L2JpZW5zLzM0MzkyMjM5LzZiMmE0MTFmZGE1ZWQ_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/57/a2/L2JpZW5zLzM0MzkyMjM5LzZiMmE0MTIxZDc5NDk_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/6d/b1/L2JpZW5zLzM0MzkyMjM5LzZiMmE0MTFkMWYzN2Y_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-12-22",
+    "rent_cc": 900,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298955163",
+    "surface_m2": 47.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 47 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298955163A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298955165": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T10:20:50+00:00",
+   "last_seen": "2026-12-22T10:20:50+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 6 680 € CC* Appartement 30 m 2 Lyon 9 1 pièce DPE : E 275 kWh/m².an 10 kg CO 2 /m².an Valmy studio meublé. 680€cc /mois a visiter sans tarder !! sur lyon 9 secteur valmy . découvrez ce spacieux studio meublé de 30m² , idéal pour une personne seule , un étudiant(e) ou un jeune actif (ve), à la recherche d'un logement fonctionnel... LOC'A 43 annonces 22/12/2026 22/12/2026 Voir Contacter",
+    "district": "Lyon 9e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/e7/af/L2JpZW5zLzM0MzkyMjQ1LzZiMmE0MzY3NGM4Zjg_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/ea/b1/L2JpZW5zLzM0MzkyMjQ1LzZiMmE0MzY3YmVjNTE_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/51/57/L2JpZW5zLzM0MzkyMjQ1LzZiMmE0MzY4NzNhNTI_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/24/8a/L2JpZW5zLzM0MzkyMjQ1LzZiMmE0MzY5Yzk4ZGU_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/23/a2/L2JpZW5zLzM0MzkyMjQ1LzZiMmE0MzZlZTk3Mzk_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/24/fc/L2JpZW5zLzM0MzkyMjQ1LzZiMmE0MzczNTE5MTg_MjAyNjEyMjIxMTE2NTg_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": "LOC'A",
+    "published_at": "2026-12-22",
+    "rent_cc": 680,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1298955165",
+    "surface_m2": 30.0,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "Appartement - 1 pièce(s) - 30 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298955165A1KILHAP000"
    },
    "notified": false,
    "status": "active"
