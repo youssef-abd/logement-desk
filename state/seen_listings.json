@@ -43,7 +43,7 @@
    "last_success": "2026-12-22T06:40:27+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T09:10:47+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-22T06:40:27+00:00"
   },
   "seloger": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-22T09:10:47+00:00",
    "last_error": "blocked",
@@ -149049,7 +149049,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T06:20:50+00:00",
-   "last_seen": "2026-12-22T06:20:50+00:00",
+   "last_seen": "2026-12-22T09:21:18+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -156037,7 +156037,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T06:20:50+00:00",
-   "last_seen": "2026-12-22T06:20:50+00:00",
+   "last_seen": "2026-12-22T09:21:18+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -188423,7 +188423,9 @@
    "status": "active"
   },
   "leboncoin:3332227550": {
-   "also": [],
+   "also": [
+    "paruvendu:1298949953"
+   ],
    "dup_of": null,
    "first_seen": "2026-12-19T15:00:22+00:00",
    "last_seen": "2026-12-19T15:00:22+00:00",
@@ -221130,7 +221132,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T03:20:50+00:00",
-   "last_seen": "2026-12-22T06:20:50+00:00",
+   "last_seen": "2026-12-22T09:21:18+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -221166,6 +221168,179 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298942778A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298949788": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T09:21:18+00:00",
+   "last_seen": "2026-12-22T09:21:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 5 1 190 € CC* Appartement 48 m 2 Lyon 6 2 pièces DPE : D 250 kWh/m².an 10 kg CO 2 /m².an Lyon 6e, appartement F2 de 48 m2 à louer, 2e étage lumineux. Proche parc de la Tête d'Or et commerces. Cuisine équipée, salon meublé avec télévision grand écran, chambre calme avec literie complète. Salle de bain meublée et WC séparé. 123loger.com 720 annonces 22/12/2026 22/12/2026 Voir Contacter",
+    "district": "Lyon 6e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/f2/a6/L2MtNmIyYTEyZTQ4M2JkNDdjODg3MDMyNjgzLWJkZDc0MzNiNTcyMGFjNzI4MzQxYzQxNjFmMmEzMGJkMjEyMDMxNTVjODU4M2NiYmU4MDAyOGE1MGZiZDc4MmUuanBnPzIwMjYxMjIyMDk0NzE0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/95/1e/L2MtNmIyYTEyZTQ4M2JkNDdjODg3MDMyNjgzLTE1YTZhZjgwYTBjZjU0M2QxMmUwNjVjMWYxODYyMjU4NWUxZDY2NDJjMjI2MDgxZDRmYTE1MDc2OGZiYzUwYjIuanBnPzIwMjYxMjIyMDk0NzE0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/20/87/L2MtNmIyYTEyZTQ4M2JkNDdjODg3MDMyNjgzLWMyOGVjNjIxZDVkMzJlYzJlNmY5NmRjZmJiYzI3NDdmYTBhOTQwYjg1NzY2ODEzOGE5Yzk5ODc4YTY0MjliMjUuanBnPzIwMjYxMjIyMDk0NzE0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/d3/3e/L2MtNmIyYTEyZTQ4M2JkNDdjODg3MDMyNjgzLWEyMTdjMzZlNmUwYzA2OTJiMDZhMjhmOTRlMmZhYmI2Nzc3MDhjMjQ1MmZhNDU2NWJhN2FjMTllZWMwYTMwYTMuanBnPzIwMjYxMjIyMDk0NzE0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/36/81/L2MtNmIyYTEyZTQ4M2JkNDdjODg3MDMyNjgzLTNlYzlhOTQxMmNmYWRiODU3NmNlNmQ3NjQwOWE4NjA2Y2UxZTA3OGIxY2NiZjE0YjUzZmEwODY4NGIxOThlZWMuanBnPzIwMjYxMjIyMDk0NzE0_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-22",
+    "rent_cc": 1190,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298949788",
+    "surface_m2": 48.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 48 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298949788A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298949797": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T09:21:18+00:00",
+   "last_seen": "2026-12-22T09:21:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 6 1 200 € CC* Appartement 73 m 2 Villeurbanne (69) 3 pièces DPE : D 250 kWh/m².an 10 kg CO 2 /m².an Bien situé à Villeurbanne, appartement T3 de 73 m2 à louer. Grand balcon de 18 m2, orientation SE et vue exceptionnelle. 2 chambres meublées avec lits doubles. Équipé de nombreux appareils électroménagers et internet fibre. 123loger.com 720 annonces 22/12/2026 22/12/2026 Voir Contacter",
+    "district": "Lyon",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/b3/73/L2MtNmIyYTEyZThiZDJhODA5YTdjMDA4ZGQzLWVmZjMxOTRhNTI4MTE2ZWIyMzhkNTY0NTk4YzEyNzVjMWJjNzJmNWIzZWYwZjE4Njc1ODMyNzdlMjFiMzE5NDUuanBnPzIwMjYxMjIyMDk0NzM0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/83/db/L2MtNmIyYTEyZThiZDJhODA5YTdjMDA4ZGQzLWQ0MzcxMzZlZWRmMDAzNWY1NDE5M2FmOTdlYTUxMWZjMjhlMTZkOGViM2E3MWQ4NGE3Y2I2YjQyNjNjYzg3NWIuanBnPzIwMjYxMjIyMDk0NzM0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/22/1a/L2MtNmIyYTEyZThiZDJhODA5YTdjMDA4ZGQzLTgxMzUxYzdjZjg5NDgwMTQ5YmYzNGVmNzE2NDhiZTA3Y2EwYzMwYzgzN2NjZmE3ZWJiMjI1NWM4YWJhMDdhYjkuanBnPzIwMjYxMjIyMDk0NzM0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/a4/fc/L2MtNmIyYTEyZThiZDJhODA5YTdjMDA4ZGQzLWYyZjk2NzhhZmVhOTJiODBkMTI5MWQ3NmU5YjIwZDg2YzA5MmJhZGQ2Y2YyZTA4NGY2YjE1ZDEyM2ZmZDFmMmIuanBnPzIwMjYxMjIyMDk0NzM0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/ff/60/L2MtNmIyYTEyZThiZDJhODA5YTdjMDA4ZGQzLTQ0MjA5N2MzYzQ3YTNiZjQzMTM1OWMwMzk3ODg2MzdmODRmMDJlZDQyYTkyY2UwNDZkZGY4Y2I0NzQ3OGI1MjIuanBnPzIwMjYxMjIyMDk0NzM0_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/ab/e1/L2MtNmIyYTEyZThiZDJhODA5YTdjMDA4ZGQzLTk3OWUwMmQ1OWUzNjFhMmZkZGFiMDNhMTVlNDZlZjBlNjhmZDA0OTVmOWU5MTcwMzI1NDRiMDJlNThmZjg4OWYuanBnPzIwMjYxMjIyMDk0NzM0_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-22",
+    "rent_cc": 1200,
+    "rooms": 3,
+    "source": "paruvendu",
+    "source_id": "1298949797",
+    "surface_m2": 73.0,
+    "tags": [],
+    "title": "Appartement - 3 pièce(s) - 73 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298949797A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298949827": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T09:21:18+00:00",
+   "last_seen": "2026-12-22T09:21:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 6 800 € CC* Appartement 45 m 2 Lyon 2 2 pièces DPE : C 180 kWh/m².an 30 kg CO 2 /m².an Lyon 2e, T2 de 45 m2 à louer. Bien situé, à proximité de commerces et transports. Propriétaire sélectionnant les locataires via un service. Inscription pour candidature. Opportunité de trouver un logement sans frais d'agence. 123loger.com 720 annonces 22/12/2026 22/12/2026 Voir Contacter",
+    "district": "Lyon 2e",
+    "flags": [
+     "agency_fees_no",
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/e3/af/L2MtNmIyYTEyZmFiZDJhODA5YTdjMDA4ZGRiLWU0MGY3ODVkZjcyYTM1ZTEyZGY4ODA2ODZiNWM5N2FhY2JmNWVhYWUyMjdlMTU3NGU0MWU5MGViNGQ0NzMyN2UuanBnPzIwMjYxMjIyMDk0NzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/55/76/L2MtNmIyYTEyZmFiZDJhODA5YTdjMDA4ZGRiLTUyNDNhMGE3NTMyNjA1Zjc4MmQ5YWUyZTdkYzMyMjA5OThhNGViZWY3ZTQ3MjljN2ViMTI4YmY0NWYxZDNkNGQuanBnPzIwMjYxMjIyMDk0NzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/d7/39/L2MtNmIyYTEyZmFiZDJhODA5YTdjMDA4ZGRiLTEwM2UzZjRmMzM4YzAwOWVhMjA1MTMyMmZmODE1MjBhMGNlYThlZThlNjM1ZmUyZmZkMWYwZTBlZDkxNTgyMWEuanBnPzIwMjYxMjIyMDk0NzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/9a/d9/L2MtNmIyYTEyZmFiZDJhODA5YTdjMDA4ZGRiLTI2MGM1MGRiYTNiYmE0NTNjODM4MmJkNThlMThmNjAwMDAzNTU3YTc4ZDQ5ZDcyM2Q4YTEzODRkYTIwMjdhZmYuanBnPzIwMjYxMjIyMDk0NzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/37/74/L2MtNmIyYTEyZmFiZDJhODA5YTdjMDA4ZGRiLWRiMzcxMGFkYTgzOGRiYWI4ZmU0MzI1ZmYwNzE3NGU1MjE3YWYzMjY3OTVhYzNjNDQwMjM3YzQyYmQ5ZDYyNDIuanBnPzIwMjYxMjIyMDk0NzM5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/66/71/L2MtNmIyYTEyZmFiZDJhODA5YTdjMDA4ZGRiLTBjYzZhZDhhNzA4YWM1ZGEwNmE0Yzk0YzIyZWFhZjczYjA5OGVhNzhkNDFmODdkZjA4YjljN2RlOWE0YjU3NTUuanBnPzIwMjYxMjIyMDk0NzM5_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-22",
+    "rent_cc": 800,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298949827",
+    "surface_m2": 45.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 45 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298949827A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298949929": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-22T09:21:18+00:00",
+   "last_seen": "2026-12-22T09:21:18+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 6 1 046 € CC* Appartement 48 m 2 Villeurbanne (69) 2 pièces DPE : D 250 kWh/m².an 10 kg CO 2 /m².an Bien situé, appartement t2 de 48 m2 à louer, refait à neuf. Comprend un garage, cave, cuisine équipée, salon meublé et chambre avec placard. Grand balcon, copropriété calme, proches transports et commerces. Climatisation disponible. 123loger.com 720 annonces 22/12/2026 22/12/2026 Voir Contacter Recevez les nouvelles annonces dès leur publication",
+    "district": "Lyon",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/40/6b/L2MtNmIyYTEzMmU0OTAxMDMxZGI1MGQ0OThkLTkwNDZjNWNjN2U2ZDM2YjQxOWRlYmVjYzMzMjA4ODBkOWNmMWJlNzU1NzgxMzRkNDU1OWI4YmQ1ZDBjMGFkMjMuanBnPzIwMjYxMjIyMDk0NzA4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/9f/7d/L2MtNmIyYTEzMmU0OTAxMDMxZGI1MGQ0OThkLTU0M2FhODQ3YzM4MTNkNzI1MDljZWJlNjFhODg1MzE2MGQxODljOGQ1ZjRlODY1YzNhYjk5MmNiOTUzODRmOGMuanBnPzIwMjYxMjIyMDk0NzA4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/a2/b4/L2MtNmIyYTEzMmU0OTAxMDMxZGI1MGQ0OThkLTc5ZTI4ZjJiYjVlNDVhODk2NDI0OTFkZjY4YjMwNGMxMDA5OTcyM2EwODkzMmMwZWEwMzNjY2M3MDRjMmU3NTUuanBnPzIwMjYxMjIyMDk0NzA4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/2a/6c/L2MtNmIyYTEzMmU0OTAxMDMxZGI1MGQ0OThkLTUwNDQwMzRjMGM4OWZiOTM1MWUzZjhhYzk1YjRkYTU5NmU3YjQzYzhjZjgyOTY3MzM2MWM2YjQ0MjYyMjc2ZDAuanBnPzIwMjYxMjIyMDk0NzA4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/3a/31/L2MtNmIyYTEzMmU0OTAxMDMxZGI1MGQ0OThkLTUyODBhNjJkOGVkY2Q1NWE1NjY0MmU5ZTBmNmIxZmNkNDkwYjY4OWRlYTY5ODVlNGRjMzBkYzkyZWE2Zjk2YTYuanBnPzIwMjYxMjIyMDk0NzA4_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/46/d4/L2MtNmIyYTEzMmU0OTAxMDMxZGI1MGQ0OThkLTk4NzJiNjZiNjgxOTg4NmQ1NDkzNWY4NGJmNWJmZmIxMWVjNzZlYjE0Njc3ZmQ5ZjY0MjliNmQ3MjU1MGFiZTkuanBnPzIwMjYxMjIyMDk0NzA4_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-22",
+    "rent_cc": 1046,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1298949929",
+    "surface_m2": 48.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 48 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298949929A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1298949953": {
+   "also": [],
+   "dup_of": "leboncoin:3332227550",
+   "first_seen": "2026-12-22T09:21:18+00:00",
+   "last_seen": "2026-12-22T09:21:18+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "seloger:261FE8HABIAV": {
