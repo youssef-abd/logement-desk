@@ -43,7 +43,7 @@
    "last_success": "2026-12-23T01:30:24+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T00:10:23+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-23T01:30:24+00:00"
   },
   "seloger": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T00:10:23+00:00",
    "last_error": "blocked",
@@ -82721,6 +82721,48 @@
    "notified": false,
    "status": "stale"
   },
+  "bienici:ics-sag_SAGITER_loc-LAPP10019251": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-23T01:40:25+00:00",
+   "last_seen": "2026-12-23T01:40:25+00:00",
+   "listing": {
+    "charges": 136,
+    "city": "lyon",
+    "description": "VILLEURBANNE - GRATTE-CIEL | Beau T2 meublé avec parking collectif - Au cœur du quartier prisé des Gratte-Ciel, apprécié pour son dynamisme, ses commerces et son excellente desserte en transports en commun, découvrez cet agréable appartement T2 entièrement meublé.\n\nDès l'entrée, vous apprécierez son agencement fonctionnel et ses espaces bien proportionnés. Le séjour, baigné de lumière, offre un cadre chaleureux et convivial. La cuisine aménagée et équipée dispose de nombreux rangements hauts et ",
+    "district": "Villeurbanne",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019251_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1058-10846069738026717768.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019251_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1056-18179449339274941104.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019251_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1055-11337673112555853737.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019251_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1052-3231601164425016528.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019251_box.ics.fr_sag_SAGITER_pod_location_photo_IMG_1059-16921836472419831740.jpg",
+     "https://file.bienici.com/photo/ics-sag_SAGITER_loc-LAPP10019251_box.ics.fr_sag_SAGITER_pod_location_photo_Huit_panneaux_muraux_color_s_au-dessus_du_lit-13384836046079226265.jpg"
+    ],
+    "postal_code": "69100",
+    "poster": "agence",
+    "poster_name": "SAGI-TER",
+    "published_at": "2026-12-23T00:40:26.499Z",
+    "rent_cc": 820,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "ics-sag_SAGITER_loc-LAPP10019251",
+    "surface_m2": 40.7,
+    "tags": [],
+    "title": "2 pièce(s) 40.7 m² Villeurbanne",
+    "url": "https://www.bienici.com/annonce/ics-sag_SAGITER_loc-LAPP10019251"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:ics-tar_TARGE_loc-GES00560010-807": {
    "also": [],
    "checked": "2026-11-23T13:00:40+00:00",
@@ -114582,7 +114624,7 @@
    "checked": "2026-12-21T02:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T21:50:17+00:00",
-   "last_seen": "2026-12-22T01:30:25+00:00",
+   "last_seen": "2026-12-23T01:40:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -114617,7 +114659,7 @@
     "url": "https://www.immojeune.com/colocation/lyon-03-69/chambre-dans-une-colocation-de-112m-a-lyon-03_3236733.html"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "immojeune:3254031": {
    "also": [],
@@ -143298,7 +143340,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/saint-cyr-au-mont-d-or/a/ewrfnx"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:ezhngl": {
    "also": [],
