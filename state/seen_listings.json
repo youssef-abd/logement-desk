@@ -43,7 +43,7 @@
    "last_success": "2026-12-22T22:20:55+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T00:10:23+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-22T22:20:55+00:00"
   },
   "seloger": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T00:10:23+00:00",
    "last_error": "blocked",
@@ -32686,7 +32686,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T12:20:49+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": 44,
     "city": "lyon",
@@ -34876,7 +34876,7 @@
    "also": [],
    "dup_of": "leboncoin:3310901193",
    "first_seen": "2026-12-22T12:20:49+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -34885,7 +34885,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T12:20:49+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": 160,
     "city": "lyon",
@@ -34921,7 +34921,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T12:20:49+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": 135,
     "city": "lyon",
@@ -79199,6 +79199,49 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "bienici:ics-rci_RCI_loc-GES07070014-374": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-23T00:30:30+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
+   "listing": {
+    "charges": 70,
+    "city": "lyon",
+    "description": "Appartement type 1 à proximité berge du rhone - Appartement type 1 de 27,58 m² situé au 1er étage d'une résidence calme avec ascenseur, avenue berthelot, dans le 7e arrondissement de lyon, cet appartement bénéficie d'un emplacement idéal, à proximité de l'université lyon 2 berges du rhône ainsi que des gares de Jean Macé et Perrache.\nL'appartement se compose d'une entrée donnant sur un séjour avec parquet, d'une cuisine fermée, d'une salle d'eau ainsi que de wc séparés.\nL'eau chaude est individu",
+    "district": "Lyon 7e",
+    "flags": [
+     "agency_fees",
+     "charges_cc",
+     "charges_hc"
+    ],
+    "found_by": "bienici",
+    "furnished": false,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ics-rci_RCI_loc-GES07070014-374_box.ics.fr_rci_RCI_fre_2_11_location_photo_07070014-1629725536654892997.jpg",
+     "https://file.bienici.com/photo/ics-rci_RCI_loc-GES07070014-374_box.ics.fr_rci_RCI_fre_2_11_location_photo_07070014_2-6765348259663249772.jpg",
+     "https://file.bienici.com/photo/ics-rci_RCI_loc-GES07070014-374_box.ics.fr_rci_RCI_fre_2_11_location_photo_07070014_3-7498496874965831292.jpg",
+     "https://file.bienici.com/photo/ics-rci_RCI_loc-GES07070014-374_box.ics.fr_rci_RCI_fre_2_11_location_photo_07070014_4-597473441277611179.jpg"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "CENTRALE IMMOBILIERE",
+    "published_at": "2026-12-23T00:25:20.096Z",
+    "rent_cc": 635,
+    "rooms": 1,
+    "source": "bienici",
+    "source_id": "ics-rci_RCI_loc-GES07070014-374",
+    "surface_m2": 27.58,
+    "tags": [
+     "near-miss"
+    ],
+    "title": "1 pièce(s) 27.58 m² Lyon 7e",
+    "url": "https://www.bienici.com/annonce/ics-rci_RCI_loc-GES07070014-374"
+   },
+   "notified": false,
+   "status": "active"
   },
   "bienici:ics-rci_RCI_loc-GES30170005-787": {
    "also": [],
@@ -130878,7 +130921,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T18:30:25+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -134101,7 +134144,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T17:20:53+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -136451,7 +136494,7 @@
    "checked": "2026-12-09T15:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T21:20:22+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139074,7 +139117,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T18:30:25+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -144283,7 +144326,7 @@
    "checked": "2026-12-21T10:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-20T14:15:21+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -148753,7 +148796,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T18:20:53+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -149134,7 +149177,7 @@
    "checked": "2026-12-08T19:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T18:20:21+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -158957,7 +159000,7 @@
    "checked": "2026-12-09T01:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T00:10:18+00:00",
-   "last_seen": "2026-12-09T06:30:20+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -158988,7 +159031,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/uyi3ye"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:v2twx1": {
    "also": [],
@@ -222626,7 +222669,7 @@
    "checked": "2026-12-21T11:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T10:20:40+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222668,7 +222711,7 @@
    "checked": "2026-12-21T11:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T10:20:40+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222710,7 +222753,7 @@
    "checked": "2026-12-21T11:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T10:20:40+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222752,7 +222795,7 @@
    "checked": "2026-12-21T11:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T10:20:40+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222792,7 +222835,7 @@
    "also": [],
    "dup_of": "bienici:hektor-aromeimmobilier11-925",
    "first_seen": "2026-12-21T10:20:40+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -222844,7 +222887,7 @@
    "checked": "2026-12-21T11:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T10:20:40+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -223205,7 +223248,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T17:20:53+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -223246,7 +223289,7 @@
    "also": [],
    "dup_of": "paruvendu:1298145088",
    "first_seen": "2026-12-21T20:50:23+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -223645,7 +223688,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T11:50:26+00:00",
-   "last_seen": "2026-12-22T21:30:27+00:00",
+   "last_seen": "2026-12-23T00:30:30+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
