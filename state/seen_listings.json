@@ -43,7 +43,7 @@
    "last_success": "2026-12-23T14:21:06+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T15:10:26+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-23T14:21:06+00:00"
   },
   "seloger": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T15:10:26+00:00",
    "last_error": "blocked",
@@ -48777,9 +48777,10 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-21T11:02:56+00:00",
-   "last_seen": "2026-11-21T11:02:56+00:00",
+   "last_seen": "2026-12-23T16:30:25+00:00",
    "listing": {
     "charges": 50,
+    "city": "lyon",
     "description": "Lyon 7e - Sans Soucis, Manufacture des Tabacs - 36 bl des Tchécoslovaques.\nStudio meublé de 18 m², avec cuisine équipée (frigo, plaque de cuisson, micro ondes), séjour avec lit, placard, bureau et chaise. Salle de bains. WIFI et machine a laver disponible dans l'immeuble.\nChauffage électrique individuel.\nProximité des facultés, transports (Métro Sans Soucis et Garibaldi) et commerces. \n\nPour visiter, merci de nous envoyer votre dossier par mail comme indiqué sur la dernière photo.",
     "district": "Lyon 7e",
     "flags": [],
@@ -48807,7 +48808,7 @@
     "url": "https://www.bienici.com/annonce/apimo-1639707"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "bienici:apimo-1732476": {
    "also": [],
@@ -100099,6 +100100,49 @@
     "tags": [],
     "title": "14 QUAI ARLOING",
     "url": "https://www.bienici.com/annonce/immo-facile-61898138"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "bienici:immo-facile-61898279": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-23T16:30:25+00:00",
+   "last_seen": "2026-12-23T16:30:25+00:00",
+   "listing": {
+    "charges": 50,
+    "city": "lyon",
+    "description": "Référence de l'annonce : 1040 <br>LYON 8 -CHARMANT T2 MEUBLÉ DE 45 M² - SECTEUR MONPLAISIR - PROXIMITÉ TRAMWAY T2 ET T4<br>NÉOLOC vous propose à la location un charmant appartement T2 meublé de 45 m² situé  rue Saint-Romain, à Lyon (69008), dans le secteur Monplaisir.<br>Entièrement meublé et équipé, cet appartement offre un cadre de vie chaleureux, confortable et fonctionnel, idéal pour un étudiant, un jeune actif ou un couple souhaitant profiter d'un logement prêt à vivre.<br>L'appartement est",
+    "district": "Lyon 8e",
+    "flags": [
+     "agency_fees",
+     "charges_cc",
+     "charges_hc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/immo-facile-61898279_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_9_8_2_7_9_61898279a.jpg_DATEMAJ_23_12_2026-14_10_38",
+     "https://file.bienici.com/photo/immo-facile-61898279_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_9_8_2_7_9_61898279b.jpg_DATEMAJ_23_12_2026-14_10_38",
+     "https://file.bienici.com/photo/immo-facile-61898279_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_9_8_2_7_9_61898279c.jpg_DATEMAJ_23_12_2026-14_10_38",
+     "https://file.bienici.com/photo/immo-facile-61898279_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_9_8_2_7_9_61898279d.jpg_DATEMAJ_23_12_2026-14_10_38",
+     "https://file.bienici.com/photo/immo-facile-61898279_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_9_8_2_7_9_61898279e.jpg_DATEMAJ_23_12_2026-14_10_38",
+     "https://file.bienici.com/photo/immo-facile-61898279_media.immo-facile.com_office20_neoloc_220224_catalog_images_pr_p_6_1_8_9_8_2_7_9_61898279f.jpg_DATEMAJ_23_12_2026-14_10_38"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "Néoloc – Catanéo groupe",
+    "published_at": "2026-12-23T15:46:06.040Z",
+    "rent_cc": 850,
+    "rooms": 2,
+    "source": "bienici",
+    "source_id": "immo-facile-61898279",
+    "surface_m2": 45,
+    "tags": [],
+    "title": "T2 MEUBLE",
+    "url": "https://www.bienici.com/annonce/immo-facile-61898279"
    },
    "notified": false,
    "status": "active"
@@ -156497,7 +156541,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/rn5p2a"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:rp136c": {
    "also": [],
