@@ -43,7 +43,7 @@
    "last_success": "2026-12-23T17:30:27+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T18:10:24+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-23T17:30:27+00:00"
   },
   "seloger": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T18:10:24+00:00",
    "last_error": "blocked",
@@ -140281,6 +140281,42 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:b6vj7e": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-23T18:40:25+00:00",
+   "last_seen": "2026-12-23T18:40:25+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 8 pièces de 138 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-71c1e150cab098c29ffdb03f83ba0cc0/5488170/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 735,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "b6vj7e",
+    "surface_m2": 138,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 8 pièces de 138 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/b6vj7e"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:batfqu": {
    "also": [],
    "checked": "2026-11-23T11:00:41+00:00",
@@ -225381,7 +225417,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-568832828",
    "first_seen": "2026-12-23T06:21:13+00:00",
-   "last_seen": "2026-12-23T15:40:23+00:00",
+   "last_seen": "2026-12-23T18:40:25+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
