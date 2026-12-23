@@ -43,7 +43,7 @@
    "last_success": "2026-12-22T22:20:55+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T00:10:23+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-22T22:20:55+00:00"
   },
   "seloger": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-23T00:10:23+00:00",
    "last_error": "blocked",
@@ -9856,7 +9856,7 @@
     "url": "https://www.bienici.com/annonce/ag380516-568670861"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag381632-564075737": {
    "also": [],
@@ -10744,7 +10744,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T21:20:48+00:00",
-   "last_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": 115,
     "city": "lyon",
@@ -21970,7 +21970,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T21:20:48+00:00",
-   "last_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": 115,
     "city": "lyon",
@@ -23614,7 +23614,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T17:41:28+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": 111.72,
     "city": "lyon",
@@ -27920,7 +27920,7 @@
     "url": "https://www.bienici.com/annonce/ag692498-568690445"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag692957-533443610": {
    "also": [],
@@ -34829,7 +34829,7 @@
     "url": "https://www.bienici.com/annonce/ag695206-568687961"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag695206-568687967": {
    "also": [],
@@ -34870,7 +34870,7 @@
     "url": "https://www.bienici.com/annonce/ag695206-568687967"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag695206-568829609": {
    "also": [],
@@ -41791,7 +41791,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T21:20:48+00:00",
-   "last_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": 100,
     "city": "lyon",
@@ -60979,7 +60979,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T21:20:48+00:00",
-   "last_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": 123,
     "city": "lyon",
@@ -108617,7 +108617,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T17:41:28+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": 66,
     "city": "lyon",
@@ -126361,6 +126361,129 @@
    "notified": false,
    "status": "active"
   },
+  "immojeune:4091263": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-23T00:20:54+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a20324f560c991e0058ae-0c1eb2f431a42a2fd98309daff83f92dd88f6d1eab656b53be5829b4b7301e7d.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a20324f560c991e0058ae-4767c408d4b6b0d2c21095973420a22dc28989acc0c2fc502794c451fe872170.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a20324f560c991e0058ae-42c89fa5acf4408ea5d16177b082e0f1a533166f700b18ff31f8822167fe57a0.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a20324f560c991e0058ae-04d46a6d1dbac77900aaa9997a64636666b9ac48fbc1ede82d600c18a4420971.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a20324f560c991e0058ae-7592bf96ddcb745eade07c9a73fbab8d46053cdb9ff5636b8ec91b15ee805f83.jpg"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 520.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "4091263",
+    "surface_m2": 79.0,
+    "tags": [
+     "colocation",
+     "furnished?"
+    ],
+    "title": "Chambre colocation rénovée - Secteur Pa...",
+    "url": "https://www.immojeune.com/colocation/lyon-08-69/chambre-colocation-renovee-secteur-paul-santy_4091263.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "immojeune:4091282": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-23T00:20:54+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 9e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a204d4f560c991e0058bc-a0fec6c4309fd9c212e5bc96f3a081ef75772f83fdf9de9ebddb240b74f70abf.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a204d4f560c991e0058bc-6712252796d1373a5a937805bfcc558f530b2e15f4ab400c87ffdc3fb5fe95cd.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a204d4f560c991e0058bc-aba723d65898ce589fe2adebf92b4580c0a04800a5e471505efbc05f7d20cfff.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a204d4f560c991e0058bc-14c012799b6f8c0eddee409c826fc9d89aafd86586aea7f624432adff42ab9b9.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a204d4f560c991e0058bc-ddfe32106ab4b6002503068ade8d10ffb9056f13285c0330d41e75064e1728a9.jpg"
+    ],
+    "postal_code": "69009",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 469.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "4091282",
+    "surface_m2": 86.0,
+    "tags": [
+     "colocation",
+     "furnished?"
+    ],
+    "title": "Colocation rénové à neuf - Proximité ga...",
+    "url": "https://www.immojeune.com/colocation/lyon-09-69/colocation-renove-a-neuf-proximite-gare-de-vaise_4091282.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "immojeune:4091321": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-23T00:20:54+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "immojeune",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a82a2bd2090e4800a1f5f-0c1eb2f431a42a2fd98309daff83f92dd88f6d1eab656b53be5829b4b7301e7d.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a82a2bd2090e4800a1f5f-4767c408d4b6b0d2c21095973420a22dc28989acc0c2fc502794c451fe872170.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a82a2bd2090e4800a1f5f-42c89fa5acf4408ea5d16177b082e0f1a533166f700b18ff31f8822167fe57a0.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a82a2bd2090e4800a1f5f-04d46a6d1dbac77900aaa9997a64636666b9ac48fbc1ede82d600c18a4420971.jpg",
+     "https://aycp-image.s3.rbx.io.cloud.ovh.net/c-6b2a82a2bd2090e4800a1f5f-7592bf96ddcb745eade07c9a73fbab8d46053cdb9ff5636b8ec91b15ee805f83.jpg"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 520.0,
+    "rooms": null,
+    "source": "immojeune",
+    "source_id": "4091321",
+    "surface_m2": 79.0,
+    "tags": [
+     "colocation",
+     "furnished?"
+    ],
+    "title": "Chambre colocation rénovée - Secteur Pa...",
+    "url": "https://www.immojeune.com/colocation/lyon-08-69/chambre-colocation-renovee-secteur-paul-santy_4091321.html"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "immojeune:u1470872": {
    "also": [],
    "dup_of": "bienici:ag752861-426261598",
@@ -129060,7 +129183,7 @@
    "checked": "2026-12-09T01:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T00:10:19+00:00",
-   "last_seen": "2026-12-09T06:10:21+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -129090,7 +129213,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/16w578"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:18e1ez": {
    "also": [],
@@ -134467,7 +134590,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T17:50:26+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -135038,7 +135161,7 @@
    "checked": "2026-12-09T13:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T21:00:43+00:00",
-   "last_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -135719,7 +135842,7 @@
    "checked": "2026-12-09T01:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T00:00:35+00:00",
-   "last_seen": "2026-12-09T06:10:21+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -135750,7 +135873,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7zis1c"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:80bq6w": {
    "also": [],
@@ -139212,7 +139335,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/b402a0"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:b424wz": {
    "also": [],
@@ -145223,7 +145346,7 @@
    "checked": "2026-12-21T05:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-14T03:30:19+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -147222,7 +147345,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/jiglnj"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:jjhlo8": {
    "also": [],
@@ -147873,7 +147996,7 @@
    "checked": "2026-12-09T01:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T00:10:19+00:00",
-   "last_seen": "2026-12-09T06:10:21+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -147903,7 +148026,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/k2z9pi"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:ka4nwr": {
    "also": [],
@@ -150077,7 +150200,7 @@
    "checked": "2026-12-20T21:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T21:20:23+00:00",
-   "last_seen": "2026-12-22T21:20:48+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -155913,7 +156036,7 @@
    "checked": "2026-12-09T16:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T23:50:21+00:00",
-   "last_seen": "2026-12-09T06:10:21+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -155944,7 +156067,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/s20n5y"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:s3xgyi": {
    "also": [],
@@ -159213,7 +159336,7 @@
    "checked": "2026-12-09T16:00:45+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T23:50:21+00:00",
-   "last_seen": "2026-12-09T06:10:21+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -159244,7 +159367,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/vh9dk8"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:vimou1": {
    "also": [],
@@ -162118,7 +162241,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T20:50:26+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222194,7 +222317,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298917003A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1298917020": {
    "also": [],
@@ -222679,7 +222802,7 @@
    "checked": "2026-12-21T11:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T10:13:10+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222762,7 +222885,7 @@
    "also": [],
    "dup_of": "studapart:1be96d12-5a95-4c26-953b-0b3fc824341b",
    "first_seen": "2026-12-21T13:14:48+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -222772,7 +222895,7 @@
    "checked": "2026-12-21T13:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T12:40:28+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222901,7 +223024,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T19:21:03+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222943,7 +223066,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T19:21:03+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -222984,7 +223107,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T19:21:03+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -223023,7 +223146,7 @@
    "also": [],
    "dup_of": "bienici:ag696718-564397436",
    "first_seen": "2026-12-21T19:21:03+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -223032,7 +223155,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T19:21:03+00:00",
-   "last_seen": "2026-12-22T20:50:26+00:00",
+   "last_seen": "2026-12-23T00:20:54+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
