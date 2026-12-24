@@ -43,10 +43,10 @@
    "last_success": "2026-12-24T08:50:24+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "blocked_runs": 1,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
   },
   "logicimmo": {
@@ -10744,7 +10744,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T21:20:48+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": 115,
     "city": "lyon",
@@ -15999,7 +15999,7 @@
    ],
    "dup_of": null,
    "first_seen": "2026-12-23T21:50:25+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": 20,
     "city": "lyon",
@@ -16044,7 +16044,7 @@
    ],
    "dup_of": null,
    "first_seen": "2026-12-23T21:50:25+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": 30,
     "city": "lyon",
@@ -21308,7 +21308,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T15:30:26+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": 22,
     "city": "lyon",
@@ -21352,7 +21352,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T15:30:26+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": 80,
     "city": "lyon",
@@ -22187,7 +22187,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T21:20:48+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": 115,
     "city": "lyon",
@@ -42246,7 +42246,7 @@
     "url": "https://www.bienici.com/annonce/ag752345-568925909"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "bienici:ag752861-426261598": {
    "also": [
@@ -48255,7 +48255,8 @@
     "leboncoin:3302642789",
     "leboncoin:3313301542",
     "logicimmo:26N136LNPRJK",
-    "logicimmo:26PGB771AIN4"
+    "logicimmo:26PGB771AIN4",
+    "paruvendu:1299026346"
    ],
    "checked": "2026-12-21T05:01:05+00:00",
    "dup_of": null,
@@ -61448,7 +61449,7 @@
    ],
    "dup_of": null,
    "first_seen": "2026-12-22T21:20:48+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": 123,
     "city": "lyon",
@@ -74502,7 +74503,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T18:30:48+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": 70,
     "city": "lyon",
@@ -115866,7 +115867,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T17:20:52+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -116273,7 +116274,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T13:40:47+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -128779,7 +128780,7 @@
     "url": "https://www.immojeune.com/colocation/lyon-08-69/chambre-colocation-renovee-secteur-paul-santy_4091321.html"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "immojeune:4091542": {
    "also": [],
@@ -131819,7 +131820,7 @@
    "checked": "2026-12-11T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T06:50:20+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139191,6 +139192,44 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:8kju21": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 83 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-aaf37c29b83d3404ef255eb1bec7d8a8/6556678/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 610,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "8kju21",
+    "surface_m2": 83,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 83 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/8kju21"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:8kzaxi": {
    "also": [],
    "checked": "2026-12-11T12:00:46+00:00",
@@ -142427,7 +142466,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-22T11:20:49+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -144325,7 +144364,7 @@
    "checked": "2026-12-21T04:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -144518,7 +144557,7 @@
    "checked": "2026-12-21T04:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -146041,7 +146080,7 @@
    "checked": "2026-12-21T11:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T10:30:21+00:00",
-   "last_seen": "2026-12-23T13:30:28+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -146072,7 +146111,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/saint-cyr-au-mont-d-or/a/ewrfnx"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:ezhngl": {
    "also": [],
@@ -146757,7 +146796,7 @@
    "checked": "2026-12-13T14:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T16:10:44+00:00",
-   "last_seen": "2026-12-23T13:30:28+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -146788,7 +146827,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/bron/a/fjh5pj"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:fjogx2": {
    "also": [],
@@ -148313,7 +148352,7 @@
    "checked": "2026-12-21T05:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-14T03:30:19+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -152745,7 +152784,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T22:20:45+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -159788,7 +159827,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/sceo9a"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:sdidyg": {
    "also": [],
@@ -166607,7 +166646,7 @@
    "checked": "2026-12-21T04:01:13+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -229459,7 +229498,7 @@
    "checked": "2026-12-21T11:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T10:13:10+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -229542,7 +229581,7 @@
    "also": [],
    "dup_of": "studapart:1be96d12-5a95-4c26-953b-0b3fc824341b",
    "first_seen": "2026-12-21T13:14:48+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -229552,7 +229591,7 @@
    "checked": "2026-12-21T13:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T12:40:28+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -229594,7 +229633,7 @@
    "checked": "2026-12-21T13:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T12:40:28+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -229637,7 +229676,7 @@
    "checked": "2026-12-21T13:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T12:40:28+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -229681,7 +229720,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T19:21:03+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -229803,7 +229842,7 @@
    "also": [],
    "dup_of": "bienici:ag696718-564397436",
    "first_seen": "2026-12-21T19:21:03+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -230293,7 +230332,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-30578588300029-GES22500034-894",
    "first_seen": "2026-12-22T10:40:23+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -230803,7 +230842,7 @@
    "also": [],
    "dup_of": "bienici:ag694538-568832828",
    "first_seen": "2026-12-23T06:21:13+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -230977,7 +231016,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T09:40:28+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -231017,7 +231056,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T09:40:28+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -231404,7 +231443,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T12:21:23+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -231445,7 +231484,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T12:21:23+00:00",
-   "last_seen": "2026-12-24T07:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -231940,6 +231979,178 @@
     "tags": [],
     "title": "Appartement - 7 pièce(s) - 115 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299013972A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299026334": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 3 460 € CC* Appartement 12 m 2 Lyon 7 1 pièce DPE : E 330 kWh/m².an 50 kg CO 2 /m².an Beau studio 12m2 lyon7. appartement de 12 m2 à louer sur lyon je propose un studio 12 m2 bien situé et calme a 100m des commerces et du tram t2 (arrêt route de vienne). proche de la place jean macé et du métro b. séjour avec lavabo. coin... 123loger.com 500 annonces 24/12/2026 24/12/2026 Voir Contacter",
+    "district": "Lyon 7e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/4f/4f/L2MtNmIyY2I1NzdlYWM0NzEwOTQ3MGYxNjAzLWMwZDNiNzgyZGRjZTM3Njg4N2ZhZDlhNzk3MjI5ODIzNWI4NWI1NTEzNjExMjNlMTg2YzlkNjk4YmVjNGQzZmQuanBnPzIwMjYxMjI0MTExOTAy_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/28/39/L2MtNmIyY2I1NzdlYWM0NzEwOTQ3MGYxNjAzLTQzOGViYzgzNDE2NjMwMzE4MGQ3N2E1NTUyZTY0NTQxMzg2MzAzMTQzNjk2Nzg1MzM1NDc4YjFhOWJlNjQ4MTAuanBnPzIwMjYxMjI0MTExOTAy_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/72/dc/L2MtNmIyY2I1NzdlYWM0NzEwOTQ3MGYxNjAzLTI1NjcwMzM2ODkwOWEwMzg2ZGRlYTAzMWMyYzYyMGVjYjBhYzBjYWNhYzQ1NzYzNTY1NmM4ZjMyMWYwYzNhMjMuanBnPzIwMjYxMjI0MTExOTAy_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-24",
+    "rent_cc": 460,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1299026334",
+    "surface_m2": 12.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Appartement - 1 pièce(s) - 12 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299026334A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299026346": {
+   "also": [],
+   "dup_of": "bienici:ag923443-558036212",
+   "first_seen": "2026-12-24T10:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1299026378": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 6 600 € CC* Appartement 69 m 2 Lyon 7 4 pièces DPE : E 330 kWh/m².an 10 kg CO 2 /m².an Gerland,chambre lumineuse proche transports. appartement de 69 m2 à louer sur lyon située dans le dynamique quartier leclerc - gerland, cette chambre lumineuse constitue un pied-à-terre pratique proche des services et des transports. la... 123loger.com 500 annonces 24/12/2026 24/12/2026 Voir Contacter",
+    "district": "Lyon 7e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/4b/60/L2MtNmIyY2I1Yzc5MGY4ODc0YmFiMDUwNWRkLTU0NmVhMjcwZDgzZWRmNDQ0ODA0Yjg3MjA2Mzk0YzAxMjlkMTk1YzBmODE3YWZjZGE4YTQxMTliYzg3NzRjNjUuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/ed/59/L2MtNmIyY2I1Yzc5MGY4ODc0YmFiMDUwNWRkLWEyYTE2MzljNTUyNTQ3ZDM1NWEzNTY4MmM0NDE0NGNkYWI2ZTQ4ZDE4ZWM1NTMzM2E0NTgzNWJhMjk0OWYzMzkuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/73/51/L2MtNmIyY2I1Yzc5MGY4ODc0YmFiMDUwNWRkLWM0OWMxNjdiNzVhN2U1NTc1NTZmMWNkM2NmNzIwODEwZTRhZDlhMzQ0OTBmNzQzZDhkYjVkMzY4MjZmOGUyNTYuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/88/c8/L2MtNmIyY2I1Yzc5MGY4ODc0YmFiMDUwNWRkLWFiZDE5ZTM5MTQwNjY3ZTdmYzhhMGU4OWFlMTRhZTFkMGI1MzQ5NDZjZDYyY2Q2YTEyZjRiMWIwOGEyMmNjZTQuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/79/44/L2MtNmIyY2I1Yzc5MGY4ODc0YmFiMDUwNWRkLWExZDM5MGQxZTZkMjNmZWI3ZjEwNWMxOWI4N2E2MTc2ZTM5OTA5OTg3YmRjMGNjMGU5N2I3MWQ4MWNmYThlOWIuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/c8/ca/L2MtNmIyY2I1Yzc5MGY4ODc0YmFiMDUwNWRkLTc5ZDIwOTg2ODMwZjBhNzk5NTlmZDI5YTVhY2MwZjVhNmE3NGI4NTg4M2UwYjU3MTFkOTg0ZmU3NDA3NjM0ZWIuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-24",
+    "rent_cc": 600,
+    "rooms": 4,
+    "source": "paruvendu",
+    "source_id": "1299026378",
+    "surface_m2": 69.0,
+    "tags": [],
+    "title": "Appartement - 4 pièce(s) - 69 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299026378A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299026402": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 6 877 € CC* Appartement 40 m 2 Lyon 5 2 pièces DPE : D 250 kWh/m².an 10 kg CO 2 /m².an Studio meublé entièrement rénové de 40 m2. appartement de 40 m2 à louer sur lyon vieux lyon, rue saint georges, très proche de l'église saint georges. charmant studio meublé entièrement rénové (et tout équipé avec du neuf) de 40 m2 (30 m2... 123loger.com 500 annonces 24/12/2026 24/12/2026 Voir Contacter",
+    "district": "Lyon 5e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/eb/13/L2MtNmIyY2I1ZTQ5MGY4ODc0YmFiMDUwNWVkLTA4ZTVkOWE5NDc5MWRjNzE0MTQ0ZGE0MGNjNWY1Y2YwOWFlZjljYjA2M2Y1NmY3MjYwYzQxZjliNWFiNzFlNjIuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/eb/bb/L2MtNmIyY2I1ZTQ5MGY4ODc0YmFiMDUwNWVkLWQ1ODk1MjUyZDQyMmUyMDkxYjAyNzlhMzYzMWE1MjIzNTUxYjNmYWZkOTcyMTE2MGQ4OWFkOWFiOWZjNDY0MzIuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/92/cd/L2MtNmIyY2I1ZTQ5MGY4ODc0YmFiMDUwNWVkLTQyOTFmOWY1YmM1YjZhNmMzMjJmYmM0NGZlNjdjZjFiNzRjMzhhMTQ2YTczYjViOWZkMjIzZWZhNTkxODUxMTYuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/f1/56/L2MtNmIyY2I1ZTQ5MGY4ODc0YmFiMDUwNWVkLTY0OTMxMGIyMjg4MTI5NDA0N2RiMDc5ZmY4ODk1MTMyNjUxN2YzNzEwYmYxYTNhNjRkNGUwNWU4MWMzNDQ3NzEuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/36/f6/L2MtNmIyY2I1ZTQ5MGY4ODc0YmFiMDUwNWVkLTE0ZjQwZWIzOGRiNGJhZjkxNTc3OWYxNDYyZWM0ZTUwZWJkNThkMmU1MmRmMzhiNDRmNmFiZTBiZjk3NzFlYjIuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/af/74/L2MtNmIyY2I1ZTQ5MGY4ODc0YmFiMDUwNWVkLTA0NzczZGFkZTE0OTZkMjMzYjJmY2YxZTk4ODJhN2VlMWQ5YWYxODdhNDg5ODA2NjJiMWIyNzdjYjQ1OTU4MmIuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-24",
+    "rent_cc": 877,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1299026402",
+    "surface_m2": 40.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 40 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299026402A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299026454": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:52+00:00",
+   "last_seen": "2026-12-24T10:20:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "4 560 € CC* Appartement 14 m 2 Lyon 3 1 pièce Studio +mezz 14+7 m2 au total, métro guichard. appartement de 14 m2 à louer sur lyon studio + mezzanine très bon état 14+7 m2 au 2è étage / 3, interphone, coin cuisine aménagée, salle de bains avec baignoire, lavabo, wc, chauffage électrique,... 123loger.com 500 annonces 24/12/2026 24/12/2026 Voir Contacter",
+    "district": "Lyon 3e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/3c/0b/L2MtNmIyY2I2M2E0Y2EyNTRiZDNhMDMxYTg3LWMxYjFkNzU5OTQwMDAzMDVlN2E2MmU4OWIwZGVlNWNmMjhmOTljMzg0Njg4YWI0YTljM2M5OTJjZTBjYjc4ZTkuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/c7/e2/L2MtNmIyY2I2M2E0Y2EyNTRiZDNhMDMxYTg3LTJjNjQ4NTMxNWMzNGY3MDg5Y2Q2ODMzMjQ2YjQwY2VlYzgwMjYyZTIzMGEyNGNhZDUyZDlmZDBhODMyZmU0MTIuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/e9/11/L2MtNmIyY2I2M2E0Y2EyNTRiZDNhMDMxYTg3LTUzZjY2OWQxYTEzN2ZiZGQyYTI3ZDIxM2Q4ZjJkMGM2NWMyNGQ2YTEzNTcyNDU4NGQ4MmNiNDk0MDg3MTBiNDIuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/88/f3/L2MtNmIyY2I2M2E0Y2EyNTRiZDNhMDMxYTg3LTYwODEwYjIxOGY3NWQ4YzNmNzM3MGU2MzQ4MWRlMWZmNmQzOTU5MTE4MzdjZWIwYThiMjM1NDdiZGYxZmYyNTAuanBnPzIwMjYxMjI0MTExOTAz_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-24",
+    "rent_cc": 560,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1299026454",
+    "surface_m2": 14.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Appartement - 1 pièce(s) - 14 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299026454A1KILHAP000"
    },
    "notified": false,
    "status": "active"
