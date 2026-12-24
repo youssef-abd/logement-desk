@@ -43,7 +43,7 @@
    "last_success": "2026-12-24T02:40:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 7,
+   "blocked_runs": 8,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T03:10:24+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-24T02:40:23+00:00"
   },
   "seloger": {
-   "blocked_runs": 7,
+   "blocked_runs": 8,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T03:10:24+00:00",
    "last_error": "blocked",
@@ -144200,7 +144200,7 @@
    "checked": "2026-12-10T22:00:52+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T04:40:17+00:00",
-   "last_seen": "2026-12-10T11:00:39+00:00",
+   "last_seen": "2026-12-24T04:50:23+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -144230,7 +144230,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/em0rya"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:enjkbm": {
    "also": [],
@@ -226825,6 +226825,48 @@
     "tags": [],
     "title": "Appartement - 1 pièce(s) - 31 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299011295A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299013137": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T04:50:23+00:00",
+   "last_seen": "2026-12-24T04:50:23+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 11 1 090 € CC* Appartement 43 m 2 Lyon 3 2 pièces 1 chambre DPE : E Lyon 3-appartement meuble de 43 m2 avec terrasse jardin-gara. loue t2 entiÈrement meublÉ direct propriÉtaire sans frais d'agence refait à neuf avec terrasse abrité ,donnant sur le jardin privatif et dans le parc intérieur de la résidence ,... Particulier 24/12/2026 24/12/2026 Voir Contacter",
+    "district": "Lyon 3e",
+    "flags": [
+     "agency_fees_no",
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/e4/02/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzI5MzgyXzEuanBlZz8yMDI2MTIyNDA1NDIwOA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/c7/00/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzI5MzgyXzIuanBlZz8yMDI2MTIyNDA1NDIwOA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/67/82/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzI5MzgyXzMuanBlZz8yMDI2MTIyNDA1NDIwOA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/96/a1/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzI5MzgyXzQuanBlZz8yMDI2MTIyNDA1NDIwOA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/e4/85/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzI5MzgyXzUuanBlZz8yMDI2MTIyNDA1NDIwOA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/e1/00/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzI5MzgyXzYuanBlZz8yMDI2MTIyNDA1NDIwOA_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69003",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-24",
+    "rent_cc": 1090,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1299013137",
+    "surface_m2": 43.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 43 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299013137A1KILHAP000"
    },
    "notified": false,
    "status": "active"
