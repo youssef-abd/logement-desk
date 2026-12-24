@@ -14,7 +14,3 @@ VAPID_SUBJECT = "https://logement-3168d2.pages.dev"
 [[services]]
 binding = "RUNNER"
 service = "logement-cron"
-
-# The relay must leave Cloudflare from Europe: PAP shows its challenge to Cloudflare's US locations, where a GitHub runner is routed (probe 2026-12-24)
-[placement]
-region = "aws:eu-west-3"
