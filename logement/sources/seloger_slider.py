@@ -42,6 +42,15 @@ def _passed(page, frame):
         return True  # the frame went away mid-check: the page moved on
 
 
+def blocked(frame):
+    """True when DataDome has answered the attempt with its "Vous avez été bloqué(e)" / "Accès temporairement restreint"
+    page: seen live 2026-12-24 after a correct drag (221 of 222 px). Retrying then only burns the browser profile."""
+    try:
+        return bool(frame.evaluate("() => /bloqu|temporairement restreint/i.test(document.title + ' ' + (document.body ? document.body.innerText : ''))"))
+    except Exception:
+        return False
+
+
 def _find_region(frame):
     for sel in REGIONS:
         loc = frame.locator(sel).first
@@ -133,8 +142,27 @@ def find_gap(bg, box, mask):
     return best_x, best
 
 
+def _pull(page, x0, y0, x1, seconds, rng, sleep, wobble=1.6, y1=None):
+    """Moves the pressed mouse from x0 to x1 in `seconds`, one move per display frame (~60 per second, the cadence of a
+    real hand), speeding up then slowing down, with a slow vertical drift and a little speed noise."""
+    start = time.perf_counter()
+    phase = rng.uniform(0, 6.28)
+    y1 = y0 if y1 is None else y1
+    while True:
+        t = (time.perf_counter() - start) / seconds
+        if t >= 1:
+            break
+        e = t * t * (3 - 2 * t)
+        y = y0 + (y1 - y0) * e + wobble * (0.6 * __import__("math").sin(phase + t * 5) + rng.uniform(-0.3, 0.3)) * (1 - abs(2 * t - 1))
+        page.mouse.move(x0 + (x1 - x0) * e + rng.uniform(-0.4, 0.4), y)
+        sleep(rng.uniform(0.012, 0.022))
+    page.mouse.move(x1, y1 + rng.uniform(-0.5, 0.5))
+
+
 def _human_drag(page, frame, handle_sel, piece, need, rng, sleep):
-    """Press the handle and pull until the piece has moved `need` px, steering by the piece's real movement."""
+    """Press the handle and pull until the piece has moved `need` px, steering by the piece's real movement.
+    Takes 2-3 seconds like a hand does: the first version (0.5 s, evenly stepped) was met with DataDome's
+    "Vous avez été bloqué(e)" page when tried live on 2026-12-24."""
     box = frame.locator(handle_sel).first.bounding_box()
     if not box:
         raise ValueError("handle has no box")
@@ -144,34 +172,32 @@ def _human_drag(page, frame, handle_sel, piece, need, rng, sleep):
     def shift():
         return piece.evaluate("e => e.getBoundingClientRect().x") - left0
 
-    page.mouse.move(sx + rng.uniform(-60, -20), sy + rng.uniform(-40, 40), steps=rng.randint(6, 12))
-    sleep(rng.uniform(0.25, 0.6))
-    page.mouse.move(sx, sy, steps=rng.randint(5, 9))
-    sleep(rng.uniform(0.12, 0.3))
+    cx, cy = max(2.0, sx + rng.uniform(-220, -90)), max(2.0, sy + rng.uniform(-90, 90))  # arrive from somewhere else on the page
+    page.mouse.move(cx, cy)
+    sleep(rng.uniform(0.2, 0.5))
+    _pull(page, cx, cy, sx, rng.uniform(0.5, 0.9), rng, sleep, wobble=0, y1=sy)
+    sleep(rng.uniform(0.35, 0.8))  # looks at the handle before grabbing it
     page.mouse.down()
-    sleep(rng.uniform(0.08, 0.2))
-    ratio = 1.0
-    first = need * 0.85 * ratio
-    n = rng.randint(22, 34)
-    for i in range(1, n + 1):
-        t = i / n
-        e = t * t * (3 - 2 * t)
-        page.mouse.move(sx + first * e + rng.uniform(-0.6, 0.6), sy + rng.uniform(-1.6, 1.6) * (1 - abs(2 * t - 1)))
-        sleep(rng.uniform(0.008, 0.028))
+    sleep(rng.uniform(0.15, 0.4))
+    first = need * rng.uniform(0.82, 0.9)
+    _pull(page, sx, sy, sx + first, rng.uniform(1.0, 1.6), rng, sleep)
     mx = sx + first
+    sleep(0.2)  # let the page draw the piece where the pointer is before reading it
     s = shift()
     if s < 3:
         page.mouse.up()
         raise ValueError("the piece did not follow the handle")
     ratio = (mx - sx) / s  # mouse px per piece px, measured
+    sleep(rng.uniform(0.1, 0.25))
     for _ in range(40):  # small corrections, like a person lining it up
         remaining = need - shift()
         if abs(remaining) <= 1.0:
             break
-        mx += remaining * ratio * rng.uniform(0.7, 1.0)
-        page.mouse.move(mx, sy + rng.uniform(-0.8, 0.8), steps=rng.randint(1, 3))
+        target = mx + remaining * ratio * rng.uniform(0.7, 1.0)
+        _pull(page, mx, sy, target, rng.uniform(0.12, 0.3), rng, sleep, wobble=0.5)
+        mx = target
         sleep(rng.uniform(0.05, 0.14))
-    sleep(rng.uniform(0.18, 0.4))
+    sleep(rng.uniform(0.25, 0.6))
     page.mouse.up()
     return shift()
 
@@ -232,6 +258,10 @@ def solve(page, frame=None, attempts=3, rng=None, sleep=time.sleep, log=print):
             if bar:
                 moved, need = bar
                 sleep(3)
+                if blocked(frame):
+                    _record(page, frame, None, f"attempt {attempt}: bar dragged {moved:.1f} of {need:.1f}px, DataDome answered 'blocked'")
+                    log(f"slider: dragged the bar ({moved:.1f} of {need:.1f}px) but DataDome answered 'blocked': not retrying")
+                    return False
                 if _passed(page, frame):
                     log(f"slider: solved the bar (handle moved {moved:.1f} of {need:.1f}px)")
                     return True
@@ -261,6 +291,10 @@ def solve(page, frame=None, attempts=3, rng=None, sleep=time.sleep, log=print):
                 log(f"slider: attempt {attempt}: piece at x={box[0]}, gap at x={gap_x} (contrast {score:.1f}), moving {need}px")
                 moved = _human_drag(page, frame, "[data-solver-handle]", piece, need, rng, sleep)
                 sleep(3)
+                if blocked(frame):
+                    _record(page, frame, region, f"attempt {attempt}: dragged {moved:.1f}px of {need}, DataDome answered 'blocked'")
+                    log(f"slider: dragged the piece ({moved:.1f}px) but DataDome answered 'blocked': not retrying")
+                    return False
                 if _passed(page, frame):
                     log(f"slider: solved (piece moved {moved:.1f}px)")
                     return True

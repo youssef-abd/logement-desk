@@ -115,3 +115,14 @@ def test_solver_drags_the_plain_bar_onto_its_target_like_the_live_page(browser):
     assert page.get_attribute("#analyticsCaptchaPassed", "data-analytics-captcha-passed") == "true", logs
     assert float(page.evaluate("parseFloat(document.querySelector('.slider').style.left)")) >= 218, logs
     page.close()
+
+
+def test_blocked_page_is_recognised(browser):
+    page = browser.new_page()
+    try:
+        page.set_content("<title>Vous avez été bloqué(e)</title><body>Accès temporairement restreint</body>")
+        assert seloger_slider.blocked(page.main_frame) is True
+        page.set_content("<title>seloger</title><body>Faites glisser vers la droite</body>")
+        assert seloger_slider.blocked(page.main_frame) is False
+    finally:
+        page.close()
