@@ -1,6 +1,7 @@
 import html as htmllib
 import re
 import time
+import urllib.error
 
 from .. import districts, relay
 from ..errors import SESSION_DEAD, Blocked
@@ -91,7 +92,22 @@ class _Browser:
 def fetch(profile):
     opts = profile["sources"]["pap"]
     browser = _Browser() if opts.get("scrapling") else None
-    get = browser.get if browser else relay.get
+
+    def get(url):
+        """The desk's Cloudflare relay first (PAP answers Cloudflare's own network at once, checked 2026-12-24), the stealth
+        browser only when the relay refuses: from GitHub's servers the browser's challenge solve stopped working
+        on 2026-12-21 and each failure cost minutes."""
+        try:
+            return relay.get(url)
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return ""
+            if browser is None:
+                raise
+        except Blocked:
+            if browser is None:
+                raise
+        return browser.get(url)
     try:
         return _fetch(profile, opts, get)
     finally:

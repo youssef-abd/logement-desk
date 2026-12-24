@@ -62,6 +62,14 @@ def _pap_suggestions(name):
             return json.load(r)
     except Exception:
         pass
+    try:
+        from . import relay  # Cloudflare's network gets the same answer at once, with no browser
+
+        found = json.loads(relay.get(url))
+        if isinstance(found, list):
+            return found
+    except Exception:
+        pass
     from scrapling.fetchers import StealthySession
 
     from .errors import SESSION_DEAD

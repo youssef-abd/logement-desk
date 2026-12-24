@@ -86,7 +86,7 @@ def test_scrapling_mode_uses_the_browser_for_every_page_and_always_closes_it(mon
             log.append("closed")
 
     def no_relay(url):
-        raise AssertionError("the relay must not be used")
+        raise Blocked("relay not configured")  # the relay is tried first; here it refuses, so the browser answers
     monkeypatch.setattr(pap, "_Browser", FakeBrowser)
     monkeypatch.setattr(relay, "get", no_relay)
     monkeypatch.setattr(pap, "SLEEP", lambda s: None)
@@ -134,3 +134,20 @@ def test_after_one_blocked_page_the_browser_fails_at_once(monkeypatch):
             pap._Browser().get("https://www.pap.fr/x")
     finally:
         SESSION_DEAD.discard("pap")
+
+
+def test_the_relay_answers_first_and_the_browser_is_not_needed(monkeypatch):
+    used = []
+
+    class NoBrowser:
+        def get(self, url):
+            used.append("browser")
+            return ""
+
+        def close(self):
+            pass
+    monkeypatch.setattr(pap, "_Browser", NoBrowser)
+    monkeypatch.setattr(relay, "get", lambda url: CARD)
+    monkeypatch.setattr(pap, "SLEEP", lambda s: None)
+    p = {"max_photos": 3, "deep": False, "sources": {"pap": {"scrapling": True, "urls": ["https://x/meuble-lyon-g1"]}}}
+    assert len(pap.fetch(p)) == 1 and used == []
