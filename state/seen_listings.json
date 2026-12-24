@@ -50,10 +50,10 @@
    "last_success": "2026-12-24T09:55:35+00:00"
   },
   "logicimmo": {
-   "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "blocked_runs": 1,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
   },
   "pap": {
@@ -71,10 +71,10 @@
    "last_success": "2026-12-24T08:50:24+00:00"
   },
   "seloger": {
-   "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "blocked_runs": 1,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
   },
   "studapart": {
@@ -167360,7 +167360,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-11-22T14:10:18+00:00",
-   "last_seen": "2026-12-18T19:34:47+00:00",
+   "last_seen": "2026-12-24T10:20:30+00:00",
    "listing": {
     "charges": 50.0,
     "city": "lyon",
@@ -167393,7 +167393,7 @@
     "url": "https://www.leboncoin.fr/ad/locations/2915295735"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "leboncoin:2961326223": {
    "also": [],
@@ -172740,7 +172740,7 @@
    "also": [],
    "dup_of": "bienici:ag754025-557437889",
    "first_seen": "2026-11-23T14:30:19+00:00",
-   "last_seen": "2026-12-18T21:02:34+00:00",
+   "last_seen": "2026-12-24T10:20:30+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -195362,6 +195362,163 @@
     "tags": [],
     "title": "Apartment",
     "url": "https://www.leboncoin.fr/ad/locations/3334703416"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3334734785": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:30+00:00",
+   "last_seen": "2026-12-24T10:20:30+00:00",
+   "listing": {
+    "charges": 30.0,
+    "city": "lyon",
+    "description": "Loue T2 meublé rue Inkermann, secteur Part-Dieu, proximité gare, transports et commerces.\nDisponible de suite.\nMerci de bien vouloir envoyer vos dossiers avant la visite.\nDirect propriétaire, sans frais d'agence.",
+    "district": "Lyon 69006",
+    "flags": [
+     "agency_fees_no"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/55/7e/c6/557ec697b34484258c8d15229868df46ceda0d50.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/45/51/48/45514880ba805771017f0001e1aa157f6ae1e459.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/85/63/17/8563176918b9c7299bffd2b511fa6678c18c7a27.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/ff/23/a1/ff23a18d457636603a725aa0eaca01a679d6a0fc.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/1a/ca/76/1aca76b25322457e26c36b4deb253c9601da3007.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/2c/6a/23/2c6a2366f8cc4cff9d2e47ff49cfa1fdb85913fd.jpg?rule=ad-large"
+    ],
+    "postal_code": "69006",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-24 11:01:52",
+    "rent_cc": 760.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3334734785",
+    "surface_m2": 42.0,
+    "tags": [],
+    "title": "Location T2 meublé Lyon secteur Gare Part Dieu",
+    "url": "https://www.leboncoin.fr/ad/locations/3334734785"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3334735612": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:30+00:00",
+   "last_seen": "2026-12-24T10:20:30+00:00",
+   "listing": {
+    "charges": 60.0,
+    "city": "nanterre-92",
+    "description": "F2 33 m2\nséjour avec coin cuisine - chambre avec lit double - salle de bain avec douche et wc\nTB état - rénovation complète avec isolation intérieure faite en 2026\nséjour avec deux fenêtres donnant sur la rue.\nChambre avec fenêtre donnant sur la rue\nfenêtres double vitrage",
+    "district": "Nanterre 92000",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/af/19/14/af19142fa7c6563c300695103600efb8ff31d2e2.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/2b/66/d0/2b66d07aaecbdeb1450abc2188931c5d4d44e32e.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/80/0f/a6/800fa6a7a21b3e5ee5b5769c2618b8d1902461ae.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/5b/8e/ed/5b8eed9813f2261b88811d5bbbe348efe4f2938e.jpg?rule=ad-large"
+    ],
+    "postal_code": "92000",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-24 11:03:04",
+    "rent_cc": 915.0,
+    "rooms": 2,
+    "source": "leboncoin",
+    "source_id": "3334735612",
+    "surface_m2": 33.0,
+    "tags": [],
+    "title": "F2 nanterre",
+    "url": "https://www.leboncoin.fr/ad/locations/3334735612"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3334735896": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:30+00:00",
+   "last_seen": "2026-12-24T10:20:30+00:00",
+   "listing": {
+    "charges": 0.0,
+    "city": "lyon",
+    "description": "Bonjour je propose appartement proche de la part dieu  en sous location de dépannage (pas de chambre ) pour étudiant ou jeune travailleur n’ayant pas encore trouvé sont propre appartement donc courte ou moyenne durée (2/3 mois max ) \nBIEN LIRE AVANT !!!\nAmbiance conviviale \nNon éligible aux APL \nDispo de suite \nProche de la part dieu \nUniquement garçon \nTous compris (eau , électricité, wifi , chauffage ) \nTéléphone uniquement",
+    "district": "Lyon 69003",
+    "flags": [],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/cb/64/c3/cb64c383897a9d2be1fd73e7f949028bebef0439.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/c1/3a/3a/c13a3aeea52df49ef0b293c2e3150f796004a220.jpg?rule=ad-large"
+    ],
+    "postal_code": "69003",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-24 11:03:35",
+    "rent_cc": 350.0,
+    "rooms": 3,
+    "source": "leboncoin",
+    "source_id": "3334735896",
+    "surface_m2": 55.0,
+    "tags": [],
+    "title": "Sous loc proche part dieu",
+    "url": "https://www.leboncoin.fr/ad/locations/3334735896"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "leboncoin:3334738011": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:20:30+00:00",
+   "last_seen": "2026-12-24T10:20:30+00:00",
+   "listing": {
+    "charges": 66.0,
+    "city": "lyon",
+    "description": "Hypercentre de Lyon ! \nCharmante studette de 10 m2 située dans le secteur très central et recherché du quai St Antoine avec une vue magnifique sur l'Eglise St Nizier et sur tout Lyon.\n* Proche de tous les transports en commun (métro/bus) et de tous les commerces et restaurants\n* Très lumineuse (2 grandes fenêtres), très calme. \n* Au 8e et dernier étage (ascenseur jusqu'au 7e) dans copropriété de standing avec interphone et gardien. \n* Tout confort : kitchenette récente avec plaque à induction, f",
+    "district": "Lyon 69002",
+    "flags": [
+     "charges_cc",
+     "garant",
+     "scam",
+     "visale"
+    ],
+    "found_by": "leboncoin",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/93/0d/1e/930d1e1665b4895386e044ca20890621d90d37b7.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/99/59/08/995908831d77a34ae3b59f0408ccd55b64208c20.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/38/f5/55/38f555b094aa7f2baf05bda04f2c692e56049206.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/58/cb/e8/58cbe841153197cb6277e7c19c600ce6ceaf707d.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/9d/1b/46/9d1b46a732bb9be19eb409a219c4b9a39914df49.jpg?rule=ad-large",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/1c/0b/e51c0bce903b2a6b734ab3e6bd54bbc20d9987df.jpg?rule=ad-large"
+    ],
+    "postal_code": "69002",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-24 11:08:45",
+    "rent_cc": 499.0,
+    "rooms": 1,
+    "source": "leboncoin",
+    "source_id": "3334738011",
+    "surface_m2": 10.0,
+    "tags": [],
+    "title": "QUAI ST ANTOINE, hypercentre de Lyon, libre rapidement : studette 10m2, meublée et équipée Loyer 499 euros toutes charges comprises",
+    "url": "https://www.leboncoin.fr/ad/locations/3334738011"
    },
    "notified": false,
    "status": "active"
