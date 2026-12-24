@@ -43,7 +43,7 @@
    "last_success": "2026-12-24T08:50:24+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T09:10:24+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-24T08:50:24+00:00"
   },
   "seloger": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T09:10:24+00:00",
    "last_error": "blocked",
@@ -130694,6 +130694,43 @@
    "notified": false,
    "status": "active"
   },
+  "lacartedescolocs:1s1019": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T09:21:07+00:00",
+   "last_seen": "2026-12-24T09:21:07+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 9 pièces de 150 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-a0efc8f6f869a6b7303b438ba8e699b8/6689573/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 430,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "1s1019",
+    "surface_m2": 150,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 9 pièces de 150 m²",
+    "url": "https://www.lacartedescolocs.fr/sous-locations/fr/auvergne-rhone-alpes/lyon/a/1s1019"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:1sf2k0": {
    "also": [],
    "dup_of": null,
@@ -161586,7 +161623,7 @@
    "checked": "2026-12-14T02:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T08:50:20+00:00",
-   "last_seen": "2026-12-13T15:50:19+00:00",
+   "last_seen": "2026-12-24T09:21:07+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -161618,7 +161655,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/vz9lqj"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:vzroq5": {
    "also": [],
