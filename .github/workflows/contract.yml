@@ -1,6 +1,6 @@
 name: contract
 
-# Weekly live check: every enabled source must answer with parseable listings. Writes nothing.
+# Weekly live check: every enabled source, the deep-only ones included, must answer with parseable listings. Writes nothing.
 on:
   schedule:
     - cron: "17 6 * * 1"
@@ -12,7 +12,7 @@ permissions:
 jobs:
   contract:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25  # the deep check (browsers, all pages) takes about 9 minutes
     env:
       PROFILE_JSON: ${{ secrets.PROFILE_JSON }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -27,7 +27,11 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
-      - run: python -m logement.run --check --strict
+      - name: Scrapling stealth browser for PAP, Studapart and AVendreALouer (the deep-only sources)
+        run: |
+          pip install -q "scrapling[fetchers]"
+          scrapling install
+      - run: python -m logement.run --check --deep --strict
       - name: Phone alert if a source broke
         if: failure() && env.NTFY_TOPIC != ''
         run: |
