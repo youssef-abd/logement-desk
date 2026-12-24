@@ -43,7 +43,7 @@
    "last_success": "2026-12-24T05:40:24+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T06:10:24+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-24T05:40:24+00:00"
   },
   "seloger": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T06:10:24+00:00",
    "last_error": "blocked",
@@ -108503,7 +108503,9 @@
    "status": "stale"
   },
   "bienici:netty-company55016ajm-appt-2276": {
-   "also": [],
+   "also": [
+    "paruvendu:1299011296"
+   ],
    "dup_of": null,
    "first_seen": "2026-12-23T17:40:28+00:00",
    "last_seen": "2026-12-24T05:50:24+00:00",
@@ -145485,7 +145487,7 @@
    "checked": "2026-12-11T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T06:20:20+00:00",
-   "last_seen": "2026-12-10T12:40:26+00:00",
+   "last_seen": "2026-12-24T06:30:24+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -145517,7 +145519,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/fxgw67"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:g3vpov": {
    "also": [],
@@ -165597,7 +165599,7 @@
    "checked": "2026-12-11T00:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T06:20:20+00:00",
-   "last_seen": "2026-12-10T12:40:26+00:00",
+   "last_seen": "2026-12-24T06:30:24+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -165627,7 +165629,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/zyz7ru"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:zzbrs6": {
    "also": [],
@@ -226863,6 +226865,47 @@
    "notified": false,
    "status": "active"
   },
+  "paruvendu:1299010558": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T06:30:24+00:00",
+   "last_seen": "2026-12-24T06:30:24+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 13 1 130 € CC* Appartement 54 m 2 Villeurbanne (69) 3 pièces 2 chambres Ascenseur DPE : C 119 kWh/m².an 23 kg CO 2 /m².an Bien situé dans la commune, appartement T3 de 54 m² en rez-de-jardin. Belle terrasse et jardin privatif de 48 m², séjour avec cuisine équipée, deux chambres, salle de bains, WC indépendant. Garage fermé. Proche transports et commerces. ARTHURIMMO.COM LYON 6 31 annonces 24/12/2026 24/12/2026 Voir Contacter Recevez les nouvelles annonces dès leur pu",
+    "district": "Lyon 6e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/29/d0/L2NhY2hlLzY1ODk2Y2JmNjM5Yzc0NzU0ZjIzNWVkNjFhOGVhOTcyXzQwNmNhMmI4MGFfMTkyMC1iaWcuanBnPzIwMjYxMjI0MDcxODUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/5b/a9/L2NhY2hlL2I1ZGZiM2Q4MTZmNzlkYTkwYjQ0OTEzZDVlMGFmMWI4XzdmNzMxNjUwYThfMTkyMC1iaWcuanBnPzIwMjYxMjI0MDcxODUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/2f/72/L2NhY2hlL2Q4ZTkzNmJmMzdmZTgxODYxZDI3NzExZGU4ZDZmNmRiX2M4ZmVjYzFmZDNfMTkyMC1iaWcuanBnPzIwMjYxMjI0MDcxODUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/ec/42/L2NhY2hlLzJlNmNiZDZjMDc2YTE4N2EyZjZlNDU2YjQzMzNjYzVhX2MzZGI5OWQ3OWZfMTkyMC1iaWcuanBnPzIwMjYxMjI0MDcxODUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/b3/0e/L2NhY2hlL2I5YWEwMDdlMmVjZmMxYTRjYTRmYmJhOTIxMTk0YzdlXzAyMjY0N2ZlYTJfMTkyMC1iaWcuanBnPzIwMjYxMjI0MDcxODUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.apimo.pro/f7/f7/L2NhY2hlL2RmMWEyNmM4ZGYwNTU3MDI3NmUxZjNlNDg5OTU3MzE0XzdhZWQ4MTljMTZfMTkyMC1iaWcuanBnPzIwMjYxMjI0MDcxODUz_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "ARTHURIMMO.COM LYON 6",
+    "published_at": "2026-12-24",
+    "rent_cc": 1130,
+    "rooms": 3,
+    "source": "paruvendu",
+    "source_id": "1299010558",
+    "surface_m2": 54.0,
+    "tags": [],
+    "title": "Appartement - 3 pièce(s) - 54 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299010558A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "paruvendu:1299011295": {
    "also": [],
    "dup_of": null,
@@ -226900,6 +226943,55 @@
     "tags": [],
     "title": "Appartement - 1 pièce(s) - 31 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299011295A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299011296": {
+   "also": [],
+   "dup_of": "bienici:netty-company55016ajm-appt-2276",
+   "first_seen": "2026-12-24T06:30:24+00:00",
+   "last_seen": "2026-12-24T06:30:24+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1299012425": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T06:30:24+00:00",
+   "last_seen": "2026-12-24T06:30:24+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau 5 750 € CC* Appartement 28 m 2 Lyon 8 Exclusivité 1 pièce DPE : C 200 kWh/m².an 6 kg CO 2 /m².an Lyon 8, grand T1 meublé de 29 m² avec triple exposition, balcon, parking privatif et ascenseur. Situé dans une résidence sécurisée avec espaces verts, à proximité des transports en commun et des commerces. Idéal pour un cadre de vie agréable. Monplaisir Lumière 39 annonces 24/12/2026 24/12/2026 Voir Contacter",
+    "district": "Lyon 8e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/f9/08/LzY5MTQ5MS81NjkwNjQ1MDYvcGhvdG9zLzEuanBnPzIwMjYxMjI0MDcxOTE5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/58/be/LzY5MTQ5MS81NjkwNjQ1MDYvcGhvdG9zLzIuanBnPzIwMjYxMjI0MDcxOTE5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/e0/b5/LzY5MTQ5MS81NjkwNjQ1MDYvcGhvdG9zLzMuanBnPzIwMjYxMjI0MDcxOTE5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/c1/7b/LzY5MTQ5MS81NjkwNjQ1MDYvcGhvdG9zLzQuanBnPzIwMjYxMjI0MDcxOTE5_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/79/60/LzY5MTQ5MS81NjkwNjQ1MDYvcGhvdG9zLzUuanBnPzIwMjYxMjI0MDcxOTE5_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "Monplaisir Lumière",
+    "published_at": "2026-12-24",
+    "rent_cc": 750,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1299012425",
+    "surface_m2": 28.0,
+    "tags": [],
+    "title": "Appartement - 1 pièce(s) - 28 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299012425A1KILHAP000"
    },
    "notified": false,
    "status": "active"
