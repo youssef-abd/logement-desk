@@ -3,7 +3,7 @@ import re
 import time
 
 from .. import districts, relay
-from ..errors import Blocked
+from ..errors import SESSION_DEAD, Blocked
 from ..listing import Listing
 
 SLEEP = time.sleep
@@ -65,10 +65,12 @@ class _Browser:
         self.sess = None
 
     def get(self, url):
+        if "pap" in SESSION_DEAD:
+            raise Blocked("Cloudflare challenge not passed earlier in this run")
         if self.sess is None:
             from scrapling.fetchers import StealthySession
 
-            self.sess = StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=90000)
+            self.sess = StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=45000)
             self.sess.__enter__()
         page = self.sess.fetch(url)
         raw = getattr(page, "html_content", None)
@@ -76,6 +78,7 @@ class _Browser:
         if page.status in (404, 410):
             return ""
         if page.status in (403, 429, 503) or (CHALLENGE.search(html[:3000]) and SPLIT_MARK not in html):
+            SESSION_DEAD.add("pap")  # a 3-attempt solve costs minutes: do not repeat it for every page (it ate a whole 25-minute check on 2026-12-24)
             raise Blocked(f"HTTP {page.status}")
         return html
 

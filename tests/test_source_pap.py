@@ -122,3 +122,15 @@ def test_the_browser_turns_a_challenge_page_into_blocked_and_a_listing_page_into
                 b.get("https://x")
         else:
             assert (b.get("https://x") != "") == (expect == "html")
+
+
+def test_after_one_blocked_page_the_browser_fails_at_once(monkeypatch):
+    from logement.errors import SESSION_DEAD
+
+    monkeypatch.setattr("logement.errors.SESSION_DEAD", SESSION_DEAD)
+    SESSION_DEAD.add("pap")
+    try:
+        with pytest.raises(Blocked, match="earlier in this run"):
+            pap._Browser().get("https://www.pap.fr/x")
+    finally:
+        SESSION_DEAD.discard("pap")

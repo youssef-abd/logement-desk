@@ -64,8 +64,14 @@ def _pap_suggestions(name):
         pass
     from scrapling.fetchers import StealthySession
 
-    with StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=90000) as sess:
+    from .errors import SESSION_DEAD
+
+    if "pap" in SESSION_DEAD:
+        raise RuntimeError("Cloudflare challenge not passed earlier in this run")
+    with StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=45000) as sess:
         page = sess.fetch(url)
+        if page.status in (403, 429, 503):
+            SESSION_DEAD.add("pap")
         raw = getattr(page, "html_content", None)
         text = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else str(raw if raw is not None else page.body)
     m = re.search(r"\[.*\]", text, re.S)

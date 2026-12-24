@@ -1,3 +1,6 @@
+SESSION_DEAD = set()  # sites whose Cloudflare challenge was not passed in this process: later calls fail at once (each try costs minutes)
+
+
 class Blocked(Exception):
     """A source answered 403/429 or a challenge page."""
 
