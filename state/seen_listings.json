@@ -43,8 +43,8 @@
    "last_success": "2026-12-24T08:50:24+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
-   "consecutive_failures": 2,
+   "blocked_runs": 3,
+   "consecutive_failures": 3,
    "cooldown_until": null,
    "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
@@ -71,8 +71,8 @@
    "last_success": "2026-12-24T08:50:24+00:00"
   },
   "seloger": {
-   "blocked_runs": 2,
-   "consecutive_failures": 2,
+   "blocked_runs": 3,
+   "consecutive_failures": 3,
    "cooldown_until": null,
    "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
@@ -35393,7 +35393,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T09:50:22+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": {
     "charges": 140,
     "city": "lyon",
@@ -35889,6 +35889,15 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "bienici:ag696097-569286620": {
+   "also": [],
+   "dup_of": "logicimmo:26Q3RQAQH1JW",
+   "first_seen": "2026-12-24T10:40:37+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
   },
   "bienici:ag696101-505496606": {
    "also": [],
@@ -77377,6 +77386,48 @@
    "notified": false,
    "status": "stale"
   },
+  "bienici:ics-anj_ANJALYS_loc-GES20030054-713": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T10:40:37+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "APPARTEMENT MEUBLE T3 85 Rue Tronchet 69006 - 69006 - APPARTEMENT T3 MEUBLE - 85 Rue Tronchet 69006\n\nAnjalys vous propose à la location un appartement de standing entièrement meublé de 57,44m2 situé au pied du métro Masséna ligne A et à proximité du Parc de la Tête d'Or, dans un immeuble sécurisé de standing avec un beau parc végétalisé. \nLe bien se compose d'un hall d'entrée avec placard donnant sur un lumineux séjour ouvert  sur la cuisine entièrement équipée (plaque, hotte, four, frigo et lav",
+    "district": "Lyon 6e",
+    "flags": [
+     "agency_fees",
+     "charges_cc"
+    ],
+    "found_by": "bienici",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://file.bienici.com/photo/ics-anj_ANJALYS_loc-GES20030054-713_box.ics.fr_anj_ANJALYS_lyo_location_photo_IMG_4602-4634180398267204942.jpg",
+     "https://file.bienici.com/photo/ics-anj_ANJALYS_loc-GES20030054-713_box.ics.fr_anj_ANJALYS_lyo_location_photo_IMG_4597-8960344655326185363.jpg",
+     "https://file.bienici.com/photo/ics-anj_ANJALYS_loc-GES20030054-713_box.ics.fr_anj_ANJALYS_lyo_location_photo_IMG_4587-14549685686801048088.jpg",
+     "https://file.bienici.com/photo/ics-anj_ANJALYS_loc-GES20030054-713_box.ics.fr_anj_ANJALYS_lyo_location_photo_IMG_4595-249546319288454281.jpg",
+     "https://file.bienici.com/photo/ics-anj_ANJALYS_loc-GES20030054-713_box.ics.fr_anj_ANJALYS_lyo_location_photo_IMG_4593-2147396627352351226.jpg",
+     "https://file.bienici.com/photo/ics-anj_ANJALYS_loc-GES20030054-713_box.ics.fr_anj_ANJALYS_lyo_location_photo_IMG_4575-17090112673095032908.jpg"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "ANJALYS",
+    "published_at": "2026-12-24T10:35:22.659Z",
+    "rent_cc": 1199,
+    "rooms": 3,
+    "source": "bienici",
+    "source_id": "ics-anj_ANJALYS_loc-GES20030054-713",
+    "surface_m2": 57.44,
+    "tags": [],
+    "title": "3 pièce(s) 57.44 m² Lyon 6e",
+    "url": "https://www.bienici.com/annonce/ics-anj_ANJALYS_loc-GES20030054-713"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:ics-anj_ANJALYS_loc-GES20300022-713": {
    "also": [],
    "dup_of": null,
@@ -117794,7 +117845,7 @@
    "checked": "2026-12-21T02:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T22:01:56+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -152099,7 +152150,7 @@
    "checked": "2026-12-10T11:00:39+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T10:30:20+00:00",
-   "last_seen": "2026-12-10T13:40:54+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -152130,7 +152181,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/kyz364"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:l11j7v": {
    "also": [],
@@ -154822,7 +154873,7 @@
    "checked": "2026-12-10T13:01:37+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T19:20:20+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -167361,7 +167412,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T19:21:13+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -198680,7 +198731,9 @@
    "status": "stale"
   },
   "logicimmo:26Q3RQAQH1JW": {
-   "also": [],
+   "also": [
+    "bienici:ag696097-569286620"
+   ],
    "dup_of": null,
    "first_seen": "2026-12-24T09:55:35+00:00",
    "last_seen": "2026-12-24T09:55:35+00:00",
@@ -218353,7 +218406,7 @@
    "also": [],
    "dup_of": "bienici:ag691943-564815024",
    "first_seen": "2026-12-04T06:30:23+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -231340,7 +231393,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5042-GES56580036-175",
    "first_seen": "2026-12-23T19:21:13+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -231525,7 +231578,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T19:21:13+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -231566,7 +231619,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T19:21:13+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -231606,7 +231659,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-23T19:21:13+00:00",
-   "last_seen": "2026-12-24T07:40:27+00:00",
+   "last_seen": "2026-12-24T10:40:37+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
