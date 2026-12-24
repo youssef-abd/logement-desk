@@ -36,14 +36,14 @@
    "last_success": "2026-12-24T11:50:25+00:00"
   },
   "lacartedescolocs": {
-   "blocked_runs": 1,
-   "consecutive_failures": 1,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
+   "last_error": null,
    "last_success": "2026-12-24T11:50:25+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T12:33:41+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-24T11:50:25+00:00"
   },
   "seloger": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T12:33:41+00:00",
    "last_error": "blocked",
@@ -134929,7 +134929,7 @@
    "checked": "2026-12-24T12:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T07:50:25+00:00",
-   "last_seen": "2026-12-24T11:00:48+00:00",
+   "last_seen": "2026-12-24T14:15:08+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -139802,7 +139802,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/4uxu6p"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:4yigcp": {
    "also": [],
@@ -140748,6 +140748,44 @@
     ],
     "title": "Appartement 7 pièces de 132 m²",
     "url": "https://www.lacartedescolocs.fr/colocations/fr/ile-de-france/nanterre/a/5rly17"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "lacartedescolocs:5soyqz": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T14:15:08+00:00",
+   "last_seen": "2026-12-24T14:15:08+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Maison 10 pièces de 408 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-756df8b907ee79391078d5b443d0d464/6314319/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 668,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "5soyqz",
+    "surface_m2": 408,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Maison 10 pièces de 408 m²",
+    "url": "https://www.lacartedescolocs.fr/colivings/fr/auvergne-rhone-alpes/lyon/a/5soyqz"
    },
    "notified": false,
    "status": "active"
@@ -148421,6 +148459,42 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:cp7j1t": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T14:15:08+00:00",
+   "last_seen": "2026-12-24T14:15:08+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Appartement 4 pièces de 112 m²",
+    "district": "Nanterre",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-0501bbfaec329622d387b8a5d597d6cb/6708593/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 710,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "cp7j1t",
+    "surface_m2": 112,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 4 pièces de 112 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/ile-de-france/nanterre/a/cp7j1t"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:crsa0o": {
    "also": [],
    "checked": "2026-12-11T11:00:47+00:00",
@@ -151508,7 +151582,7 @@
    "checked": "2026-12-21T10:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-20T14:15:21+00:00",
-   "last_seen": "2026-12-23T17:30:27+00:00",
+   "last_seen": "2026-12-24T14:15:08+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -151539,7 +151613,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/venissieux/a/g3vpov"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:g4v1zi": {
    "also": [],
@@ -154346,7 +154420,7 @@
    "checked": "2026-12-24T13:00:55+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T11:00:49+00:00",
-   "last_seen": "2026-12-24T11:14:42+00:00",
+   "last_seen": "2026-12-24T14:15:08+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -159383,7 +159457,7 @@
    "checked": "2026-12-24T13:00:55+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:00:48+00:00",
-   "last_seen": "2026-12-24T11:00:48+00:00",
+   "last_seen": "2026-12-24T14:15:08+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -168811,6 +168885,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:x0k1im": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-24T14:15:08+00:00",
+   "last_seen": "2026-12-24T14:15:08+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 6 pièces de 112 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-cae20dd498f9fbf28c132863833f4bb9/4537045/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 574,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "x0k1im",
+    "surface_m2": 112,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 6 pièces de 112 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/villeurbanne/a/x0k1im"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:x0wof0": {
    "also": [],
