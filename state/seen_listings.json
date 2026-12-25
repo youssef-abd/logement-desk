@@ -43,7 +43,7 @@
    "last_success": "2026-12-25T12:20:26+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T13:10:25+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-25T12:20:26+00:00"
   },
   "seloger": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T13:10:25+00:00",
    "last_error": "blocked",
@@ -42470,7 +42470,7 @@
    "also": [],
    "dup_of": "logicimmo:26Q3RQAQH1JW",
    "first_seen": "2026-12-24T10:40:37+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -84545,7 +84545,7 @@
    "checked": "2026-12-25T07:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T10:40:37+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -111111,7 +111111,7 @@
    "checked": "2026-12-25T09:01:11+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T14:01:13+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": 121.82,
     "city": "lyon",
@@ -111519,7 +111519,7 @@
    "checked": "2026-12-25T09:01:11+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T14:01:13+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": 151.92,
     "city": "lyon",
@@ -141777,7 +141777,7 @@
    "checked": "2026-12-25T12:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T11:20:25+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -153268,7 +153268,7 @@
    "checked": "2026-12-25T10:00:55+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T14:15:08+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -159636,6 +159636,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:jhd7yt": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T14:40:22+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 80 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-7b2a1ac7ed7bd1de4a250bb320cdd792/81119/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 420,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "jhd7yt",
+    "surface_m2": 80,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 80 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/jhd7yt"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:jhln4c": {
    "also": [],
@@ -174799,7 +174836,7 @@
    "checked": "2026-12-11T15:00:50+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T14:30:23+00:00",
-   "last_seen": "2026-12-11T14:30:22+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -174830,7 +174867,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/xsw00v"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:xt0j5c": {
    "also": [],
@@ -237338,7 +237375,7 @@
    "checked": "2026-12-25T00:01:18+00:00",
    "dup_of": null,
    "first_seen": "2026-12-20T11:36:09+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -241468,7 +241505,7 @@
    "checked": "2026-12-25T07:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-23T19:21:13+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -241510,7 +241547,7 @@
    "checked": "2026-12-25T07:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-23T19:21:13+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -241551,7 +241588,7 @@
    "checked": "2026-12-25T07:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-23T19:21:13+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -241944,7 +241981,7 @@
    "checked": "2026-12-25T07:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T04:50:23+00:00",
-   "last_seen": "2026-12-25T11:30:27+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -243042,6 +243079,46 @@
    "notified": false,
    "status": "active"
   },
+  "paruvendu:1299076110": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T14:40:22+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "3 500 € CC* Appartement 20 m 2 Lyon 8 1 pièce DPE : C 180 kWh/m².an 6 kg CO 2 /m².an Lyon 8e, studio de 20 m2 à louer, au 3° étage avec ascenseur. Proche hôpitaux et facs. Exposition favorable, kitchenette équipée, grand placard. Résidence calme, au pied du métro D Laënnec. 123loger.com 500 annonces 25/12/2026 25/12/2026 Voir Contacter",
+    "district": "Lyon 8e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/d6/ce/L2MtNmIyZTYyMDdmMTAzYTUwMDI4MDIwOTE4LWY5ZWRjYTk1MzRkN2ZlZGQ4MmJlZjUwMGYwOTI0MThjODM0MjA2YWU1OTc2NDMyNGYyMjQ2NDRjNmRjMjlmYjguanBnPzIwMjYxMjI1MTUzOTEx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/a0/a1/L2MtNmIyZTYyMDdmMTAzYTUwMDI4MDIwOTE4LTYyNDBlMmFiY2I2OWRlOGQ4OTk4ZDkwY2RmZDg4ZTBlYjhlZTY4ODcwYmZjMmRlMGE4ZWFkY2YwMGY1ZTAyZjYuanBnPzIwMjYxMjI1MTUzOTEx_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/c0/ee/L2MtNmIyZTYyMDdmMTAzYTUwMDI4MDIwOTE4LTNmYzgzNmVkMzAxZDQ2NDExNWM3MzZkZWI4MTcwMjY3ZDhiNTBmYTZmYmUwOTU1YmY5YThhODQ5ZmY4ODA2YTguanBnPzIwMjYxMjI1MTUzOTEx_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-25",
+    "rent_cc": 500,
+    "rooms": 1,
+    "source": "paruvendu",
+    "source_id": "1299076110",
+    "surface_m2": 20.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Appartement - 1 pièce(s) - 20 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299076110A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "paruvendu:1299076197": {
    "also": [],
    "dup_of": "foncia:331710525",
@@ -243049,6 +243126,47 @@
    "last_seen": "2026-12-25T14:00:50+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1299076220": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T14:40:22+00:00",
+   "last_seen": "2026-12-25T14:40:22+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Voir d'autres photos 6 877 € CC* Appartement 40 m 2 Lyon 5 2 pièces DPE : D 250 kWh/m².an 10 kg CO 2 /m².an Lyon 5e, charmant studio meublé de 40 m2. Entièrement rénové avec séjour et cuisine ouverte, mezzanine, et salle de bain séparée. 5e étage sous les toits avec vue sur Fourvière. Pas de vis-à-vis. Lieu plein de caractère. 123loger.com 500 annonces 25/12/2026 25/12/2026 Voir Contacter",
+    "district": "Lyon 5e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/3c/b8/L2MtNmIyZTYyNmRmMTFiNmJkMDE0MDFkY2MwLTA4ZTVkOWE5NDc5MWRjNzE0MTQ0ZGE0MGNjNWY1Y2YwOWFlZjljYjA2M2Y1NmY3MjYwYzQxZjliNWFiNzFlNjIuanBnPzIwMjYxMjI1MTUzOTI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/e6/3f/L2MtNmIyZTYyNmRmMTFiNmJkMDE0MDFkY2MwLWQ1ODk1MjUyZDQyMmUyMDkxYjAyNzlhMzYzMWE1MjIzNTUxYjNmYWZkOTcyMTE2MGQ4OWFkOWFiOWZjNDY0MzIuanBnPzIwMjYxMjI1MTUzOTI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/0c/d1/L2MtNmIyZTYyNmRmMTFiNmJkMDE0MDFkY2MwLTQyOTFmOWY1YmM1YjZhNmMzMjJmYmM0NGZlNjdjZjFiNzRjMzhhMTQ2YTczYjViOWZkMjIzZWZhNTkxODUxMTYuanBnPzIwMjYxMjI1MTUzOTI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/71/63/L2MtNmIyZTYyNmRmMTFiNmJkMDE0MDFkY2MwLTY0OTMxMGIyMjg4MTI5NDA0N2RiMDc5ZmY4ODk1MTMyNjUxN2YzNzEwYmYxYTNhNjRkNGUwNWU4MWMzNDQ3NzEuanBnPzIwMjYxMjI1MTUzOTI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/57/4f/L2MtNmIyZTYyNmRmMTFiNmJkMDE0MDFkY2MwLTE0ZjQwZWIzOGRiNGJhZjkxNTc3OWYxNDYyZWM0ZTUwZWJkNThkMmU1MmRmMzhiNDRmNmFiZTBiZjk3NzFlYjIuanBnPzIwMjYxMjI1MTUzOTI3_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/11/34/L2MtNmIyZTYyNmRmMTFiNmJkMDE0MDFkY2MwLTA0NzczZGFkZTE0OTZkMjMzYjJmY2YxZTk4ODJhN2VlMWQ5YWYxODdhNDg5ODA2NjJiMWIyNzdjYjQ1OTU4MmIuanBnPzIwMjYxMjI1MTUzOTI3_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-25",
+    "rent_cc": 877,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1299076220",
+    "surface_m2": 40.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 40 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299076220A1KILHAP000"
+   },
+   "notified": false,
    "status": "active"
   },
   "paruvendu:1299076239": {
