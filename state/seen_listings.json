@@ -43,7 +43,7 @@
    "last_success": "2026-12-25T15:30:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T15:20:54+00:00",
    "last_error": "blocked",
@@ -57,7 +57,7 @@
    "last_success": "2026-12-24T09:55:35+00:00"
   },
   "pap": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T10:20:55+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-25T15:30:23+00:00"
   },
   "seloger": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T15:20:54+00:00",
    "last_error": "blocked",
@@ -1960,7 +1960,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T15:00:47+00:00",
-   "last_seen": "2026-12-21T04:01:13+00:00",
+   "last_seen": "2026-12-25T17:00:47+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -1998,7 +1998,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-4e-69004/loc-5-69384/fd-3286997946"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "avendrealouer:3287085264": {
    "also": [],
@@ -3562,6 +3562,49 @@
    "notified": false,
    "status": "active"
   },
+  "avendrealouer:3298357206": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T17:00:47+00:00",
+   "last_seen": "2026-12-25T17:00:47+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement T2 - Lyon- 49.64 m² - 820€ CC Charmant appartement T2 d'une surface de 49,64 m², loué nu, situé dans un secteur recherché de Lyon, dans une rue calme et à proximité immédiate de toutes les commodités, exposé EST. (Situé au 2e étage sans ascenseur). L'appartement bénéficie d'une configuration fonctionnelle et agréable, comprenant : Une entrée accueillante, une belle pièce de vie lumineuse et spacieuse, une cuisine aménagée et équipée d'une plaque de cuisson et d'un lave vaisselle, une",
+    "district": "Lyon 3e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "avendrealouer",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/63/1a/dd631a50a51f094f937f55616d20c3e020d18346.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/63/1a/dd631a50a51f094f937f55616d20c3e020d18346.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/63/1a/dd631a50a51f094f937f55616d20c3e020d18346.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/63/1a/dd631a50a51f094f937f55616d20c3e020d18346.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/63/1a/dd631a50a51f094f937f55616d20c3e020d18346.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/dd/63/1a/dd631a50a51f094f937f55616d20c3e020d18346.jpg?rule=ad-image"
+    ],
+    "postal_code": null,
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 820.0,
+    "rooms": 2,
+    "source": "avendrealouer",
+    "source_id": "3298357206",
+    "surface_m2": 49.0,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 2 pièces 49 m²",
+    "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-3e-69003/loc-5-69383/fd-3298357206"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "avendrealouer:3300802999": {
    "also": [],
    "dup_of": null,
@@ -4572,7 +4615,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-8e-69008/loc-5-69388/fd-3306132584"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3306208372": {
    "also": [],
@@ -5409,7 +5452,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-4e-69004/loc-5-69384/fd-3310901193"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3311310060": {
    "also": [],
@@ -5746,7 +5789,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-9e-69009/loc-5-69389/fd-3312216904"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3312412515": {
    "also": [],
@@ -9116,7 +9159,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-9e-69009/loc-5-69389/fd-3323147367"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3323153470": {
    "also": [],
@@ -9375,7 +9418,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-8e-69008/loc-5-69388/fd-3325216748"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3325287613": {
    "also": [],
@@ -10345,7 +10388,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-7e-69007/loc-5-69387/fd-3326761543"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3326894036": {
    "also": [],
@@ -10517,7 +10560,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-2e-69002/loc-5-69382/fd-3326947103"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3326963986": {
    "also": [],
@@ -11034,7 +11077,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T17:18:12+00:00",
-   "last_seen": "2026-12-21T07:01:13+00:00",
+   "last_seen": "2026-12-25T17:00:47+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -11071,7 +11114,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-2e-69002/loc-5-69382/fd-3328165649"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "avendrealouer:3328185841": {
    "also": [],
@@ -11498,7 +11541,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T14:01:07+00:00",
-   "last_seen": "2026-12-21T04:01:13+00:00",
+   "last_seen": "2026-12-25T17:00:47+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -11533,7 +11576,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-3e-69003/loc-5-69383/fd-3329803569"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "avendrealouer:3329879961": {
    "also": [],
@@ -11699,7 +11742,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-7e-69007/loc-5-69387/fd-3330059355"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3330060912": {
    "also": [],
@@ -21801,7 +21844,7 @@
   },
   "bienici:ag690006-562922312": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T14:00:38+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -24376,7 +24419,7 @@
     "studapart:residence_594",
     "paruvendu:1299063845"
    ],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T13:01:04+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -27299,7 +27342,7 @@
    "also": [
     "paruvendu:1298114105"
    ],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T11:50:21+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -37896,7 +37939,7 @@
   },
   "bienici:ag694422-564979913": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T17:40:21+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -41491,7 +41534,7 @@
   },
   "bienici:ag695206-563256860": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T20:40:21+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -41829,7 +41872,7 @@
   },
   "bienici:ag695206-566457686": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T13:01:04+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -41871,7 +41914,7 @@
   },
   "bienici:ag695206-566457698": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T13:01:04+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -47846,7 +47889,7 @@
   },
   "bienici:ag697153-562905017": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T13:10:18+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -55302,7 +55345,7 @@
    "also": [
     "paruvendu:1298468774"
    ],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T20:50:21+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -67707,7 +67750,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930039-184": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-25T15:00:54+00:00",
@@ -67788,7 +67831,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930041-184": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -67826,7 +67869,7 @@
   },
   "bienici:citya-immobilier-5041-GES03930051-184": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T07:00:45+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -69757,7 +69800,7 @@
    "also": [
     "paruvendu:1298299040"
    ],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T18:00:41+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -82154,7 +82197,7 @@
   },
   "bienici:hektor-lyon3-2342": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T12:00:40+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -84068,7 +84111,7 @@
   },
   "bienici:ics-age_AGESTIS_loc-GES11760023-92": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T00:10:32+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -92166,7 +92209,7 @@
   },
   "bienici:immo-facile-30029248": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T14:00:38+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -98885,7 +98928,7 @@
   },
   "bienici:immo-facile-57628954": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T12:00:40+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -101780,7 +101823,7 @@
   },
   "bienici:immo-facile-60145706": {
    "also": [],
-   "checked": "2026-12-24T23:00:43+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:02:56+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -106152,7 +106195,7 @@
   },
   "bienici:immo-facile-61710473": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T16:40:19+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -110966,7 +111009,7 @@
    "also": [
     "studapart:1cebec2e-0353-4dff-ae63-7d879c5b0f37"
    ],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -118023,7 +118066,7 @@
   },
   "bienici:netty-company56478ntg-appt-2826": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -118065,7 +118108,7 @@
   },
   "bienici:netty-company56478ntg-appt-2848": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -121083,7 +121126,7 @@
   },
   "bienici:realty-cf7s6zq3ejha3aarp24ct6yudm": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:00:42+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -123551,7 +123594,7 @@
     "leboncoin:3267625914",
     "paruvendu:1299076197"
    ],
-   "checked": "2026-12-24T23:00:43+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -123661,7 +123704,7 @@
   },
   "foncia:331715515": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T11:00:41+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -123709,7 +123752,7 @@
    "also": [
     "leboncoin:3298154956"
    ],
-   "checked": "2026-12-24T23:00:43+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -123744,7 +123787,7 @@
   },
   "foncia:331716779": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T08:30:19+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -123781,7 +123824,7 @@
    "also": [
     "leboncoin:3296238069"
    ],
-   "checked": "2026-12-24T23:00:43+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:50:43+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -123859,7 +123902,7 @@
   },
   "foncia:331718157": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T09:30:19+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -124298,7 +124341,7 @@
   },
   "foncia:331728388": {
    "also": [],
-   "checked": "2026-12-24T23:00:43+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:50:43+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -124441,7 +124484,7 @@
   },
   "foncia:331729816": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T12:00:53+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -124819,7 +124862,7 @@
   },
   "foncia:331734356": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T14:40:19+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -124854,7 +124897,7 @@
   },
   "foncia:331734378": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T11:00:41+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -125709,7 +125752,7 @@
    "also": [
     "studapart:d67aa1da-ea79-43dc-a118-9655d4027fde"
    ],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -140278,10 +140321,10 @@
   },
   "lacartedescolocs:0n89sm": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:40:18+00:00",
-   "last_seen": "2026-12-12T05:20:19+00:00",
+   "last_seen": "2026-12-25T17:00:47+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -140312,7 +140355,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/0n89sm"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:0oc1h0": {
    "also": [],
@@ -141683,7 +141726,7 @@
   },
   "lacartedescolocs:1pbe15": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T21:40:25+00:00",
    "last_seen": "2026-12-25T09:50:27+00:00",
@@ -141911,7 +141954,7 @@
   },
   "lacartedescolocs:1u8ta8": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T15:14:12+00:00",
@@ -142138,7 +142181,7 @@
   },
   "lacartedescolocs:1y0la0": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:10:20+00:00",
    "last_seen": "2026-12-25T16:30:27+00:00",
@@ -143831,7 +143874,7 @@
   },
   "lacartedescolocs:3etjgu": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T18:10:47+00:00",
    "last_seen": "2026-12-25T08:20:26+00:00",
@@ -144289,7 +144332,7 @@
   },
   "lacartedescolocs:43k05q": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -146109,7 +146152,7 @@
   },
   "lacartedescolocs:5rly17": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -150743,7 +150786,7 @@
   },
   "lacartedescolocs:9yx7db": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:20:18+00:00",
    "last_seen": "2026-12-25T16:40:25+00:00",
@@ -151006,6 +151049,45 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:a4c6s6": {
+   "also": [],
+   "checked": "2026-12-25T17:00:47+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-25T17:00:47+00:00",
+   "last_seen": "2026-12-25T17:00:47+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 4 pièces de 72 m². Disponible dès 2027-01-30",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-120360caca6a2016cff433b00a170db5/5981688/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 650,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "a4c6s6",
+    "surface_m2": 72,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Appartement 4 pièces de 72 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/a4c6s6"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:a5hhr7": {
    "also": [],
@@ -151844,7 +151926,7 @@
   },
   "lacartedescolocs:b2z2yl": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:30:20+00:00",
    "last_seen": "2026-12-25T16:50:40+00:00",
@@ -153816,7 +153898,7 @@
   },
   "lacartedescolocs:cm9ln3": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T16:20:22+00:00",
    "last_seen": "2026-12-25T16:30:27+00:00",
@@ -154235,7 +154317,7 @@
   },
   "lacartedescolocs:d1dwqa": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T14:20:35+00:00",
@@ -154428,7 +154510,7 @@
   },
   "lacartedescolocs:dea8ca": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T14:20:35+00:00",
@@ -156139,7 +156221,7 @@
   },
   "lacartedescolocs:f2hk5y": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -159734,10 +159816,10 @@
   },
   "lacartedescolocs:iswd93": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:30:20+00:00",
-   "last_seen": "2026-12-12T05:20:19+00:00",
+   "last_seen": "2026-12-25T17:00:47+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -159769,7 +159851,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/iswd93"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:itk3g3": {
    "also": [],
@@ -162654,7 +162736,7 @@
   },
   "lacartedescolocs:lguc74": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T17:20:20+00:00",
    "last_seen": "2026-12-25T05:20:26+00:00",
@@ -163645,7 +163727,7 @@
   },
   "lacartedescolocs:m9ct2p": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:30:20+00:00",
    "last_seen": "2026-12-25T16:50:40+00:00",
@@ -167584,7 +167666,7 @@
   },
   "lacartedescolocs:q7zv37": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:20:18+00:00",
    "last_seen": "2026-12-25T16:40:25+00:00",
@@ -170776,7 +170858,7 @@
   },
   "lacartedescolocs:t0abi1": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -173644,7 +173726,7 @@
   },
   "lacartedescolocs:w73weu": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T21:30:18+00:00",
    "last_seen": "2026-12-25T10:20:43+00:00",
@@ -174098,7 +174180,7 @@
   },
   "lacartedescolocs:wfov1j": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:00:42+00:00",
    "last_seen": "2026-12-25T16:20:25+00:00",
@@ -176400,6 +176482,43 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:yr6hb6": {
+   "also": [],
+   "checked": "2026-12-25T17:00:47+00:00",
+   "dup_of": null,
+   "first_seen": "2026-12-25T17:00:47+00:00",
+   "last_seen": "2026-12-25T17:00:47+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Maison 5 pièces de 110 m²",
+    "district": "Nanterre",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-55a24c4d5aa16eb44569de99e10ec48f/2852419/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 780,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "yr6hb6",
+    "surface_m2": 110,
+    "tags": [
+     "area?"
+    ],
+    "title": "Maison 5 pièces de 110 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/ile-de-france/nanterre/a/yr6hb6"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:yrxlmb": {
    "also": [],
    "checked": "2026-12-12T15:00:39+00:00",
@@ -176748,7 +176867,7 @@
   },
   "lacartedescolocs:z581vm": {
    "also": [],
-   "checked": "2026-12-12T10:00:57+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T16:20:18+00:00",
    "last_seen": "2026-12-25T16:40:25+00:00",
@@ -177092,7 +177211,7 @@
   },
   "lacartedescolocs:zki6en": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T14:20:35+00:00",
@@ -221500,7 +221619,7 @@
   },
   "paruvendu:1297849364": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T16:40:23+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -223314,7 +223433,7 @@
   },
   "paruvendu:1297936760": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T18:20:31+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -223354,7 +223473,7 @@
   },
   "paruvendu:1297946047": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T02:00:39+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -225875,7 +225994,7 @@
   },
   "paruvendu:1298090945": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T13:00:40+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -226770,7 +226889,7 @@
     "leboncoin:3318234456",
     "paruvendu:1298937300"
    ],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-02T14:50:21+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -226812,7 +226931,7 @@
   },
   "paruvendu:1298146387": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-01T20:10:30+00:00",
    "last_seen": "2026-12-25T15:00:54+00:00",
@@ -229412,7 +229531,7 @@
   },
   "paruvendu:1298278480": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-04T21:40:21+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -229456,7 +229575,7 @@
   },
   "paruvendu:1298281443": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T06:30:31+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -229898,7 +230017,7 @@
   },
   "paruvendu:1298300097": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T13:20:20+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -231605,7 +231724,7 @@
   },
   "paruvendu:1298397892": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T07:20:30+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -233312,7 +233431,7 @@
    "also": [
     "bienici:citya-immobilier-5041-GES86980076-184"
    ],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T18:10:47+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -233372,7 +233491,7 @@
   },
   "paruvendu:1298475147": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T06:30:28+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -234318,7 +234437,7 @@
   },
   "paruvendu:1298502188": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T22:20:19+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -235551,7 +235670,7 @@
   },
   "paruvendu:1298559536": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T19:30:25+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -235593,7 +235712,7 @@
   },
   "paruvendu:1298559537": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T11:00:52+00:00",
    "last_seen": "2026-12-25T15:30:23+00:00",
@@ -235719,7 +235838,7 @@
   },
   "paruvendu:1298559927": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T11:40:21+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -236012,7 +236131,7 @@
   },
   "paruvendu:1298566552": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T15:20:29+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -248342,7 +248461,7 @@
   },
   "studapart:7b62cf07-0800-435e-a467-75cb79ae85b7": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-11-27T04:00:40+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -248749,7 +248868,7 @@
   },
   "studapart:8e50d980-0d22-48d8-8e2e-74b66ee4014d": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -249088,7 +249207,7 @@
   },
   "studapart:9dc00d48-703d-4f0d-9c77-847007636bca": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -250512,7 +250631,7 @@
   },
   "studapart:d406fb99-3fd0-4b24-b5c8-b4de28a591a6": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T04:01:13+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
@@ -251098,7 +251217,7 @@
   },
   "studapart:e981efe6-12c5-4c88-b81e-3225076e60ca": {
    "also": [],
-   "checked": "2026-12-24T22:00:44+00:00",
+   "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T18:01:13+00:00",
    "last_seen": "2026-12-25T14:00:50+00:00",
