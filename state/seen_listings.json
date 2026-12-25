@@ -43,7 +43,7 @@
    "last_success": "2026-12-25T18:30:24+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T19:50:25+00:00",
    "last_error": "blocked",
@@ -65,13 +65,13 @@
   },
   "paruvendu": {
    "blocked_runs": 0,
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "cooldown_until": null,
-   "last_error": null,
+   "last_error": "TimeoutError",
    "last_success": "2026-12-25T18:30:24+00:00"
   },
   "seloger": {
-   "blocked_runs": 8,
+   "blocked_runs": 9,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T19:50:25+00:00",
    "last_error": "blocked",
@@ -50998,7 +50998,7 @@
    "checked": "2026-12-25T18:00:59+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-25T18:14:22+00:00",
+   "last_seen": "2026-12-25T21:15:39+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -56490,7 +56490,7 @@
    "checked": "2026-12-25T06:00:55+00:00",
    "dup_of": null,
    "first_seen": "2026-12-22T15:30:46+00:00",
-   "last_seen": "2026-12-25T18:14:22+00:00",
+   "last_seen": "2026-12-25T21:15:39+00:00",
    "listing": {
     "charges": 70,
     "city": "nanterre-92",
@@ -109508,7 +109508,7 @@
    "checked": "2026-12-25T07:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-23T19:40:24+00:00",
-   "last_seen": "2026-12-25T18:14:22+00:00",
+   "last_seen": "2026-12-25T21:15:39+00:00",
    "listing": {
     "charges": 50,
     "city": "lyon",
@@ -142476,7 +142476,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/villeurbanne/a/1oip6y"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:1pbe15": {
    "also": [],
@@ -142711,7 +142711,7 @@
    "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-25T18:14:22+00:00",
+   "last_seen": "2026-12-25T21:15:39+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -147440,7 +147440,7 @@
    "checked": "2026-12-25T06:00:55+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T17:20:53+00:00",
-   "last_seen": "2026-12-25T18:14:22+00:00",
+   "last_seen": "2026-12-25T21:15:39+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -164672,7 +164672,7 @@
    "checked": "2026-12-25T11:01:31+00:00",
    "dup_of": null,
    "first_seen": "2026-12-20T20:13:20+00:00",
-   "last_seen": "2026-12-25T18:14:22+00:00",
+   "last_seen": "2026-12-25T21:15:39+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -175496,7 +175496,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/wp8g6k"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:wq7jmp": {
    "also": [],
