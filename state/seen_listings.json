@@ -43,7 +43,7 @@
    "last_success": "2026-12-25T12:20:26+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T13:10:25+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-25T12:20:26+00:00"
   },
   "seloger": {
-   "blocked_runs": 6,
+   "blocked_runs": 7,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T13:10:25+00:00",
    "last_error": "blocked",
@@ -144118,7 +144118,7 @@
    "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T06:20:28+00:00",
-   "last_seen": "2026-12-25T11:01:31+00:00",
+   "last_seen": "2026-12-25T14:14:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -150724,7 +150724,7 @@
    "checked": "2026-12-25T04:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T11:01:00+00:00",
-   "last_seen": "2026-12-25T11:01:31+00:00",
+   "last_seen": "2026-12-25T14:14:52+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -242958,6 +242958,44 @@
     "tags": [],
     "title": "Appartement - 2 pièce(s) - 45 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299063884A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299076066": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T14:14:52+00:00",
+   "last_seen": "2026-12-25T14:14:52+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "3 1 065 € CC* Appartement 38 m 2 Lyon 3 2 pièces DPE : D 110 kWh/m².an 50 kg CO 2 /m².an Lyon 3e, T1 bis de 38 m2 à louer. Situé dans le quartier résidentiel de Montchat, calme, proche des transports (T2, T5, métro D) et commerces. Appartement refait à neuf avec cuisine équipée et salle de bain. Idéal pour un couple ou une personne seule. 123loger.com 500 annonces 25/12/2026 25/12/2026 Voir Contacter",
+    "district": "Lyon 3e",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/bf/5f/L2MtNmIyZTYxZGFmMTAzYTUwMDI4MDIwOGY2LTFlOTQ4MzlhN2Q3YzQ5YzZmYTBjNmZkNDVhYjhlNTJmMTJlMmE1NGU5MDQ2ZTMwNjBjMjk0NGVkNGUwMzhhOGYuanBnPzIwMjYxMjI1MTQ1NzI2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/e2/9a/L2MtNmIyZTYxZGFmMTAzYTUwMDI4MDIwOGY2LWY4ZGIxNDFmODFkYjNmNDU2ZmE3YjNiYTVhNTg4ZDg3ZWMyNzRjMGI5M2NlMWIxMmY3MTViY2MyMGFkNjNlZDMuanBnPzIwMjYxMjI1MTQ1NzI2_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/a7/4e/L2MtNmIyZTYxZGFmMTAzYTUwMDI4MDIwOGY2LTY1OTAyYmYyOWViNjAwYzI5ZWM4OTNlNTJjZWRjMmY0MzI5MWM5NjZhZDNiYjkwMTc4OGRkYjA3NjBjYWViMTEuanBnPzIwMjYxMjI1MTQ1NzI2_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "123loger.com",
+    "published_at": "2026-12-25",
+    "rent_cc": 1065,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1299076066",
+    "surface_m2": 38.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 38 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299076066A1KILHAP000"
    },
    "notified": false,
    "status": "active"
