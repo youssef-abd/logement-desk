@@ -43,9 +43,9 @@
    "last_success": "2026-12-25T15:30:23+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-25T15:20:54+00:00",
+   "cooldown_until": "2026-12-25T17:40:34+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
   },
@@ -71,9 +71,9 @@
    "last_success": "2026-12-25T15:30:23+00:00"
   },
   "seloger": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-25T15:20:54+00:00",
+   "cooldown_until": "2026-12-25T17:40:34+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
   },
@@ -143877,7 +143877,7 @@
    "checked": "2026-12-25T17:00:47+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T18:10:47+00:00",
-   "last_seen": "2026-12-25T08:20:26+00:00",
+   "last_seen": "2026-12-25T17:20:34+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -147623,7 +147623,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/7agwee"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:7dhw4q": {
    "also": [],
@@ -164775,6 +164775,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:n9nfse": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T17:20:34+00:00",
+   "last_seen": "2026-12-25T17:20:34+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Immeuble 6 pièces de 122 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-2b339b06fa04530b3f3f5d4d0df2ea00/6710450/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 475,
+    "rooms": null,
+    "source": "lacartedescolocs",
+    "source_id": "n9nfse",
+    "surface_m2": 122,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Immeuble 6 pièces de 122 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/n9nfse"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:nb0t0o": {
    "also": [],
@@ -243789,7 +243826,7 @@
    "checked": "2026-12-25T15:00:54+00:00",
    "dup_of": null,
    "first_seen": "2026-12-25T14:14:52+00:00",
-   "last_seen": "2026-12-25T14:14:52+00:00",
+   "last_seen": "2026-12-25T17:20:34+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
