@@ -43,7 +43,7 @@
    "last_success": "2026-12-25T06:14:17+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T06:20:55+00:00",
    "last_error": "blocked",
@@ -57,7 +57,7 @@
    "last_success": "2026-12-24T09:55:35+00:00"
   },
   "pap": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-24T22:20:44+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-25T06:14:17+00:00"
   },
   "seloger": {
-   "blocked_runs": 9,
+   "blocked_runs": 10,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-25T06:20:55+00:00",
    "last_error": "blocked",
@@ -131,7 +131,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -172,7 +172,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -213,7 +213,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -295,7 +295,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-21T11:01:00+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -670,7 +670,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-24T16:00:59+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -787,6 +787,49 @@
     ],
     "title": "Appartement 2 pièces 57 m²",
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-2e-69002/loc-5-69382/fd-3262688486"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "avendrealouer:3262778695": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T08:00:53+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Studio 1 pièce 27 m² Situé cours Albert Thomas, beau studio de 27.39m2 au 2ème étage entièrement rénové et meublé comprenant une entrée , un séjour avec un coin cuisine ouverte équipée, un coin nuit et une salle de douche avec wc. Le logement est climatisé, en parfait état et dispose de plusieurs rangements. Une laverie privative est également à disposition dans l'immeuble. Eau froide inclus dans les charges. Honoraires : 276.09EUR / 82.17EUR Frais d'état des lieux Zone soumise à l'encadrement d",
+    "district": "Lyon 3e",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "avendrealouer",
+    "furnished": true,
+    "kind": "studio",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/47/f0/5347f0a4e33fcf227e88047272215dcb13fdc7e1.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/47/f0/5347f0a4e33fcf227e88047272215dcb13fdc7e1.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/47/f0/5347f0a4e33fcf227e88047272215dcb13fdc7e1.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/47/f0/5347f0a4e33fcf227e88047272215dcb13fdc7e1.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/47/f0/5347f0a4e33fcf227e88047272215dcb13fdc7e1.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/47/f0/5347f0a4e33fcf227e88047272215dcb13fdc7e1.jpg?rule=ad-image"
+    ],
+    "postal_code": null,
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 740.0,
+    "rooms": 1,
+    "source": "avendrealouer",
+    "source_id": "3262778695",
+    "surface_m2": 27.0,
+    "tags": [
+     "area?"
+    ],
+    "title": "Studio 1 pièce 27 m²",
+    "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-3e-69003/loc-5-69383/fd-3262778695"
    },
    "notified": false,
    "status": "active"
@@ -1252,7 +1295,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -1293,7 +1336,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -1498,7 +1541,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-3e-69003/loc-5-69383/fd-3283236300"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3283258464": {
    "also": [],
@@ -1539,7 +1582,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-8e-69008/loc-5-69388/fd-3283258464"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3283334314": {
    "also": [],
@@ -1628,7 +1671,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -1710,7 +1753,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -2556,7 +2599,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -3394,7 +3437,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -3610,7 +3653,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -4491,7 +4534,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-20T16:00:53+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -4526,7 +4569,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-7e-69007/loc-5-69387/fd-3308281178"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "avendrealouer:3308439759": {
    "also": [],
@@ -5328,7 +5371,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T15:00:47+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -5370,7 +5413,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -5539,7 +5582,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T15:00:47+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -6077,6 +6120,91 @@
    "notified": false,
    "status": "stale"
   },
+  "avendrealouer:3318086101": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T08:00:53+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Studio 1 pièce 15 m² Rue Delandine, beau studio meublé de 14.58m2. il se compose d'une pièce à vivre avec un coin cuisine aménagé et équipée, une salle de douche, un wc séparé. Calme, lumineux, au pied des transports, écoles et commerces Honoraires 146EUR+ 44EUR Frais d'état des lieux / Zone soumise à un encadrement de loyer / Loyer de référence médian : 277EURHC / Loyer majoré : 332EURHC / Complement de loyer : 207EURHC La prise de rendez-vous s'effectue en ligne, merci de vous rediriger sur no",
+    "district": "Lyon 2e",
+    "flags": [
+     "agency_fees"
+    ],
+    "found_by": "avendrealouer",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/76/65/e9/7665e9ea7244dcde318c1c28ee84924ab51167e9.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/76/65/e9/7665e9ea7244dcde318c1c28ee84924ab51167e9.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/76/65/e9/7665e9ea7244dcde318c1c28ee84924ab51167e9.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/76/65/e9/7665e9ea7244dcde318c1c28ee84924ab51167e9.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/76/65/e9/7665e9ea7244dcde318c1c28ee84924ab51167e9.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/76/65/e9/7665e9ea7244dcde318c1c28ee84924ab51167e9.jpg?rule=ad-image"
+    ],
+    "postal_code": null,
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 605.0,
+    "rooms": 1,
+    "source": "avendrealouer",
+    "source_id": "3318086101",
+    "surface_m2": 15.0,
+    "tags": [
+     "area?",
+     "near-miss"
+    ],
+    "title": "Studio 1 pièce 15 m²",
+    "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-2e-69002/loc-5-69382/fd-3318086101"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "avendrealouer:3318126041": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T08:00:53+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 3 pièces 74 m² LYON 05 - 151, rue Joliot Curie. Venez découvrir ce T3 de 74 m2. Vous disposez d'un séjour agréable avec parquet et un balcon, une cuisine indépendante avec cellier, un WC, un dégagement nuit, 2 grandes chambres avec parquet et une salle de bain avec baignoire. Pour terminer ce dispositif, vous bénéficiez d'une cave et d'un parking extérieur privatif. Chauffage, eau froide et eau chaude collectifs. Disponible au 20/12/2026. LPI - Immobilier d'habitation. Surface : 74 m",
+    "district": "Lyon 5e",
+    "flags": [],
+    "found_by": "avendrealouer",
+    "furnished": null,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/23/00/49/230049291562b1882f30513aa08345536d117b99.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/23/00/49/230049291562b1882f30513aa08345536d117b99.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/23/00/49/230049291562b1882f30513aa08345536d117b99.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/23/00/49/230049291562b1882f30513aa08345536d117b99.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/23/00/49/230049291562b1882f30513aa08345536d117b99.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/23/00/49/230049291562b1882f30513aa08345536d117b99.jpg?rule=ad-image"
+    ],
+    "postal_code": null,
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 854.0,
+    "rooms": 3,
+    "source": "avendrealouer",
+    "source_id": "3318126041",
+    "surface_m2": 74.0,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 3 pièces 74 m²",
+    "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-5e-69005/loc-5-69385/fd-3318126041"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "avendrealouer:3318164861": {
    "also": [],
    "dup_of": null,
@@ -6206,7 +6334,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -6498,6 +6626,47 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "avendrealouer:3319096402": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T08:00:53+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "STUDIO MEUBLÉ À LOUER Lyon 8, au 17 rue Général-Gouraud, à proximité des commerces et des transports. Dans une petite copropriété au calme, studio meublé avec goût au 3e étage. Il se compose d'une pièce principale avec coin cuisine aménagé et équipé, d'un coin nuit en alcôve, d'une salle d'eau et d'un WC. Sont inclus dans les charges : l'entretien des parties communes et l'eau froide. Disponible le 31 décembre. Montant estimé des dépenses annuelles d'énergie pour un usage standard entre 630.0 € ",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "avendrealouer",
+    "furnished": true,
+    "kind": "t1",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/9c/d4/fe9cd4e5bb0aad2ee767bbe85b76e4b0725bd1d6.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/9c/d4/fe9cd4e5bb0aad2ee767bbe85b76e4b0725bd1d6.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/9c/d4/fe9cd4e5bb0aad2ee767bbe85b76e4b0725bd1d6.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/9c/d4/fe9cd4e5bb0aad2ee767bbe85b76e4b0725bd1d6.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/9c/d4/fe9cd4e5bb0aad2ee767bbe85b76e4b0725bd1d6.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/fe/9c/d4/fe9cd4e5bb0aad2ee767bbe85b76e4b0725bd1d6.jpg?rule=ad-image"
+    ],
+    "postal_code": null,
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 540.0,
+    "rooms": 1,
+    "source": "avendrealouer",
+    "source_id": "3319096402",
+    "surface_m2": 16.0,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 1 pièce 16 m²",
+    "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-8e-69008/loc-5-69388/fd-3319096402"
+   },
+   "notified": false,
+   "status": "active"
   },
   "avendrealouer:3320623886": {
    "also": [],
@@ -7269,7 +7438,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -7345,6 +7514,47 @@
     ],
     "title": "Appartement 2 pièces 34 m²",
     "url": "https://www.avendrealouer.fr/location/appartement/hauts-de-seine/nanterre-92000/loc-4-92050/fd-3322379683"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "avendrealouer:3322382314": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-25T08:00:53+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Studio 1 pièce 21 m² ***BIEN LIRE L'ANNONCE*** LOCATION DE 4 MOIS, du 1er janvier au 30 avril 2027, avec libération du logement le 30 avril. Merci de vérifier que ces dates correspondent à votre recherche avant de nous contacter. Emplacement de premier choix au coeur de Monplaisir, au 64 avenue des Frères Lumière. Le studio se trouve à 2 minutes à pied de la Manufacture des Tabacs (université Jean Moulin Lyon 3) et à 7 minutes à pied de la faculté de médecine Lyon Est. Les stations de métro Sans",
+    "district": "Lyon 8e",
+    "flags": [],
+    "found_by": "avendrealouer",
+    "furnished": true,
+    "kind": "studio",
+    "match": true,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/0a/0d/590a0d441586e2f80e6e5f1b8a1beb99e484727a.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/0a/0d/590a0d441586e2f80e6e5f1b8a1beb99e484727a.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/0a/0d/590a0d441586e2f80e6e5f1b8a1beb99e484727a.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/0a/0d/590a0d441586e2f80e6e5f1b8a1beb99e484727a.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/0a/0d/590a0d441586e2f80e6e5f1b8a1beb99e484727a.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/59/0a/0d/590a0d441586e2f80e6e5f1b8a1beb99e484727a.jpg?rule=ad-image"
+    ],
+    "postal_code": null,
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 580.0,
+    "rooms": 1,
+    "source": "avendrealouer",
+    "source_id": "3322382314",
+    "surface_m2": 21.0,
+    "tags": [
+     "area?"
+    ],
+    "title": "Studio 1 pièce 21 m²",
+    "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-8e-69008/loc-5-69388/fd-3322382314"
    },
    "notified": false,
    "status": "active"
@@ -8448,7 +8658,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -10141,7 +10351,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-24T16:00:59+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -10184,7 +10394,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T15:00:47+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -10301,7 +10511,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-5e-69005/loc-5-69385/fd-3330902024"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "avendrealouer:3331235633": {
    "also": [],
@@ -10391,7 +10601,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-24T11:00:48+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -10429,7 +10639,7 @@
     "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-3e-69003/loc-5-69383/fd-3331446626"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "avendrealouer:3331590567": {
    "also": [],
@@ -10479,7 +10689,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -12285,7 +12495,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-24T16:00:59+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -12326,7 +12536,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-24T16:00:59+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -12672,7 +12882,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-25T04:01:00+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -12713,7 +12923,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-25T04:01:00+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -12796,7 +13006,7 @@
   },
   "bienici:ag210198-486925805": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -13036,7 +13246,7 @@
   },
   "bienici:ag210198-541063835": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -13364,7 +13574,7 @@
   },
   "bienici:ag210198-562440014": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T14:50:22+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -13505,7 +13715,7 @@
    "also": [
     "paruvendu:1295655889"
    ],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -25984,7 +26194,7 @@
   },
   "bienici:ag691538-479042711": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -30313,7 +30523,7 @@
   },
   "bienici:ag692498-551224940": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -37638,7 +37848,7 @@
   },
   "bienici:ag694538-561185453": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -40299,7 +40509,7 @@
   },
   "bienici:ag695206-569316236": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T13:00:55+00:00",
    "last_seen": "2026-12-25T07:30:28+00:00",
@@ -41513,7 +41723,7 @@
   },
   "bienici:ag696593-549121178": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -46526,7 +46736,7 @@
     "paruvendu:1297969304",
     "paruvendu:1298376536"
    ],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -48007,7 +48217,7 @@
    "checked": "2026-12-24T23:00:43+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -55828,7 +56038,7 @@
   },
   "bienici:apimo-85893912": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T11:00:42+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -57066,7 +57276,7 @@
   },
   "bienici:apimo-87527042": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -60672,7 +60882,7 @@
    "also": [
     "paruvendu:1297881827"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T16:10:23+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -63550,7 +63760,7 @@
    "also": [
     "paruvendu:1297882034"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T17:01:05+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -65998,7 +66208,7 @@
    "also": [
     "paruvendu:1296226569"
    ],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -66826,7 +67036,7 @@
    "also": [
     "paruvendu:1298260323"
    ],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-03T17:00:57+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -71086,7 +71296,7 @@
     "studapart:53217fb5-1c2d-4822-aa0a-43973ba31456",
     "studapart:57d1d6d6-f20e-4a43-98b6-c6facd15c2d2"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -71386,7 +71596,7 @@
   },
   "bienici:gedeon-34096000": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -71425,7 +71635,7 @@
   },
   "bienici:gedeon-34096880": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -71461,7 +71671,7 @@
   },
   "bienici:gedeon-34107949": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -72980,7 +73190,7 @@
   },
   "bienici:guy-hoquet-18-GT0477-317": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -77551,7 +77761,7 @@
   },
   "bienici:hektor-dpermingeat-3308": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -83177,7 +83387,7 @@
   },
   "bienici:ics-anj_ANJALYS_loc-GES20780107-713": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T01:00:39+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -83953,7 +84163,7 @@
   },
   "bienici:ics-imo_immosquare_4_loc-LAPP27306": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T01:01:03+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -86032,7 +86242,7 @@
   },
   "bienici:ics-rci_RCI_loc-GES62670060-371": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T01:04:34+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -88564,7 +88774,7 @@
   },
   "bienici:ics-sag_SAGITER_loc-GES16240025-144": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -89562,7 +89772,7 @@
   },
   "bienici:ics-tar_TARGE_loc-LAPP117177": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-26T00:20:32+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -91119,7 +91329,7 @@
   },
   "bienici:immo-facile-43777334": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -92703,7 +92913,7 @@
   },
   "bienici:immo-facile-47897380": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -93113,7 +93323,7 @@
    "also": [
     "studapart:residence_1276"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T09:50:21+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -93766,7 +93976,7 @@
   },
   "bienici:immo-facile-50803284": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -94066,7 +94276,7 @@
   },
   "bienici:immo-facile-51777757": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -94152,7 +94362,7 @@
   },
   "bienici:immo-facile-52217886": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -94694,7 +94904,7 @@
   },
   "bienici:immo-facile-53244344": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -94772,7 +94982,7 @@
   },
   "bienici:immo-facile-53426474": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -96136,7 +96346,7 @@
   },
   "bienici:immo-facile-56154046": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -96260,7 +96470,7 @@
    "also": [
     "paruvendu:1295909639"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -96303,7 +96513,7 @@
   },
   "bienici:immo-facile-56244279": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T16:00:36+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -96554,7 +96764,7 @@
   },
   "bienici:immo-facile-57013583": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -96722,7 +96932,7 @@
   },
   "bienici:immo-facile-57761580": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T11:54:54+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -104257,7 +104467,7 @@
    "also": [
     "leboncoin:3308024808"
    ],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -104354,7 +104564,7 @@
    "also": [
     "leboncoin:3308413078"
    ],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -104597,7 +104807,7 @@
     "immojeune:4082030",
     "immojeune:4082734"
    ],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -107344,7 +107554,7 @@
   },
   "bienici:laforet-immo-facile-52384568": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -107384,7 +107594,7 @@
   },
   "bienici:laforet-immo-facile-52447577": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -107649,7 +107859,7 @@
   },
   "bienici:laforet-immo-facile-52845843": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -107815,7 +108025,7 @@
    "also": [
     "leboncoin:3306132584"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -107899,7 +108109,7 @@
    "also": [
     "paruvendu:1296797317"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -107979,7 +108189,7 @@
   },
   "bienici:laforet-immo-facile-52973104": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -108265,7 +108475,7 @@
    "also": [
     "leboncoin:3311892530"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -108310,7 +108520,7 @@
     "paruvendu:1297719337",
     "paruvendu:1298256476"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -109574,7 +109784,7 @@
   },
   "bienici:mgc-ancien-L01_0F01_398745": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -111992,7 +112202,7 @@
   },
   "bienici:netty-bumper-appt-3968": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -112598,7 +112808,7 @@
   },
   "bienici:netty-company35817qai-appt-1934": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -112719,7 +112929,7 @@
    "also": [
     "paruvendu:1297370999"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -113308,7 +113518,7 @@
   },
   "bienici:netty-company53336hnt-appt-2333": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -113439,7 +113649,7 @@
   },
   "bienici:netty-company53336hnt-appt-2364": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -114331,7 +114541,7 @@
    "also": [
     "paruvendu:1297634496"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -114373,7 +114583,7 @@
    "also": [
     "paruvendu:1297634497"
    ],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -114832,7 +115042,7 @@
    "also": [
     "paruvendu:1299034256"
    ],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T13:00:55+00:00",
    "last_seen": "2026-12-25T07:30:28+00:00",
@@ -115989,7 +116199,7 @@
   },
   "bienici:netty-company56478ntg-appt-3381": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T13:00:55+00:00",
    "last_seen": "2026-12-25T07:30:28+00:00",
@@ -116554,7 +116764,7 @@
   },
   "bienici:netty-company56656msb-appt-3161": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T17:20:21+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -117498,7 +117708,7 @@
   },
   "bienici:netty-novea-appt-19828": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T13:00:55+00:00",
    "last_seen": "2026-12-25T07:30:28+00:00",
@@ -122158,7 +122368,7 @@
   },
   "foncia:331729641": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:50:25+00:00",
    "last_seen": "2026-12-25T06:14:17+00:00",
@@ -122756,7 +122966,7 @@
   },
   "foncia:331739292": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:50:25+00:00",
    "last_seen": "2026-12-25T06:14:17+00:00",
@@ -123368,7 +123578,7 @@
   },
   "immojeune:3254056": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-16T02:00:45+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -142495,7 +142705,7 @@
   },
   "lacartedescolocs:4jmf61": {
    "also": [],
-   "checked": "2026-11-25T00:00:35+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T06:20:28+00:00",
    "last_seen": "2026-12-25T07:50:25+00:00",
@@ -143711,7 +143921,7 @@
   },
   "lacartedescolocs:5pxzfc": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-25T06:14:17+00:00",
@@ -169278,7 +169488,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/twdt87"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:txbhog": {
    "also": [],
@@ -211733,7 +211943,7 @@
    "also": [],
    "dup_of": "bienici:citya-immobilier-5041-GES03930008-184",
    "first_seen": "2026-12-03T11:00:53+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -240392,7 +240602,7 @@
   },
   "paruvendu:1299030334": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T12:30:28+00:00",
    "last_seen": "2026-12-25T06:40:44+00:00",
@@ -241700,7 +241910,7 @@
   },
   "studapart:01d285ff-0b44-4228-8053-348c9d81e630": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:00:48+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -241901,7 +242111,7 @@
   },
   "studapart:0b481120-dce0-4a79-bc60-5700ae3d229e": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:00:48+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -242623,7 +242833,7 @@
   },
   "studapart:1f20d920-f411-4b4c-9fd8-194f4c8af5d3": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T04:00:38+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -243388,7 +243598,7 @@
   },
   "studapart:3b314883-5d51-4e4b-84ce-65238a09d675": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:00:48+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -243513,7 +243723,7 @@
   },
   "studapart:43554f07-c314-44f7-a3a3-9ec76b033017": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:00:48+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -244735,7 +244945,7 @@
   },
   "studapart:6cad2adc-bfae-4c7d-8713-beeb1eed7f72": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-17T04:01:08+00:00",
    "last_seen": "2026-12-25T03:01:26+00:00",
@@ -244786,7 +244996,7 @@
   },
   "studapart:7256bd9b-a96d-467c-abb4-37ae011e7ae8": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:00:48+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -244903,7 +245113,7 @@
   },
   "studapart:764d4f3b-f632-4ede-a6f3-221c79fc082c": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T23:00:48+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -246874,7 +247084,7 @@
   },
   "studapart:c08a3843-ff69-4a39-9539-01e129cc38e4": {
    "also": [],
-   "checked": "2026-12-24T14:01:13+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-24T14:00:49+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -247320,7 +247530,7 @@
   },
   "studapart:d51dc58a-3964-49f9-b59b-10be8865414f": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-24T11:00:48+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -248469,7 +248679,7 @@
   },
   "studapart:f39c1a17-1d54-46b5-8322-bbe630e3df0e": {
    "also": [],
-   "checked": "2026-12-24T13:00:55+00:00",
+   "checked": "2026-12-25T08:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T22:01:56+00:00",
    "last_seen": "2026-12-25T07:00:51+00:00",
@@ -248553,7 +248763,7 @@
    "checked": "2026-12-25T04:01:00+00:00",
    "dup_of": null,
    "first_seen": "2026-12-25T04:01:00+00:00",
-   "last_seen": "2026-12-25T04:01:00+00:00",
+   "last_seen": "2026-12-25T08:00:53+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
