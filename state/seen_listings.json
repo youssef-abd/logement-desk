@@ -43,7 +43,7 @@
    "last_success": "2026-12-26T19:15:01+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-26T20:20:48+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-26T19:15:01+00:00"
   },
   "seloger": {
-   "blocked_runs": 0,
+   "blocked_runs": 1,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-26T20:20:48+00:00",
    "last_error": "blocked",
@@ -143697,7 +143697,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/0n89sm"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:0oc1h0": {
    "also": [],
@@ -154505,7 +154505,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/a4c6s6"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:a5hhr7": {
    "also": [],
@@ -155378,7 +155378,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/b2z2yl"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:b402a0": {
    "also": [],
@@ -163421,7 +163421,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/iswd93"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:itk3g3": {
    "also": [],
@@ -168231,6 +168231,42 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:n4gw5r": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-26T20:30:28+00:00",
+   "last_seen": "2026-12-26T20:30:28+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Appartement 4 pièces de 84 m². Disponible dès 2027-01-01",
+    "district": "Nanterre",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-5f3416ec73996ab7b8908b384c5c9ff6/6712525/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 740,
+    "rooms": 4,
+    "source": "lacartedescolocs",
+    "source_id": "n4gw5r",
+    "surface_m2": 84,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 4 pièces de 84 m²",
+    "url": "https://www.lacartedescolocs.fr/colivings/fr/ile-de-france/nanterre/a/n4gw5r"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:n51ued": {
    "also": [],
@@ -177716,7 +177752,7 @@
    "checked": "2026-12-26T17:00:51+00:00",
    "dup_of": null,
    "first_seen": "2026-12-05T23:20:21+00:00",
-   "last_seen": "2026-12-26T17:30:25+00:00",
+   "last_seen": "2026-12-26T20:30:28+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
