@@ -43,9 +43,9 @@
    "last_success": "2026-12-26T06:50:35+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-26T07:00:25+00:00",
+   "cooldown_until": "2026-12-26T09:10:25+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
   },
@@ -71,9 +71,9 @@
    "last_success": "2026-12-26T06:50:35+00:00"
   },
   "seloger": {
-   "blocked_runs": 11,
+   "blocked_runs": 0,
    "consecutive_failures": 4,
-   "cooldown_until": "2026-12-26T07:00:25+00:00",
+   "cooldown_until": "2026-12-26T09:10:25+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-24T09:55:35+00:00"
   },
@@ -153604,7 +153604,7 @@
    "checked": "2026-12-25T13:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T12:16:06+00:00",
-   "last_seen": "2026-12-25T15:00:54+00:00",
+   "last_seen": "2026-12-26T08:50:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -153634,7 +153634,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/b402a0"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:b424wz": {
    "also": [],
@@ -157826,7 +157826,7 @@
    "checked": "2026-12-25T22:00:48+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T10:30:21+00:00",
-   "last_seen": "2026-12-25T13:40:25+00:00",
+   "last_seen": "2026-12-26T08:50:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -157857,7 +157857,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/saint-cyr-au-mont-d-or/a/ewrfnx"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:ezhngl": {
    "also": [],
@@ -245869,6 +245869,44 @@
     "tags": [],
     "title": "Appartement - 1 pièce(s) - 10 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299076239A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299085454": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-26T08:50:25+00:00",
+   "last_seen": "2026-12-26T08:50:25+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Nouveau 3 750 € CC* Appartement 56 m 2 Nanterre (92) 2 pièces 1 chambre Appartement meuble nanterre. À louer, charmant appartement de type t3 situé à nanterre libre dès à présent. avec une surface habitable de 56 m², ce logement se compose d'un bon séjour et de salle à manger, d'une cuisine équipé, de deux chambres... Particulier 26/12/2026 26/12/2026 Voir Contacter",
+    "district": "Nanterre",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/80/d3/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzM1NDI4XzEuanBlZz8yMDI2MTIyNjA5NDAyOA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/5c/bd/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzM1NDI4XzIuanBlZz8yMDI2MTIyNjA5NDAyOA_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/4d/f7/L21lZGlhLXBhL1dJMTcvOC8zL1dJMTc4MzM1NDI4XzMuanBlZz8yMDI2MTIyNjA5NDAyOA_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "92000",
+    "poster": "particulier",
+    "poster_name": null,
+    "published_at": "2026-12-26",
+    "rent_cc": 750,
+    "rooms": 2,
+    "source": "paruvendu",
+    "source_id": "1299085454",
+    "surface_m2": 56.0,
+    "tags": [],
+    "title": "Appartement - 2 pièce(s) - 56 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299085454A1KILHAP000"
    },
    "notified": false,
    "status": "active"
