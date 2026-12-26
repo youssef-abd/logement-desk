@@ -283,19 +283,59 @@ def fetch_fast(profile, launch_chrome, cookie_path):
         return fetch_via_browser(profile, launch_chrome, save_cookie=lambda c, ident=None: json.dump({"cookie": c, "identity": ident}, open(cookie_path, "w", encoding="utf-8")))
 
 
-def fetch(profile):
-    """Cloud entry point: SeLoger has no plain fallback at all (unlike Leboncoin) -- without a cookie
-    shared from the PC, there is nothing this can do but report blocked."""
+def fetch_with_browser(profile):
+    """No cookie at all: a headed Scrapling browser loads the search pages itself. Measured 2026-12-24/26 from GitHub runners:
+    7 of 7 loads came back as real result pages (200, ~1.2 MB, 30+ listings embedded in the same JSON the cookie route reads).
+    Needs a display (xvfb-run on a runner) and costs a minute or two, so only the deep sweep uses it."""
+    from scrapling.fetchers import StealthySession
+
+    opts = profile["sources"]["seloger"]
+    pages = opts.get("deep_pages", 3) if profile.get("deep", False) else opts.get("light_pages", 1)
+    out, seen = [], set()
+    with StealthySession(headless=False, solve_cloudflare=True, network_idle=True, timeout=90000) as sess:
+        for base in opts["urls"]:
+            for page_num in range(1, pages + 1):
+                url = base if page_num == 1 else f"{base}?LISTING-LISTpg={page_num}"
+                page = sess.fetch(url, page_action=lambda p: p.wait_for_timeout(3000))
+                raw = getattr(page, "html_content", None)
+                html = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else str(raw if raw is not None else page.body)
+                if page.status in (403, 429):
+                    raise Blocked(f"HTTP {page.status}")
+                items = parse_html(html, profile["max_photos"])
+                if not items:
+                    if page_num == 1:
+                        raise DriftError(f"empty first page: {_describe(html)}")
+                    break
+                out += [l for l in items if l.source_id not in seen and not seen.add(l.source_id)]
+                if page_num < pages:
+                    SLEEP(2.5)
+    return out
+
+
+def _shared_cookie():
+    """(cookie, identity) from the SELOGER_COOKIE secret; NoCookie when there is none or it is unreadable."""
     import os
 
     raw = (os.environ.get("SELOGER_COOKIE") or "").strip()
     if not raw:
         raise NoCookie("no cookie shared from the PC yet")
-    cookie, identity = raw, None
     if raw.startswith("{"):  # the PC shares {"cookie": ..., "identity": ...}; a bare cookie string (older share) still works
         try:
             bundle = json.loads(raw)
-            cookie, identity = bundle["cookie"], bundle.get("identity")
+            return bundle["cookie"], bundle.get("identity")
         except (ValueError, KeyError, TypeError):
             raise NoCookie("the shared SeLoger secret is not readable")
-    return fetch_with_cached_cookie(cookie, profile, identity)
+    return raw, None
+
+
+def fetch(profile):
+    """Cloud entry point. The cookie shared from the PC goes first (plain HTTP, instant). When it is missing or has
+    expired, the deep sweep (which has a display for a browser) loads the pages with Scrapling instead; the light
+    10-minute runs just report blocked, as before."""
+    try:
+        cookie, identity = _shared_cookie()
+        return fetch_with_cached_cookie(cookie, profile, identity)
+    except Blocked:
+        if not profile.get("deep", False):
+            raise
+    return fetch_with_browser(profile)

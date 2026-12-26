@@ -29,7 +29,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20  # a deep sweep (browsers, paging, the liveness check) takes about 9 minutes
+    timeout-minutes: 30  # a deep sweep (browsers, paging, the liveness check) takes 14-20 minutes
     env:
       PROFILE_JSON: ${{ secrets.PROFILE_JSON }}
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
