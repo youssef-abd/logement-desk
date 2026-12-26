@@ -57,6 +57,8 @@ def test_summarize_is_ok_when_one_site_got_through_and_names_each():
     state, f = leboncoin_pc.summarize(rep, 4)
     assert state == "ok" and (f["fetched"], f["kept"], f["new"]) == (30, 17, 4)
     assert f["message"] == "Leboncoin: blocked · SeLoger: ok 17/30 · Logic-Immo: blocked · EasyLogement: blocked"
+    rep["pap"] = {"status": "ok", "fetched": 14, "kept": 9}
+    assert leboncoin_pc.summarize(rep, 4)[1]["message"].endswith("PAP: ok 9/14")
 
 
 def test_summarize_blocked_only_when_both_blocked_otherwise_error():
@@ -70,5 +72,6 @@ def test_summarize_blocked_only_when_both_blocked_otherwise_error():
 def test_narrowed_profile_enables_only_the_pc_sources():
     prof = {"sources": {n: {"enabled": True} for n in ("bienici", "leboncoin", "seloger", "logicimmo", "pap")}}
     out = leboncoin_pc.narrowed_profile(prof)
-    assert {n for n, o in out["sources"].items() if o["enabled"]} == {"leboncoin", "seloger", "logicimmo"}  # the fixture has no easylogement
+    assert {n for n, o in out["sources"].items() if o["enabled"]} == {"leboncoin", "seloger", "logicimmo", "pap"}  # the fixture has no easylogement
+    assert out["sources"]["pap"]["deep_only"] is False and out["sources"]["pap"]["scrapling"] is False  # PAP runs every time here, through the relay
     assert prof["sources"]["bienici"]["enabled"] is True  # the original is untouched

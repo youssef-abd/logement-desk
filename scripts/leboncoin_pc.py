@@ -54,7 +54,7 @@ SELOGER_COOKIE_PATH = os.path.join(ROOT, "seloger_cookie.json")  # gitignored to
 LOGICIMMO_PORT = 9224  # its own port and profile: no automated navigation needed here (unlike SeLoger), so it shares leboncoin's simple pattern
 LOGICIMMO_PROFILE_DIR = os.path.join(os.environ.get("LOCALAPPDATA", r"C:\ChromeLogicImmoPC"), "ChromeLogicImmoPC")
 LOGICIMMO_COOKIE_PATH = os.path.join(ROOT, "logicimmo_cookie.json")  # gitignored too
-PC_SOURCES = ("leboncoin", "seloger", "logicimmo", "easylogement")  # EasyLogement needs no browser, but GitHub's servers (and the relay) get a 403 from it: your PC does not  # what this run collects; every other source is left to the cloud run
+PC_SOURCES = ("leboncoin", "seloger", "logicimmo", "easylogement", "pap")  # EasyLogement needs no browser, but GitHub's servers (and the relay) get a 403 from it: your PC does not  # what this run collects; every other source is left to the cloud run
 LOCK_PATH = os.path.join(ROOT, "leboncoin_pc.lock")
 CHROME_PATHS = (
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -126,6 +126,10 @@ def narrowed_profile(profile):
     p = copy.deepcopy(profile)
     for name, opts in p["sources"].items():
         opts["enabled"] = name in PC_SOURCES
+    pap = p["sources"].get("pap")
+    if pap:  # PAP is a deep-only cloud source; here it runs every time, through the desk relay (the stealth browser is not installed on this PC)
+        pap["deep_only"] = False
+        pap["scrapling"] = False
     return p
 
 
@@ -176,8 +180,8 @@ def push_cookie_secret(secret="LBC_COOKIE", path=None, bundle=False):
 
 def summarize(report, new):
     """One desk status for the two sites: ok when at least one got through; the message says how each did."""
-    names = {"leboncoin": "Leboncoin", "seloger": "SeLoger", "logicimmo": "Logic-Immo", "easylogement": "EasyLogement"}
-    rows = {n: report.get(n, {}) for n in names}
+    names = {"leboncoin": "Leboncoin", "seloger": "SeLoger", "logicimmo": "Logic-Immo", "easylogement": "EasyLogement", "pap": "PAP"}
+    rows = {n: report.get(n, {}) for n in names if n != "pap" or "pap" in report}  # PAP shows only when this profile has it
     parts = [f"{names[n]}: {r['status']} {r['kept']}/{r['fetched']}" if r.get("status") == "ok" else f"{names[n]}: {r.get('status', 'error')}"
              for n, r in rows.items()]
     ok = [r for r in rows.values() if r.get("status") == "ok"]
@@ -192,6 +196,8 @@ def main():
     git("pull", "--rebase", "--autostash", "-q")  # start from what the cloud run last saved, so this merges in
                                                    # rather than overwrites; autostash so a dirty tree doesn't crash this
     profile = narrowed_profile(load_profile())
+    os.environ.setdefault("DESK_URL", DESK_URL)  # PAP goes through the desk relay (logement/relay.py reads these two)
+    os.environ["PUSH_TOKEN"] = _push_token()
     state = store.load(STATE_PATH)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 

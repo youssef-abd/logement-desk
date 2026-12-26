@@ -76,7 +76,7 @@ def _pap_suggestions(name):
 
     if "pap" in SESSION_DEAD:
         raise RuntimeError("Cloudflare challenge not passed earlier in this run")
-    with StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=45000) as sess:
+    with StealthySession(headless=False, solve_cloudflare=True, network_idle=True, timeout=90000) as sess:
         page = sess.fetch(url)
         if page.status in (403, 429, 503):
             SESSION_DEAD.add("pap")

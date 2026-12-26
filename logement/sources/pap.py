@@ -71,7 +71,7 @@ class _Browser:
         if self.sess is None:
             from scrapling.fetchers import StealthySession
 
-            self.sess = StealthySession(headless=True, solve_cloudflare=True, network_idle=True, timeout=45000)
+            self.sess = StealthySession(headless=False, solve_cloudflare=True, network_idle=True, timeout=90000)  # headed (needs a display: xvfb-run on a runner): headless=True is refused by Cloudflare's challenge, measured 2026-12-24
             self.sess.__enter__()
         page = self.sess.fetch(url)
         raw = getattr(page, "html_content", None)
