@@ -273,8 +273,13 @@ dialog input { width: 100%; }
   dialog { max-height: calc(100dvh - 16px); overflow: auto; }
   dialog input, dialog select { font-size: 16px; }
   dialog .foot { position: sticky; bottom: -20px; margin: 16px -20px -20px; padding: 12px 20px; background: var(--surface); border-top: 1px solid var(--rule); }
-  .gal-stage { grid-template-columns: minmax(0, 1fr); }
-  .gal-stage .btn { display: none; }
+  .gal-stage { position: relative; grid-template-columns: minmax(0, 1fr); }
+  .gal-stage .btn { position: absolute; top: 50%; z-index: 1; width: 44px; height: 44px; padding: 0; border-radius: 50%; font-size: 0; background: color-mix(in srgb, var(--surface) 72%, transparent); }
+  .gal-stage .btn::after { content: ""; display: block; width: 10px; height: 10px; border-right: 2px solid var(--text); border-bottom: 2px solid var(--text); }
+  #galp { left: 6px; transform: translateY(-50%); }
+  #galp::after { transform: rotate(135deg) translate(-1px, -1px); }
+  #galnx { right: 6px; transform: translateY(-50%); }
+  #galnx::after { transform: rotate(-45deg) translate(-1px, -1px); }
 }
 
 .citychips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }

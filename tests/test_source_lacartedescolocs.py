@@ -21,6 +21,7 @@ def test_parse_reads_listings_nested_in_a_result_list():
     [l] = parse_html(page(json.dumps(data)), max_photos=6)
     assert l.source == "lacartedescolocs" and l.source_id == "abc123" and l.kind == "coloc"
     assert l.url == ITEM["url"] and l.rent_cc == 580 and l.surface_m2 == 80 and l.district == "City"
+    assert l.rooms == 3
     assert "2026-12-14" in l.description and l.photos == ["https://img.example.test/1.jpg"]
 
 

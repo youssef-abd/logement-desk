@@ -5,6 +5,7 @@ from ..errors import Blocked
 from ..listing import Listing
 
 LD = re.compile(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', re.S | re.I)
+ROOMS = re.compile(r'(\d+)\s*pi[eè]ces?', re.I)
 
 
 def _walk(o):
@@ -33,9 +34,11 @@ def parse_html(html, max_photos):
             seen.add(sid)
             about, offers = o.get("about") or {}, o.get("offers") or {}
             name, avail, img = o.get("name") or "", offers.get("availabilityStarts"), o.get("image")
+            rooms = ROOMS.search(name)
             out.append(Listing(
                 source="lacartedescolocs", source_id=sid, url=url, title=name, kind="coloc",
                 rent_cc=offers.get("price"), surface_m2=(about.get("floorSize") or {}).get("value"),
+                rooms=int(rooms.group(1)) if rooms else None,
                 district=(about.get("address") or {}).get("addressLocality"),
                 description=f"{name}. Disponible dès {avail}" if avail else name,
                 photos=[img][:max_photos] if img else [],
