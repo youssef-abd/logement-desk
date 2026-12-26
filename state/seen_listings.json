@@ -43,7 +43,7 @@
    "last_success": "2026-12-26T10:00:48+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-26T11:20:40+00:00",
    "last_error": "blocked",
@@ -71,7 +71,7 @@
    "last_success": "2026-12-26T10:00:48+00:00"
   },
   "seloger": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-26T11:20:40+00:00",
    "last_error": "blocked",
@@ -171119,6 +171119,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:r76yv5": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-26T11:40:21+00:00",
+   "last_seen": "2026-12-26T11:40:21+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 5 pièces de 76 m². Disponible dès 2027-04-01",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-f6614be6ba568f6390bff319b7edada7/6694517/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 545,
+    "rooms": 5,
+    "source": "lacartedescolocs",
+    "source_id": "r76yv5",
+    "surface_m2": 76,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 5 pièces de 76 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/r76yv5"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:rbw6tq": {
    "also": [],
