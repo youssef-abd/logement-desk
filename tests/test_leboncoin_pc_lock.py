@@ -74,4 +74,6 @@ def test_narrowed_profile_enables_only_the_pc_sources():
     out = leboncoin_pc.narrowed_profile(prof)
     assert {n for n, o in out["sources"].items() if o["enabled"]} == {"leboncoin", "seloger", "logicimmo", "pap"}  # the fixture has no easylogement
     assert out["sources"]["pap"]["deep_only"] is False and out["sources"]["pap"]["scrapling"] is False  # PAP runs every time here, through the relay
+    prof2 = {"sources": {"logicimmo": {"enabled": True, "deep_only": True}, "seloger": {"enabled": True, "deep_only": True}}}
+    assert all(o["deep_only"] is False for o in leboncoin_pc.narrowed_profile(prof2)["sources"].values())  # a cloud deep-only flag must not skip them on the button
     assert prof["sources"]["bienici"]["enabled"] is True  # the original is untouched

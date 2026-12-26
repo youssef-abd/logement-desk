@@ -130,6 +130,9 @@ def narrowed_profile(profile):
     if pap:  # PAP is a deep-only cloud source; here it runs every time, through the desk relay (the stealth browser is not installed on this PC)
         pap["deep_only"] = False
         pap["scrapling"] = False
+    for name in ("logicimmo", "seloger"):  # deep-only in the cloud (headed browser); the button run reads them with its cookie every time
+        if name in p["sources"]:
+            p["sources"][name]["deep_only"] = False
     return p
 
 
