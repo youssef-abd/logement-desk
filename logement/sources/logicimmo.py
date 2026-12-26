@@ -153,9 +153,21 @@ def _fetch_plain(profile):
     return _walk(_get_plain, _urls(profile, opts), profile["max_photos"])
 
 
+def fetch_with_browser(profile):
+    """No cookie: a headed Scrapling browser with real Chrome loads the search pages itself (logement/headed.py: three fresh
+    sessions per page; 13 of 24 sessions passed on runners 2026-12-27, and every runner got a good page within three tries).
+    Each page is ~1 MB and costs up to a minute, so only the first `browser_count` searches of each city are read (the widest ones)."""
+    from ..headed import HeadedSession
+
+    opts = profile["sources"]["logicimmo"]
+    urls = _urls(profile, opts)[: opts.get("browser_count", 2)]
+    with HeadedSession() as browser:
+        return _walk(browser.get, urls, profile["max_photos"])
+
+
 def fetch(profile):
-    """Cloud entry point: tries the cookie shared from the PC (see scripts/leboncoin_pc.py's sibling for
-    Logic-Immo) before falling back to the plain, usually-blocked request."""
+    """Cloud entry point: tries the cookie shared from the PC first; with none (or an expired one) the deep sweep, which has
+    a display, loads the pages with a headed browser; light runs fall back to the plain, usually-blocked request."""
     import os
 
     cookie = os.environ.get("LOGICIMMO_COOKIE")
@@ -164,4 +176,6 @@ def fetch(profile):
             return fetch_with_cached_cookie(cookie, profile)
         except Blocked:
             pass
+    if profile.get("deep", False):
+        return fetch_with_browser(profile)
     return _fetch_plain(profile)

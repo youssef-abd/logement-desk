@@ -63,7 +63,9 @@ def test_the_browser_route_reads_the_embedded_listings_and_refuses_a_403(monkeyp
     monkeypatch.setitem(sys.modules, "scrapling", types.ModuleType("scrapling"))
     monkeypatch.setitem(sys.modules, "scrapling.fetchers", fake)
     monkeypatch.setattr(seloger, "SLEEP", lambda s: None)
-    Sess.pages = [Page(403, "x")]
+    from logement import headed
+    monkeypatch.setattr(headed, "SLEEP", lambda s: None)
+    Sess.pages = [Page(403, "x")] * 3
     with pytest.raises(Blocked):
         seloger.fetch_with_browser(dict(PROFILE))
     Sess.pages = [Page(200, "<html>nothing here</html>")]

@@ -284,23 +284,19 @@ def fetch_fast(profile, launch_chrome, cookie_path):
 
 
 def fetch_with_browser(profile):
-    """No cookie at all: a headed Scrapling browser loads the search pages itself. Measured 2026-12-24/26 from GitHub runners:
-    7 of 7 loads came back as real result pages (200, ~1.2 MB, 30+ listings embedded in the same JSON the cookie route reads).
-    Needs a display (xvfb-run on a runner) and costs a minute or two, so only the deep sweep uses it."""
-    from scrapling.fetchers import StealthySession
+    """No cookie at all: a headed Scrapling browser loads the search pages itself (logement/headed.py: three fresh
+    sessions per page, real Chrome; 21 of 24 sessions passed on runners 2026-12-27). Needs a display, so only the deep
+    sweep uses it."""
+    from ..headed import HeadedSession
 
     opts = profile["sources"]["seloger"]
     pages = opts.get("deep_pages", 3) if profile.get("deep", False) else opts.get("light_pages", 1)
     out, seen = [], set()
-    with StealthySession(headless=False, solve_cloudflare=True, network_idle=True, timeout=90000) as sess:
+    with HeadedSession() as browser:
         for base in opts["urls"]:
             for page_num in range(1, pages + 1):
                 url = base if page_num == 1 else f"{base}?LISTING-LISTpg={page_num}"
-                page = sess.fetch(url, page_action=lambda p: p.wait_for_timeout(3000))
-                raw = getattr(page, "html_content", None)
-                html = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else str(raw if raw is not None else page.body)
-                if page.status in (403, 429):
-                    raise Blocked(f"HTTP {page.status}")
+                html = browser.get(url)
                 items = parse_html(html, profile["max_photos"])
                 if not items:
                     if page_num == 1:

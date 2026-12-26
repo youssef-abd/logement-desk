@@ -53,6 +53,7 @@ def profile(deep):
 
 def test_light_run_reads_the_first_searches_only_and_deep_reads_all_without_duplicates(monkeypatch):
     monkeypatch.delenv("LOGICIMMO_COOKIE", raising=False)  # no cookie shared: exercise the plain fallback
+    monkeypatch.setattr(logicimmo, "fetch_with_browser", lambda prof: logicimmo._fetch_plain(prof))  # the deep browser step, stood in by the plain walk
     calls = []
     monkeypatch.setattr(logicimmo, "_get_plain", lambda u: calls.append(u) or page({"A1": card("A1")}))
     monkeypatch.setattr(logicimmo, "SLEEP", lambda s: None)
@@ -63,6 +64,7 @@ def test_light_run_reads_the_first_searches_only_and_deep_reads_all_without_dupl
 
 def test_blocked_first_page_raises_but_a_later_block_keeps_what_was_read(monkeypatch):
     monkeypatch.delenv("LOGICIMMO_COOKIE", raising=False)
+    monkeypatch.setattr(logicimmo, "fetch_with_browser", lambda prof: logicimmo._fetch_plain(prof))
 
     def always(u):
         raise Blocked("403")
@@ -91,11 +93,63 @@ def test_fetch_falls_back_to_the_plain_client_when_the_shared_cookie_is_stale_or
     monkeypatch.setenv("LOGICIMMO_COOKIE", "datadome=stale")
     monkeypatch.setattr(logicimmo, "fetch_with_cached_cookie", lambda cookie, prof: (_ for _ in ()).throw(Blocked("datadome")))
     monkeypatch.setattr(logicimmo, "_fetch_plain", lambda prof: ["fallback"])
-    assert logicimmo.fetch(profile(True)) == ["fallback"]
+    monkeypatch.setattr(logicimmo, "fetch_with_browser", lambda prof: pytest.fail("light run: no browser"))
+    assert logicimmo.fetch(profile(False)) == ["fallback"]
 
     monkeypatch.delenv("LOGICIMMO_COOKIE", raising=False)
     monkeypatch.setattr(logicimmo, "fetch_with_cached_cookie", lambda cookie, prof: pytest.fail("no cookie to try"))
-    assert logicimmo.fetch(profile(True)) == ["fallback"]
+    assert logicimmo.fetch(profile(False)) == ["fallback"]
+
+
+def test_a_deep_run_without_a_working_cookie_loads_the_pages_with_the_headed_browser(monkeypatch):
+    monkeypatch.setattr(logicimmo, "_fetch_plain", lambda prof: pytest.fail("deep run uses the browser"))
+    monkeypatch.setattr(logicimmo, "fetch_with_browser", lambda prof: ["from-browser"])
+    monkeypatch.delenv("LOGICIMMO_COOKIE", raising=False)
+    assert logicimmo.fetch(profile(True)) == ["from-browser"]
+    monkeypatch.setenv("LOGICIMMO_COOKIE", "datadome=stale")
+    monkeypatch.setattr(logicimmo, "fetch_with_cached_cookie", lambda cookie, prof: (_ for _ in ()).throw(Blocked("datadome")))
+    assert logicimmo.fetch(profile(True)) == ["from-browser"]
+
+
+def test_the_headed_browser_retries_with_fresh_sessions_and_ends_blocked_not_empty(monkeypatch):
+    import sys
+    import types
+
+    from logement import headed
+
+    opened = []
+
+    class Page:
+        def __init__(self, status, html):
+            self.status, self.html_content = status, html
+
+    class Sess:
+        script = []
+
+        def __init__(self, **kw):
+            opened.append(kw)
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def fetch(self, url, **kw):
+            return Sess.script.pop(0)
+    fake = types.ModuleType("scrapling.fetchers")
+    fake.StealthySession = Sess
+    monkeypatch.setitem(sys.modules, "scrapling", types.ModuleType("scrapling"))
+    monkeypatch.setitem(sys.modules, "scrapling.fetchers", fake)
+    monkeypatch.setattr(headed, "SLEEP", lambda s: None)
+    Sess.script = [Page(403, "blocked"), Page(403, "geo.captcha-delivery.com"), Page(200, "<html>good</html>")]
+    with headed.HeadedSession() as b:
+        assert b.get("https://x") == "<html>good</html>"
+    assert len(opened) == 3 and opened[0]["real_chrome"] is True and opened[0]["headless"] is False  # a fresh session per attempt
+    Sess.script = [Page(403, "x")] * 3
+    with pytest.raises(Blocked):
+        with headed.HeadedSession() as b:
+            b.get("https://x")
 
 
 def test_fetch_via_browser_earns_a_cookie_once_then_replays_it_plain_for_the_rest(monkeypatch):
