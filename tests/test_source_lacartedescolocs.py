@@ -1,5 +1,7 @@
 import json
 
+from logement.listing import Listing
+from logement.sources import lacartedescolocs as ldc
 from logement.sources.lacartedescolocs import parse_html
 
 ITEM = {
@@ -29,3 +31,32 @@ def test_parse_skips_duplicates_and_invalid_json():
     html = page("{not json", json.dumps([ITEM, ITEM]))
     assert len(parse_html(html, max_photos=6)) == 1
     assert parse_html("<html></html>", max_photos=6) == []
+
+
+DETAIL = {
+    "@type": "RealEstateListing",
+    "about": {"address": {"addressLocality": "Lyon", "postalCode": "69003"}, "numberOfRooms": 4},
+    "image": ["https://img.example.test/1.jpg", "https://img.example.test/2.jpg", "https://img.example.test/3.jpg"],
+}
+
+
+def test_enrich_fills_the_precise_district_room_count_and_full_photo_set(monkeypatch):
+    monkeypatch.setattr(ldc, "_detail", lambda url: DETAIL)
+    l = Listing(source="lacartedescolocs", source_id="x", url="https://x", district="Lyon", rooms=3, photos=["a"])
+    ldc._enrich(l, max_photos=2)
+    assert l.postal_code == "69003" and l.district == "Lyon 3e" and l.rooms == 4
+    assert l.photos == ["https://img.example.test/1.jpg", "https://img.example.test/2.jpg"]
+
+
+def test_enrich_leaves_the_listing_alone_when_the_detail_page_has_nothing_or_is_blocked(monkeypatch):
+    monkeypatch.setattr(ldc, "_detail", lambda url: None)
+    l = Listing(source="lacartedescolocs", source_id="x", url="https://x", district="Lyon")
+    ldc._enrich(l, max_photos=6)
+    assert l.district == "Lyon" and l.postal_code is None
+
+    def blocked(url):
+        raise ldc.Blocked("HTTP 429")
+
+    monkeypatch.setattr(ldc, "_detail", blocked)
+    ldc._enrich(l, max_photos=6)  # must not raise
+    assert l.district == "Lyon"
