@@ -43,18 +43,18 @@
    "last_success": "2026-12-27T04:30:26+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 1,
+   "blocked_runs": 2,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-27T06:50:25+00:00",
    "last_error": "blocked",
    "last_success": "2026-12-26T20:52:48+00:00"
   },
   "logicimmo": {
-   "blocked_runs": 1,
-   "consecutive_failures": 1,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
-   "last_success": "2026-12-27T03:00:53+00:00"
+   "last_error": null,
+   "last_success": "2026-12-27T07:00:42+00:00"
   },
   "pap": {
    "blocked_runs": 0,
@@ -71,11 +71,11 @@
    "last_success": "2026-12-27T04:30:26+00:00"
   },
   "seloger": {
-   "blocked_runs": 10,
-   "consecutive_failures": 4,
+   "blocked_runs": 0,
+   "consecutive_failures": 0,
    "cooldown_until": null,
-   "last_error": "blocked",
-   "last_success": "2026-12-27T03:00:53+00:00"
+   "last_error": null,
+   "last_success": "2026-12-27T07:00:42+00:00"
   },
   "studapart": {
    "blocked_runs": 0,
@@ -17807,6 +17807,47 @@
    "notified": false,
    "status": "active"
   },
+  "avendrealouer:3335751058": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement de 30m2 Bienvenue chez vous, au cœur du Vieux-Lyon ! Cet appartement chaleureux, doté de deux pièces et d'une cuisine entièrement équipée, est idéal pour les jeunes. Situé juste à côté de la station de métro Minime (ligne D) et à proximité du musée gallo-romain ainsi que de la cathédrale de Fourvière, il bénéficie d'un emplacement privilégié pour explorer Lyon, et vous déplacer rapidement à pied au centre ville, ou en métro vers les universités Updated on 27/12/2026 Le propriétaire d",
+    "district": "Lyon 5e",
+    "flags": [],
+    "found_by": "avendrealouer",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/61/63/20/616320e025c3d49f920aa89b4daf01d0aace2415.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/61/63/20/616320e025c3d49f920aa89b4daf01d0aace2415.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/61/63/20/616320e025c3d49f920aa89b4daf01d0aace2415.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/61/63/20/616320e025c3d49f920aa89b4daf01d0aace2415.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/61/63/20/616320e025c3d49f920aa89b4daf01d0aace2415.jpg?rule=ad-image",
+     "https://img.leboncoin.fr/api/v1/lbcpb1/images/61/63/20/616320e025c3d49f920aa89b4daf01d0aace2415.jpg?rule=ad-image"
+    ],
+    "postal_code": null,
+    "poster": "agence",
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 1039.0,
+    "rooms": 2,
+    "source": "avendrealouer",
+    "source_id": "3335751058",
+    "surface_m2": 30.0,
+    "tags": [
+     "area?"
+    ],
+    "title": "Appartement 2 pièces 30 m²",
+    "url": "https://www.avendrealouer.fr/location/appartement/rhone/lyon-5e-69005/loc-5-69385/fd-3335751058"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "bienici:ag210198-417939831": {
    "also": [],
    "checked": "2026-12-26T20:00:48+00:00",
@@ -27235,7 +27276,7 @@
     "studapart:residence_594",
     "paruvendu:1299063845"
    ],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T13:01:04+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -30314,7 +30355,7 @@
   },
   "bienici:ag690049-566225954": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T13:01:37+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -32361,7 +32402,7 @@
    "also": [
     "paruvendu:1298428404"
    ],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T02:00:59+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -35710,7 +35751,8 @@
   },
   "bienici:ag692498-553236521": {
    "also": [
-    "paruvendu:1298555553"
+    "paruvendu:1298555553",
+    "logicimmo:26325E2XR2X8"
    ],
    "checked": "2026-12-27T01:00:55+00:00",
    "dup_of": null,
@@ -44701,7 +44743,7 @@
   },
   "bienici:ag695206-566457686": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T13:01:04+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -44743,7 +44785,7 @@
   },
   "bienici:ag695206-566457698": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-11T13:01:04+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -52097,7 +52139,7 @@
    "also": [
     "paruvendu:1298479469"
    ],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T19:40:29+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -52910,7 +52952,7 @@
     "studapart:residence_3095",
     "leboncoin:3284424167"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -52992,9 +53034,12 @@
   "bienici:ag752861-506965022": {
    "also": [
     "immojeune:u3804065",
-    "leboncoin:2961326223"
+    "leboncoin:2961326223",
+    "logicimmo:26HYU15LBPKW",
+    "logicimmo:26RIAV7FT47M",
+    "logicimmo:26D4KSXB2G1V"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -53036,7 +53081,7 @@
    "also": [
     "immojeune:u3804066"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -53078,7 +53123,7 @@
    "also": [
     "immojeune:u3804067"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -53120,7 +53165,7 @@
    "also": [
     "immojeune:u3804068"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -53162,7 +53207,7 @@
    "also": [
     "immojeune:u3804069"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:16:59+00:00",
@@ -54247,7 +54292,7 @@
    "also": [
     "immojeune:u3301964"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -54289,7 +54334,7 @@
    "also": [
     "immojeune:u3301965"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58135,7 +58180,7 @@
    "also": [
     "leboncoin:3320623886"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58180,7 +58225,7 @@
    "also": [
     "paruvendu:1298468774"
    ],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T20:50:21+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -58223,7 +58268,7 @@
   },
   "bienici:ag910611-564162551": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58313,7 +58358,7 @@
     "immojeune:4063626",
     "leboncoin:3292618233"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58360,7 +58405,7 @@
     "logicimmo:26PGB771AIN4",
     "paruvendu:1299026346"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58403,7 +58448,7 @@
     "leboncoin:3316880233",
     "logicimmo:269VDHQE6YUZ"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58447,7 +58492,7 @@
     "leboncoin:3318232218",
     "logicimmo:26QZSM165TPW"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58493,7 +58538,7 @@
     "leboncoin:3322379683",
     "logicimmo:265SPSR4P5HI"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58532,7 +58577,7 @@
   },
   "bienici:ag923443-564523193": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58574,7 +58619,7 @@
     "immojeune:4082094",
     "leboncoin:3322379588"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -58992,7 +59037,7 @@
   },
   "bienici:ag941672-566064725": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -64250,7 +64295,7 @@
   },
   "bienici:century-21-202_3308_1976": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -79114,7 +79159,7 @@
    "also": [
     "seloger:26CHM31DPFF2"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -80198,7 +80243,7 @@
   },
   "bienici:hektor-396932-301": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T13:01:37+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -80239,7 +80284,7 @@
   },
   "bienici:hektor-396932-302": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T13:01:37+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -85178,7 +85223,7 @@
   },
   "bienici:hektor-lyon3-2342": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T12:00:40+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -87093,7 +87138,7 @@
   },
   "bienici:ics-age_AGESTIS_loc-GES11760023-92": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T00:10:32+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -101917,7 +101962,7 @@
   },
   "bienici:immo-facile-57628954": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T12:00:40+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -110079,7 +110124,7 @@
   },
   "bienici:immo-facile-61776544": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -113176,7 +113221,7 @@
   },
   "bienici:laforet-immo-facile-52931518": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -114043,7 +114088,7 @@
     "studapart:1cebec2e-0353-4dff-ae63-7d879c5b0f37",
     "leboncoin:3325581965"
    ],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -118894,7 +118939,7 @@
   },
   "bienici:netty-company53336hnt-appt-2376": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T13:01:37+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -121105,7 +121150,7 @@
   },
   "bienici:netty-company56478ntg-appt-2826": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -121147,7 +121192,7 @@
   },
   "bienici:netty-company56478ntg-appt-2848": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:40:19+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -123069,7 +123114,7 @@
   },
   "bienici:netty-rueil-appt-3036": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -124167,7 +124212,7 @@
   },
   "bienici:realty-cf7s6zq3ejha3aarp24ct6yudm": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-07T13:00:42+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -127028,7 +127073,7 @@
   },
   "foncia:331715515": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T11:00:41+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -127270,7 +127315,7 @@
   },
   "foncia:331718970": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -127628,7 +127673,7 @@
    "also": [
     "paruvendu:1298264072"
    ],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -128221,7 +128266,7 @@
   },
   "foncia:331734378": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T11:00:41+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -141817,7 +141862,8 @@
   "immojeune:4091965": {
    "also": [
     "logicimmo:2697QHMLVQSM",
-    "logicimmo:26W21IPXQDBM"
+    "logicimmo:26W21IPXQDBM",
+    "logicimmo:26BQWNCBS4AG"
    ],
    "checked": "2026-12-26T19:00:49+00:00",
    "dup_of": null,
@@ -146175,7 +146221,7 @@
   },
   "lacartedescolocs:1u8ta8": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:16:59+00:00",
@@ -146628,7 +146674,7 @@
   },
   "lacartedescolocs:24lp05": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -148095,7 +148141,7 @@
   },
   "lacartedescolocs:3etjgu": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T18:10:47+00:00",
    "last_seen": "2026-12-27T05:30:23+00:00",
@@ -148553,7 +148599,7 @@
   },
   "lacartedescolocs:43k05q": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -150335,7 +150381,7 @@
   },
   "lacartedescolocs:5qregk": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-25T14:50:31+00:00",
    "last_seen": "2026-12-27T03:00:53+00:00",
@@ -150373,7 +150419,7 @@
   },
   "lacartedescolocs:5rly17": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -157932,7 +157978,7 @@
   },
   "lacartedescolocs:cidt1c": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -158082,7 +158128,7 @@
   },
   "lacartedescolocs:ckyl5d": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -158156,7 +158202,7 @@
   },
   "lacartedescolocs:cllh7k": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -158728,7 +158774,7 @@
   },
   "lacartedescolocs:d1dwqa": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T06:21:31+00:00",
@@ -158921,7 +158967,7 @@
   },
   "lacartedescolocs:dea8ca": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T06:40:24+00:00",
@@ -160670,7 +160716,7 @@
   },
   "lacartedescolocs:f2hk5y": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -160745,7 +160791,7 @@
   },
   "lacartedescolocs:f60tds": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -167185,7 +167231,7 @@
   },
   "lacartedescolocs:lguc74": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T17:20:20+00:00",
    "last_seen": "2026-12-27T05:30:23+00:00",
@@ -168625,7 +168671,7 @@
   },
   "lacartedescolocs:mlvim7": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -175496,7 +175542,7 @@
   },
   "lacartedescolocs:t0abi1": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -181964,7 +182010,7 @@
   },
   "lacartedescolocs:zki6en": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
    "last_seen": "2026-12-27T06:21:31+00:00",
@@ -207216,7 +207262,9 @@
    "status": "stale"
   },
   "leboncoin:3325059817": {
-   "also": [],
+   "also": [
+    "logicimmo:26TUL2YAGC8I"
+   ],
    "dup_of": null,
    "first_seen": "2026-12-19T22:02:13+00:00",
    "last_seen": "2026-12-26T20:52:48+00:00",
@@ -208777,7 +208825,9 @@
    "status": "active"
   },
   "leboncoin:3330747809": {
-   "also": [],
+   "also": [
+    "logicimmo:26Y521CY9U6K"
+   ],
    "dup_of": null,
    "first_seen": "2026-12-24T09:55:35+00:00",
    "last_seen": "2026-12-26T20:52:48+00:00",
@@ -211904,6 +211954,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:261HDBVR6Z6E": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 211906 Numéro de référence : 211906 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 1er",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/4/8/2/8/4828df45-5e0f-4336-ae50-93fd57390095.jpg?ci_seal=b8272b8e2ffd362a24f4086e905c6e5dc2795944",
+     "https://cdnihddipa.cloudimg.io/3/8/7/8/38787bfe-a554-4777-830b-3d8ce1aa9412.jpg?ci_seal=402f8d15c8e1c85bd107888b587994ca9cf86aa6",
+     "https://cdnihddipa.cloudimg.io/d/4/1/3/d413cfde-dbac-4437-b5f9-48eb39bc74f9.jpg?ci_seal=0d7bd6de7213ceb8cbec9bb4c6cb36a363482581",
+     "https://cdnihddipa.cloudimg.io/e/e/c/8/eec8b819-5f25-415c-974e-3493e3a81015.jpg?ci_seal=e6e2abd77d192546e09c30097a05e677f6179f6a",
+     "https://cdnihddipa.cloudimg.io/3/2/2/0/32203deb-7e12-44a2-b679-a1aaefe033fd.jpg?ci_seal=cd41fb07d90687abb012a262009690318025733d",
+     "https://cdnihddipa.cloudimg.io/f/8/c/5/f8c54896-2554-4ee2-a41a-e00594e5ac62.jpg?ci_seal=80f53d5492adb73136cb485904a10a8f240bd2fd"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-27T07:19:00Z",
+    "rent_cc": 710.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "261HDBVR6Z6E",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le Quai de la Pêcherie - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/261HDBVR6Z6E"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:261JBYV94BT9": {
    "also": [],
    "dup_of": null,
@@ -212107,7 +212198,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -212146,7 +212237,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -212263,6 +212354,58 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:262XERW23CIC": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 117842 Numéro de référence : 117842 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/e/9/1/d/e91dff95-18df-4d36-a918-8a420816cd14.jpg?ci_seal=52104f32476a59e053f08fbf7c378460b857385d",
+     "https://cdnihddipa.cloudimg.io/8/5/6/a/856a20e6-c906-452e-9b2a-d5f4955a2c09.jpg?ci_seal=68bdc6bc11b741faa1068843241e8f27e923d0dd",
+     "https://cdnihddipa.cloudimg.io/b/7/d/2/b7d2b3e8-90cc-40f2-a2e6-16a8c2c22f78.jpg?ci_seal=3f9cc256a92cacb40850caf3b7ed0fd08d58a3ec",
+     "https://cdnihddipa.cloudimg.io/f/f/b/0/ffb0a3b5-3eb8-4ffc-9105-e323f2605c76.jpg?ci_seal=ce917fb8e46b2eff9dd743c52a77cdc57cc7af24",
+     "https://cdnihddipa.cloudimg.io/7/3/b/8/73b8052b-d3b5-48eb-afe8-ca00a8ac060b.jpg?ci_seal=ceab06acee7dd44ce450abc05bd8b5a5c4729482",
+     "https://cdnihddipa.cloudimg.io/3/e/b/8/3eb85993-4d07-4379-a601-8d1ce04c0ca9.jpg?ci_seal=e300d1bdc1767a7b851c31071834022c99342fe1"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:34:00Z",
+    "rent_cc": 575.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "262XERW23CIC",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le 12 rue des Bons Enfants - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/262XERW23CIC"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26325E2XR2X8": {
+   "also": [],
+   "dup_of": "bienici:ag692498-553236521",
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
   "logicimmo:263CP7L448QX": {
    "also": [],
    "dup_of": null,
@@ -212298,6 +212441,49 @@
     "tags": [],
     "title": "Chambre dans une colocation de 17m2",
     "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/263CP7L448QX"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:263CX7RSBF9H": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 200967 Numéro de référence : 200967 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/2/2/4/b/224b0a9b-fa07-40a9-b172-9d77860082e4.jpg?ci_seal=794d832c22c237c635dccb08074d427ef39acc4a",
+     "https://cdnihddipa.cloudimg.io/c/c/2/e/cc2e85c5-1c53-4eeb-a996-60c1f1ae1ed4.jpg?ci_seal=a3a58955219f6a88dc61275a9bcf2afa0c72bc2f",
+     "https://cdnihddipa.cloudimg.io/b/0/0/4/b00470be-ac8a-42b5-8aba-a638e450c005.jpg?ci_seal=da256774fc2263be53dab231098bf9d729c6fb00",
+     "https://cdnihddipa.cloudimg.io/5/1/a/0/51a02bf9-6e96-405b-ae5c-5d0af2a03165.jpg?ci_seal=a5ce66f73b432957b8916e6ca06e5dd5e20318d9",
+     "https://cdnihddipa.cloudimg.io/7/9/c/4/79c47373-d3dd-48de-9c4e-cee7ef1f0cd1.jpg?ci_seal=d66f6a9c2f4a0345845ddc6774800169d89fceea",
+     "https://cdnihddipa.cloudimg.io/3/c/7/b/3c7bd6e6-5eeb-4310-b9a3-e71a6dbebaba.jpg?ci_seal=0c139049dc94f3fcb693c601a57d0a5d2ad3cc06"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-07-09T10:17:00Z",
+    "rent_cc": 580.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "263CX7RSBF9H",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre 1 - MARC BLOCH T - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/263CX7RSBF9H"
    },
    "notified": false,
    "status": "active"
@@ -212382,6 +212568,49 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:263Y4JDHIL2V": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 171400 Numéro de référence : 171400 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 8e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/1/6/f/2/16f2a2f3-8f5f-4f8c-b81e-b0202171324a.jpg?ci_seal=651f47b5485591ea1c506feaadf40c03b3073930",
+     "https://cdnihddipa.cloudimg.io/2/b/8/7/2b87d2b4-fd93-4e26-967e-9f46ab7a7dd0.jpg?ci_seal=ac0a19c02fe8cae2b717992ed4e9bf2a1b6f8b9e",
+     "https://cdnihddipa.cloudimg.io/3/0/b/f/30bfaf1b-5bab-4d95-a900-c8cee6a1cca5.jpg?ci_seal=4105f1b7084a550badd53d506aff709316236fe7",
+     "https://cdnihddipa.cloudimg.io/6/5/2/7/6527dd2f-294a-4ac2-aeb2-8cc683ac2790.jpg?ci_seal=240c0d1e5c0e80ee2c93e01d31cd0a35603e0ecf",
+     "https://cdnihddipa.cloudimg.io/6/f/9/7/6f97e3d2-effa-46f5-b971-01170403e1ae.jpg?ci_seal=7ec38f6ea06207c9dcc3a33c5cc5b87218c06538",
+     "https://cdnihddipa.cloudimg.io/1/e/2/b/1e2b6549-9e5d-49c9-83d0-ed73a568ee5f.jpg?ci_seal=903fc23c9d8d48aaefbe9bcfef5dfec13be26002"
+    ],
+    "postal_code": "69008",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:39:00Z",
+    "rent_cc": 520.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "263Y4JDHIL2V",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre 2 - VIENNE V - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/263Y4JDHIL2V"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:264357DFZ241": {
    "also": [],
@@ -212640,6 +212869,92 @@
    "notified": true,
    "status": "active"
   },
+  "logicimmo:264T59LTJ18D": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 188038 Numéro de référence : 188038 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/f/2/8/6f284559-ddab-4d8d-bff6-f473a28c227d.jpg?ci_seal=a3b08421ab2d7c07206cfe5c05f96d60d1c27152",
+     "https://cdnihddipa.cloudimg.io/0/5/6/e/056e3fbb-5745-4ff8-9a65-700f818009e6.jpg?ci_seal=c39e3c0d96d6958e48f578284d42a45438b91523",
+     "https://cdnihddipa.cloudimg.io/f/f/e/e/ffee7191-e1f1-4e70-80c9-94327edac5d7.jpg?ci_seal=779b45df8dbc3d154e964685b2ce92f99f5332ee",
+     "https://cdnihddipa.cloudimg.io/6/2/4/5/62455189-f6c0-4adc-9c2f-7e01fde9aeb3.jpg?ci_seal=1d8c5dea4482a55037f1e47669fa3821faadee33",
+     "https://cdnihddipa.cloudimg.io/5/9/9/e/599e384c-54b6-4355-bf96-5241f19521ed.jpg?ci_seal=d1e4ced37a15ea33be6340864cdc5dbda7bd2ed7",
+     "https://cdnihddipa.cloudimg.io/8/5/c/6/85c6f6f9-1707-4e5f-97a1-ed88d08eed8a.jpg?ci_seal=a3ebd83b1c46d0e033cb0d6163db392b477203a4"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:33:00Z",
+    "rent_cc": 515.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "264T59LTJ18D",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le 33 Rue Salomon Reinach - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/264T59LTJ18D"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:264XDNF44EJ4": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 161524 Numéro de référence : 161524 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/9/1/7/69179db2-cae9-41ef-acdf-e7a6e3d5d7d0.jpg?ci_seal=c39a8da2538c09787ba643b60d55d1a0bc6e0efe",
+     "https://cdnihddipa.cloudimg.io/1/f/2/e/1f2ed8a2-6aec-468d-b0ba-bc696066ffff.jpg?ci_seal=270ceede025b5df9858bd5bebf8e27a2ce368c7a",
+     "https://cdnihddipa.cloudimg.io/8/d/7/5/8d75424a-530c-47f9-9f77-65ce6b888578.jpg?ci_seal=1ead8a73f7e959001db56b84700e0fd2ee8eacaa",
+     "https://cdnihddipa.cloudimg.io/e/5/b/9/e5b92410-7704-43ca-8f4a-4d417730c880.jpg?ci_seal=7929bdf602adc7321f1b3d3baaabc0abf3f2cbb6",
+     "https://cdnihddipa.cloudimg.io/8/b/b/6/8bb6b2db-b03e-409a-83eb-685d65eeb10e.jpg?ci_seal=2cbce6b4604a82bbb4898c36f2cab2660a6c3b0b",
+     "https://cdnihddipa.cloudimg.io/5/8/7/d/587dde25-be0f-4627-9daf-673d5770117b.jpg?ci_seal=4697043ed3d01c2ec42f13be10c91f78383e91b6"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:39:00Z",
+    "rent_cc": 580.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "264XDNF44EJ4",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre 3 - JEAN JAURES V - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/264XDNF44EJ4"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:264YE3F7JJT4": {
    "also": [],
    "dup_of": null,
@@ -212722,6 +213037,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:2654ENB3YXXR": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 123657 Numéro de référence : 123657 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/7/2/d/d72d6527-3587-4761-bc27-dfdbc4e2d66e.jpg?ci_seal=05146fab257e8f4d36eb7c493b8806d321cbaa67",
+     "https://cdnihddipa.cloudimg.io/1/b/4/e/1b4e8623-6a01-4e11-afcf-fa0ca8187f6b.jpg?ci_seal=bb6c83fa61eb1cc5ef48ad88d2c9b6f907e73a5c",
+     "https://cdnihddipa.cloudimg.io/0/2/d/6/02d6c8e2-869b-46f0-b139-9048d32f12fb.jpg?ci_seal=308a9d96ae3fee48562ac885098f8e3a33b383e9",
+     "https://cdnihddipa.cloudimg.io/f/3/a/3/f3a38508-e476-43b4-853a-46d26f3eafe5.jpg?ci_seal=f323c96e153071d432a814f897dc421073425573",
+     "https://cdnihddipa.cloudimg.io/8/a/2/9/8a292edd-1824-4f46-aa3b-f57f5c2e40e5.jpg?ci_seal=2e7d40b02b0d94ff6a2ae54168b704b238636957",
+     "https://cdnihddipa.cloudimg.io/5/f/9/4/5f94caa8-eee2-48b8-81b5-d02fcf4c3f63.jpg?ci_seal=c8e052bee2771688b7e158dc33969eb0cbd13273"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-07T06:43:00Z",
+    "rent_cc": 842.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "2654ENB3YXXR",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Nanterre République - Private Room (3) - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/2654ENB3YXXR"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:2655131RXTV3": {
    "also": [],
    "dup_of": "studapart:1be96d12-5a95-4c26-953b-0b3fc824341b",
@@ -212729,6 +213085,47 @@
    "last_seen": "2026-12-24T09:55:35+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "logicimmo:2658SXBW5RPU": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 196540 Numéro de référence : 196540 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/3/7/8/3/37836f12-1a5a-4b69-a2d2-9faf27fba430.jpg?ci_seal=68ed7a75242e30d6f65b378613d1e0b5aa1b5620",
+     "https://cdnihddipa.cloudimg.io/7/0/4/b/704b869d-f519-4d1b-b438-33dc5d327f5a.jpg?ci_seal=162a518c48dec4aebfe6c0d162ec701f143421fe",
+     "https://cdnihddipa.cloudimg.io/a/7/4/9/a7499ab5-0a76-4c14-9571-7f92eba05e8d.jpg?ci_seal=097aa94a2bd6bb8f432c885a8303fdf05ab2fa90",
+     "https://cdnihddipa.cloudimg.io/4/1/3/2/4132e8ef-30cf-4b81-8522-21a716abc47c.jpg?ci_seal=95ff0b79c270da0e22e9348933caa5132685b111",
+     "https://cdnihddipa.cloudimg.io/3/4/1/a/341aceaf-7777-4606-b04f-1a6a5c37a5d2.jpg?ci_seal=ff712a299b0cbdbb6094dbc3f896c810d2c916a6",
+     "https://cdnihddipa.cloudimg.io/2/1/b/b/21bb38d7-2847-4715-8968-874a8831f82b.jpg?ci_seal=533437991530cc67e50146a7a620173c69f7aa34"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-12T12:28:00Z",
+    "rent_cc": 830.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "2658SXBW5RPU",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Room in Rue Salvador Allende, Nanterre for 139 m² with 5 bedroom",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/2658SXBW5RPU"
+   },
+   "notified": false,
    "status": "active"
   },
   "logicimmo:265ACYGADTQX": {
@@ -212777,7 +213174,7 @@
    "also": [],
    "dup_of": "bienici:hektor-limmon-2873",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -213193,6 +213590,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:267XBLMA26VS": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 202345 Numéro de référence : 202345 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/3/e/a/c/3eac7757-5c55-46da-9cee-9af115045561.jpg?ci_seal=2eed72c668540a0b7a96fb27eb3e795f964b9352",
+     "https://cdnihddipa.cloudimg.io/2/3/9/8/2398dfe6-dbba-4f4b-82f3-2e391f9a246c.jpg?ci_seal=5a5b04973e623e80d8918dabfb3df1b56db52976",
+     "https://cdnihddipa.cloudimg.io/d/e/5/e/de5e5e13-28bf-4622-8d5b-7cae54cc73fa.jpg?ci_seal=bbe654e1f1add3dbb134cd7c8315f879322d554e",
+     "https://cdnihddipa.cloudimg.io/f/e/2/7/fe27cf8d-7a88-4322-af6f-aa2039ee0fdb.jpg?ci_seal=793b9e0120ec29595d15f104496fac29492aa9fe",
+     "https://cdnihddipa.cloudimg.io/6/3/0/e/630e3f26-9d92-457c-ba77-6ad0a5a5ed2d.jpg?ci_seal=5a185c0ea345ea8d9aad91f7c5311b0a0647c524",
+     "https://cdnihddipa.cloudimg.io/9/4/c/b/94cb161b-7f99-429f-901f-d4a8a3cdf860.jpg?ci_seal=e158c5713d2715131e217b4928fb164ee6735ce9"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-14T06:43:00Z",
+    "rent_cc": 1050.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "267XBLMA26VS",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/267XBLMA26VS"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:2683EQM2ZW9N": {
    "also": [],
    "dup_of": "bienici:ag690006-569187293",
@@ -213596,7 +214034,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-54448831",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -213605,7 +214043,7 @@
    "also": [],
    "dup_of": "bienici:netty-novea-appt-19698",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -213731,6 +214169,15 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26BQWNCBS4AG": {
+   "also": [],
+   "dup_of": "immojeune:4091965",
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
   "logicimmo:26BSCE89YHB1": {
    "also": [],
    "dup_of": null,
@@ -213807,6 +214254,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26BUKCLRUQVQ": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 124382 Numéro de référence : 124382 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/e/c/4/6ec48766-d17c-450d-9203-6da380d44195.jpg?ci_seal=d36fef3f5a1a49aca9441039c01d3531fb146e54",
+     "https://cdnihddipa.cloudimg.io/a/c/e/2/ace291fb-da01-4368-a606-aacb8a109fe3.jpg?ci_seal=4d0aca41eacffa5a8e40aa7ba7b01b8183a3ef90",
+     "https://cdnihddipa.cloudimg.io/c/8/9/d/c89d1748-6385-413b-aef1-fa56e7a81d70.jpg?ci_seal=de6c994528c435c99c69b4fdb87bea481063b4db",
+     "https://cdnihddipa.cloudimg.io/f/4/9/7/f4976e12-4925-40db-847a-9c1518f3a609.jpg?ci_seal=41979bc6396b3ff770956c3d511ac2a8c7d95fa2",
+     "https://cdnihddipa.cloudimg.io/3/c/9/d/3c9d6735-e6f5-4773-84c7-439c62092433.jpg?ci_seal=e974d913c91e6f2ebe619f2a34f49de500aae789",
+     "https://cdnihddipa.cloudimg.io/b/2/c/9/b2c935b4-05e2-454b-ab89-345f502d5ce6.jpg?ci_seal=4dea37d1827aa6dde30cb666ecbe0e3790939791"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-07T06:43:00Z",
+    "rent_cc": 840.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26BUKCLRUQVQ",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 118 rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26BUKCLRUQVQ"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26BVCYC4PY5N": {
    "also": [],
    "dup_of": null,
@@ -213868,7 +214356,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -213985,11 +214473,54 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26CGPPHFW4PU": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 188922 Numéro de référence : 188922 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 2e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/b/4/c/9/b4c9a259-c2b2-4976-93de-80f2a18cbcd3.jpg?ci_seal=07c9a158f032b4d4eb02b5ebcdcbe9bdd4ce8080",
+     "https://cdnihddipa.cloudimg.io/1/5/6/5/15654e87-4e05-4819-8827-18f302ec7c20.jpg?ci_seal=dd8a187bda9c4e80115f08877e6532867cddcb69",
+     "https://cdnihddipa.cloudimg.io/5/9/f/e/59feab14-96bc-4d48-9eea-997fee8feed2.jpg?ci_seal=2f35f7eb7baeffa7273136c38b5a998dc9fa6248",
+     "https://cdnihddipa.cloudimg.io/b/a/f/7/baf77927-b81d-4178-9be3-60945cb823fb.jpg?ci_seal=99ccf8c03c415b04a6c3a2bdc36ad0d3b5ce9332",
+     "https://cdnihddipa.cloudimg.io/4/0/2/1/40214760-d098-4103-9607-c4d713e45064.jpg?ci_seal=c8f84e5e51c9ffdc24aeb14ecad3bbdd0a5049e7",
+     "https://cdnihddipa.cloudimg.io/5/0/0/9/5009b862-bb83-4e09-b26e-6f582ba0db05.jpg?ci_seal=66727d2cf8fa7893981d13f18aba4fa258b8df7a"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:33:00Z",
+    "rent_cc": 505.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26CGPPHFW4PU",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le 51 rue auguste comte - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26CGPPHFW4PU"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26CHMMDDX9S2": {
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -214230,6 +214761,47 @@
    "notified": false,
    "status": "active"
   },
+  "logicimmo:26CZACTM5MYW": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 211283 Numéro de référence : 211283 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/0/7/6/f/076f3093-3f0c-4d60-b0f4-437d0b748c07.jpg?ci_seal=a0ab8950c84fe9322236d916640b6366abb9bd8d",
+     "https://cdnihddipa.cloudimg.io/1/f/0/0/1f002f4a-cd99-4d82-a378-66a4eec2d2a4.jpg?ci_seal=42b40e67b51638454753fe6f9185a2565081e49e",
+     "https://cdnihddipa.cloudimg.io/e/2/1/4/e214ce58-bc94-4324-8eab-2d204137eeb5.jpg?ci_seal=206dd68034ab62193a898b3bf6870241012b7ff1",
+     "https://cdnihddipa.cloudimg.io/e/9/7/f/e97fe2ae-1bd6-4200-9287-24bf1123a8d7.jpg?ci_seal=cfec96ee9e6b4342af51025d77d834efd47a83a6",
+     "https://cdnihddipa.cloudimg.io/1/0/0/6/10062418-abb8-45b2-b1af-11ee40b4f736.jpg?ci_seal=53ee46e45ce9737094fd79e11ca1f063d04d8f3d",
+     "https://cdnihddipa.cloudimg.io/4/4/d/a/44da87b1-c8e5-4738-aeed-50f46ed5815a.jpg?ci_seal=8272788b21765181ddc219253ab6f735fe5cf165"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-06T06:42:00Z",
+    "rent_cc": 850.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26CZACTM5MYW",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26CZACTM5MYW"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26D2J9BPH9NP": {
    "also": [],
    "dup_of": null,
@@ -214270,6 +214842,15 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26D4KSXB2G1V": {
+   "also": [],
+   "dup_of": "bienici:ag752861-506965022",
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
   },
   "logicimmo:26D8AUA2ISXT": {
    "also": [],
@@ -214560,6 +215141,47 @@
    "notified": true,
    "status": "active"
   },
+  "logicimmo:26EGR1PRPCMR": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 119950 Numéro de référence : 119950 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/b/0/b/2/b0b27ff9-511e-46b6-baa8-5c1907f8e3de.jpg?ci_seal=2dfb9cc2700435f995997d724930a7d6fd4f06e3",
+     "https://cdnihddipa.cloudimg.io/f/1/1/d/f11da6bc-8a81-4a19-a419-d05c91b32d53.jpg?ci_seal=8b898d881fa3b25a91f03c5a6d0ee1edb044868b",
+     "https://cdnihddipa.cloudimg.io/e/3/c/1/e3c1dc0b-1ba2-466e-9c75-6e1e8be81f4e.jpg?ci_seal=35586698c4dee59acfa27fd38ef384ac1aef2d7a",
+     "https://cdnihddipa.cloudimg.io/5/6/a/e/56aea9bd-ec49-4b7d-9670-3e1322f40377.jpg?ci_seal=39b0724b976a05c2f738320d793b13fe42cdb599",
+     "https://cdnihddipa.cloudimg.io/0/2/7/3/0273de61-9d98-4665-ad86-5b76b4ffe934.jpg?ci_seal=12c28adc2e088cbc9f647d24772c58d7a70c6615",
+     "https://cdnihddipa.cloudimg.io/a/7/8/2/a7823b4a-b3ab-49c6-8567-14786777742f.jpg?ci_seal=0717b8ce4cf57ef570b510afee0db4770486aacd"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-07T06:42:00Z",
+    "rent_cc": 850.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26EGR1PRPCMR",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Nanterre Metz 2 - Private Room (3) - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26EGR1PRPCMR"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26EK2C13B9DA": {
    "also": [],
    "dup_of": null,
@@ -214645,7 +215267,7 @@
    "also": [],
    "dup_of": "studapart:17ad037d-3fea-4e7e-ab6d-b5b9fbd5addd",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -214773,6 +215395,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26FF74IENJJM": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 192615 Numéro de référence : 192615 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 2e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/c/f/e/2/cfe27310-08a6-45c4-ada2-64141808e90e.jpg?ci_seal=0840411b9c257022167a308ba8290c0a080bf8f1",
+     "https://cdnihddipa.cloudimg.io/3/d/b/a/3dbab809-9af7-46a3-a9ae-2975a7865299.jpg?ci_seal=863fa956a497b9a7fe415884548a2d280aae013e",
+     "https://cdnihddipa.cloudimg.io/c/3/7/3/c373bf22-7101-4786-8d74-f06408fbc54e.jpg?ci_seal=d5c507c6eea9348ebe91156a93fa962fb9517c11",
+     "https://cdnihddipa.cloudimg.io/9/b/2/0/9b20e72c-d1ff-4287-bce2-bec58ee80eb2.jpg?ci_seal=2e902395dbb15076cda3d6160b3eb90967a6e6e6",
+     "https://cdnihddipa.cloudimg.io/d/3/e/a/d3eabfd6-bb46-4342-8d5d-c3bb66967695.jpg?ci_seal=75e7c2e7594ccdcaf89c72803bb9513a0b5fdce2",
+     "https://cdnihddipa.cloudimg.io/9/f/6/6/9f66ce74-1b88-4cf6-a403-9d8ee4b09c77.jpg?ci_seal=4b00c15d951bc62570e73100730b593fdf019abf"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:36:00Z",
+    "rent_cc": 740.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26FF74IENJJM",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Room in Rue de Brest, Lyon for 91 m² with 4 bedrooms - Colocatio",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26FF74IENJJM"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26FFGF3VHTS8": {
    "also": [],
    "dup_of": "leboncoin:3331960877",
@@ -214780,6 +215443,47 @@
    "last_seen": "2026-12-19T20:51:57+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "logicimmo:26FFM9JFTV22": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 123655 Numéro de référence : 123655 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/5/e/6/65e64127-4324-471b-bed1-19043ea83330.jpg?ci_seal=b1b469d6fd47acd891c311726feff98fd7062193",
+     "https://cdnihddipa.cloudimg.io/0/e/3/1/0e316a2e-6e73-4b1b-ab58-c7b352cadcf9.jpg?ci_seal=47fdcab65d32448d741f199f5606b7d0c78509de",
+     "https://cdnihddipa.cloudimg.io/8/b/7/8/8b78c16b-2310-4e47-8dab-a06542253be1.jpg?ci_seal=a1ba7b3b636ead536d59290d45239168a9a3fa50",
+     "https://cdnihddipa.cloudimg.io/4/e/3/f/4e3f1c63-82a7-43bc-b4d8-a69684c0a512.jpg?ci_seal=9dcd19cabdb7970892add22cf6618b8b9e4f05dd",
+     "https://cdnihddipa.cloudimg.io/a/8/1/e/a81e1831-6e82-4ae6-b1a8-4a0cb2605a4d.jpg?ci_seal=aa8dcc7ac88b05d3d5cc3e946775e7d64858dd29",
+     "https://cdnihddipa.cloudimg.io/f/6/8/5/f6857685-9e14-4684-89aa-c57c563d3880.jpg?ci_seal=c8acf1e91ed3eee90fb8e72dce3f091cadd9a37c"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-09-18T05:45:00Z",
+    "rent_cc": 788.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26FFM9JFTV22",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Nanterre République - Private Room (1) - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26FFM9JFTV22"
+   },
+   "notified": false,
    "status": "active"
   },
   "logicimmo:26FMPWWVLIAV": {
@@ -214963,6 +215667,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26GZKU73KMTQ": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 124178 Numéro de référence : 124178 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/0/3/9/c/039c95ba-19cc-418c-9790-3c885bfade9c.jpg?ci_seal=e702fdd79b23f31c02b1af0c5bc6d85a478a35a4",
+     "https://cdnihddipa.cloudimg.io/f/b/8/5/fb85fbbe-938f-432b-9e28-e5ea25492270.jpg?ci_seal=94501fab55975e0fdb902ff970fdb8176dc8b6be",
+     "https://cdnihddipa.cloudimg.io/5/f/0/f/5f0f9478-76e7-4590-93b5-5bd713752335.jpg?ci_seal=85dafa75b8762ccaf8acd5b96e0dffd2e2490dc8",
+     "https://cdnihddipa.cloudimg.io/f/2/c/7/f2c7e350-e021-4f27-a142-bbb8a10fa0f0.jpg?ci_seal=cfbdac8d07973d9358bef386435766e97369fe69",
+     "https://cdnihddipa.cloudimg.io/6/f/a/7/6fa722f1-8eb3-4c57-902e-95ef1810f73b.jpg?ci_seal=649646b083cb0b13741fdfaf7fdff06526f064f5",
+     "https://cdnihddipa.cloudimg.io/9/4/a/8/94a8001e-df57-4c4d-9c63-28e5914a3fc2.jpg?ci_seal=012ba7199f21fc332082eab8c68e6a79d95de396"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-07T06:43:00Z",
+    "rent_cc": 1047.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26GZKU73KMTQ",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Whitney - Room M (4) - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26GZKU73KMTQ"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26H29KVRZM1A": {
    "also": [],
    "dup_of": null,
@@ -215002,11 +215747,106 @@
    "notified": false,
    "status": "active"
   },
+  "logicimmo:26H7DV5G4USD": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 255164 Numéro de référence : 255164 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 5e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/b/4/7/6/b4769d56-bc8c-4119-a7a9-d0b948d309d5.jpg?ci_seal=483db14f90751ac2c186d2fa00a1bc96f04b8101",
+     "https://cdnihddipa.cloudimg.io/4/1/0/6/4106b30d-f7fb-4ddf-9418-b3962a39636f.jpg?ci_seal=f363c4de22f689871232397bc73c0bfbad8621b5",
+     "https://cdnihddipa.cloudimg.io/8/1/5/4/8154b4ad-09f4-44cb-8407-daca8d0e51c7.jpg?ci_seal=d9bd7864121cfffc3fe29f202b2eef0e9bdbc9f4",
+     "https://cdnihddipa.cloudimg.io/6/4/c/3/64c3d017-4281-4c06-93fe-7a4d34979634.jpg?ci_seal=11a84102d9e9f6114be41ef713e73a56e5be51e5",
+     "https://cdnihddipa.cloudimg.io/a/c/0/1/ac017150-84cc-455d-a0ad-f8a39563c3f7.jpg?ci_seal=b7f094cb77fb48505b998555afce5a28c18183d3",
+     "https://cdnihddipa.cloudimg.io/b/8/7/e/b87eb1c0-842c-43dd-86c2-ff8ecfd3fa27.jpg?ci_seal=e4bdce7ec0465cea1ec72db65c34221ce160b40c"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-10-15T05:41:00Z",
+    "rent_cc": 535.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26H7DV5G4USD",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le rue de la Quarantaine - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26H7DV5G4USD"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26HDBFN8SZDH": {
    "also": [],
    "dup_of": "bienici:ag690006-569187290",
    "first_seen": "2026-12-24T09:55:35+00:00",
    "last_seen": "2026-12-24T09:55:35+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "logicimmo:26HS88EPVDRC": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 209938 Numéro de référence : 209938 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/8/3/d/d83d963d-8a06-4b54-aa66-dc8942c20c80.jpg?ci_seal=d25474ecb79279a7dce68aec5720b559f1101ae3",
+     "https://cdnihddipa.cloudimg.io/e/a/2/6/ea26bc4c-6b8a-4780-a26d-a3cc4a7950fc.jpg?ci_seal=667004fe64259d8bd971ae6da403a523974d5e39",
+     "https://cdnihddipa.cloudimg.io/4/f/7/4/4f745b11-edaf-487b-b835-ee0a57041755.jpg?ci_seal=068ad3aba0ed50b73c24eb7f90b23a9c2c3b1329",
+     "https://cdnihddipa.cloudimg.io/1/4/e/f/14efb7e7-c496-4608-8342-697968946048.jpg?ci_seal=66f5897bac760961be4e7f2dc8873269b5937b0b",
+     "https://cdnihddipa.cloudimg.io/0/c/9/8/0c98510e-b02b-4701-a49b-de17c7edd507.jpg?ci_seal=a5634a0252cfb5630706319163b044946ab03214",
+     "https://cdnihddipa.cloudimg.io/b/3/7/9/b379b8a5-f0b4-4e7e-814e-5b93f4dac6da.jpg?ci_seal=0b95ae1fed775acf9bec7976e667a404ac152e6e"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:39:00Z",
+    "rent_cc": 580.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26HS88EPVDRC",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre 4 - GAMBETTA FA - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26HS88EPVDRC"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26HYU15LBPKW": {
+   "also": [],
+   "dup_of": "bienici:ag752861-506965022",
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -215269,6 +216109,47 @@
    "notified": false,
    "status": "active"
   },
+  "logicimmo:26J7Y7JAE54K": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 187717 Numéro de référence : 187717 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 4e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/7/1/8/b/718ba869-79a5-487f-9b6f-8f190c3bc0ff.jpg?ci_seal=583b5d298cceab167ad6edc2e6e17df4c49a5044",
+     "https://cdnihddipa.cloudimg.io/5/6/f/c/56fc261b-3d27-4b9f-bbf8-1e448c27a8a9.jpg?ci_seal=9102f69bd035cb20060de8439237337ec075e58d",
+     "https://cdnihddipa.cloudimg.io/3/6/3/9/3639ad30-9f07-4cde-a3af-a259bf71b142.jpg?ci_seal=b8b224ad582f559d05ca0e6c44b110a7513a7dac",
+     "https://cdnihddipa.cloudimg.io/2/2/7/6/22765680-7709-4b6c-87ad-d631776953f9.jpg?ci_seal=2d6d8368d767bb324ce6acf03e4123ecf02477c6"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:34:00Z",
+    "rent_cc": 560.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26J7Y7JAE54K",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le 2 rue d'austerlitz - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26J7Y7JAE54K"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26JBL2YJJWWZ": {
    "also": [],
    "dup_of": null,
@@ -215314,6 +216195,47 @@
    "last_seen": "2026-12-19T22:02:13+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "logicimmo:26JGQXUYZVVQ": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 241974 Numéro de référence : 241974 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 4e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/9/b/7/8/9b7820f3-3fb7-4fe6-98d6-375b90b47891.jpg?ci_seal=c86554cfd866b574867330f4a20ea94cb963e92b",
+     "https://cdnihddipa.cloudimg.io/b/5/8/3/b583a390-dbd9-408f-bc35-fbfdcaaea4ce.jpg?ci_seal=07f4f726ec0eabd95b7a731fcee32a600629dd6d",
+     "https://cdnihddipa.cloudimg.io/3/4/c/0/34c0a908-a571-4b0f-a47d-c6495477cd7e.jpg?ci_seal=91ada63e2899988ebf38c4829adc4754d1154c8e",
+     "https://cdnihddipa.cloudimg.io/4/d/6/d/4d6d445b-1846-4fdd-a179-aa739d82e298.jpg?ci_seal=cb4ff08031f0e24c273db8424d6447539927c1dc"
+    ],
+    "postal_code": "69004",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-09-03T05:45:00Z",
+    "rent_cc": 590.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26JGQXUYZVVQ",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le rue d'austerlitz - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26JGQXUYZVVQ"
+   },
+   "notified": false,
    "status": "active"
   },
   "logicimmo:26JLAUBDE2R7": {
@@ -215530,6 +216452,131 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26KSQU4HSDJP": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 202330 Numéro de référence : 202330 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/3/7/0/5/37059100-97c4-4e35-9f02-b78ad71a68c0.jpg?ci_seal=707497322d3925c04341c2379b6c3325d6366be9",
+     "https://cdnihddipa.cloudimg.io/e/7/9/d/e79d811b-f559-453c-8690-1fddff623f83.jpg?ci_seal=7a4ca6ea45c618b022f87f919a78ce9c999e4429",
+     "https://cdnihddipa.cloudimg.io/2/2/e/f/22eff78a-fa99-422d-a5c1-7fd00fdf77d2.jpg?ci_seal=743199f4ba4adf99ca2ac6e7ae738e5baadfec61",
+     "https://cdnihddipa.cloudimg.io/6/9/f/e/69fe7d71-47f3-44df-a374-ec3363e58c5e.jpg?ci_seal=119e920f030beb3ef2ce9a2f69d04b848ac29240",
+     "https://cdnihddipa.cloudimg.io/6/9/d/a/69dab3b2-6729-477e-8c3d-8bdab5e91f90.jpg?ci_seal=ea2d92ca48b6f6734806ec8f5e843bdd10b81b52",
+     "https://cdnihddipa.cloudimg.io/6/a/9/6/6a968712-6f67-473d-a5ef-0a0d52d7e584.jpg?ci_seal=9f646dc8bcba4307eb917d1f977bd487aa3d278b"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-14T06:43:00Z",
+    "rent_cc": 955.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26KSQU4HSDJP",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26KSQU4HSDJP"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26KZ4VNSUSTC": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 123658 Numéro de référence : 123658 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/4/1/e/6/41e6ef57-7af5-4f68-942c-21ae628e8d8c.jpg?ci_seal=be414ad7c593e1d5ec34086c3dc6d5e943315461",
+     "https://cdnihddipa.cloudimg.io/7/e/6/e/7e6e0048-82c5-4e95-a3cc-33dca0f652a4.jpg?ci_seal=a7f81420e1de272c8fc3b0108151bade90bc1800",
+     "https://cdnihddipa.cloudimg.io/e/0/0/3/e003dc54-59d7-43a9-9f25-5e9a4cb22afb.jpg?ci_seal=e545b466f8637b41f3302f247d29a217f6930cca",
+     "https://cdnihddipa.cloudimg.io/e/f/1/5/ef15bfcb-6205-49d4-ae8c-e7b8d26718de.jpg?ci_seal=c933d3631e9b1501795b32d549f33cf009ee0f4d",
+     "https://cdnihddipa.cloudimg.io/f/6/6/c/f66c2278-31f8-4150-b6ac-01edabb5ce6f.jpg?ci_seal=d3ae205e740c834eed8094e78b4a85aa5c38ea32",
+     "https://cdnihddipa.cloudimg.io/a/a/8/8/aa880466-f887-4594-a61e-06a69e235dda.jpg?ci_seal=c46dd6324b93678f7bf0ab6ef64f09de6fd16a44"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-07T06:43:00Z",
+    "rent_cc": 788.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26KZ4VNSUSTC",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Nanterre République - Private Room (4) - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26KZ4VNSUSTC"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26L7I8LM8R8I": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 177398 Numéro de référence : 177398 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/5/9/d/d/59dd1d72-b651-47b2-ba8b-e73e5620c260.jpg?ci_seal=eb8f307778d52bbcaae7dd8f4c146d534097b1f8",
+     "https://cdnihddipa.cloudimg.io/2/5/c/8/25c8b219-c361-4558-a12c-3749aa98fc93.jpg?ci_seal=f6dc9896f34b60808526fdd652f3940d7f7c75b5",
+     "https://cdnihddipa.cloudimg.io/a/5/7/a/a57ad2f3-debb-4532-b880-fbfdabf9e1c9.jpg?ci_seal=ba6a46ad9ec70c2847d9423d57f587eb728024f7",
+     "https://cdnihddipa.cloudimg.io/e/6/c/b/e6cb838d-ae09-4c3d-90f0-d2fb6527d0df.jpg?ci_seal=bfe4f6da2c2ecedcf618b5fcdfff8cc5428ceb1d",
+     "https://cdnihddipa.cloudimg.io/7/4/d/8/74d89ec6-a680-4643-9a5b-0154d74fe29c.jpg?ci_seal=c3e4f46dcd03c54e1b05d248b93a2adad548ef49",
+     "https://cdnihddipa.cloudimg.io/8/0/6/1/80615ce5-3c41-40ad-8097-a4c3690af051.jpg?ci_seal=d15fbb20c2fceaaa2a9ebbe8a333a36a0c508625"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:33:00Z",
+    "rent_cc": 565.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26L7I8LM8R8I",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le 12 rue des Bons Enfants - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26L7I8LM8R8I"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26LHJHEH3M3C": {
    "also": [],
    "dup_of": null,
@@ -215741,6 +216788,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26MJLXJKDCF2": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 173655 Numéro de référence : 173655 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/2/e/f/9/2ef94dc2-2960-4822-893e-5877e9424994.jpg?ci_seal=1f491058b038c0839dfd036849d6acbbc0c6c5ad",
+     "https://cdnihddipa.cloudimg.io/f/5/1/a/f51a00ab-3938-4c4d-8ef9-5bef36732f51.jpg?ci_seal=962d17e2be3c0e593416df327f16b422158a7efb",
+     "https://cdnihddipa.cloudimg.io/7/a/9/d/7a9de11c-249a-4718-9cc7-1143be9f8073.jpg?ci_seal=1ae6183933a3ec626ef88e03ba2661415769cc84",
+     "https://cdnihddipa.cloudimg.io/b/b/b/1/bbb179bb-00ae-485e-9b46-104809fc89f7.jpg?ci_seal=cadbf4700c68c3b454ae28514cd49847113e44b0",
+     "https://cdnihddipa.cloudimg.io/7/6/c/7/76c71888-f3dc-412f-873d-ff7a742a2cbf.jpg?ci_seal=af56c7c61a636fce8dc79812ea15cf6bf38e70a1",
+     "https://cdnihddipa.cloudimg.io/b/d/e/0/bde0f640-bf8a-4d82-bf7d-68adeb571d58.jpg?ci_seal=eae03e0fac91f51b7fb78d8a6e951a91f25523cc"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:36:00Z",
+    "rent_cc": 730.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26MJLXJKDCF2",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 33 Rue Cavenne - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26MJLXJKDCF2"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26MNCRPRZ32J": {
    "also": [],
    "dup_of": null,
@@ -215822,6 +216910,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26MSK12UYDL5": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 241975 Numéro de référence : 241975 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 1er",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/c/c/f/5/ccf58ce8-a4e7-4169-9203-b40468c5f915.jpg?ci_seal=bcb012c03bd9fd7430fcd0964c09c29274e01d92",
+     "https://cdnihddipa.cloudimg.io/5/6/4/8/564813a0-0a34-4cff-b020-7256fee24f3f.jpg?ci_seal=74695697445c2c6ec7b399655ed66193b0f69cdf",
+     "https://cdnihddipa.cloudimg.io/e/f/8/8/ef88a552-67b1-4609-b887-9b3390c3cf98.jpg?ci_seal=48f4c3fd2f1e4bef36d360735932a4c2d8d1d63d",
+     "https://cdnihddipa.cloudimg.io/3/c/5/9/3c59e8d8-14c2-45a1-855b-ba7099c3f5e5.jpg?ci_seal=1d206528d4b50e4d73ad834e1f9bd88ecd5c12d5",
+     "https://cdnihddipa.cloudimg.io/d/c/e/d/dcedc734-397b-416e-bb6d-c772a149b2c5.jpg?ci_seal=9f6f7d0993b79fe8b2acfacbb819997d3086aa68",
+     "https://cdnihddipa.cloudimg.io/3/3/4/2/33428300-2cdd-42c8-99d8-afaeaeb4344c.jpg?ci_seal=bec7a5787df5f373be040466a94f72b21f061b1f"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:42:00Z",
+    "rent_cc": 815.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26MSK12UYDL5",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le Quai de la Pêcherie - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26MSK12UYDL5"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26MSQ4HQX97M": {
    "also": [],
    "dup_of": null,
@@ -215866,7 +216995,7 @@
    "also": [],
    "dup_of": "bienici:laforet-immo-facile-53075100",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -215875,7 +217004,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -215997,6 +217126,49 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26N9F2EB8YD1": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 162632 Numéro de référence : 162632 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 7e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/0/0/b/f/00bfcd62-4520-4a45-b2e9-b42e72c88fd4.jpg?ci_seal=e32c8633b83eb180564d72c94d0833f09e8ca0d0",
+     "https://cdnihddipa.cloudimg.io/d/c/f/e/dcfe4ed4-fd9b-4f4f-94fd-f6c8768da515.jpg?ci_seal=e21f3e6a92cd61bfc1cec0b4e2f1e5504f6296e7",
+     "https://cdnihddipa.cloudimg.io/7/1/f/9/71f96e22-db87-4327-bcaf-0e3f37ced108.jpg?ci_seal=62a7e3d3aabd461351afc9f3f5b6c5e8037b87cd",
+     "https://cdnihddipa.cloudimg.io/a/8/8/c/a88c746c-072b-4aae-b576-2b1a9b20d41c.jpg?ci_seal=7b8e1753ddabb1743541f7c9d10dc77393d6512a",
+     "https://cdnihddipa.cloudimg.io/c/1/e/e/c1eeb989-2c93-4dde-9c66-a47f4a979d70.jpg?ci_seal=9b7aeda25542f3e9c7c5371b10da24d1d560e564",
+     "https://cdnihddipa.cloudimg.io/5/a/f/a/5afacc47-fa4e-4dfb-b65f-b007f1fd5b14.jpg?ci_seal=aeefa0de1c38e89eea32717f81cc1772b6bcfd53"
+    ],
+    "postal_code": "69007",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:39:00Z",
+    "rent_cc": 570.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26N9F2EB8YD1",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre 1 - JEAN JAURES L - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26N9F2EB8YD1"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:26NRU5Y22GYZ": {
    "also": [],
@@ -216147,11 +217319,50 @@
    "notified": true,
    "status": "active"
   },
+  "logicimmo:26PPDYD1ZWQ3": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Bienvenue chez vous, au cœur du Vieux-Lyon ! Cet appartement chaleureux, doté de deux pièces et d'une cuisine entièrement équipée, est idéal pour les jeunes. Situé juste à côté de la station de métro Minime (ligne D) et à proximité du musée gallo-romain ainsi que de la cathédrale de Fourvière, il bénéficie d'un emplacement privilégié pour explorer Lyon, et vous déplacer rapidement à pied au centre ville, ou en métro vers les universités Updated on 27/12/2026 Le propriétaire de ce bien utilise S.",
+    "district": "Lyon 5e",
+    "flags": [],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t2",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/a/1/d/6a1d8ab8-af34-421d-8e26-5fb594ee7a34.jpg?ci_seal=f8d5f771403c85896802b3e85c47e8e84cce067c",
+     "https://cdnihddipa.cloudimg.io/d/0/a/9/d0a95792-47c6-4a3e-81d3-e766dd1446e7.jpg?ci_seal=cf99813c6740b801bc39513385b152764bc2427e",
+     "https://cdnihddipa.cloudimg.io/a/f/8/3/af8323ed-ee4f-43be-a05f-e7aacf243580.jpg?ci_seal=1dc142eacfb223512993dba94d24fdb11d19ba1f",
+     "https://cdnihddipa.cloudimg.io/1/b/3/a/1b3a3866-304e-4a69-b41e-60b12614971b.jpg?ci_seal=d1a1e198be752882a8a78dfd4d5454582693ae81",
+     "https://cdnihddipa.cloudimg.io/5/e/a/3/5ea3a917-d483-4cdd-80c7-34263a0bfb7e.jpg?ci_seal=a96e056627840c5ba3eda2fc1a3fa85c4eeb84a3",
+     "https://cdnihddipa.cloudimg.io/9/9/3/1/993199c7-f880-4e93-82e4-e7ec0f8c0fdc.jpg?ci_seal=389ac76ec1f13a803b705ed443a9d167a8ee24a2"
+    ],
+    "postal_code": "69005",
+    "poster": "agence",
+    "poster_name": "STUDAPART",
+    "published_at": "2026-12-27T06:44:00Z",
+    "rent_cc": 1039.0,
+    "rooms": 2,
+    "source": "logicimmo",
+    "source_id": "26PPDYD1ZWQ3",
+    "surface_m2": 30.0,
+    "tags": [],
+    "title": "Appartement de 30m2",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26PPDYD1ZWQ3"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26PUKCG12X7E": {
    "also": [],
    "dup_of": "bienici:laforet-immo-facile-53075100",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -216376,6 +217587,88 @@
    "notified": true,
    "status": "active"
   },
+  "logicimmo:26QJQHB74USG": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 192600 Numéro de référence : 192600 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 2e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/1/d/3/4/1d346174-1f0a-4f37-bcee-97dd666ef43b.jpg?ci_seal=b49216c497d539b2f332ecece94884a6fc713bb6",
+     "https://cdnihddipa.cloudimg.io/8/3/e/4/83e46110-5dbb-4fa5-a6c9-b31553d7df3b.jpg?ci_seal=57da4280e762f1ad7dea57fb0fa7eb04fba1659f",
+     "https://cdnihddipa.cloudimg.io/0/6/8/1/06811b3d-6921-4205-b55b-44d889bcff53.jpg?ci_seal=7089bc8c3601df34b79b151bbf67c1c3b2516d5b",
+     "https://cdnihddipa.cloudimg.io/c/2/d/9/c2d94d4c-da25-49a4-ae6c-f91dd8a3c7cc.jpg?ci_seal=1a4487a94e0a4a7cf881200b0b2f7c7ad9f85582",
+     "https://cdnihddipa.cloudimg.io/8/5/e/a/85ea5389-3efa-4f4a-b897-ccf16059e73e.jpg?ci_seal=9f959e57e427a078079049f6ee115f360d797150",
+     "https://cdnihddipa.cloudimg.io/8/2/d/8/82d8f2c9-d381-444b-9504-8ede1f2b3646.jpg?ci_seal=89112300a14efe20d10f2f44045d05d446ee43a9"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:36:00Z",
+    "rent_cc": 750.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26QJQHB74USG",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Room in Place Gensoul, Lyon for 125 m² with 4 bedrooms - Colocat",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26QJQHB74USG"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26QQEE5PPS36": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 211875 Numéro de référence : 211875 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 6e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/c/6/5/6c651757-dbc5-4583-8e36-adfd0eef893e.jpg?ci_seal=e3511bd91f5c5e7b1f13e89a2bbd5ad1379ef8d8",
+     "https://cdnihddipa.cloudimg.io/2/9/2/0/292034e3-f359-4d0c-8344-b502127c124c.jpg?ci_seal=08447b622e88bfc97e126d28d8b8214b5fe66d23",
+     "https://cdnihddipa.cloudimg.io/8/4/c/7/84c7fe7d-8832-4d4e-88f7-1421713ce316.jpg?ci_seal=c0ec310f598a41d9b9806bd0194f0034cd40142a",
+     "https://cdnihddipa.cloudimg.io/7/0/9/b/709b1022-67e6-4876-9ddc-25b3707ceba9.jpg?ci_seal=3c07a639ba206f1c36f290b2bbcc4d1971b6fbd4",
+     "https://cdnihddipa.cloudimg.io/6/d/8/3/6d83c29e-9d41-450e-8938-515bdaf1ce17.jpg?ci_seal=a9bbf82788ed6e33adac2039fd66bc441a28e86c",
+     "https://cdnihddipa.cloudimg.io/6/5/9/8/65987bf6-5039-4348-9611-b9401f3c5513.jpg?ci_seal=d57132137bda28d93f7b84f8fafeb93bbe6c1dfe"
+    ],
+    "postal_code": "69006",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-09-30T05:41:00Z",
+    "rent_cc": 710.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26QQEE5PPS36",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le rue Juliette Récamier - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26QQEE5PPS36"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26QQQIRAZVAN": {
    "also": [],
    "dup_of": null,
@@ -216469,7 +217762,7 @@
    "also": [],
    "dup_of": "studapart:42570aab-5e3b-4946-96ce-5d97e49e5ba4",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -216564,6 +217857,58 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26RIAV7FT47M": {
+   "also": [],
+   "dup_of": "bienici:ag752861-506965022",
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "logicimmo:26RNVZJTNM6G": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 188554 Numéro de référence : 188554 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 1er",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/8/c/6/2/8c62c801-3e59-49c8-968e-596ff04f3dad.jpg?ci_seal=45426ec82dbe0b7e4678d6beedbe5b8b949778b8",
+     "https://cdnihddipa.cloudimg.io/6/3/f/6/63f6b152-ef1b-4dc0-ae7b-a05dbfa6c121.jpg?ci_seal=d32d349959f411951c73bec2c79bcef4fa569d72",
+     "https://cdnihddipa.cloudimg.io/e/7/a/e/e7aef3f9-08eb-4469-b5b2-f9a1c00967ec.jpg?ci_seal=3dc173a640d5ca017fae89f9157e9ce45b619cb7",
+     "https://cdnihddipa.cloudimg.io/c/2/5/9/c259771d-a3f0-404d-b646-a18e4a09530e.jpg?ci_seal=4949222cb6eba1d968b20ca5046eb819a03d5b41",
+     "https://cdnihddipa.cloudimg.io/3/6/4/4/3644a093-08bd-455d-969a-e715d0f3ba27.jpg?ci_seal=bd10de5b23c2ffcd555c2133ca81ada01fd45b11",
+     "https://cdnihddipa.cloudimg.io/3/0/b/f/30bf0772-83d1-4b62-88e2-ab6a0c3be31d.jpg?ci_seal=f47decb9cfe6623473b0a8775636e91a8b1e7338"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:33:00Z",
+    "rent_cc": 560.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26RNVZJTNM6G",
+    "surface_m2": 15.0,
+    "tags": [
+     "furnished?"
+    ],
+    "title": "Chambre dans le 9 rue garet - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26RNVZJTNM6G"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:26RWB7HG9ITJ": {
    "also": [
@@ -216976,6 +218321,88 @@
    "notified": false,
    "status": "active"
   },
+  "logicimmo:26T8D7STJJUA": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 129219 Numéro de référence : 129219 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/8/4/4/d84461e7-4cb9-499f-92bb-66038af8556d.jpg?ci_seal=f18ce9248f0e61d1f5a357c28225c36e2ea35ede",
+     "https://cdnihddipa.cloudimg.io/c/d/7/c/cd7cf35e-4817-462b-a72b-c1bf07e762e2.jpg?ci_seal=9da3b3c595fd9eedf15bf6155627b1d48bc51d78",
+     "https://cdnihddipa.cloudimg.io/a/1/0/b/a10b36e2-43e3-4918-b26e-bfb204b3035b.jpg?ci_seal=2fb30dfa3f8004064d330a573cf6c32a3a7005f6",
+     "https://cdnihddipa.cloudimg.io/3/9/4/5/3945c208-8f28-4281-a950-ba32a1ad7b84.jpg?ci_seal=7f78559c7311beb355b41b6de94d239014075528",
+     "https://cdnihddipa.cloudimg.io/f/3/0/a/f30a313c-17e6-438a-b9cb-28dc516a842f.jpg?ci_seal=ce385dba20c78f9ace85351f90c995739595b5aa",
+     "https://cdnihddipa.cloudimg.io/3/5/8/6/358696a7-d159-43ab-8767-be94ec6b2291.jpg?ci_seal=313aea8f2a347ee452e4e29e82d6d99ac1c27339"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-09T06:44:00Z",
+    "rent_cc": 803.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26T8D7STJJUA",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 34 rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26T8D7STJJUA"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26TA1M9MLV5U": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 190328 Numéro de référence : 190328 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 2e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/3/3/c/3/33c30295-fe47-4f66-80f9-9adc7c2ba6ff.jpg?ci_seal=f10d4fc528330a1775de1a9021d9ca19cbf6345b",
+     "https://cdnihddipa.cloudimg.io/0/4/f/0/04f04e56-b338-407b-a51d-f4f04921b381.jpg?ci_seal=205c554a76245593a5daaadf7b05247d98548ab3",
+     "https://cdnihddipa.cloudimg.io/4/8/c/c/48cc6afe-3f23-4a8c-8f0e-619c8a7bf89f.jpg?ci_seal=df9084b72d06c17f081d3577b8b63158505f5a8d",
+     "https://cdnihddipa.cloudimg.io/4/7/8/0/4780a206-675f-484b-939c-b2c973543c2c.jpg?ci_seal=b4df860e7eb0292895bfc690ff8d9c52fd17ac21",
+     "https://cdnihddipa.cloudimg.io/0/d/6/a/0d6a8756-e7a9-4058-9385-c1892571fb8b.jpg?ci_seal=0dc324d671d4b4e040e819ad07a8ed3987879f85",
+     "https://cdnihddipa.cloudimg.io/d/3/b/3/d3b3784f-627f-4594-b445-8ab0b16a7ac5.jpg?ci_seal=b2baee62ac315959baf6da47484053b07d7ee999"
+    ],
+    "postal_code": "69002",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:34:00Z",
+    "rent_cc": 705.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26TA1M9MLV5U",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 13 rue Grolée - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26TA1M9MLV5U"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26TCTT5HQ2QN": {
    "also": [],
    "dup_of": "bienici:immo-facile-61736817",
@@ -217147,6 +218574,15 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26TUL2YAGC8I": {
+   "also": [],
+   "dup_of": "leboncoin:3325059817",
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
   "logicimmo:26TVPVFH92PP": {
    "also": [],
    "dup_of": "paruvendu:1299102333",
@@ -217194,6 +218630,50 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26TYZLKZFG74": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 173965 Numéro de référence : 173965 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 1er",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/4/0/6/7/4067799f-e1b3-443d-8df5-e79a4f949e4d.jpg?ci_seal=b18b28d9913082864f8100daab367f2316667fbc",
+     "https://cdnihddipa.cloudimg.io/a/3/e/8/a3e8ceed-4210-4b37-9c6d-f2263895210b.jpg?ci_seal=a260668f994cf7f79e682daa202cf3176b12ec89",
+     "https://cdnihddipa.cloudimg.io/2/0/8/6/20866f50-bd79-48d0-ab0e-ca701cf253e5.jpg?ci_seal=437052723bfa4f12ccafc32828a2bbe871a1b316",
+     "https://cdnihddipa.cloudimg.io/9/3/c/c/93cc9bf6-6bee-431d-9053-8c767ebcd5e0.jpg?ci_seal=d5d2a2b82537c5f63b147ae61554345c5243fac5",
+     "https://cdnihddipa.cloudimg.io/9/a/b/2/9ab28f06-c58c-4973-840e-2e659b9551d7.jpg?ci_seal=36336330f11b5125c53ef1e2085d33f7c0c4c514",
+     "https://cdnihddipa.cloudimg.io/9/0/c/7/90c7b43f-c3fd-4008-9db2-5af5bad54d9d.jpg?ci_seal=86fa172418ecd87c6ce7f58262d144a445306679"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:39:00Z",
+    "rent_cc": 640.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26TYZLKZFG74",
+    "surface_m2": 15.0,
+    "tags": [
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Chambre 2 - ALSACE LORRAINE - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26TYZLKZFG74"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:26UF2QWHJK6P": {
    "also": [],
@@ -217323,6 +218803,47 @@
    "notified": false,
    "status": "active"
   },
+  "logicimmo:26V9NFAAGPML": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 134665 Numéro de référence : 134665 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/c/2/4/dc24795d-2b6f-4e8a-8ec5-c66db174e109.jpg?ci_seal=c1a837b56195a9ae0828098ee1b2f3dd1292afa0",
+     "https://cdnihddipa.cloudimg.io/d/2/6/9/d269d5ed-06c8-4b9d-b4f3-e252c7927480.jpg?ci_seal=d13175ff3e5f0d2032831409a48ce8f531c6102c",
+     "https://cdnihddipa.cloudimg.io/5/e/9/0/5e90d118-34c3-4805-9a60-068e52e5b312.jpg?ci_seal=fd7608cf50f48ca02b1d45b1a3f11de625ec62d5",
+     "https://cdnihddipa.cloudimg.io/1/0/4/d/104df4a8-37fa-4e10-855c-0d4ca9572f67.jpg?ci_seal=cdca3647ccec27facf5370422f15404b1aa9a1d1",
+     "https://cdnihddipa.cloudimg.io/d/6/3/d/d63d34c9-a179-4f5c-945f-b905d430e85b.jpg?ci_seal=1f1c8317003f93b30849b677296900d3a3f0ae80",
+     "https://cdnihddipa.cloudimg.io/d/3/0/5/d305ac0f-cc0e-47c6-9e8a-450a4bcb2c63.jpg?ci_seal=fd966451807e190b41e7c4b11b3e08244e7f90de"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-09T06:44:00Z",
+    "rent_cc": 865.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26V9NFAAGPML",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 38 Rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26V9NFAAGPML"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26VAJ5ETFR2T": {
    "also": [],
    "dup_of": null,
@@ -217446,6 +218967,47 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26VPU42LS2GQ": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 118303 Numéro de référence : 118303 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/6/2/1/7/62171f84-051b-44c6-91b4-b267eed3685a.jpg?ci_seal=b2fd61e9345d79519e9e8b0e397ed3a8d8604c2f",
+     "https://cdnihddipa.cloudimg.io/0/0/4/0/00403eb1-845a-418c-9c43-a70bd90596db.jpg?ci_seal=41e9e49541562f152eb30cedc1cb6ff112ba06ba",
+     "https://cdnihddipa.cloudimg.io/2/0/c/d/20cdf90b-8d2e-462c-8af7-cec2b7e509d7.jpg?ci_seal=bc8fc3d68bb437a0c8f2bccf995b943baf83d0f5",
+     "https://cdnihddipa.cloudimg.io/8/2/4/7/82471192-2064-41bc-a234-c98bfceddf94.jpg?ci_seal=59fbbc178c2f748e1032e0a5c14f1c921e19bacc",
+     "https://cdnihddipa.cloudimg.io/c/a/e/f/caef945f-03b2-46e8-89f8-04c0d3bddc01.jpg?ci_seal=a1945fe3918f92c3edaf86d233d7d164df30cd37",
+     "https://cdnihddipa.cloudimg.io/5/b/0/2/5b02123a-3f6b-4639-835b-a9009e46ee78.jpg?ci_seal=b3ca87b2f84d890f35857528de229712413a07f8"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-07T06:42:00Z",
+    "rent_cc": 973.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26VPU42LS2GQ",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 34 boulevard de Pesaro - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26VPU42LS2GQ"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:26VQPKLLRW6U": {
    "also": [],
@@ -217659,6 +219221,47 @@
    "notified": false,
    "status": "active"
   },
+  "logicimmo:26WRN2Q3REAU": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 166822 Numéro de référence : 166822 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 3e",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/f/3/a/c/f3ace819-b094-4b3b-97bb-bf7d63c0be50.jpg?ci_seal=d96d737951dca275cc69c6f7a76392524cfbac89",
+     "https://cdnihddipa.cloudimg.io/2/8/d/d/28dd16fa-f235-49dc-b773-62b947c812c3.jpg?ci_seal=8c2195424e72d90d910e161376991227b8eba8fe",
+     "https://cdnihddipa.cloudimg.io/9/8/a/4/98a41b33-e040-49ea-818f-37fed94b6591.jpg?ci_seal=e8a5a72c319f1993513c7c4db5db6781de5f3de4",
+     "https://cdnihddipa.cloudimg.io/8/a/a/9/8aa9322d-87e8-40a6-a669-a1fe35a3b2db.jpg?ci_seal=182bc88363da970d68bacc9261c6210c1d247b4b",
+     "https://cdnihddipa.cloudimg.io/d/5/2/1/d521da9d-5b62-445d-93cb-5df881cfafa2.jpg?ci_seal=2e8f48c6b03f3b1f2264bba69c10be0ca611f2b7",
+     "https://cdnihddipa.cloudimg.io/f/3/6/c/f36cf334-5126-4a1a-b857-00da6a2363cc.jpg?ci_seal=58a8db1cd365ab7d98eaf7b0b2c209a14f26486b"
+    ],
+    "postal_code": "69003",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:34:00Z",
+    "rent_cc": 795.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26WRN2Q3REAU",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 66 rue du Lac - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26WRN2Q3REAU"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26WW3B6JRYAU": {
    "also": [
     "paruvendu:1299030376"
@@ -217783,6 +219386,47 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26X57FT16SGW": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 177242 Numéro de référence : 177242 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/2/d/7/1/2d713b72-8032-4f9e-8066-5a26dee6b0a2.jpg?ci_seal=149cea89b699dde35fe314662b562b128f6bab47",
+     "https://cdnihddipa.cloudimg.io/9/c/f/d/9cfd08e4-6a82-4337-a907-30e1aada03c4.jpg?ci_seal=20e7e0dabc7ffdcf07b0e88efcf2a64941fbb4e2",
+     "https://cdnihddipa.cloudimg.io/b/c/5/6/bc565364-f820-4719-86f2-bec5422d7975.jpg?ci_seal=e672bf93f8e64946a606dc7c083e85fa63028ae5",
+     "https://cdnihddipa.cloudimg.io/1/a/6/e/1a6eb2e1-573d-4b73-9a48-e1fc184fe862.jpg?ci_seal=ba9011b527478b3c3a5699753ada337c19e5c571",
+     "https://cdnihddipa.cloudimg.io/7/5/6/3/7563a452-b825-4147-8934-d47b6d430569.jpg?ci_seal=e48ae4f504ca62760a76c0115a06e18c04be3703",
+     "https://cdnihddipa.cloudimg.io/7/9/4/c/794c7ae1-fec5-4340-a595-81ffcf01daea.jpg?ci_seal=a9d1e8e1d32bd440a2b51cda9c62e0887c38387c"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-11T07:44:00Z",
+    "rent_cc": 880.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26X57FT16SGW",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 118 rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26X57FT16SGW"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:26XAM5PSQFVX": {
    "also": [],
@@ -218003,6 +219647,15 @@
    "notified": true,
    "status": "active"
   },
+  "logicimmo:26Y521CY9U6K": {
+   "also": [],
+   "dup_of": "leboncoin:3330747809",
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
   "logicimmo:26YAPAHBLHNX": {
    "also": [],
    "dup_of": "bienici:ics-rci_RCI_loc-GES80380631-375",
@@ -218010,6 +219663,47 @@
    "last_seen": "2026-12-27T03:00:53+00:00",
    "listing": null,
    "notified": true,
+   "status": "active"
+  },
+  "logicimmo:26YDGM4CLWFP": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 119949 Numéro de référence : 119949 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/2/0/5/e/205e09e2-c1e1-4cba-a84b-b654b21d8a5b.jpg?ci_seal=f56f95d32a1be4f1e5225a09aafca73201022be0",
+     "https://cdnihddipa.cloudimg.io/e/f/0/f/ef0ff303-5e4a-4a62-962b-e6f182c00eee.jpg?ci_seal=addaa68ac4b5766c4d78c0f8e0dede920a2ffe49",
+     "https://cdnihddipa.cloudimg.io/5/8/b/5/58b546fc-95b9-41d1-b060-10e8e4847e86.jpg?ci_seal=6be0e2c80fda1903211bda9ca99b6f3cf5e2d280",
+     "https://cdnihddipa.cloudimg.io/b/4/8/8/b48847ce-263b-4483-a87d-00cce8d30d39.jpg?ci_seal=794cfa83a848bb70750423bc9eeecec4367980fe",
+     "https://cdnihddipa.cloudimg.io/8/0/1/5/8015c367-5dab-4d87-8a82-ae1b6b13b4ab.jpg?ci_seal=8e7933ab38973daeea0a9590f938f534949991d6",
+     "https://cdnihddipa.cloudimg.io/d/5/3/5/d5353678-c973-401d-ab5e-b3dd58003bc5.jpg?ci_seal=b9527e3c185f9bf72d31fc07253fefb765b6c9d4"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-09-16T05:44:00Z",
+    "rent_cc": 803.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26YDGM4CLWFP",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Nanterre Metz 2 - Private Room (2) - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26YDGM4CLWFP"
+   },
+   "notified": false,
    "status": "active"
   },
   "logicimmo:26YHKDMA75K3": {
@@ -218051,6 +219745,88 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26YIIG76XIT2": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 196543 Numéro de référence : 196543 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "t1",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/8/f/1/6/8f160ae9-f9b7-41fd-8ff4-e29fff07ff2d.jpg?ci_seal=dea92586fa0e85b6280853285a13479b324e1d1b",
+     "https://cdnihddipa.cloudimg.io/6/0/1/a/601aff32-0cf9-4f98-9686-d7a270fc497a.jpg?ci_seal=02b4ba8a24deb5a69e04329d5b649071debfe27c",
+     "https://cdnihddipa.cloudimg.io/0/4/6/2/04627d90-df0c-4299-82ef-7e6b86651cd0.jpg?ci_seal=626bf632d18e246a5d32e4237bcebbaf7610cbbd",
+     "https://cdnihddipa.cloudimg.io/5/d/2/1/5d212368-c0fe-437f-bdb6-5b7404fd2fd5.jpg?ci_seal=d26fa1d7273040f1c9dab49968e786ab4c7e9599",
+     "https://cdnihddipa.cloudimg.io/a/5/0/1/a501b398-4ddf-4fe1-9f56-cad66b71978e.jpg?ci_seal=d0955302e9de6672de6734261a1bc2b262894289",
+     "https://cdnihddipa.cloudimg.io/e/e/8/0/ee80c965-64e9-4d95-980e-099863407b85.jpg?ci_seal=0fd1b396752366d18c8c665c04559c0f4a696ae1"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-12T12:28:00Z",
+    "rent_cc": 1020.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26YIIG76XIT2",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Room in Rue Salvador Allende, Nanterre for 84 m² with 4 bedrooms",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26YIIG76XIT2"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "logicimmo:26YJSEXGXII1": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 177396 Numéro de référence : 177396 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/0/3/4/d034d03b-4776-4a6d-a3f7-6f9b9607ccd9.jpg?ci_seal=0c0042dd24b1770e5b493e4bf18b96a727d1d594",
+     "https://cdnihddipa.cloudimg.io/0/c/9/8/0c98ddf5-74aa-4eb4-be8c-9e1210cfb975.jpg?ci_seal=d61c4e60ea15a0f7f015c04efea9bd51c312418f",
+     "https://cdnihddipa.cloudimg.io/7/5/9/2/7592dbc8-37d3-44c6-b5e9-babc97c2c1e6.jpg?ci_seal=5ecc88063016b2ca0c1ba51f9ad5fceb9f026199",
+     "https://cdnihddipa.cloudimg.io/6/5/b/4/65b47108-065d-4d2c-a2aa-bb7a55ec2a6e.jpg?ci_seal=a2bbbfbc759a1ddbfdb34b1be438aec0749e1784",
+     "https://cdnihddipa.cloudimg.io/6/1/6/6/61661ac5-4c3c-476f-a957-013b3b16fca1.jpg?ci_seal=6cb4f0b02de639f9fd3153ead45b707fa5186771",
+     "https://cdnihddipa.cloudimg.io/f/f/1/f/ff1f54bc-b509-4541-bf3b-a8717d6a9819.jpg?ci_seal=f47b4e0d84b44bb9e49aa9dfa95873572a0f74b8"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-11T07:44:00Z",
+    "rent_cc": 820.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26YJSEXGXII1",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 34 boulevard de Pesaro - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26YJSEXGXII1"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:26YMISE61QBT": {
    "also": [],
@@ -218100,6 +219876,47 @@
    "notified": false,
    "status": "stale"
   },
+  "logicimmo:26Z323YD8HSN": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 124384 Numéro de référence : 124384 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/3/5/9/9/35991d3c-01d8-4e0a-88db-bb94cb3e2913.jpg?ci_seal=e11e5e2391a2213c638a508c0cce35228cf29ccd",
+     "https://cdnihddipa.cloudimg.io/0/7/a/1/07a16333-9e6c-4dc7-82c1-acc42a942a08.jpg?ci_seal=1ac3e8e44736c1aa56017c18e69bcbb08b1607fc",
+     "https://cdnihddipa.cloudimg.io/6/9/e/d/69ede68c-7819-4c68-8494-f5f460d88056.jpg?ci_seal=5bf81341a7e6f4efeb1f537770c61727106634a2",
+     "https://cdnihddipa.cloudimg.io/5/c/9/8/5c980143-50bd-45bb-9529-ad09e3a7f81b.jpg?ci_seal=f946f4dd541b03fcc997c52f7ba392285b2be6d7",
+     "https://cdnihddipa.cloudimg.io/3/5/6/0/35601908-b193-4cae-9478-9aedc38d0b4d.jpg?ci_seal=22f8a06952f8e183423b0ff32b0316ff656cfca5",
+     "https://cdnihddipa.cloudimg.io/4/f/e/1/4fe110fb-79b9-45f4-9ff1-ca6ed3f42551.jpg?ci_seal=ce9e5860cbd879a2de17e19a70a0d47c1c0f19bb"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-08T06:42:00Z",
+    "rent_cc": 1043.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26Z323YD8HSN",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 30 rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26Z323YD8HSN"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "logicimmo:26Z3I4ED7X9B": {
    "also": [],
    "dup_of": null,
@@ -218142,7 +219959,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -218213,6 +220030,47 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26Z6Z47B4JNJ": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "nanterre-92",
+    "description": "Reference number: 128470 Numéro de référence : 128470 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Nanterre",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/d/5/b/c/d5bcd50f-8320-46db-ac07-2b2270c04a10.jpg?ci_seal=7195c2c7caed09f24222d6632716d5caa3004733",
+     "https://cdnihddipa.cloudimg.io/4/3/5/b/435b4081-bdcd-4ba4-9b3f-ad99f73849b5.jpg?ci_seal=8a95f8760ea2b2eda3303e862abbb7fbfb6d7486",
+     "https://cdnihddipa.cloudimg.io/1/5/d/6/15d695e9-1a3b-480d-9fec-24267bb677f4.jpg?ci_seal=5b601d9f595025bfe11dea4f943285994d668723",
+     "https://cdnihddipa.cloudimg.io/7/4/6/c/746c363a-f8b6-4e6b-8d75-63239a5b61eb.jpg?ci_seal=fa3800ba5a7a84f7b761aca6139ecdc917047ccd",
+     "https://cdnihddipa.cloudimg.io/9/2/f/1/92f1ab12-c243-45dd-881c-bea69848a1e8.jpg?ci_seal=cb31f465276840210dbbfba94d2d0451ebb351c0",
+     "https://cdnihddipa.cloudimg.io/1/7/8/e/178ead57-f3da-44ac-9ddb-054c1801f799.jpg?ci_seal=9768d3fe36d5b8c5adfd22c1d132180e54bc8826"
+    ],
+    "postal_code": "92000",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-11-09T06:44:00Z",
+    "rent_cc": 890.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26Z6Z47B4JNJ",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 114 rue Salvador Allende - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/ile-de-france/hauts-de-seine-92/nanterre-92000/26Z6Z47B4JNJ"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:26Z8UU6SU59D": {
    "also": [],
@@ -218295,6 +220153,47 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "logicimmo:26ZQ1GLMDUS4": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T07:00:42+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Reference number: 134398 Numéro de référence : 134398 Nous sommes Spacest, une plateforme de location en ligne proposant des réservations entièrement digitales de logements et chambres vérifiés dans toute la France, sans nécessité de visites en personne. Notre équipe vous accompagne pour trouver, réserver et emménager dans le logement de votre choix. N'hésitez pas à nous contacter sur WhatsApp, par téléphone ou directement via notre plateforme. We are Spacest, an online rental platform offering.",
+    "district": "Lyon 1er",
+    "flags": [
+     "scam"
+    ],
+    "found_by": "logicimmo",
+    "furnished": null,
+    "kind": "coloc",
+    "match": false,
+    "photos": [
+     "https://cdnihddipa.cloudimg.io/2/d/3/1/2d315888-4325-405f-a9d3-635decdde8ba.jpg?ci_seal=ee57e2015761cbe59efec0532b8df452d16d5930",
+     "https://cdnihddipa.cloudimg.io/6/2/b/f/62bf8887-e8a1-4c2d-8c4a-bff48931d769.jpg?ci_seal=82f8b10cc772857897f5e0942e67e174a0d586b1",
+     "https://cdnihddipa.cloudimg.io/1/7/0/b/170b071c-69d9-4c0f-91b9-994f7ef006df.jpg?ci_seal=0b74c10cfcaf89604141b0127a26b2a993aee65b",
+     "https://cdnihddipa.cloudimg.io/7/2/7/c/727cb654-7235-4eeb-9f4e-588d62015bd4.jpg?ci_seal=1b842b3fb0c8cdf2c249821a620fe15dbc461257",
+     "https://cdnihddipa.cloudimg.io/a/8/b/b/a8bbfebc-777a-4c1c-ae72-c341b309b704.jpg?ci_seal=c385b571b3eb12dfe43c2641a6a10e224c9ea1e6",
+     "https://cdnihddipa.cloudimg.io/1/6/b/5/16b545f0-f9ec-4d2e-97d1-7a459802f500.jpg?ci_seal=47bf0c0292ff2c4053b1b4c4e7a145c713bf797a"
+    ],
+    "postal_code": "69001",
+    "poster": "agence",
+    "poster_name": "SPACEST.COM",
+    "published_at": "2026-08-10T15:34:00Z",
+    "rent_cc": 895.0,
+    "rooms": 1,
+    "source": "logicimmo",
+    "source_id": "26ZQ1GLMDUS4",
+    "surface_m2": 15.0,
+    "tags": [],
+    "title": "Chambre dans le 10 Rue de la République - Colocation",
+    "url": "https://www.logic-immo.com/detail-annonce/location/auvergne-rhone-alpes/rhone-69/lyon-69000/26ZQ1GLMDUS4"
+   },
+   "notified": false,
+   "status": "active"
   },
   "logicimmo:26ZRSD6UDU2Q": {
    "also": [],
@@ -218563,7 +220462,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-20T12:00:50+00:00",
-   "last_seen": "2026-12-27T01:00:55+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -219894,7 +221793,7 @@
   },
   "paruvendu:1288409527": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -220415,7 +222314,7 @@
   },
   "paruvendu:1293278974": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -220817,7 +222716,7 @@
   },
   "paruvendu:1295190752": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -221059,7 +222958,7 @@
   },
   "paruvendu:1295678844": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -222046,7 +223945,7 @@
   },
   "paruvendu:1296494901": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -222608,7 +224507,7 @@
   },
   "paruvendu:1296880317": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -222943,7 +224842,7 @@
   },
   "paruvendu:1297041755": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -223121,7 +225020,7 @@
   },
   "paruvendu:1297119598": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -223725,7 +225624,7 @@
   },
   "paruvendu:1297364506": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -223794,7 +225693,7 @@
   },
   "paruvendu:1297382105": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -223836,7 +225735,7 @@
   },
   "paruvendu:1297382106": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T12:51:45+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -239521,7 +241420,7 @@
   },
   "paruvendu:1298397892": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T07:20:30+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -241228,7 +243127,7 @@
    "also": [
     "bienici:citya-immobilier-5041-GES86980076-184"
    ],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-09T18:10:47+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -241288,7 +243187,7 @@
   },
   "paruvendu:1298475147": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T06:30:28+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -242234,7 +244133,7 @@
   },
   "paruvendu:1298502188": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-10T22:20:19+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -243467,7 +245366,7 @@
   },
   "paruvendu:1298559536": {
    "also": [],
-   "checked": "2026-12-26T12:00:59+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T19:30:25+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -243509,7 +245408,7 @@
   },
   "paruvendu:1298559537": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T11:00:52+00:00",
    "last_seen": "2026-12-27T04:30:26+00:00",
@@ -243635,7 +245534,7 @@
   },
   "paruvendu:1298559927": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T11:40:21+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -243928,7 +245827,7 @@
   },
   "paruvendu:1298566552": {
    "also": [],
-   "checked": "2026-12-26T11:00:40+00:00",
+   "checked": "2026-12-27T07:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-12-12T15:20:29+00:00",
    "last_seen": "2026-12-27T06:00:54+00:00",
@@ -252461,7 +254360,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -252500,7 +254399,7 @@
    "also": [],
    "dup_of": "bienici:ag696718-562064249",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -252509,7 +254408,7 @@
    "also": [],
    "dup_of": "bienici:ics-anj_ANJALYS_loc-GES20030054-713",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -252518,7 +254417,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -252717,7 +254616,7 @@
    "also": [],
    "dup_of": "logicimmo:265ACYGADTQX",
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -252891,7 +254790,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T22:02:13+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -252932,7 +254831,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -253133,7 +255032,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T12:01:50+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -253291,7 +255190,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-24T09:55:35+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -253328,7 +255227,7 @@
    "also": [],
    "dup_of": null,
    "first_seen": "2026-12-19T22:02:13+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -253406,7 +255305,7 @@
    "also": [],
    "dup_of": "bienici:immo-facile-61441258",
    "first_seen": "2026-12-19T22:02:13+00:00",
-   "last_seen": "2026-12-27T03:00:53+00:00",
+   "last_seen": "2026-12-27T07:00:42+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
