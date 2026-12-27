@@ -372,8 +372,9 @@ const nameOf = (c) => (typeof c === "string" ? ((S.data && (S.data.cities || [])
 const keyOf = (c) => (typeof c === "string" ? c : c.key);
 const SRC_NAMES = { bienici: "Bien'ici", leboncoin: "Leboncoin", paruvendu: "ParuVendu", foncia: "Foncia", immojeune: "ImmoJeune", studapart: "Studapart", lacartedescolocs: "La Carte des Colocs", pap: "PAP", logicimmo: "Logic-Immo", seloger: "SeLoger", avendrealouer: "AVendreALouer", easylogement: "EasyLogement" };
 function srcLine(name, r) {
-  const label = SRC_NAMES[name] || name, row = el("div", r.status === "ok" ? "" : "warn");
-  row.textContent = r.status === "ok" ? `${label}: ${r.fetched} found, ${r.kept} kept`
+  const label = SRC_NAMES[name] || name, row = el("div", r.status === "ok" || r.status === "skipped" || r.status === "n/a" ? "" : "warn");
+  row.textContent = r.status === "ok" ? `${label}: ${r.fetched} found, ${r.kept} kept${r.carried ? " (last sweep)" : ""}`
+    : r.status === "skipped" ? `${label}: updates on the hourly sweep`
     : r.status === "none" ? `${label}: nothing found (the site may not cover this city)`
     : r.status === "blocked" ? `${label}: blocked on the last run`
     : r.status === "n/a" ? `${label}: no address for this city` : `${label}: failed on the last run`;
@@ -389,7 +390,7 @@ function renderCity() {
   $("citysub").textContent = `The next run (within 10 minutes) starts collecting the cities you pick. ${CITY.max === 1 ? "One city at a time." : `Every city adds requests to each run.`}`;
   const blocks = CITY.chosen.flatMap((c) => {
     const live = S.data && (S.data.cities || []).find((x) => x.key === keyOf(c) || x.name === nameOf(c)), rows = live ? Object.entries(live.sources || {}) : [];
-    return rows.length ? [el("div", "", `${nameOf(c)}, last run per source:`), ...rows.map(([n, r]) => srcLine(n, r))] : [];
+    return rows.length ? [el("div", "", `${nameOf(c)}, last known per source:`), ...rows.map(([n, r]) => srcLine(n, r))] : [];
   });
   $("citystat").replaceChildren(...blocks);
 }

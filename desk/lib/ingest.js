@@ -8,6 +8,11 @@ export async function ingest({ kv, payload, now, send }) {
   const notified = new Set(first ? [] : raw);
   const isRecent = (l) => { const t = Date.parse(typeof l.posted === "string" && l.posted && !l.posted.startsWith("1970") ? l.posted : l.first_seen); return Number.isFinite(t) && now - t <= 90 * 60 * 1000 && t - now < 60 * 1000; };
   const fresh = first ? [] : payload.listings.filter((l) => l.status === "active" && l.match !== false && !notified.has(l.id) && isRecent(l));
+  const prev = await kv.get("listings", "json");
+  for (const c of payload.cities || []) {  // a light run skips the deep-only sources and the PC run touches only its own: keep each one's last known line
+    const was = ((prev && prev.cities) || []).find((x) => x.key === c.key);
+    for (const [n, r] of Object.entries((was && was.sources) || {})) if (!(n in c.sources)) c.sources[n] = { ...r, carried: true };
+  }
   await kv.put("listings", JSON.stringify(payload));
   let sent = 0, devices = 0;
   if (fresh.length) {

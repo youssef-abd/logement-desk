@@ -35,7 +35,7 @@ export function cleanListing(l) {
 function citySources(s) {
   const out = {};
   for (const [name, r] of Object.entries(s && typeof s === "object" ? s : {}).filter(([n, v]) => /^[a-z0-9_]{2,30}$/.test(n) && v && typeof v === "object").slice(0, 14)) {
-    out[name] = { status: ["ok", "none", "blocked", "error", "n/a"].includes(r.status) ? r.status : "error", fetched: num(r.fetched) || 0, kept: num(r.kept) || 0 };
+    out[name] = { status: ["ok", "none", "blocked", "error", "n/a", "skipped"].includes(r.status) ? r.status : "error", fetched: num(r.fetched) || 0, kept: num(r.kept) || 0 };
   }
   return out;
 }

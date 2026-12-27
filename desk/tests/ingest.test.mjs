@@ -75,3 +75,13 @@ test("listings outside the owner's own criteria are stored but never raise an al
   assert.equal(out.fresh, 1);
   assert.deepEqual(await kv.get("notified", "json"), ["in"]);
 });
+
+test("a city keeps the last known line of a source the new run did not touch (deep-only sources between sweeps)", async () => {
+  const kv = fakeKV({});
+  const city = (sources) => ({ key: "lyon", name: "Lyon", postal_codes: [], sources });
+  await ingest({ kv, payload: { ...P(L("a")), cities: [city({ pap: { status: "ok", fetched: 57, kept: 27 }, bienici: { status: "ok", fetched: 9, kept: 9 } })] }, now: NOW, send: async () => 201 });
+  await ingest({ kv, payload: { ...P(L("a")), cities: [city({ bienici: { status: "ok", fetched: 10, kept: 10 } })] }, now: NOW, send: async () => 201 });
+  const stored = await kv.get("listings", "json");
+  assert.equal(stored.cities[0].sources.bienici.fetched, 10);  // the fresh line wins
+  assert.deepEqual(stored.cities[0].sources.pap, { status: "ok", fetched: 57, kept: 27, carried: true });
+});
