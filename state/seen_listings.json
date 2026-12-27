@@ -43,7 +43,7 @@
    "last_success": "2026-12-27T10:40:29+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 7,
+   "blocked_runs": 8,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-27T11:10:25+00:00",
    "last_error": "blocked",
@@ -159787,7 +159787,7 @@
    "checked": "2026-12-26T18:00:44+00:00",
    "dup_of": null,
    "first_seen": "2026-12-13T17:26:21+00:00",
-   "last_seen": "2026-12-27T09:18:42+00:00",
+   "last_seen": "2026-12-27T12:20:26+00:00",
    "listing": {
     "charges": null,
     "city": "nanterre-92",
@@ -256030,6 +256030,47 @@
     ],
     "title": "Appartement - 1 pièce(s) - 16 m²",
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299127400A1KILHAP000"
+   },
+   "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299129556": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T12:20:26+00:00",
+   "last_seen": "2026-12-27T12:20:26+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Nouveau Voir d'autres photos 10 1 090 € CC* Appartement 65 m 2 Vénissieux (69) 3 pièces 2 chambres DPE : C 180 kWh/m².an 6 kg CO 2 /m².an Appartement de 65m2 à louer sur vénissieux. appartement t3 de particulier à louer sur vénissieux. disponible à partir du 01/01/2027 pour cette location meublé de 65 m² proposé à 1090 € mensuel charges comprises. disponible à partir du 01/01/2027... LOCService 800 annonces 27/12/2026 27/12/2026 Voir Contacter * Loyer mensuel charges comprises. M'envoyer les pro",
+    "district": "Lyon",
+    "flags": [
+     "charges_cc"
+    ],
+    "found_by": "paruvendu",
+    "furnished": true,
+    "kind": "t3+",
+    "match": false,
+    "photos": [
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/18/6a/LzU2MjA4Ni81Njk3MzA3NTIvcGhvdG9zLzEuanBnPzIwMjYxMjI3MTMxNzUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/31/8c/LzU2MjA4Ni81Njk3MzA3NTIvcGhvdG9zLzIuanBnPzIwMjYxMjI3MTMxNzUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/b6/16/LzU2MjA4Ni81Njk3MzA3NTIvcGhvdG9zLzMuanBnPzIwMjYxMjI3MTMxNzUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/6a/9d/LzU2MjA4Ni81Njk3MzA3NTIvcGhvdG9zLzQuanBnPzIwMjYxMjI3MTMxNzUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/f6/df/LzU2MjA4Ni81Njk3MzA3NTIvcGhvdG9zLzUuanBnPzIwMjYxMjI3MTMxNzUz_rct?func=crop&w=320&gravity=auto",
+     "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/45/2c/LzU2MjA4Ni81Njk3MzA3NTIvcGhvdG9zLzYuanBnPzIwMjYxMjI3MTMxNzUz_rct?func=crop&w=320&gravity=auto"
+    ],
+    "postal_code": "69200",
+    "poster": "agence",
+    "poster_name": "LOCService",
+    "published_at": "2027-01-01",
+    "rent_cc": 1090,
+    "rooms": 3,
+    "source": "paruvendu",
+    "source_id": "1299129556",
+    "surface_m2": 65.0,
+    "tags": [],
+    "title": "Appartement - 3 pièce(s) - 65 m²",
+    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299129556A1KILHAP000"
    },
    "notified": false,
    "status": "active"
