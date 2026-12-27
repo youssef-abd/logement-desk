@@ -17,7 +17,7 @@ import random
 import re
 import time
 
-from ..errors import Blocked, DriftError, HardBlocked
+from ..errors import Blocked, DriftError, HardBlocked, NotThisRun
 from ..listing import Listing
 
 SLEEP = time.sleep
@@ -333,5 +333,5 @@ def fetch(profile):
         return fetch_with_cached_cookie(cookie, profile, identity)
     except Blocked:
         if not profile.get("deep", False):
-            raise
+            raise NotThisRun("no working shared cookie; the hourly deep sweep loads SeLoger with a browser")
     return fetch_with_browser(profile)

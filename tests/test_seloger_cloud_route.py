@@ -13,7 +13,8 @@ PROFILE = {"max_photos": 2, "deep": False, "sources": {"seloger": {"urls": ["htt
 def test_light_run_without_a_cookie_stays_blocked_and_never_opens_a_browser(monkeypatch):
     monkeypatch.delenv("SELOGER_COOKIE", raising=False)
     monkeypatch.setattr(seloger, "fetch_with_browser", lambda p: pytest.fail("no browser on a light run"))
-    with pytest.raises(seloger.NoCookie):
+    from logement.errors import NotThisRun
+    with pytest.raises(NotThisRun):
         seloger.fetch(dict(PROFILE))
 
 
@@ -28,7 +29,8 @@ def test_deep_run_falls_back_to_the_browser_when_there_is_no_cookie_or_it_expire
         raise Blocked("HTTP 403")
     monkeypatch.setattr(seloger, "fetch_with_cached_cookie", stale)
     assert seloger.fetch(deep) == ["from-browser"]
-    with pytest.raises(Blocked):  # the same stale cookie on a light run: blocked, no browser
+    from logement.errors import NotThisRun
+    with pytest.raises(NotThisRun):  # the same stale cookie on a light run: not this run, no browser
         seloger.fetch(dict(PROFILE))
 
 
@@ -71,3 +73,14 @@ def test_the_browser_route_reads_the_embedded_listings_and_refuses_a_403(monkeyp
     Sess.pages = [Page(200, "<html>nothing here</html>")]
     with pytest.raises(Exception, match="embedded listing data"):
         seloger.fetch_with_browser(dict(PROFILE))
+
+
+def test_light_run_with_a_dead_cookie_is_not_this_run_rather_than_a_failure(monkeypatch):
+    from logement.errors import NotThisRun
+    monkeypatch.setenv("SELOGER_COOKIE", "datadome=x")
+
+    def stale(cookie, profile, identity=None):
+        raise Blocked("HTTP 403")
+    monkeypatch.setattr(seloger, "fetch_with_cached_cookie", stale)
+    with pytest.raises(NotThisRun):
+        seloger.fetch(dict(PROFILE))

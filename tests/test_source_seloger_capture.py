@@ -166,8 +166,10 @@ def test_cloud_entry_reads_a_shared_bundle_and_still_accepts_a_bare_cookie(monke
     seloger.fetch({})
     assert seen[-1] == ("datadome=bare", None)
     monkeypatch.setenv("SELOGER_COOKIE", "{not json")
-    with pytest.raises(seloger.NoCookie):
+    from logement.errors import NotThisRun
+    with pytest.raises(NotThisRun):  # an unreadable secret is "no cookie": a light run skips quietly, a deep sweep uses the browser
         seloger.fetch({})
+    assert issubclass(seloger.NoCookie, seloger.Blocked)
 
 
 def test_a_hard_block_page_stops_the_capture_at_once_and_is_not_retried():

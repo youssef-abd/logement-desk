@@ -13,7 +13,7 @@ from . import cities as citymod
 from . import liveness
 from .config import load_profile
 from .dedupe import process
-from .errors import Blocked, DriftError, EmptyResult, HardBlocked
+from .errors import Blocked, DriftError, EmptyResult, HardBlocked, NotThisRun
 from .export import build_payload
 from .filters import hard_filter
 from .flags import apply_flags
@@ -76,7 +76,7 @@ def _fetch_cities(fetch, name, fetch_profile, passes, sleep, city_report=None):
         except Exception as e:
             errors.append(e)
             print(f"  {name}/{key}: {type(e).__name__}: {str(e)[:200]}")  # the status line alone hides why
-            _note(city_report, key, name, "blocked" if isinstance(e, Blocked) else "error")
+            _note(city_report, key, name, "skipped" if isinstance(e, NotThisRun) else ("blocked" if isinstance(e, Blocked) else "error"))
             continue
         for l in got:
             l.city = key
@@ -127,6 +127,9 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
             for l in kept:
                 if l.city in city_report and name in city_report[l.city]:
                     city_report[l.city][name]["kept"] += 1
+        except NotThisRun:  # expected on this kind of run: not a failure, the health counters stay as they are
+            report[name] = {"status": "skipped"}
+            continue
         except Blocked:
             h["consecutive_failures"] = min(h["consecutive_failures"] + 1, threshold + 1)
             h["blocked_runs"] += 1
@@ -159,7 +162,7 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
 
 # What the phone alert says per source (the generic line is just the name). SeLoger runs in the cloud on a cookie that
 # only a real Chrome on the PC can earn, so a block there means "click the PC button", and the alert says so.
-HINTS = {"seloger": "SeLoger is blocked (its cookie expired). On your PC: desk > Settings > Refresh Leboncoin + SeLoger."}
+HINTS = {"seloger": "SeLoger is blocked in the cloud (3 hourly deep sweeps in a row: the cookie and the browser route both failed). On your PC: desk > Settings > Refresh Leboncoin + SeLoger."}
 # The cloud run is blocked by Leboncoin almost every time by design (the PC button is its real route): an alert would be noise.
 SILENT = {"leboncoin"}
 

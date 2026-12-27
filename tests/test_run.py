@@ -208,3 +208,20 @@ def test_strict_counts_only_sources_a_cloud_runner_should_answer():
               "foncia": {"status": "blocked"}, "paruvendu": {"status": "error"}, "immojeune": {"status": "cooldown"}, "x": {"status": "n/a"}}
     assert strict_failures(report) == ["foncia", "immojeune", "paruvendu"]
     assert strict_failures({"bienici": {"status": "ok"}, "pap": {"status": "skipped"}}) == []
+
+
+def test_a_source_that_needs_a_deep_run_is_skipped_quietly_on_a_light_run(profile):
+    """SeLoger's expired cookie on a light run is expected (only the hourly deep sweep has a browser): it must not count towards the
+    3-failure phone alert, which kept saying 'cookie expired' while the deep sweeps were working."""
+    from logement.errors import NotThisRun
+    p = profile_with(profile, "bienici", "leboncoin")  # the example profile has no seloger; any source raising NotThisRun behaves the same
+    p["health"]["fail_threshold"] = 1
+
+    def needs_deep(_):
+        raise NotThisRun("no cookie")
+    state = store.empty()
+    for _ in range(3):
+        res = run(p, state, NOW, fetchers={"bienici": ok_fetcher(make_listing()), "leboncoin": needs_deep})
+    assert res["report"]["leboncoin"] == {"status": "skipped"}
+    assert res["newly_failing"] == [] and res["failing"] == [] and res["run_failed"] is False
+    assert state["health"].get("leboncoin", {}).get("consecutive_failures", 0) == 0
