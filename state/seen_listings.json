@@ -43,7 +43,7 @@
    "last_success": "2026-12-27T20:00:45+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 5,
+   "blocked_runs": 6,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-27T20:20:45+00:00",
    "last_error": "blocked",
@@ -151489,6 +151489,44 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:3pblam": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-27T21:20:24+00:00",
+   "last_seen": "2026-12-27T21:20:24+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Maison 6 pièces de 120 m². Disponible dès 2027-03-01",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-3343cd5b701a66733e878b1692da2b1f/6714847/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 634,
+    "rooms": 6,
+    "source": "lacartedescolocs",
+    "source_id": "3pblam",
+    "surface_m2": 120,
+    "tags": [
+     "area?",
+     "near-miss",
+     "furnished?"
+    ],
+    "title": "Maison 6 pièces de 120 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/3pblam"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:3tully": {
    "also": [],
    "checked": "2026-12-04T11:00:39+00:00",
@@ -158138,7 +158176,7 @@
    "checked": "2026-12-20T22:00:48+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T20:40:20+00:00",
-   "last_seen": "2026-12-21T09:20:23+00:00",
+   "last_seen": "2026-12-27T21:20:24+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -158170,7 +158208,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/9u89ok"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:9vo1ru": {
    "also": [],
