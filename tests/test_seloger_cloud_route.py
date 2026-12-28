@@ -84,3 +84,15 @@ def test_light_run_with_a_dead_cookie_is_not_this_run_rather_than_a_failure(monk
     monkeypatch.setattr(seloger, "fetch_with_cached_cookie", stale)
     with pytest.raises(NotThisRun):
         seloger.fetch(dict(PROFILE))
+
+
+def test_page_url_pages_with_page_param_and_caps_the_price():
+    from logement.sources.seloger import page_url
+
+    base = "https://www.seloger.com/classified-search?distributionTypes=Rent&locations=AD08FR28808"
+    profile = {"max_rent_cc": 600, "collect": {"max_rent_cc": 1200}}
+    assert page_url(base, 1, profile) == base + "&priceMax=1200"
+    assert page_url(base, 3, profile) == base + "&priceMax=1200&page=3"  # never a second "?" and never LISTING-LISTpg
+    assert page_url(base, 2, {"max_rent_cc": 600}) == base + "&priceMax=600&page=2"  # no collect block: the budget itself
+    assert page_url(base + "&priceMax=900", 2, profile) == base + "&priceMax=900&page=2"  # an explicit ceiling wins
+    assert page_url(base, 2, {}) == base + "&page=2"  # no budget known: no ceiling, still paged

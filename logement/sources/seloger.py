@@ -9,7 +9,9 @@ slider), the owner finishes it by hand in the open window: the capture just watc
 Once earned, the cookie behaves exactly like Leboncoin's: reusable over plain HTTP (curl_cffi, either TLS
 profile, both tested clean) across many requests, no further browser needed. Each search page embeds its
 listings as JSON in window["__GSL_CORE_WEB_FETCHER__"] (same shape as Logic-Immo's __UFRN_FETCHER__), and
-?LISTING-LISTpg=N pages through the rest -- 3 consecutive pages tested clean with distinct listings.
+&page=N pages through the rest (2026-12-28, runner test: page=2 shares 0 listings with page 1; the old
+?LISTING-LISTpg=N was a bug twice over -- after the existing "?" it gave an empty page, and with "&" it just returned page 1
+again, so a deep sweep only ever saw 30 listings), and &priceMax=N keeps the search to the rents the desk can use.
 """
 import json
 import math
@@ -143,8 +145,7 @@ def fetch_with_cached_cookie(cookie, profile, identity=None):
     out, seen = [], set()
     for base in urls:
         for page_num in range(1, pages + 1):
-            url = base if page_num == 1 else f"{base}?LISTING-LISTpg={page_num}"
-            html = _get(url, cookie, identity)
+            html = _get(page_url(base, page_num, profile), cookie, identity)
             items = parse_html(html, profile["max_photos"])
             if not items:
                 if page_num == 1:  # a first page with no listings is not "the end of the results": say what came back
@@ -295,8 +296,7 @@ def fetch_with_browser(profile):
     with HeadedSession() as browser:
         for base in opts["urls"]:
             for page_num in range(1, pages + 1):
-                url = base if page_num == 1 else f"{base}?LISTING-LISTpg={page_num}"
-                html = browser.get(url)
+                html = browser.get(page_url(base, page_num, profile))
                 items = parse_html(html, profile["max_photos"])
                 if not items:
                     if page_num == 1:
@@ -306,6 +306,15 @@ def fetch_with_browser(profile):
                 if page_num < pages:
                     SLEEP(2.5)
     return out
+
+
+def page_url(base, number, profile):
+    """One search page: the price ceiling (the desk's collect cap, so a raised budget still finds listings) and &page=N."""
+    cap = int((profile.get("collect") or {}).get("max_rent_cc") or profile.get("max_rent_cc") or 0)
+    url = base
+    if cap and "priceMax=" not in url:
+        url += f"&priceMax={cap}"
+    return url if number == 1 else f"{url}&page={number}"
 
 
 def _shared_cookie():
