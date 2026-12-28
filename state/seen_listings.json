@@ -43,7 +43,7 @@
    "last_success": "2026-12-28T11:10:27+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 4,
+   "blocked_runs": 5,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-28T11:50:29+00:00",
    "last_error": "blocked",
@@ -160811,7 +160811,7 @@
    "checked": "2026-12-28T01:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T00:14:28+00:00",
-   "last_seen": "2026-12-28T09:30:23+00:00",
+   "last_seen": "2026-12-28T12:30:29+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -171214,7 +171214,7 @@
    "checked": "2026-12-28T10:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-12-21T09:20:23+00:00",
-   "last_seen": "2026-12-28T09:30:23+00:00",
+   "last_seen": "2026-12-28T12:30:29+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -263888,7 +263888,7 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299135041A1KILHAP000"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "paruvendu:1299135076": {
    "also": [],
@@ -264546,6 +264546,15 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299157202A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299160808": {
+   "also": [],
+   "dup_of": "studapart:residence_1666",
+   "first_seen": "2026-12-28T12:30:29+00:00",
+   "last_seen": "2026-12-28T12:30:29+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "seloger:2463BQNNN6SC": {
@@ -273205,7 +273214,8 @@
   },
   "studapart:residence_1666": {
    "also": [
-    "bienici:netty-company56656msb-appt-2284"
+    "bienici:netty-company56656msb-appt-2284",
+    "paruvendu:1299160808"
    ],
    "checked": "2026-12-28T04:01:02+00:00",
    "dup_of": null,
