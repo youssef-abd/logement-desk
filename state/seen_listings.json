@@ -43,7 +43,7 @@
    "last_success": "2026-12-28T14:23:21+00:00"
   },
   "leboncoin": {
-   "blocked_runs": 2,
+   "blocked_runs": 3,
    "consecutive_failures": 4,
    "cooldown_until": "2026-12-28T16:20:47+00:00",
    "last_error": "blocked",
@@ -152651,6 +152651,43 @@
    "notified": false,
    "status": "stale"
   },
+  "lacartedescolocs:0ynzkw": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-28T16:50:25+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 5 pièces de 80 m²",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-67f3b5216253107b2107eb4ebf7a96ed/6717218/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 580,
+    "rooms": 5,
+    "source": "lacartedescolocs",
+    "source_id": "0ynzkw",
+    "surface_m2": 80,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 5 pièces de 80 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/0ynzkw"
+   },
+   "notified": false,
+   "status": "active"
+  },
   "lacartedescolocs:10lqxy": {
    "also": [],
    "checked": "2026-12-02T15:00:45+00:00",
@@ -164568,7 +164605,7 @@
    "checked": "2026-12-28T04:01:02+00:00",
    "dup_of": null,
    "first_seen": "2026-11-21T15:00:21+00:00",
-   "last_seen": "2026-12-28T08:10:22+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -169658,7 +169695,7 @@
    "checked": "2026-12-07T18:00:42+00:00",
    "dup_of": null,
    "first_seen": "2026-11-30T16:30:21+00:00",
-   "last_seen": "2026-12-21T19:50:27+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -169689,7 +169726,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/venissieux/a/g4v1zi"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:g4yp4k": {
    "also": [],
@@ -171929,7 +171966,7 @@
    "checked": "2026-12-28T07:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-11-22T19:30:22+00:00",
-   "last_seen": "2026-12-28T05:01:15+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -175074,6 +175111,43 @@
    },
    "notified": false,
    "status": "stale"
+  },
+  "lacartedescolocs:l4rsq9": {
+   "also": [],
+   "dup_of": null,
+   "first_seen": "2026-12-28T16:50:25+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
+   "listing": {
+    "charges": null,
+    "city": "lyon",
+    "description": "Appartement 5 pièces de 80 m². Disponible dès 2027-01-14",
+    "district": "Lyon",
+    "flags": [],
+    "found_by": "lacartedescolocs",
+    "furnished": null,
+    "kind": "coloc",
+    "match": true,
+    "photos": [
+     "https://images.lacartedescolocs.fr/tipis-listing-pictures/listing-73d6fc1404062cd890d7e00d0a0250d3/6717243/small.jpg"
+    ],
+    "postal_code": null,
+    "poster": null,
+    "poster_name": null,
+    "published_at": null,
+    "rent_cc": 530,
+    "rooms": 5,
+    "source": "lacartedescolocs",
+    "source_id": "l4rsq9",
+    "surface_m2": 80,
+    "tags": [
+     "area?",
+     "furnished?"
+    ],
+    "title": "Appartement 5 pièces de 80 m²",
+    "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/l4rsq9"
+   },
+   "notified": false,
+   "status": "active"
   },
   "lacartedescolocs:l7e3hp": {
    "also": [],
@@ -214960,7 +215034,9 @@
    "status": "stale"
   },
   "leboncoin:3320864483": {
-   "also": [],
+   "also": [
+    "paruvendu:1299167022"
+   ],
    "dup_of": null,
    "first_seen": "2026-12-26T20:52:48+00:00",
    "last_seen": "2026-12-26T20:52:48+00:00",
@@ -252869,7 +252945,7 @@
    "checked": "2026-12-28T01:01:05+00:00",
    "dup_of": null,
    "first_seen": "2026-12-08T07:20:30+00:00",
-   "last_seen": "2026-12-28T13:40:26+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -253420,7 +253496,7 @@
    "also": [],
    "dup_of": "bienici:ag340369-565747037",
    "first_seen": "2026-12-08T15:20:20+00:00",
-   "last_seen": "2026-12-28T13:40:26+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
@@ -263304,7 +263380,7 @@
    "checked": "2026-12-28T10:00:49+00:00",
    "dup_of": null,
    "first_seen": "2026-12-23T11:40:25+00:00",
-   "last_seen": "2026-12-28T13:40:26+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -267073,6 +267149,15 @@
     "url": "https://www.paruvendu.fr/immobilier/location/appartement/1299164787A1KILHAP000"
    },
    "notified": false,
+   "status": "active"
+  },
+  "paruvendu:1299167022": {
+   "also": [],
+   "dup_of": "leboncoin:3320864483",
+   "first_seen": "2026-12-28T16:50:25+00:00",
+   "last_seen": "2026-12-28T16:50:25+00:00",
+   "listing": null,
+   "notified": true,
    "status": "active"
   },
   "seloger:2463BQNNN6SC": {
