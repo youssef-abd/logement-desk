@@ -117,7 +117,7 @@ def test_the_headed_browser_retries_with_fresh_sessions_and_ends_blocked_not_emp
 
     from logement import headed
 
-    opened = []
+    opened, fetched = [], []
 
     class Page:
         def __init__(self, status, html):
@@ -136,6 +136,9 @@ def test_the_headed_browser_retries_with_fresh_sessions_and_ends_blocked_not_emp
             return False
 
         def fetch(self, url, **kw):
+            fetched.append(url)
+            if url.endswith("/"):  # the home-page warm-up, not a scripted search page
+                return Page(200, "home")
             return Sess.script.pop(0)
     fake = types.ModuleType("scrapling.fetchers")
     fake.StealthySession = Sess
@@ -146,6 +149,7 @@ def test_the_headed_browser_retries_with_fresh_sessions_and_ends_blocked_not_emp
     with headed.HeadedSession() as b:
         assert b.get("https://x") == "<html>good</html>"
     assert len(opened) == 3 and opened[0]["real_chrome"] is True and opened[0]["headless"] is False  # a fresh session per attempt
+    assert fetched[:2] == ["https://x/", "https://x"]  # a fresh session opens the home page first, then the search page
     Sess.script = [Page(403, "x")] * 3
     with pytest.raises(Blocked):
         with headed.HeadedSession() as b:

@@ -59,6 +59,8 @@ def test_the_browser_route_reads_the_embedded_listings_and_refuses_a_403(monkeyp
             return False
 
         def fetch(self, url, **kw):
+            if url.endswith("/"):  # the home-page warm-up, not a scripted search page
+                return Page(200, "home")
             return Sess.pages.pop(0)
     fake = types.ModuleType("scrapling.fetchers")
     fake.StealthySession = Sess
