@@ -6,12 +6,7 @@ SITES = {
     "logicimmo": "https://www.logic-immo.com/recherche-immo/location/appartement/piece-1/auvergne-rhone-alpes/lyon-69000/ad08fr28808",
 }
 HOMES = {"seloger": "https://www.seloger.com/", "logicimmo": "https://www.logic-immo.com/"}
-VARIANTS = {
-    "A_current": dict(headless=False, real_chrome=True, solve_cloudflare=True, network_idle=True, timeout=90000),
-    "B_humanize_google": dict(headless=False, real_chrome=True, solve_cloudflare=True, network_idle=True, timeout=90000, humanize=True, google_search=True),
-    "C_no_realchrome": dict(headless=False, real_chrome=False, solve_cloudflare=True, network_idle=True, timeout=90000),
-    "D_hardened": dict(headless=False, real_chrome=True, solve_cloudflare=True, network_idle=True, timeout=90000, block_webrtc=True, allow_webgl=True, hide_canvas=True),
-}
+VARIANTS = {"A_current": dict(headless=False, real_chrome=True, solve_cloudflare=True, network_idle=True, timeout=90000)}
 
 def body(page):
     raw = getattr(page, "html_content", None)
@@ -28,8 +23,7 @@ except Exception as e:
 
 for vname, kw in VARIANTS.items():
     for site, url in SITES.items():
-        for warm in (False, True):
-            if warm and vname != "A_current": continue
+        for warm in (False, True, False, True, False, True, False, True):
             try:
                 with StealthySession(**kw) as s:
                     if warm:
