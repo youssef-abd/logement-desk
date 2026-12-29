@@ -1,39 +1,34 @@
-import re, subprocess, time
+import re, time
 from scrapling.fetchers import StealthySession
 
-SITES = {
-    "seloger": "https://www.seloger.com/classified-search?distributionTypes=Rent&estateTypes=Apartment&locations=AD08FR28808&priceMax=1200",
-    "logicimmo": "https://www.logic-immo.com/recherche-immo/location/appartement/piece-1/auvergne-rhone-alpes/lyon-69000/ad08fr28808",
-}
-HOMES = {"seloger": "https://www.seloger.com/", "logicimmo": "https://www.logic-immo.com/"}
-VARIANTS = {"A_current": dict(headless=False, real_chrome=True, solve_cloudflare=True, network_idle=True, timeout=90000)}
+URL = "https://www.seloger.com/classified-search?distributionTypes=Rent&estateTypes=Apartment&locations=AD08FR28808&priceMax=1200"
+KW = dict(headless=False, real_chrome=True, solve_cloudflare=True, network_idle=True, timeout=90000)
 
 def body(page):
     raw = getattr(page, "html_content", None)
     return raw.decode("utf-8", "replace") if isinstance(raw, bytes) else str(raw if raw is not None else page.body)
 
-def brief(h):
-    t = re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", h))
-    return re.sub(r"\s+", " ", t).strip()[:120]
+def verdict(pg):
+    h = body(pg)
+    return f"{pg.status} len={len(h)} " + ("OK" if pg.status == 200 and "captcha-delivery" not in h.lower() and "__GSL_CORE_WEB_FETCHER__" in h else "REFUSED")
 
-try:
-    print("RESULT runner ip:", subprocess.run(["curl", "-s", "https://ipinfo.io/json"], capture_output=True, text=True, timeout=20).stdout.replace("\n", " ")[:260])
-except Exception as e:
-    print("RESULT ip ERR", e)
-
-for vname, kw in VARIANTS.items():
-    for site, url in SITES.items():
-        for warm in (False, True, False, True, False, True, False, True):
-            try:
-                with StealthySession(**kw) as s:
-                    if warm:
-                        h0 = s.fetch(HOMES[site], page_action=lambda p: p.wait_for_timeout(4000))
-                    pg = s.fetch(url, page_action=lambda p: p.wait_for_timeout(3000))
-                    h = body(pg)
-                    ok = pg.status == 200 and "captcha-delivery" not in h.lower()
-                    print("RESULT", vname, site, "warm" if warm else "cold", pg.status, len(h), "OK" if ok else "REFUSED " + brief(h), flush=True)
-            except TypeError as e:
-                print("RESULT", vname, "option error", str(e)[:100]); break
-            except Exception as e:
-                print("RESULT", vname, site, "ERR", str(e)[:100], flush=True)
-            time.sleep(4)
+PATHS = {
+    "home": ["https://www.seloger.com/"],
+    "home_then_location_page": ["https://www.seloger.com/", "https://www.seloger.com/immobilier/locations/immo-lyon-69/"],
+    "logicimmo_then_seloger": ["https://www.logic-immo.com/"],
+    "robots_then": ["https://www.seloger.com/robots.txt"],
+    "home_long_wait": ["https://www.seloger.com/"],
+}
+for name, steps in PATHS.items():
+    for rep in range(2):
+        try:
+            with StealthySession(**KW) as s:
+                out = []
+                for u in steps:
+                    wait = 12000 if name == "home_long_wait" else 4000
+                    out.append(u.split("/", 3)[-1][:28] + "=" + verdict(s.fetch(u, page_action=lambda p, w=wait: p.wait_for_timeout(w)))[:3])
+                pg = s.fetch(URL, page_action=lambda p: p.wait_for_timeout(3000))
+                print("RESULT", name, rep, "steps", out, "| search:", verdict(pg), flush=True)
+        except Exception as e:
+            print("RESULT", name, rep, "ERR", str(e)[:100], flush=True)
+        time.sleep(3)
