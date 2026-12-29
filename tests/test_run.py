@@ -55,7 +55,7 @@ def test_blocked_source_is_retried_once_then_succeeds(profile):
 
 def test_repeated_blocks_trigger_a_cooldown_and_then_resume(profile):
     p = profile_with(profile, "bienici")
-    p["poll"].update(block_threshold=2, block_cooldown_minutes=60)
+    p["poll"].update(cooldown_after=2, cooldown_base_min=60)
     def blocked(_):
         raise Blocked("403")
     state = store.empty()
@@ -71,6 +71,47 @@ def test_repeated_blocks_trigger_a_cooldown_and_then_resume(profile):
     res = run(p, state, "2026-11-15T11:01:00+00:00", fetchers=fetchers, sleep=lambda s: None)
     assert res["report"]["bienici"]["status"] == "ok"
     assert state["health"]["bienici"]["cooldown_until"] is None
+
+
+def test_cooldown_doubles_on_each_failed_probe_up_to_the_cap_and_a_deep_only_source_starts_longer(profile):
+    from logement.run import cooldown_minutes
+    poll = {"cooldown_base_min": 30, "deep_cooldown_base_min": 90, "cooldown_max_min": 180}
+    assert [cooldown_minutes(poll, n, False) for n in (1, 2, 3, 4)] == [30, 60, 120, 180]
+    assert [cooldown_minutes(poll, n, True) for n in (1, 2, 3)] == [90, 180, 180]
+    assert cooldown_minutes({}, 1, False) == 30  # a profile that never mentions the keys (the cloud secret) still backs off
+
+    p = profile_with(profile, "bienici")
+    p["poll"].update(cooldown_after=2, cooldown_base_min=60)
+    def blocked(_):
+        raise Blocked("403")
+    state = store.empty()
+    for _ in range(2):
+        run(p, state, NOW, fetchers={"bienici": blocked}, sleep=lambda s: None)
+    h = state["health"]["bienici"]
+    assert h["cooldown_level"] == 1 and h["cooldown_until"] == "2026-11-15T11:00:00+00:00"
+    run(p, state, "2026-11-15T11:01:00+00:00", fetchers={"bienici": blocked}, sleep=lambda s: None)  # ONE failed probe is enough now
+    assert h["cooldown_level"] == 2 and h["cooldown_until"] == "2026-11-15T13:01:00+00:00"
+
+
+def test_backoff_eases_one_step_per_three_good_runs_and_recovery_is_reported_once(profile):
+    p = profile_with(profile, "bienici")
+    p["poll"].update(cooldown_after=1, cooldown_base_min=10)
+    def blocked(_):
+        raise Blocked("403")
+    state = store.empty()
+    for n in range(3):  # three blocked runs = failing (fail_threshold 3), with cooldowns in between
+        run(p, state, f"2026-11-15T{10 + n}:00:00+00:00", fetchers={"bienici": blocked}, sleep=lambda s: None)
+    h = state["health"]["bienici"]
+    assert h["consecutive_failures"] >= p["health"]["fail_threshold"] and h["cooldown_level"] == 3
+    good = {"bienici": ok_fetcher(make_listing())}
+    res = run(p, state, "2026-11-15T14:00:00+00:00", fetchers=good, sleep=lambda s: None)
+    assert res["recovered"] == ["bienici"] and h["cooldown_level"] == 3  # back, but still cautious
+    res = run(p, state, "2026-11-15T14:10:00+00:00", fetchers=good, sleep=lambda s: None)
+    assert res["recovered"] == []  # said once
+    run(p, state, "2026-11-15T14:20:00+00:00", fetchers=good, sleep=lambda s: None)
+    assert h["cooldown_level"] == 2 and h["ok_streak"] == 0
+    from logement.run import back_text
+    assert back_text(["bienici", "leboncoin"]) == "bienici is back."  # Leboncoin stays silent
 
 
 def test_a_persistently_failing_source_stops_changing_state(profile):

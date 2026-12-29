@@ -19,7 +19,7 @@ from .filters import hard_filter
 from .flags import apply_flags
 
 DEFAULT_HEALTH = {"consecutive_failures": 0, "blocked_runs": 0, "cooldown_until": None,
-                  "last_success": None, "last_error": None}
+                  "last_success": None, "last_error": None, "cooldown_level": 0, "ok_streak": 0}
 
 
 def load_fetch(name):
@@ -45,11 +45,24 @@ def _fetch_with_retry(fetch, profile, sleep):
         return fetch(profile)
 
 
+def cooldown_minutes(poll, level, deep_only):
+    """How long a blocked source rests: doubles with each level, from a base that fits how often the source is asked
+    (10 minutes for a light source, an hour for a deep-only one), up to a cap. The keys have defaults, so a profile that
+    does not mention them (the PROFILE_JSON secret) still gets the backoff."""
+    base = poll.get("deep_cooldown_base_min", 90) if deep_only else poll.get("cooldown_base_min", 30)
+    return min(poll.get("cooldown_max_min", 180), base * 2 ** (max(level, 1) - 1))
+
+
 def _record_success(h, now, profile):
     h["consecutive_failures"] = 0
     h["blocked_runs"] = 0
     h["cooldown_until"] = None
     h["last_error"] = None
+    if h.get("cooldown_level"):  # only a backed-off source counts: a healthy one must not change the state (and so commit) on every run
+        h["ok_streak"] = h.get("ok_streak", 0) + 1  # the level eases one step per 3 good runs, not at once: a source that passes half the time stays cautious
+        if h["ok_streak"] >= profile["poll"].get("recover_after", 3):
+            h["cooldown_level"] -= 1
+            h["ok_streak"] = 0
     if h["last_success"] is None or store.age_minutes(now, h["last_success"]) >= profile["touch_minutes"]:
         h["last_success"] = now
 
@@ -100,7 +113,7 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
     state.setdefault("listings", {})
     health = state.setdefault("health", {})
     threshold = profile["health"]["fail_threshold"]
-    report, kept_all, ok, newly_failing = {}, [], set(), []
+    report, kept_all, ok, newly_failing, recovered = {}, [], set(), [], []
     for name, opts in profile["sources"].items():
         if not opts.get("enabled"):
             continue
@@ -134,9 +147,14 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
             h["consecutive_failures"] = min(h["consecutive_failures"] + 1, threshold + 1)
             h["blocked_runs"] += 1
             h["last_error"] = "blocked"
-            if h["blocked_runs"] >= profile["poll"]["block_threshold"]:
+            h["ok_streak"] = 0
+            level = h.get("cooldown_level", 0)
+            # first block after a rest is a probe that failed: back off again at once; otherwise wait for a few blocks in a row
+            if h["blocked_runs"] >= (1 if level else profile["poll"].get("cooldown_after", 3)):
+                level = min(level + 1, 6)
+                h["cooldown_level"] = level
                 h["cooldown_until"] = (datetime.fromisoformat(now) + timedelta(
-                    minutes=profile["poll"]["block_cooldown_minutes"])).isoformat(timespec="seconds")
+                    minutes=cooldown_minutes(profile["poll"], level, bool(opts.get("deep_only"))))).isoformat(timespec="seconds")
                 h["blocked_runs"] = 0
             report[name] = {"status": "blocked"}
         except Exception as e:  # one source must never stop the run; only the class name is kept (logs are public)
@@ -145,6 +163,8 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
             print(f"  {name}: {type(e).__name__}: {str(e)[:200]}")
             report[name] = {"status": "error", "error": type(e).__name__}
         else:
+            if h["consecutive_failures"] >= threshold:
+                recovered.append(name)
             _record_success(h, now, profile)
             kept_all += kept
             ok.add(name)
@@ -157,7 +177,7 @@ def run(profile, state, now, fetchers=None, sleep=time.sleep, deep=False, cities
     attempted = [r for r in report.values() if r["status"] in ("ok", "error", "blocked")]
     failing = sorted(n for n, h in health.items() if h["consecutive_failures"] >= threshold)
     return {"cities": [{"key": k, "name": n, "postal_codes": c, "sources": city_report.get(k, {})} for k, n, c, _ in passes], "alerts": alerts, "report": report, "failing": failing, "newly_failing": newly_failing,
-            "run_failed": bool(attempted) and not ok}
+            "recovered": recovered, "run_failed": bool(attempted) and not ok}
 
 
 # What the phone alert says per source (the generic line is just the name). SeLoger runs in the cloud on a cookie that
@@ -183,6 +203,12 @@ def alert_text(names):
     if not names:
         return None
     return "\n".join(HINTS.get(n, f"{n} is failing (3 runs in a row).") for n in names)
+
+
+def back_text(names):
+    """The ntfy text for sources that answer again after failing (3+ runs in a row), or None."""
+    names = [n for n in names if n not in SILENT]
+    return "\n".join(f"{n} is back." for n in names) if names else None
 
 
 def notify(topic, text, click=None):
@@ -232,6 +258,9 @@ def main(argv=None):
             json.dump(build_payload(state, res["report"], now, profile, res["cities"]), f, ensure_ascii=False)
         topic = os.environ.get("NTFY_TOPIC", "")
         text = alert_text(res["newly_failing"])
+        if topic and text:
+            notify(topic, text, click=os.environ.get("DESK_URL") or None)
+        text = back_text(res["recovered"])
         if topic and text:
             notify(topic, text, click=os.environ.get("DESK_URL") or None)
     if res["run_failed"]:
