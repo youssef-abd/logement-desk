@@ -82259,7 +82259,9 @@
    "status": "active"
   },
   "bienici:citya-immobilier-30578588300029-GES95640010-894": {
-   "also": [],
+   "also": [
+    "paruvendu:1299303113"
+   ],
    "checked": "2026-12-31T17:00:53+00:00",
    "dup_of": null,
    "first_seen": "2026-12-31T16:17:57+00:00",
@@ -83089,7 +83091,9 @@
    "status": "stale"
   },
   "bienici:citya-immobilier-47750692700060-GES26960015-746": {
-   "also": [],
+   "also": [
+    "paruvendu:1299232977"
+   ],
    "checked": "2026-12-31T18:00:46+00:00",
    "dup_of": null,
    "first_seen": "2026-12-31T18:00:46+00:00",
@@ -170223,7 +170227,7 @@
    "checked": "2026-12-25T11:01:31+00:00",
    "dup_of": null,
    "first_seen": "2026-12-25T10:30:44+00:00",
-   "last_seen": "2026-12-25T13:40:25+00:00",
+   "last_seen": "2027-01-01T10:40:18+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -170254,7 +170258,7 @@
     "url": "https://www.lacartedescolocs.fr/colocations/fr/auvergne-rhone-alpes/lyon/a/4rf3av"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:4sz3fb": {
    "also": [],
@@ -187613,7 +187617,7 @@
     "url": "https://www.lacartedescolocs.fr/locations/fr/auvergne-rhone-alpes/lyon/a/jydanc"
    },
    "notified": false,
-   "status": "active"
+   "status": "stale"
   },
   "lacartedescolocs:jyh5h9": {
    "also": [],
@@ -198172,7 +198176,7 @@
    "checked": "2026-12-31T11:01:24+00:00",
    "dup_of": null,
    "first_seen": "2026-12-31T10:50:30+00:00",
-   "last_seen": "2026-12-31T14:00:56+00:00",
+   "last_seen": "2027-01-01T10:40:18+00:00",
    "listing": {
     "charges": null,
     "city": "lyon",
@@ -198203,7 +198207,7 @@
     "url": "https://www.lacartedescolocs.fr/chambres-chez-l-habitant/fr/auvergne-rhone-alpes/lyon/a/soaogo"
    },
    "notified": false,
-   "status": "stale"
+   "status": "active"
   },
   "lacartedescolocs:sol23n": {
    "also": [],
@@ -293435,6 +293439,15 @@
    "notified": false,
    "status": "active"
   },
+  "paruvendu:1299232977": {
+   "also": [],
+   "dup_of": "bienici:citya-immobilier-47750692700060-GES26960015-746",
+   "first_seen": "2027-01-01T10:40:18+00:00",
+   "last_seen": "2027-01-01T10:40:18+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
   "paruvendu:1299232978": {
    "also": [],
    "dup_of": "bienici:citya-immobilier-30578588300029-GES43250016-894",
@@ -294423,6 +294436,15 @@
    "dup_of": "bienici:ag752861-426261598",
    "first_seen": "2027-01-01T09:00:53+00:00",
    "last_seen": "2027-01-01T09:00:53+00:00",
+   "listing": null,
+   "notified": true,
+   "status": "active"
+  },
+  "paruvendu:1299303113": {
+   "also": [],
+   "dup_of": "bienici:citya-immobilier-30578588300029-GES95640010-894",
+   "first_seen": "2027-01-01T10:40:18+00:00",
+   "last_seen": "2027-01-01T10:40:18+00:00",
    "listing": null,
    "notified": true,
    "status": "active"
